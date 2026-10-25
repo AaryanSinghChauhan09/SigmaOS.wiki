@@ -236,6 +236,7 @@ graph TD
         IMPRESS_WEB["Impress Web (Slide Stage & Fullscreen F5)"]
         DRAW_WEB["Draw Web (Interactive SVG Surface)"]
         MATH_WEB["Math Web (LaTeX to Unicode/MathML)"]
+        BASE_WEB["Base Web (DataCraft Relational Grid)"]
     end
     
     BROWSER --> WRITER_WEB
@@ -243,16 +244,20 @@ graph TD
     BROWSER --> IMPRESS_WEB
     BROWSER --> DRAW_WEB
     BROWSER --> MATH_WEB
+    BROWSER --> BASE_WEB
     
     WRITER_WEB --> IDB["IndexedDB (SigmaOfficeDB)"]
     CALC_WEB --> IDB
     IMPRESS_WEB --> IDB
     DRAW_WEB --> IDB
     MATH_WEB --> IDB
+    BASE_WEB --> IDB
     
     WRITER_WEB --> FSA["Chromium File System Access API"]
     CALC_WEB --> FSA
     IMPRESS_WEB --> FSA
+    DRAW_WEB --> FSA
+    BASE_WEB --> FSA
 ```
 
 ### 5.1 Service Worker & Cache-First Strategy (`web/sw.js`)
@@ -262,29 +267,35 @@ graph TD
 
 ### 5.2 Local Persistence via IndexedDB & File System Access API (`web/js/storage_engine.js`)
 - **IndexedDB Stores:** Dedicated `documents`, `revisions`, and `settings` stores persisting documents directly on the user's device.
-- **File System Access API:** Zero-copy local disk access in Chromium via `showOpenFilePicker()` and `showSaveFilePicker()`, allowing direct opening and saving of `.wcf`, `.gcf`, `.dcf`, `.csv`, `.md`, and `.svg` files on the host filesystem without cloud intermediaries.
+- **File System Access API:** Zero-copy local disk access in Chromium via `showOpenFilePicker()` and `showSaveFilePicker()`, allowing direct opening and saving of `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, and `.svg` files on the host filesystem without cloud intermediaries.
 
-### 5.3 Client-Side Pure JavaScript Engines (v2.2.0 Advancements)
+### 5.3 Client-Side Pure JavaScript Engines (v2.3.0 Advancements)
 
-The offline web runtime features five fully interactive productivity applications running natively in Chromium with 0 external dependencies:
+The offline web runtime features six fully interactive productivity applications running natively in Chromium with 0 external dependencies:
 
 #### 1. Writer Web (`web/js/writer_web.js`) — WordCraft
-- **Upstream Inspirations:** LibreOffice Writer, OnlyOffice Document Server, OpenOffice Writer.
+- **Upstream Inspirations:** LibreOffice Writer, OnlyOffice Document Server, OpenOffice Writer, Notion.
 - **Typography & Font Controls:** Font family selection (Serif, Sans-Serif, Monospace, Georgia, Arial, Times New Roman, Courier New), point size (10–48pt), bold, italic, underline, strikethrough.
 - **Color & Highlights:** Real-time font color and background highlighter color pickers via native HTML5 color inputs.
 - **Paragraph Formatting & Alignment:** 4-way alignment (Left, Center, Right, Justify/Full), bullet lists, numbered lists, indent / outdent buttons.
-- **Structural Blocks:** Configurable $N \times M$ tables with header styling, horizontal rules (`<hr>`), hyperlinked anchors, and inline image insertion via Chromium File API (DataURL).
+- **Structural Blocks & Callouts:** Configurable $N \times M$ tables with header styling, horizontal rules (`<hr>`), hyperlinked anchors, inline image insertion via Chromium File API (DataURL), alert callout boxes (`[!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!IMPORTANT]`), and formatted monospace code blocks.
+- **Document Outline Navigator:** Built-in outline tree analyzer (`getOutline()`) identifying `H1`, `H2`, `H3` section hierarchies for instant document navigation.
+- **Live Statistics & Reading Time:** Dynamic word count, character count, and estimated reading time calculation (`~X min read`).
 - **Find & Replace:** Dedicated toggleable floating panel (Ctrl+H) supporting case-insensitive searching, single replacement, and replace-all with match counters.
 - **Export & Print Formats:** Direct export to native WordCraft (`.wcf`), GitHub Flavored Markdown (`.md`), standalone formatted HTML (`.html`), plain text (`.txt`), and dedicated `@media print` styling for clean paper/PDF printing (Ctrl+P).
 
 #### 2. Calc Web (`web/js/calc_web.js`) — GridCraft
 - **Upstream Inspirations:** LibreOffice Calc, EtherCalc, OnlyOffice Sheets, Gnumeric.
 - **Multi-Sheet Tabs:** Tabbed multi-sheet workbook structure (`Sheet1`, `Sheet2`, ...) with tab bar, interactive sheet creation (+), sheet switching, and deletion.
-- **Comprehensive 35+ Function Library:**
-  - *Mathematical & Statistical:* `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `STDEV`, `MEDIAN`, `MODE`, `PRODUCT`, `ABS`, `ROUND`, `FLOOR`, `CEILING`, `MOD`, `POWER`, `SQRT`, `PI`, `EXP`, `LN`, `LOG`.
+- **Comprehensive 50+ Function Library:**
+  - *Mathematical & Statistical:* `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `STDEV`, `MEDIAN`, `MODE`, `PRODUCT`, `ABS`, `ROUND`, `FLOOR`, `CEILING`, `MOD`, `POWER`, `SQRT`, `PI`, `EXP`, `LN`, `LOG`, `FACT`, `GCD`, `LCM`.
+  - *Financial Engineering:* `PMT` (loan payment calculation), `FV` (future value), `PV` (present value).
+  - *Lookup & Reference:* `VLOOKUP` (table vertical search), `INDEX` (array coordinate retrieval), `MATCH` (relative position search).
   - *Logical & Conditional:* `IF`, `AND`, `OR`, `NOT`, `COUNTIF`, `SUMIF`, `IFERROR`, `ISERROR`.
   - *Text & String:* `CONCAT`, `CONCATENATE`, `LEFT`, `RIGHT`, `MID`, `LEN`, `UPPER`, `LOWER`, `TRIM`.
+  - *Bitwise & Base Conversion:* `BIN2DEC`, `DEC2BIN`, `HEX2DEC`, `DEC2HEX`.
   - *Date & Time:* `NOW`, `TODAY`, `YEAR`, `MONTH`, `DAY`.
+- **Integrated SVG Chart Generator:** Built-in visual analytics tool (`generateSVGChart`) converting spreadsheet cell ranges into standalone, interactive SVG **Bar Charts**, **Line Charts**, and **Pie Charts** without external charting libraries.
 - **Cell Styling & Formatting:** Bold, italic, underline, text color, and cell background color toggles.
 - **Data Operations:** Fill-down range replication, multi-row sorting (ascending/descending by column index), and substring cell search (`findCell`).
 - **Keyboard Navigation:** Standard spreadsheet keyboard handling (Tab right, Shift+Tab left, Enter down, Arrow keys).
@@ -293,18 +304,19 @@ The offline web runtime features five fully interactive productivity application
 #### 3. Impress Web (`web/js/impress_web.js`) — DeckCraft
 - **Upstream Inspirations:** LibreOffice Impress, OnlyOffice Presentation, Reveal.js, Deckset.
 - **Slide Themes & Gradients:** Solid background colors and dual-color 135° linear gradient fills with automatic text contrast adaptation.
+- **Layout Presets:** One-click application of standard layouts (Title slide, Content slide, Two-column split, Quote block, Big Stat/Metric).
 - **Slide Deck Lifecycle:** Interactive thumbnail sidebar, slide insertion, slide duplication, slide deletion, and reordering (move up/down).
 - **Layer Elements:** Programmatic text overlays and embedded raster images positioned with absolute coordinates.
-- **Slide Transitions & Presentation Mode:** F5 shortcut launching fullscreen presentation mode with transition animations (fade, slide, zoom), slide counter indicator, and speaker notes display.
+- **Presenter Mode & Live Stopwatch:** Fullscreen slideshow (F5) with animated transitions (`fade`, `slide`, `zoom`), slide counter indicator, speaker notes display, and a **live presenter elapsed stopwatch** (`⏱ MM:SS`).
 - **Standalone HTML Slideshow:** Direct export to self-contained HTML slideshows containing built-in keyboard navigation and zero external JavaScript requirements.
 
 #### 4. Draw Web (`web/js/draw_web.js`) — VectorCraft
 - **Upstream Inspirations:** Excalidraw, diagrams.net (draw.io), LibreOffice Draw, Inkscape.
-- **Tool Palette:** Rectangle (with rounded corners), Ellipse, Line, Directional Arrow (SVG marker heads), Editable Text blocks, and Freehand closed Polygon paths.
+- **Expanded Tool Palette:** Rectangle (with rounded corners), Ellipse, Line, Directional Arrow (SVG marker heads), **Decision Diamond** (flowchart node), Editable Text blocks, and Freehand closed Polygon paths.
 - **Selection & Manipulation:** Dedicated Select & Move tool (↖) enabling drag-and-drop spatial relocation, resize outline indicators, and Escape to deselect.
 - **Layer & Object Operations:** 50-step undo/redo history stack (Ctrl+Z / Ctrl+Y), duplicate shape (Ctrl+D), bring to front, send to back, and delete selected shape (Del/Backspace).
 - **Canvas Features:** Interactive SVG grid pattern toggle for grid snap alignment, stroke color, fill color, and stroke width slider (1–20px).
-- **Export Capabilities:** Vector W3C SVG export (`.svg`), native VectorCraft JSON (`.vcf`), and offline canvas-rendered PNG export (`.png`).
+- **Export & Clipboard:** Vector W3C SVG export (`.svg`), native VectorCraft JSON (`.vcf`), offline canvas-rendered PNG export (`.png`), and **direct image copy to system clipboard** (`navigator.clipboard.write`).
 
 #### 5. Math Web (`web/js/math_web.js`) — MathCraft
 - **Upstream Inspirations:** LibreOffice Math, KaTeX, MathJax, GeoGebra.
@@ -313,12 +325,20 @@ The offline web runtime features five fully interactive productivity application
 - **Dual Representation Engine:** Client-side translation to formatted Unicode strings and valid W3C MathML XML trees.
 - **Workflow Tools:** One-click clipboard copying and local history buffer retaining the 10 most recent equations in localStorage.
 
-#### 6. Application Shell & Desktop Portal (`web/js/app.js`)
-- **Universal Command Palette (Ctrl+K):** Floating search overlay enabling instant switching between suite panels, triggering exports, and creating new documents.
-- **Keyboard Shortcut Help (?):** Contextual shortcut cheat-sheet documenting all keybindings across Writer, Calc, Impress, Draw, and Math.
+#### 6. Base Web (`web/js/base_web.js`) — DataCraft
+- **Upstream Inspirations:** LibreOffice Base, Microsoft Access, SQLite Viewer, Datasette, Airtable.
+- **Relational Schema Builder:** Interactive table creation, column definition with type constraints (`TEXT`, `INTEGER`, `REAL`, `BOOLEAN`, `DATE`), and Primary Key flags.
+- **Data Grid & Record Manipulation:** Inline cell editing, row additions, row deletions, and auto-increment primary keys.
+- **Dynamic Query & Filtering Engine:** Column-level filtering supporting operators (`=`, `!=`, `>`, `<`, `CONTAINS`, `STARTS_WITH`) with instant record counting.
+- **Aggregates Calculator:** In-memory aggregate calculations (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) for numerical datasets.
+- **Export Formats:** Standard SQL DDL/DML dump (`CREATE TABLE` and `INSERT INTO` statements), RFC 4180 CSV, and native DataCraft JSON (`.dbcf`).
+
+#### 7. Application Shell & Desktop Portal (`web/js/app.js`)
+- **Universal Command Palette (Ctrl+K):** Floating search overlay enabling instant switching between all six suite panels, triggering chart generation, and creating new documents.
+- **Keyboard Shortcut Help (?):** Contextual shortcut cheat-sheet documenting all keybindings across Writer, Calc, Impress, Draw, Math, and Base.
 - **Theme Switcher:** Dark mode (Catppuccin Mocha) and Light mode (Catppuccin Latte) toggle button with live toast notification updates.
 - **Toast Notifications:** Non-intrusive top-right status alerts for file operations, auto-saves, and clipboard events.
-- **Auto-Detect Disk Loader:** Automatically opens `.wcf`, `.gcf`, `.dcf`, `.csv`, `.md`, `.txt`, `.html`, and `.svg` files into their corresponding editor upon selection.
+- **Auto-Detect Disk Loader:** Automatically opens `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, `.txt`, `.html`, and `.svg` files into their corresponding editor upon selection.
 
 ---
 
