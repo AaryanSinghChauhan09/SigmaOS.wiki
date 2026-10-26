@@ -41,6 +41,26 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
   - VFS abstraction layer with Ext4, FAT32, NTFS drivers
   - Status: ✅ Extracted
 
+- **SigmaOS-storage**: https://github.com/AaryanSinghChauhan09/SigmaOS-storage
+  - Storage management and abstraction
+  - Status: ✅ Extracted
+
+- **SigmaOS-bootloader**: https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader
+  - UEFI bootloader and boot configuration
+  - Status: ✅ Extracted
+
+- **SigmaOS-init**: https://github.com/AaryanSinghChauhan09/SigmaOS-init
+  - System initialization and init system
+  - Status: ✅ Extracted
+
+- **SigmaOS-hardware**: https://github.com/AaryanSinghChauhan09/SigmaOS-hardware
+  - Hardware abstraction and device management
+  - Status: ✅ Extracted
+
+- **SigmaOS-installer**: https://github.com/AaryanSinghChauhan09/SigmaOS-installer
+  - System installer and setup wizard
+  - Status: ✅ Extracted
+
 ### Subsystem Services (Tier 1.5) - Depend on Tier 0
 - **SigmaOS-audio**: https://github.com/AaryanSinghChauhan09/SigmaOS-audio
   - Audio subsystem and management (PipeWire, ALSA)
@@ -72,6 +92,46 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
 
 - **SigmaOS-printing**: https://github.com/AaryanSinghChauhan09/SigmaOS-printing
   - Printing system and printer management (CUPS)
+  - Status: ✅ Extracted
+
+- **SigmaOS-gpu**: https://github.com/AaryanSinghChauhan09/SigmaOS-gpu
+  - GPU and graphics subsystem
+  - Status: ✅ Extracted
+
+- **SigmaOS-compositor**: https://github.com/AaryanSinghChauhan09/SigmaOS-compositor
+  - Display compositor (Wayland-based)
+  - Status: ✅ Extracted
+
+- **SigmaOS-brand-logo**: https://github.com/AaryanSinghChauhan09/SigmaOS-brand-logo
+  - Brand assets and logo management
+  - Status: ✅ Extracted
+
+- **SigmaOS-locale**: https://github.com/AaryanSinghChauhan09/SigmaOS-locale
+  - Locale and time management
+  - Status: ✅ Extracted
+
+- **SigmaOS-clipboard**: https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard
+  - Clipboard management
+  - Status: ✅ Extracted
+
+- **SigmaOS-notification**: https://github.com/AaryanSinghChauhan09/SigmaOS-notification
+  - Notification system
+  - Status: ✅ Extracted
+
+- **SigmaOS-launcher**: https://github.com/AaryanSinghChauhan09/SigmaOS-launcher
+  - Application launcher
+  - Status: ✅ Extracted
+
+- **SigmaOS-wallpaper**: https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper
+  - Wallpaper and background management
+  - Status: ✅ Extracted
+
+- **SigmaOS-diagnostics**: https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostics
+  - System diagnostics and troubleshooting
+  - Status: ✅ Extracted
+
+- **SigmaOS-onboarding**: https://github.com/AaryanSinghChauhan09/SigmaOS-onboarding
+  - User onboarding and welcome wizard
   - Status: ✅ Extracted
 
 ### Desktop Platform (Tier 2) - Depend on Tier 0-1
@@ -300,9 +360,13 @@ SigmaOS-crypto
 - Phase 13: Tier 1 core services extraction (package, drivers, security, network, filesystem)
 - Phase 14: Tier 4 system utilities extraction (update, backup, timeshift, stick)
 - Phase 15: Tier 1.5 subsystems extraction (audio, bluetooth, accessibility, power, input, crypto, auth, printing)
+- Phase 16: Additional core services extraction (storage, bootloader, init, hardware, installer)
+- Phase 17: Graphics and UI extraction (gpu, compositor, brand-logo)
+- Phase 18: Desktop utilities extraction (locale, clipboard, notification, launcher, wallpaper, diagnostics, onboarding)
 
 ### Pending ⏳
-- Remaining 167+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
+- Remaining 150+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
+- Note: GitHub rate limit reached for repository creation; 9 repos ready locally to push when limit resets
 
 ## References
 
