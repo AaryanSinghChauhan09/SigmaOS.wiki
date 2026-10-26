@@ -5,10 +5,10 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 ## 📊 Summary Statistics
 
 **Total Repositories Extracted: 338**
-**Total Repositories Pushed to GitHub: 31**
-**Total Repositories Ready Locally: 307**
+**Total Repositories Pushed to GitHub: 39**
+**Total Repositories Ready Locally: 299**
 
-## ✅ Successfully Pushed to GitHub (31 repositories)
+## ✅ Successfully Pushed to GitHub (39 repositories)
 
 ### Core Foundation (5)
 - ✅ [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) - Main integration repository
@@ -17,12 +17,16 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 - ✅ [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) - Desktop environment
 - ✅ [SigmaOS-klib](https://github.com/AaryanSinghChauhan09/SigmaOS-klib) - Kernel library
 
-### Core Services (5)
+### Core Services (9)
 - ✅ [SigmaOS-package](https://github.com/AaryanSinghChauhan09/SigmaOS-package) - Package manager
 - ✅ [SigmaOS-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers) - Driver management
 - ✅ [SigmaOS-security](https://github.com/AaryanSinghChauhan09/SigmaOS-security) - Security framework
 - ✅ [SigmaOS-network](https://github.com/AaryanSinghChauhan09/SigmaOS-network) - Network stack
 - ✅ [SigmaOS-filesystem](https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem) - VFS abstraction
+- ✅ [SigmaOS-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader) - Bootloader integration
+- ✅ [SigmaOS-init](https://github.com/AaryanSinghChauhan09/SigmaOS-init) - Init system
+- ✅ [SigmaOS-hardware](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware) - Hardware abstraction
+- ✅ [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-installer) - System installer
 
 ### Desktop Platform (5)
 - ✅ [SigmaOS-panel](https://github.com/AaryanSinghChauhan09/SigmaOS-panel) - Desktop panel
@@ -30,6 +34,11 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 - ✅ [SigmaOS-compositor](https://github.com/AaryanSinghChauhan09/SigmaOS-compositor) - Display compositor
 - ✅ [SigmaOS-brand-logo](https://github.com/AaryanSinghChauhan09/SigmaOS-brand-logo) - Brand assets
 - ✅ [SigmaOS-session-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager) - Session management
+
+### Graphics & UI (3)
+- ✅ [SigmaOS-gpu](https://github.com/AaryanSinghChauhan09/SigmaOS-gpu) - GPU management
+- ✅ [SigmaOS-display-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager) - Display manager
+- ✅ [SigmaOS-remote-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-remote-desktop) - Remote desktop
 
 ### User Applications (4)
 - ✅ [SigmaOS-screen-recorder](https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recorder) - Screen recorder
@@ -53,23 +62,17 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 - ✅ [SigmaOS-crypto](https://github.com/AaryanSinghChauhan09/SigmaOS-crypto) - Cryptography
 - ✅ [SigmaOS-auth](https://github.com/AaryanSinghChauhan09/SigmaOS-auth) - Authentication
 
-## 🔄 Ready Locally (307 repositories)
+## 🔄 Ready Locally (299 repositories)
 
 These repositories have been extracted and committed locally but not yet pushed to GitHub due to GitHub rate limits. They are ready to push when the rate limit resets.
 
-### Core Services (7)
+### Core Services (3)
 - SigmaOS-storage
-- SigmaOS-bootloader
-- SigmaOS-init
-- SigmaOS-hardware
-- SigmaOS-installer
 - SigmaOS-boot
 - SigmaOS-sigma-boot
 
-### Graphics & UI (3)
-- SigmaOS-gpu
-- SigmaOS-display-manager
-- SigmaOS-remote-desktop
+### Graphics & UI (0)
+- All graphics and UI repositories have been pushed
 
 ### Advanced Subsystems (22)
 - SigmaOS-automation
@@ -290,9 +293,9 @@ These repositories have been extracted and committed locally but not yet pushed 
 - [x] Wiki consolidated and improved
 - [x] Kernel compiling successfully
 - [x] Documentation centralized
-- [ ] All repositories pushed to GitHub (31/338)
-- ] All repositories use main branch (31/338)
-- ] All repositories compile successfully (31/338)
+- [ ] All repositories pushed to GitHub (39/338)
+- ] All repositories use main branch (39/338)
+- ] All repositories compile successfully (39/338)
 - ] Component improvements complete
 - ] Missing components added
 
