@@ -156,6 +156,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Package Signing](Package-Signing.md) - Package signing guide (Arch Linux inspired)
 - [Dependency Resolution](Dependency-Resolution.md) - Dependency resolution guide (Arch Linux inspired)
 - [Package Cache Management](Package-Cache-Management.md) - Package cache management guide (Arch Linux inspired)
+- [Mirror Usage](Mirror-Usage.md) - Mirror usage guide (Arch Linux inspired)
 - [SIGBUILD](SIGBUILD.md) - SIGBUILD package build system guide (Arch Linux PKGBUILD inspired)
 - [SigmaUR](SigmaUR.md) - SigmaOS User Repository guide (AUR inspired)
 - [System Configuration](System-Configuration.md) - System configuration guide (Arch Linux inspired)
@@ -206,7 +207,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (48 pages)
+- Wiki documentation complete (49 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
