@@ -129,6 +129,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [KISS Principle](KISS-Principle.md) - KISS principle guide (Arch Linux inspired)
 - [Minimalism](Minimalism.md) - Minimalism guide (Arch Linux inspired)
 - [User-Centric Design](User-Centric-Design.md) - User-centric design guide (Arch Linux inspired)
+- [Community-Driven Development](Community-Driven-Development.md) - Community-driven development guide (Arch Linux inspired)
 - [Getting Started](Getting-Started.md) - Installation and setup guide
 - [Installation](Installation.md) - Detailed installation guide
 - [Installation Guide](Installation-Guide.md) - Step-by-step installation guide (Arch Linux inspired)
@@ -194,7 +195,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (36 pages)
+- Wiki documentation complete (37 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
