@@ -130,6 +130,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Installation](Installation.md) - Detailed installation guide
 - [Installation Guide](Installation-Guide.md) - Step-by-step installation guide (Arch Linux inspired)
 - [Hardware Compatibility](Hardware-Compatibility.md) - Hardware compatibility list
+- [Arch Linux Compatibility](Arch-Compatibility.md) - Arch Linux compatibility guide
 - [Development](Development.md) - Development guide
 - [API Reference](API-Reference.md) - API documentation
 - [Testing](Testing.md) - Testing guide
@@ -190,7 +191,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (32 pages)
+- Wiki documentation complete (33 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
