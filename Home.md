@@ -133,6 +133,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [API Reference](API-Reference.md) - API documentation
 - [Testing](Testing.md) - Testing guide
 - [Quality Assurance](Quality-Assurance.md) - Quality assurance guide
+- [Documentation Standards](Documentation-Standards.md) - Documentation standards
 - [Design System](Design-System.md) - Design system and visual identity
 - [Internationalization](Internationalization.md) - Internationalization guide
 - [Release Process](Release-Process.md) - Release process guide
@@ -183,7 +184,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (25 pages)
+- Wiki documentation complete (26 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
