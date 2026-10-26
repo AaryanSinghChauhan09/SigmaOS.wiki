@@ -129,12 +129,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Getting Started](Getting-Started.md) - Installation and setup guide
 - [Installation](Installation.md) - Detailed installation guide
 - [Hardware Compatibility](Hardware-Compatibility.md) - Hardware compatibility list
+- [Development](Development.md) - Development guide
 - [Contributing](Contributing.md) - Contribution guidelines
 - [Troubleshooting](Troubleshooting.md) - Common issues and solutions
 - [FAQ](FAQ.md) - Frequently asked questions
 - [Security](Security.md) - Security features and best practices
 - [Performance](Performance.md) - Performance optimization and tuning
 - [Changelog](Changelog.md) - History of changes
+- [Release Notes](Release-Notes.md) - Release notes
 - [Glossary](Glossary.md) - Key terms and concepts
 
 ### Project Documentation
@@ -174,7 +176,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (16 pages)
+- Wiki documentation complete (18 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
