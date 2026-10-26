@@ -41,6 +41,39 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
   - VFS abstraction layer with Ext4, FAT32, NTFS drivers
   - Status: ✅ Extracted
 
+### Subsystem Services (Tier 1.5) - Depend on Tier 0
+- **SigmaOS-audio**: https://github.com/AaryanSinghChauhan09/SigmaOS-audio
+  - Audio subsystem and management (PipeWire, ALSA)
+  - Status: ✅ Extracted
+
+- **SigmaOS-bluetooth**: https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth
+  - Bluetooth management and support (BlueZ)
+  - Status: ✅ Extracted
+
+- **SigmaOS-accessibility**: https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility
+  - Accessibility features and support (screen reader, magnifier)
+  - Status: ✅ Extracted
+
+- **SigmaOS-power-manager**: https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager
+  - Power management and battery optimization
+  - Status: ✅ Extracted
+
+- **SigmaOS-input**: https://github.com/AaryanSinghChauhan09/SigmaOS-input
+  - Input device management (keyboard, mouse, touch)
+  - Status: ✅ Extracted
+
+- **SigmaOS-crypto**: https://github.com/AaryanSinghChauhan09/SigmaOS-crypto
+  - Cryptographic primitives and libraries
+  - Status: ✅ Extracted
+
+- **SigmaOS-auth**: https://github.com/AaryanSinghChauhan09/SigmaOS-auth
+  - Authentication and authorization framework (PAM)
+  - Status: ✅ Extracted
+
+- **SigmaOS-printing**: https://github.com/AaryanSinghChauhan09/SigmaOS-printing
+  - Printing system and printer management (CUPS)
+  - Status: ✅ Extracted
+
 ### Desktop Platform (Tier 2) - Depend on Tier 0-1
 - **SigmaOS-desktop-environment**: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment
   - Main desktop environment (Zenith/Cinnamon-based)
@@ -109,6 +142,15 @@ SigmaOS-kernel (foundation)
 ├── SigmaOS-drivers
 ├── SigmaOS-security
 ├── SigmaOS-network
+├── SigmaOS-filesystem
+├── SigmaOS-audio
+├── SigmaOS-bluetooth
+├── SigmaOS-accessibility
+├── SigmaOS-power-manager
+├── SigmaOS-input
+├── SigmaOS-crypto
+├── SigmaOS-auth
+├── SigmaOS-printing
 └── SigmaOS-klib
 
 SigmaOS-klib
@@ -127,6 +169,9 @@ SigmaOS-desktop-environment
 SigmaOS-package
 ├── SigmaOS-software-manager ✅
 └── SigmaOS-update
+
+SigmaOS-crypto
+└── SigmaOS-auth
 ```
 
 ## Release Coordination
@@ -254,9 +299,10 @@ SigmaOS-package
 - Phase 12: Cross-repo CI/CD setup
 - Phase 13: Tier 1 core services extraction (package, drivers, security, network, filesystem)
 - Phase 14: Tier 4 system utilities extraction (update, backup, timeshift, stick)
+- Phase 15: Tier 1.5 subsystems extraction (audio, bluetooth, accessibility, power, input, crypto, auth, printing)
 
 ### Pending ⏳
-- Remaining 175+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
+- Remaining 167+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
 
 ## References
 
