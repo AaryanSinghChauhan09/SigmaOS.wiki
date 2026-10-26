@@ -1,208 +1,195 @@
 # SigmaOS Package Orphan Management
 
-This document describes SigmaOS's package orphan management, inspired by Arch Linux.
+This document describes SigmaOS's package orphan management procedures, inspired by Arch Linux.
 
-## 🎯 Package Orphan Philosophy
+## 🎯 Orphan Management Philosophy
 
-SigmaOS follows a package orphan philosophy, inspired by Arch Linux:
-- **Clean**: Keep system clean of orphans
-- **Optional**: Orphan removal is optional
-- **User-controlled**: User controls orphan removal
-- **Safe**: Orphan removal is safe
-- **Transparent**: Orphan status is transparent
+SigmaOS follows an orphan management philosophy, inspired by Arch Linux:
+- **Clean**: Clean package database
+- **Identify**: Identify orphan packages
+- **Remove**: Remove orphan packages
+- **User-controlled**: User controls removal
+- **Documented**: Well-documented procedures
 
-## 📐 Package Orphans
+## 📐 Identifying Orphans
 
-### What are Orphans
-- Packages installed as dependencies
-- No longer required by any package
-- Safe to remove
-- Can be identified by package manager
-
-### Orphan Types
-- **Dependency orphans**: Installed as dependencies, no longer needed
-- **Explicit orphans**: Explicitly installed but no longer needed
-- **Unused orphans**: Installed but not used
-
-## 🔧 Orphan Detection
-
-### Find Orphans
+### List Orphans
 ```bash
-# Find orphan packages
+# List orphan packages
 sigpkg query --orphans
 
-# Find unused packages
-sigpkg query --unused
+# List explicit orphan packages
+sigpkg query --orphans --explicit
 
-# Find dependency orphans
-sigpkg query --deps
+# List dependency orphans
+sigpkg query --orphans --deps
 ```
 
-### Orphan Analysis
+### Orphan Types
+- **Explicit orphans**: Packages explicitly installed but no longer needed
+- **Dependency orphans**: Packages installed as dependencies but no longer needed
+- **Optional dependencies**: Optional dependencies no longer needed
+
+## 🔧 Removing Orphans
+
+### Remove All Orphans
 ```bash
-# Analyze orphans
+# Remove all orphan packages
+sigpkg remove --orphans
+
+# Remove dependency orphans
+sigpkg remove --orphans --deps
+
+# Remove explicit orphans
+sigpkg remove --orphans --explicit
+```
+
+### Selective Removal
+```bash
+# Review orphans first
+sigpkg query --orphans
+
+# Remove specific orphans
+sigpkg remove package1 package2 package3
+```
+
+## 🎨 Orphan Packages
+
+### Common Orphans
+- Development tools no longer needed
+- Libraries from removed packages
+- Optional dependencies
+- Testing dependencies
+
+### Safe Orphans
+- Packages that can be safely removed
+- Packages without dependencies
+- Packages not used by system
+
+## 📊 Orphan Analysis
+
+### Analyze Orphans
+```bash
+# Analyze orphan packages
 sigpkg analyze --orphans
 
-# Show orphan details
-sigpkg info orphan-package
-
 # Show orphan dependencies
-sigpkg depends --orphans
+sigpkg query --orphans --tree
+
+# Show orphan reverse dependencies
+sigpkg query --orphans --requiredby
 ```
 
-## 🎨 Orphan Removal
-
-### Remove Orphans
+### Orphan Statistics
 ```bash
-# Remove orphans
+# Count orphan packages
+sigpkg query --orphans | wc -l
+
+# Calculate orphan size
+sigpkg query --orphans --size
+
+# Calculate orphan download size
+sigpkg query --orphans --download-size
+```
+
+## 🔧 Orphan Cleanup
+
+### Automatic Cleanup
+```bash
+# Enable automatic orphan cleanup
+systemctl enable sigpkg-auto-cleanup.timer
+
+# Configure cleanup schedule
+/etc/systemd/system/sigpkg-auto-cleanup.timer
+
+# Run manual cleanup
+systemctl start sigpkg-auto-cleanup
+```
+
+### Cleanup Script
+```bash
+#!/bin/bash
+# Orphan cleanup script
+sigpkg update
+sigpkg query --orphans
 sigpkg remove --orphans
-
-# Remove orphans and dependencies
-sigpkg remove --recursive --orphans
-
-# Remove specific orphan
-sigpkg remove orphan-package
+sigpkg cache --clean
 ```
 
-### Safe Removal
+## 🔄 Orphan Prevention
+
+### Prevent Orphans
+- Review dependencies before installing
+- Use explicit vs dependency installation
+- Remove unused packages regularly
+- Monitor package usage
+
+### Package Usage Tracking
 ```bash
-# Preview orphan removal
-sigpkg remove --orphans --preview
+# Track package usage
+sigpkg track --usage
 
-# Remove with confirmation
-sigpkg remove --orphans --confirm
+# View package usage
+sigpkg query --usage
 
-# Remove without confirmation
-sigpkg remove --orphans --noconfirm
-```
-
-## 📊 Orphan Prevention
-
-### Mark as Explicit
-```bash
-# Mark package as explicitly installed
-sigpkg install --asexplicit package-name
-
-# Mark dependency as explicit
-sigpkg install --asexplicit --asdeps package-name
-
-# Change install reason
-sigpkg install --asexplicit package-name
-```
-
-### Check Install Reason
-```bash
-# Check install reason
-sigpkg query --info package-name
-
-# Show explicitly installed packages
-sigpkg query --explicit
-
-# Show dependencies
-sigpkg query --deps
-```
-
-## 🔧 Orphan Management
-
-### Orphan Monitoring
-```bash
-# Monitor orphans regularly
-sigpkg monitor --orphans
-
-# Enable orphan monitoring
-# /etc/sigmaos/sigpkg.conf
-OrphanMonitoring=true
-
-# Orphan notification frequency
-OrphanNotification=weekly
-```
-
-### Orphan Cleanup
-```bash
-# Schedule orphan cleanup
-# Use systemd timer
-# /etc/systemd/system/sigpkg-orphan-cleanup.timer
-
-# Run orphan cleanup weekly
-sigpkg remove --orphans
-```
-
-## 🔄 Orphan and Dependencies
-
-### Dependency Tree
-```bash
-# Show dependency tree
-sigpkg deps --tree package-name
-
-# Show reverse dependencies
-sigpkg deps --reverse package-name
-
-# Show required by
-sigpkg query --requiredby package-name
-```
-
-### Dependency Changes
-```bash
-# When dependency is removed
-# Dependent packages become orphans
-# Dependent packages can be removed
-# Orphan status changes
+# Analyze rarely used packages
+sigpkg analyze --rarely-used
 ```
 
 ## 🎯 Best Practices
 
-### Orphan Management
-- Regularly check for orphans
-- Remove orphans regularly
-- Mark important packages as explicit
+### Orphan Management Practices
 - Review orphans before removal
-- Test after removal
-
-### Orphan Safety
-- Preview orphan removal
-- Understand what will be removed
-- Keep important packages explicit
+- Check orphan dependencies
 - Test system after removal
-- Have rollback plan
+- Keep system clean
+- Monitor package usage
+
+### Safe Removal Practices
+- Backup before removal
+- Test in safe environment
+- Understand package dependencies
+- Have recovery plan
+- Monitor after removal
 
 ## 🎓 Learning from Arch Linux
 
 ### Arch Linux Orphan Management
-- **Clean**: Keep system clean
-- **Optional**: Orphan removal optional
-- **User-controlled**: User controls removal
-- **Simple**: Simple commands
+- **Clean**: Clean package database
+- **Identify**: Identify orphan packages
+- **Remove**: Remove orphan packages
 - **Documented**: Well documented
+- **Community**: Community knowledge
 
 ### SigmaOS Adaptation
 - Adapt Arch Linux approach
-- Keep system clean
-- Make removal optional
-- Give user control
-- Keep commands simple
+- Maintain clean database
+- Identify orphans accurately
+- Remove orphans safely
 - Document thoroughly
+- Leverage community knowledge
 
-## ⚠️ Orphan Risks
+## ⚠️ Orphan Removal Risks
 
-### Removal Risks
-- Removing orphans may break functionality
-- Removing orphans may remove dependencies
-- Removing orphans may cause conflicts
-- Removing orphans may require reinstall
-- Removing orphans may change behavior
+### Orphan Removal Risks
+- Orphan removal may break system
+- Orphan removal may remove needed packages
+- Orphan removal may cause dependencies issues
+- Orphan removal may be irreversible
+- Orphan removal may affect system stability
 
 ### Risk Mitigation
-- Preview orphan removal
-- Understand dependencies
-- Test after removal
-- Keep important packages explicit
-- Have rollback plan
+- Review orphans before removal
+- Check dependencies carefully
+- Test system after removal
+- Keep backup
+- Monitor after removal
 
 ## 🔗 Resources
 
 - [Package Management](Package-Management.md) - Package management guide
-- [Dependency Resolution](Dependency-Resolution.md) - Dependency resolution guide
-- [Package Cache Management](Package-Cache-Management.md) - Package cache management guide
+- [Package Dependency Resolution](Dependency-Resolution.md) - Dependency resolution guide
+- [System Cleaning](System-Cleaning.md) - System cleaning guide
 
 ---
 
