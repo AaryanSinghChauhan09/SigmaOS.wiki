@@ -163,6 +163,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [SigmaUR](SigmaUR.md) - SigmaOS User Repository guide (AUR inspired)
 - [System Configuration](System-Configuration.md) - System configuration guide (Arch Linux inspired)
 - [Filesystem Hierarchy](Filesystem-Hierarchy.md) - Filesystem hierarchy guide (Arch Linux inspired)
+- [System Service Management](System-Service-Management.md) - System service management guide (Arch Linux inspired)
 - [Contributing](Contributing.md) - Contribution guidelines
 - [Community](Community.md) - Community guide
 - [Troubleshooting](Troubleshooting.md) - Common issues and solutions
@@ -210,7 +211,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (52 pages)
+- Wiki documentation complete (53 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
