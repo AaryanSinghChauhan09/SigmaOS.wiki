@@ -1,4 +1,4 @@
-# SigmaOS Physical Memory Manager Master Architecture, Support Matrix, and PR Plan
+# SigmaOS Physical Memory Manager (PMM) Master Architecture, Support Matrix, and PR Plan
 
 SigmaOS’s public README says the memory-management source contains modules for memory management, but explicitly warns that code presence and unit tests do not establish kernel integration, bootability, or hardware support. I could not verify a detailed PMM status entry in the public feature inventory, so the first PR should inspect the actual allocator and architecture boot handoff before labeling any component “missing” or “implemented.” The plan assumes the PMM’s job is to identify usable physical pages, reserve non-allocatable ranges, and provide frames to the virtual-memory manager and DMA layer.
 

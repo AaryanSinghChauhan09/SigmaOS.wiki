@@ -1,18 +1,19 @@
-# SigmaOS Fairness and Starvation Prevention Policy Specification
+# SigmaOS Fairness & Starvation Prevention Policy
 
-## Fairness Objectives
-SigmaOS guarantees that all runnable processes receive proportional access to CPU execution time relative to their assigned priority and nice values, preventing starvation under high load or nested priority hierarchies.
+## Purpose
+This document specifies virtual runtime metrics, starvation bounds, and priority boosting strategies for SigmaOS.
 
-## Policy Rules
+---
 
-### 1. Fairness Metric
-- Fairness is measured as the ratio of actual CPU time executed (`total_scheduled_ticks`) to expected CPU share calculated via virtual runtime (`vruntime`).
-- Processes with lower `vruntime` are prioritized during dequeue operations.
+## 1. Virtual Runtime Metric (`vruntime`)
+- Each process control block tracks execution time in `vruntime`.
+- Tasks with smaller `vruntime` values are prioritized when selecting among equal-priority candidates.
 
-### 2. Starvation Detection & Boosting
-- Starvation Threshold: Defined by `DEFAULT_STARVATION_THRESHOLD_TICKS` (50 ticks / 500ms).
-- On every timer tick (`timer_tick`), the scheduler inspects run-queue tasks. Any task waiting in `READY` state longer than the starvation threshold has its effective priority boosted.
-- Boosted tasks return to their baseline priority once scheduled for a full quantum.
+## 2. Starvation Prevention Strategy
+- **Starvation Metric**: Measured by the elapsed timer ticks since a task in `ProcessState::Ready` last executed.
+- **Starvation Threshold**: Set to `DEFAULT_STARVATION_THRESHOLD_TICKS = 50` ticks.
+- **Boosting Policy**: When `timer_tick()` identifies a task waiting $\ge 50$ ticks, its effective priority is temporarily boosted to level 15, ensuring it is scheduled promptly.
 
-### 3. Priority Inversion Mitigation
-- Priority Inheritance Protocol (PIP) boosts lock holders to the highest priority among waiting threads, ensuring high-priority threads are not blocked behind lower-priority threads.
+## 3. Regression Testing Requirements
+- Every fairness and starvation change must be verified via `tests/scheduler/fairness/fairness_test.rs`.
+- Starvation test must verify that low-priority tasks receive CPU execution under heavy load.

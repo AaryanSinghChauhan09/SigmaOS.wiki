@@ -1,83 +1,89 @@
 # SigmaOS GUI Development Plan
 
+## Overview
+The SigmaOS GUI Development Plan establishes a structured, evidence-based roadmap for transforming the current desktop environment prototypes into a fully verified, safe, and accessible graphical session. Current infrastructure includes model tests and display-mode abstractions in the compositor and window manager, a prototype launcher, and notification models. This plan turns existing gaps into a sequence of 19 small, testable Pull Requests (PRs), drawing architectural reference from Wayland client/compositor protocols, Linux DRM/KMS atomic modesetting, freedesktop desktop specifications, and W3C WCAG 2.2 accessibility guidance.
+
+---
+
 ## Design and Acceptance Rules
 
-1. **Build a complete vertical slice before broad feature work:** Boot to a session, draw a basic desktop, receive keyboard/pointer input, launch one application, and shut down cleanly.
-2. **Keep implementation status evidence-based:** Distinguish model tests, hosted UI tests, QEMU graphical-session tests, and physical GPU tests. Promote the GUI to `Integrated` only after a real session works end to end.
-3. **Separate policy from rendering:** The compositor owns focus, input routing, window placement, output policy, and access to display resources; clients render their own surfaces and cannot inspect other clients’ buffers. This follows the core Wayland model.
-4. **Validate every display change before commit:** Reject unsupported modes, formats, dimensions, buffer layouts, and resource combinations rather than partially programming hardware. Linux DRM/KMS requires atomic state validation before applying a modeset.
-5. **Make keyboard operation a first-class path:** Essential tasks—login, launching, window switching, settings, notifications, locking, and recovery—must work without a pointer.
-6. **Treat WCAG 2.2 as a design and test reference for user-facing surfaces:** Include keyboard access, visible focus, contrast, text scaling, reduced motion, understandable errors, and non-color status indicators. WCAG applies to web content, so native-UI teams should adapt relevant criteria and avoid claiming formal WCAG conformance without an appropriate assessment.
-7. **Prefer open, documented interfaces:** Adopt freedesktop/Wayland protocols selectively when practical; version SigmaOS-specific extensions and document deviations. Notifications, application desktop entries, icons, and sandbox portals have established specifications that can inform interoperability.
-8. **No UI action bypasses authorization:** Settings, file access, screen capture, power actions, and app launch must call typed services with permission checks—not shell strings or raw privileged commands.
+1. **Complete Vertical Slice First**: Build a functional vertical slice before broad feature expansion: boot to a graphical session, render a basic desktop background/surface, receive keyboard and pointer input, launch one application, and shut down cleanly.
+2. **Evidence-Based Implementation Status**: Classify components strictly by tested evidence level:
+   - *Model/Unit Tests*
+   - *Hosted UI Tests*
+   - *QEMU Graphical Session Tests*
+   - *Physical Hardware GPU Tests*
+   Promote the GUI to `Integrated` status only after an end-to-end graphical session succeeds on the primary QEMU target.
+3. **Separate Policy from Rendering**: Following core Wayland principles, the compositor owns focus, input routing, window placement, output policy, and display resource access. Clients render their own buffer surfaces and cannot inspect or access other clients' buffer memory.
+4. **Atomic State Validation Before Commit**: Validate all display state changes before committing. Reject unsupported modes, refresh rates, pixel formats, dimensions, and buffer layouts upfront. Linux DRM/KMS requires atomic validation before applying a modeset.
+5. **First-Class Keyboard Path**: All critical user flows—login, application launching, window navigation, settings adjustment, notification response, lock screen, and emergency recovery—must be fully operable using only a keyboard.
+6. **WCAG 2.2 Design & Test Reference**: Adapt WCAG 2.2 principles for native desktop surfaces, ensuring keyboard accessibility, visible focus indicators, sufficient text contrast, reduced-motion options, understandable error messages, and non-color status cues.
+7. **Open & Documented Interfaces**: Adopt freedesktop and Wayland protocol specifications where applicable (e.g., Desktop Entries, Icon Themes, Notifications, XDG Portals). Document versioning and any SigmaOS-specific protocol extensions.
+8. **Authorization for Privileged Actions**: No UI action may bypass authorization. Settings changes, file access, screen capture, power transitions, and process spawner requests must invoke typed IPC services enforcing explicit permission checks.
 
 ---
 
 ## Proposed PR Sequence
 
 | PR | Proposed Title | Scope | Acceptance Criteria |
-|---|---|---|---|
-| 1 | `docs(desktop): define GUI scope, session architecture, and support status` | Audit `src/desktop/`, `src/compositor/`, `src/drivers/drm_kms.rs`, `src/input/`, `zenith_desktop/`, `web_ui/`, docs, and feature inventory. Define session lifecycle, display/input boundaries, supported target, protocol profile, and limitations. | Each component has a status and evidence level; no “desktop environment” or hardware-acceleration claim without an end-to-end test; one primary QEMU target is selected. |
-| 2 | `test(desktop): add deterministic compositor and rendering fixtures` | Add reproducible geometry, damage, z-order, focus, scale, color, and event fixtures; define screenshot/pixel-test format and golden-update review rules. | Tests run without a physical display; snapshots are deterministic; fixtures cover empty, overlapping, resized, and removed surfaces. |
-| 3 | `feat(display): establish framebuffer and output discovery contract` | Connect the existing DRM/KMS model to one display output and a software-rendered framebuffer path before GPU acceleration. Enumerate modes and validate dimensions/format/stride. | QEMU displays a known test pattern; invalid modes/buffers are rejected; output dimensions and mode can be queried by the session. The inventory currently identifies real GPU initialization/page flipping as outstanding. |
-| 4 | `feat(compositor): implement buffer import, surface commit, and release lifecycle` | Connect Wayland-like surface state to actual buffers; define commit, damage, release, and client-disconnect behavior. | A test client draws a surface; compositor presents it and releases the buffer only when safe; malformed or oversized requests cannot panic or access another client’s buffer. |
-| 5 | `feat(compositor): implement frame scheduling and software composition` | Add frame callbacks/timing, damage tracking, basic alpha composition, and a software fallback. | Multiple surfaces compose deterministically; no busy loop when idle; frame timing and dropped frames are observable; software path works without a GPU driver. |
-| 6 | `feat(input): connect keyboard and pointer devices to session events` | Integrate the prototype input layer with device discovery, keymap translation, pointer coordinates, focus, and compositor event routing. | QEMU keyboard and pointer events reach the focused surface; unplug/reset and invalid events are handled; raw input is not broadcast to unrelated clients. Input event codes should be hardware-independent if Linux-like compatibility is pursued. |
-| 7 | `feat(compositor): add core window management and focus policy` | Implement window map/unmap, stacking, focus transfer, move/resize, close requests, workspace state, and multi-output basics. | Focus and stacking rules are deterministic; keyboard-only operation works; clients cannot force global focus or escape their surface bounds. |
-| 8 | `feat(desktop): add session manager and graphical login handoff` | Define session startup/shutdown, environment, user session, compositor supervision, and recovery to a text console if the GUI fails. | A QEMU boot reaches a graphical session and returns to a recoverable console on compositor failure; session services start in dependency order and stop cleanly. |
-| 9 | `feat(desktop): add installed-app discovery and typed launcher actions` | Replace the launcher model with installed-app discovery, metadata parsing, search, favorites, and typed launch service. Use desktop-entry concepts where appropriate. | Search is responsive and deterministic; malformed app metadata is ignored safely; app launch does not execute a shell command string; unavailable actions are visibly disabled. The repository currently marks launcher runtime UI and app discovery as missing. |
-| 10 | `feat(desktop): add keyboard shortcuts and command palette actions` | Connect translated key events to documented actions; integrate the command palette with installed apps and typed system services. | Shortcuts are configurable and discoverable; no character-only shortcut is the sole path to an action; conflicts are surfaced; actions require appropriate authorization. The status inventory currently says raw keymap translation and UI integration are incomplete. |
-| 11 | `feat(desktop): implement session notification service and surface` | Connect the notification model to a session-scoped service and GUI surface; support actions, dismissal, priority, expiry, and per-app controls. | Notifications render in the session; dismissal and action behavior are tested; no secret content is exposed on the lock screen by default. Consider implementing a compatible subset of the freedesktop notification service. |
-| 12 | `feat(desktop): add settings service for display input and appearance` | Provide user-facing display, scale, keyboard, pointer, theme, and accessibility settings backed by validated typed APIs. | Changes validate before application and can be reverted; settings persist per user; invalid display modes and keymaps do not strand the session. |
-| 13 | `feat(desktop): add file chooser and privileged-action confirmation portals` | Define minimal portal APIs for sandboxed app access to files, screenshots, screen capture, and selected privileged actions. Start with file chooser and screenshot only if the app sandbox exists. | Access is explicit and per-request; file access uses authorized handles rather than granting broad path access; denial/cancellation is handled; no portal grants permissions silently. XDG portals provide a reference for mediated sandbox access. |
-| 14 | `feat(accessibility): add accessibility tree and assistive technology bridge` | Define semantic roles, names, values, focus, state-change events, and an IPC interface for assistive technologies; add screen-reader-friendly labels to core UI. | Launcher, settings, notifications, and login expose semantic information; focus changes are announced; protocol is versioned and permission-scoped. AT-SPI is an established Linux desktop accessibility model to study. |
-| 15 | `feat(desktop): add text scaling high contrast reduced motion and themes` | Add scalable UI layout, high-contrast mode, reduced-motion setting, theme tokens, and user-selectable cursor/text sizes. | No content is clipped at supported scales; focus is visible; color is not the sole status cue; contrast is measured for supported themes. WCAG 2.2 calls for keyboard operation, visible focus, and minimum text contrast in relevant web-content contexts. |
-| 16 | `security(compositor): isolate clients and validate protocol resources` | Add per-client resource ownership, quotas, request validation, surface/buffer bounds, clipboard policy, and teardown. | A client cannot access another client’s buffer or input; malformed messages and resource exhaustion disconnect or reject safely; clipboard and capture access are policy-controlled. Wayland is message-based and assigns clients distinct surface objects, providing a useful isolation model. |
-| 17 | `feat(display): add validated atomic modeset and page-flip path` | Connect display state changes to a hardware page-flip/atomic commit path once the driver supports it; retain software fallback. | Unsupported combinations fail before hardware state changes; successful flips produce completion events; display remains usable after failed commits. Linux DRM/KMS makes atomic validation central to modesetting. |
-| 18 | `test(desktop): add QEMU graphical-session and accessibility workflow` | Automate boot-to-session, input, launch, window focus, notification, settings, and shutdown; add accessibility and screenshot regression checks. | CI or documented local automation verifies the path on a named QEMU configuration; failures include logs/screenshots; no external network access is required. |
-| 19 | `docs(desktop): publish support matrix and recovery guide` | Document supported QEMU/GPU/output/input configurations, session controls, accessibility features, known gaps, and recovery steps. | Each “Supported” claim links to repeatable tests and exact configuration; hardware acceleration, multi-monitor, suspend/resume, and accessibility claims are separately scoped. |
-
-The first vertical slice should be software-rendered QEMU desktop + one input device + one app launch, not advanced theming or GPU acceleration. It proves the session contract while avoiding dependency on physical GPU support. After that, use the same protocol and tests to add hardware acceleration and broader device coverage.
+|:---|:---|:---|:---|
+| **1** | `docs(desktop): define GUI scope, session architecture, and support status` | Audit `src/desktop/`, `src/compositor/`, `src/drivers/drm_kms.rs`, `src/input/`, `zenith_desktop/`, `web_ui/`, `docs`, and feature inventory. Define session lifecycle, display/input boundaries, supported target, protocol profile, and limitations. | Each component has a status and evidence level; no "desktop environment" or hardware-acceleration claim without an end-to-end test; one primary QEMU target is selected. |
+| **2** | `test(desktop): add deterministic compositor and rendering fixtures` | Add reproducible geometry, damage, z-order, focus, scale, color, and event fixtures; define screenshot/pixel-test format and golden-update review rules. | Tests run without a physical display; snapshots are deterministic; fixtures cover empty, overlapping, resized, and removed surfaces. |
+| **3** | `feat(display): establish framebuffer and output discovery contract` | Connect the existing DRM/KMS model to one display output and a software-rendered framebuffer path before GPU acceleration. Enumerate modes and validate dimensions/format/stride. | QEMU displays a known test pattern; invalid modes/buffers are rejected; output dimensions and mode can be queried by the session. |
+| **4** | `feat(compositor): implement buffer import, surface commit, and release lifecycle` | Connect Wayland-like surface state to actual buffers; define commit, damage, release, and client-disconnect behavior. | A test client draws a surface; compositor presents it and releases the buffer only when safe; malformed or oversized requests cannot panic or access another client's buffer. |
+| **5** | `feat(compositor): implement frame scheduling and software composition` | Add frame callbacks/timing, damage tracking, basic alpha composition, and a software fallback. | Multiple surfaces compose deterministically; no busy loop when idle; frame timing and dropped frames are observable; software path works without a GPU driver. |
+| **6** | `feat(input): connect keyboard and pointer devices to session events` | Integrate the prototype input layer with device discovery, keymap translation, pointer coordinates, focus, and compositor event routing. | QEMU keyboard and pointer events reach the focused surface; unplug/reset and invalid events are handled; raw input is not broadcast to unrelated clients. |
+| **7** | `feat(compositor): add core window management and focus policy` | Implement window map/unmap, stacking, focus transfer, move/resize, close requests, workspace state, and multi-output basics. | Focus and stacking rules are deterministic; keyboard-only operation works; clients cannot force global focus or escape their surface bounds. |
+| **8** | `feat(desktop): add session manager and graphical login handoff` | Define session startup/shutdown, environment, user session, compositor supervision, and recovery to a text console if the GUI fails. | A QEMU boot reaches a graphical session and returns to a recoverable console on compositor failure; session services start in dependency order and stop cleanly. |
+| **9** | `feat(desktop): add installed-app discovery and typed launcher actions` | Replace the launcher model with installed-app discovery, metadata parsing, search, favorites, and typed launch service. Use desktop-entry concepts where appropriate. | Search is responsive and deterministic; malformed app metadata is ignored safely; app launch does not execute a shell command string; unavailable actions are visibly disabled. |
+| **10** | `feat(desktop): add keyboard shortcuts and command palette actions` | Connect translated key events to documented actions; integrate the command palette with installed apps and typed system services. | Shortcuts are configurable and discoverable; no character-only shortcut is the sole path to an action; conflicts are surfaced; actions require appropriate authorization. |
+| **11** | `feat(desktop): implement session notification service and surface` | Connect the notification model to a session-scoped service and GUI surface; support actions, dismissal, priority, expiry, and per-app controls. | Notifications render in the session; dismissal and action behavior are tested; no secret content is exposed on the lock screen by default. |
+| **12** | `feat(desktop): add settings service for display input and appearance` | Provide user-facing display, scale, keyboard, pointer, theme, and accessibility settings backed by validated typed APIs. | Changes validate before application and can be reverted; settings persist per user; invalid display modes and keymaps do not strand the session. |
+| **13** | `feat(desktop): add file chooser and privileged-action confirmation portals` | Define minimal portal APIs for sandboxed app access to files, screenshots, screen capture, and selected privileged actions. | Access is explicit and per-request; file access uses authorized handles rather than granting broad path access; denial/cancellation is handled; no portal grants permissions silently. |
+| **14** | `feat(accessibility): add accessibility tree and assistive technology bridge` | Define semantic roles, names, values, focus, state-change events, and an IPC interface for assistive technologies; add screen-reader-friendly labels to core UI. | Launcher, settings, notifications, and login expose semantic information; focus changes are announced; protocol is versioned and permission-scoped. |
+| **15** | `feat(desktop): add text scaling high contrast reduced motion and themes` | Add scalable UI layout, high-contrast mode, reduced-motion setting, theme tokens, and user-selectable cursor/text sizes. | No content is clipped at supported scales; focus is visible; color is not the sole status cue; contrast is measured for supported themes. |
+| **16** | `security(compositor): isolate clients and validate protocol resources` | Add per-client resource ownership, quotas, request validation, surface/buffer bounds, clipboard policy, and teardown. | A client cannot access another client's buffer or input; malformed messages and resource exhaustion disconnect or reject safely; clipboard and capture access are policy-controlled. |
+| **17** | `feat(display): add validated atomic modeset and page-flip path` | Connect display state changes to a hardware page-flip/atomic commit path once the driver supports it; retain software fallback. | Unsupported combinations fail before hardware state changes; successful flips produce completion events; display remains usable after failed commits. |
+| **18** | `test(desktop): add QEMU graphical-session and accessibility workflow` | Automate boot-to-session, input, launch, window focus, notification, settings, and shutdown; add accessibility and screenshot regression checks. | CI or documented local automation verifies the path on a named QEMU configuration; failures include logs/screenshots; no external network access is required. |
+| **19** | `docs(desktop): publish support matrix and recovery guide` | Document supported QEMU/GPU/output/input configurations, session controls, accessibility features, known gaps, and recovery steps. | Each "Supported" claim links to repeatable tests and exact configuration; hardware acceleration, multi-monitor, suspend/resume, and accessibility claims are separately scoped. |
 
 ---
 
-## Periodic Maintenance PR Cadence
+## Periodic Maintenance Cadence
 
-| Cadence | Proposed Recurring PR/Task | Required Evidence |
-|---|---|---|
+| Cadence | Task | Required Evidence |
+|:---|:---|:---|
 | **Every PR** | `ci(desktop): run UI and compositor checks for changed components` | Format/build, unit/model tests, protocol validation, and affected QEMU/screenshot tests; skipped checks explained. |
 | **Weekly** | `test(desktop): triage graphical-session failures and flaky tests` | Reproducer, logs/screenshot, affected configuration, owner, and fix/tracking decision. |
 | **Weekly** | `docs(desktop): reconcile GUI claims with test evidence` | Update desktop status and capability matrix only when evidence changes; remove stale hardware/accessibility claims. |
 | **Monthly** | `accessibility(desktop): audit keyboard path and focus behavior` | Test login, launcher, settings, dialogs, notifications, and recovery without a pointer; verify visible and unobscured focus. |
 | **Monthly** | `security(desktop): review client isolation and portal permissions` | Review compositor protocol parsing, buffer lifetime, clipboard, screen capture, file access, and privileged actions. |
 | **Monthly** | `test(desktop): run display/input/session compatibility matrix` | QEMU modes, scaling, keyboard layouts, pointer input, session startup/exit, and graphics fallback results. |
-| **Quarterly** | `docs(desktop): review protocols and Linux/BSD interoperability` | Reassess Wayland/freedesktop subset, deliberate deviations, and application compatibility boundaries. FreeBSD’s handbook shows desktop stacks vary by graphics drivers and session choices; SigmaOS should state its tested stack specifically. |
+| **Quarterly** | `docs(desktop): review protocols and Linux/BSD interoperability` | Reassess Wayland/freedesktop subset, deliberate deviations, and application compatibility boundaries. |
 | **Quarterly** | `accessibility(desktop): review assistive technology and localization gaps` | Screen-reader bridge, language direction, text expansion, shortcut discoverability, and user testing gaps. |
-| **Each release candidate** | `release(desktop): certify supported GUI configuration` | Boot-to-session results, device/mode list, input and app checks, recovery, known limitations, and artifacts. |
-| **After each incident** | `fix(desktop): prevent recurrence of <session/display/input issue>` | Root cause, minimal reproducer, regression test, user impact, and release/backport decision. |
-
-These should be reviewed tasks or candidate PRs—not automatic merges that change input policy, display behavior, or sandbox permissions.
+| **Each Release Candidate** | `release(desktop): certify supported GUI configuration` | Boot-to-session results, device/mode list, input and app checks, recovery, known limitations, and artifacts. |
+| **After Each Incident** | `fix(desktop): prevent recurrence of <session/display/input issue>` | Root cause, minimal reproducer, regression test, user impact, and release/backport decision. |
 
 ---
 
 ## Component Rules
 
-- **Compositor and protocol:** Version interfaces; validate message sizes, object IDs, file descriptors, and ownership; bound queues and per-client resources; never trust client-supplied dimensions or formats. Wayland uses versioned object interfaces, requests/events, and explicit buffer lifecycle, all of which are useful design cues.
-- **DRM/KMS and framebuffer:** Validate mode, plane, stride, pixel format, and buffer dimensions before commit; keep an accessible software renderer for unsupported hardware; handle hotplug and display loss without terminating the session.
-- **Window manager:** Define focus, stacking, tiling/floating behavior, workspaces, dialogs, and shortcuts in a stable policy document; provide keyboard equivalents and settings.
-- **Input:** Separate hardware event decoding from keymap translation and compositor actions; do not leak input to unfocused clients; document keyboard-layout support. Linux’s generic input layer demonstrates architecture-independent event codes as a useful reference.
-- **Launcher and application metadata:** Parse metadata as untrusted input; never launch through concatenated shell strings; show provenance and unavailable dependencies; support keyboard navigation and clear errors.
-- **Notifications:** Use a session-scoped service, documented priorities/expiry/actions, and privacy-aware lock-screen policy. Freedesktop’s notification specification is a concrete interoperability reference.
-- **Accessibility:** Preserve semantic roles and names independently of visual styling; support keyboard access, visible focus, text scaling, high contrast, reduced motion, and screen-reader announcements; validate with automated checks and user testing. W3C notes accessibility evaluation needs a combination of testable criteria and human assessment.
-- **Portals and sandboxing:** Mediate file, screenshot, screencast, and remote-input access; ask consent at the point of use; pass authorized file descriptors or scoped references, not broad filesystem access.
-- **Settings and session services:** Use typed IPC, validate before applying changes, persist per-user preferences safely, and provide rollback for changes that can make the session unusable.
-- **Crash and recovery:** A compositor crash must not make the machine unrecoverable; collect minimal diagnostics, restart or return to a console, and avoid recording sensitive window contents by default.
+- **Compositor and Protocol**: Version all interfaces; validate message sizes, object IDs, file descriptors, and ownership; bound queues and per-client resources; never trust client-supplied dimensions or formats.
+- **DRM/KMS and Framebuffer**: Validate mode, plane, stride, pixel format, and buffer dimensions before commit; maintain a software fallback renderer for headless or unaccelerated targets; handle hotplug and display loss without crashing the session.
+- **Window Manager**: Define focus, stacking, tiling/floating rules, workspaces, dialogs, and shortcuts in a stable policy engine; ensure full keyboard navigation equivalence.
+- **Input**: Separate hardware event decoding from keymap translation and compositor event routing; prevent input leaks to unfocused clients; handle hotplug and reset safely.
+- **Launcher and Application Metadata**: Treat application metadata (.desktop entries) as untrusted input; spawn processes via typed spawner IPC rather than shell command strings; render responsive search and clear error feedback.
+- **Notifications**: Enforce session-scoped notification daemon routing with expiry, priority queues, user dismissal controls, and strict lock-screen privacy policies.
+- **Accessibility**: Preserve semantic roles, names, values, and focus states independently of visual styling; support AT-SPI compatible IPC tree updates, visible focus indicators, text scaling, and high-contrast themes.
+- **Portals and Sandboxing**: Mediate sensitive resources (file selection, screenshots, screencasting) through explicit per-request authorization portals using scoped file handles rather than raw file system paths.
+- **Settings and Session Services**: Use typed IPC calls for configuration; validate settings before applying; persist per-user preferences safely; support automatic rollback for settings that impair usability.
+- **Crash and Recovery**: Compositor crashes must not halt the host OS; log non-sensitive diagnostics and gracefully drop back to a text console session with automated recovery options.
 
 ---
 
 ## PR Review and Merge Gates
 
-Use this template for GUI PRs:
+All GUI pull requests must include the following review template:
 
 ```markdown
 ## Summary
@@ -119,16 +125,19 @@ Link updated capability matrix, desktop docs, and support matrix.
 - [ ] Required CI passes; review conversations resolved
 ```
 
-Require at least one maintainer review for ordinary UI changes and two relevant reviewers for compositor protocol, display modesetting, client isolation, portals, or authentication/lock-screen behavior. Protect the default branch with required PR reviews and checks. GitHub supports these branch protections, while the repository already points contributors to `CONTRIBUTING.md` and maintains a PR template.
+### Reviewer Gate Requirements
+- Ordinary UI changes require at least **one** maintainer review.
+- Compositor protocol changes, display modesetting, client isolation, portals, or authentication/lock-screen behavior require at least **two** maintainer reviews.
 
 ---
 
 ## Rollout and Exit Criteria
 
-- **Audit and test baseline:** PRs 1–2.
-- **Bootable desktop slice:** PRs 3–8, using software composition and QEMU.
-- **Usable core UX:** PRs 9–12 for app launch, shortcuts, notifications, and settings.
-- **Security and accessibility:** PRs 13–16.
-- **Hardware and release readiness:** PRs 17–19.
+1. **Audit and Test Baseline**: PRs 1–2 complete.
+2. **Bootable Desktop Slice**: PRs 3–8 complete using software composition in QEMU.
+3. **Usable Core UX**: PRs 9–12 complete for application discovery, keyboard shortcuts, notifications, and settings.
+4. **Security and Accessibility**: PRs 13–16 complete for portal mediation, accessibility trees, high-contrast/scaling themes, and client isolation.
+5. **Hardware and Release Readiness**: PRs 17–19 complete with DRM atomic page-flipping, automated QEMU CI workflows, and documentation.
 
-Mark the GUI `Integrated` only when a fresh boot reaches a session, renders a desktop, accepts keyboard/pointer input, launches an app, and recovers from session failure on the documented QEMU target. Mark it `Supported` only after repeated session tests, supported device/mode documentation, input and accessibility checks, client-isolation tests, and a tested recovery path. The repository explicitly distinguishes modeled components from a complete, usable desktop installation; this plan keeps that distinction visible.
+- **`Integrated` Status**: Achieved when a fresh boot reaches a graphical session, renders a desktop, receives input, launches an application, and cleanly recovers on failure in QEMU.
+- **`Supported` Status**: Achieved after repeatable multi-device session testing, comprehensive accessibility and client isolation validation, documented hardware support, and tested console recovery paths.

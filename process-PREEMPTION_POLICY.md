@@ -1,22 +1,21 @@
 # SigmaOS Preemption Policy Specification
 
-## Preemption Overview
-Preemption allows the kernel to suspend a running process in favor of a higher-priority or more deserving process, ensuring system responsiveness and enforcing time-sharing invariants.
+## Purpose
+This document defines time-slice expiration, interrupt-driven preemption, voluntary yield, and preemption safety boundaries in SigmaOS.
 
-## Policy Rules
+---
 
-### 1. Time-Slice Expiry Preemption
-- Each tick of the system timer decrements `remaining_quantum_ticks` for the currently running process on each CPU.
-- When `remaining_quantum_ticks == 0`, the process's state transitions from `RUNNING` to `READY`, it is re-enqueued into its CPU's run queue, and `schedule_next` is invoked.
+## 1. Time-Slice Quantum Expiry
+- Every timer interrupt decrements the remaining time-slice ticks of the active running task on that CPU core.
+- When ticks reach zero, the task's state is changed from `ProcessState::Running` to `ProcessState::Ready`, it is re-enqueued into its run queue, and `schedule_next` picks the next candidate.
 
-### 2. Interrupt-Driven Preemption
-- When an I/O device or timer interrupt completes, the kernel checks if a higher-priority task became runnable.
-- If preemption is required and `preempt_count == 0`, preemption occurs before returning to user mode.
+## 2. Interrupt-Driven Preemption
+- Arrival of a higher-priority task in a run queue triggers immediate preemption of lower-priority running tasks.
+- Critical kernel sections guarded by `PreemptGuard` defer preemption until the guard drops.
 
-### 3. Voluntary Yielding
-- Processes may voluntarily yield CPU control via `sys_yield` or `sched_yield()`.
-- Yielding resets quantum ticks and places the process at the end of its priority queue.
+## 3. Voluntary Yield Behavior
+- A task calling `sys_yield()` voluntarily surrenders its CPU quantum, moving to `ProcessState::Ready` and allowing equal or higher priority tasks to execute.
 
-### 4. Preemption Restrictions & Interrupt Context Safety
-- Preemption is strictly prohibited while holding spinlocks or executing inside raw interrupt handlers (`preempt_count > 0`).
-- Allocation or blocking sleeps inside interrupt context or preemption-disabled sections are treated as fatal kernel bugs.
+## 4. Nested Priorities and Inversion Scenarios
+- High-priority tasks preempt lower-priority tasks immediately unless a lock held by a lower-priority task triggers priority inheritance.
+- Interrupt contexts (ISRs) execute on dedicated interrupt stacks and cannot be preempted by user-level threads.

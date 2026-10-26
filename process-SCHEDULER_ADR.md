@@ -1,29 +1,24 @@
-# SigmaOS Scheduler Architectural Decision Record (ADR)
+# ADR 002: SigmaOS Scheduler Subsystem Architecture
 
 ## Status
 Accepted
 
 ## Context
-SigmaOS requires a safe, deterministic, and highly observable scheduler subsystem that connects process models to the boot-to-shell path without memory leaks, race conditions, priority inversion, or process starvation.
+SigmaOS requires a safe, observable, and testable scheduling subsystem operating under `#![no_std]` constraints. Prior experiments lacked formal contracts for lost-wakeup prevention, run-queue capacity limits, and lifecycle invariants required for a deterministic boot-to-interactive-shell path.
 
-## Decisions
+## Decision
+1. **Canonical State Machine**:
+   Adopt an authoritative 7-state process lifecycle state machine (`NEW`, `READY`, `RUNNING`, `SLEEPING`, `STOPPED`, `ZOMBIE`, `REAPED`). No process can be scheduled in ZOMBIE or REAPED states.
+2. **Bounded Per-CPU Run Queues**:
+   Implement per-CPU `BoundedRunQueue` instances with hard limits (`MAX_RUNQUEUE_CAPACITY = 1024`) and 64 priority levels indexed by a 64-bit bitmap for $O(1)$ highest-priority lookup.
+3. **Lost-Wakeup Prevention**:
+   Maintain a `wake_event_pending` boolean inside process control blocks. If a wakeup signal occurs prior to sleep state commit, `sleep_process` clears `wake_event_pending` and returns immediately in `READY` state.
+4. **Starvation Prevention & Fairness**:
+   Track process `vruntime` and tick count. Tasks remaining unexecuted beyond `DEFAULT_STARVATION_THRESHOLD_TICKS` (50 ticks) receive temporary priority elevation.
+5. **CPU Affinity & Migration**:
+   Enforce `CpuAffinityMask` validation upon process creation and state changes.
 
-### 1. Hybrid Priority / CFS Scheduling Policy
-- **Decision**: Combine $O(1)$ multi-queue priority scheduling with $O(\log N)$ / bitmap-accelerated Virtual Runtime (`vruntime`) tracking.
-- **Rationale**: Real-time tasks demand bounded deterministic latency ($O(1)$ scheduling), while general userland workloads benefit from CFS-style fairness and nice levels.
-
-### 2. Explicit Bounded Run Queues
-- **Decision**: All scheduler run queues (`BoundedRunQueue`) enforce a strict maximum capacity limit (`MAX_RUNQUEUE_CAPACITY`).
-- **Rationale**: Prevents unbounded kernel memory growth under heavy thread creation or fork-bomb attacks. Exceeding capacity returns `RunQueueError::CapacityExceeded` cleanly without panicking.
-
-### 3. POSIX Lifecycle State Machine
-- **Decision**: Strictly enforce 7 process states: `NEW`, `READY`, `RUNNING`, `SLEEPING`, `STOPPED`, `ZOMBIE`, `REAPED`.
-- **Rationale**: Guarantees process memory and PIDs are never reused prematurely or scheduled after termination, eliminating use-after-free and zombie leaks.
-
-### 4. Lost-Wakeup Protection
-- **Decision**: Incorporate `wake_event_pending` flags and atomic check-before-sleep checks in `sleep_process` and `wake_process`.
-- **Rationale**: Eliminates race conditions where an interrupt or signal wakes a process immediately before `sleep_process` updates state to `SLEEPING`.
-
-### 5. Automatic Orphan Reparenting
-- **Decision**: When a parent process terminates (`exit_process`), all active children are automatically reparented to `init` (PID 1).
-- **Rationale**: Guarantees all zombie processes have a valid parent capable of reaping them via `waitpid`.
+## Consequences
+- Unbounded queue allocation is eliminated; queue overflow returns `RunQueueError::CapacityExceeded`.
+- Race conditions between sleep state transitions and wakeup interrupts are structurally impossible.
+- All scheduler changes must supply evidence-backed tests and pass `./run_sigma_tests.sh`.

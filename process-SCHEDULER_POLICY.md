@@ -1,9 +1,14 @@
 # SigmaOS Scheduler Policy Specification
 
-## Architectural Overview
-The SigmaOS Scheduler Subsystem operates as an authoritative, lifecycle-managed kernel component responsible for preemptive scheduling, process lifecycle governance, SMP run-queue management, fairness guarantees, and low-latency context switching across active CPU cores.
+## Objective
 
-## Authoritative Lifecycle State Machine
+Maintain the SigmaOS scheduler as a safe, observable, testable scheduling system that creates no memory leaks, races, starvation, or undefined behavior while connecting process models to a validated boot-to-interactive-shell runtime path.
+
+---
+
+## Authoritative Lifecycle Contract
+
+The process scheduler enforces one canonical lifecycle state machine:
 
 ```text
 NEW -> READY -> RUNNING -> SLEEPING -> READY
@@ -12,57 +17,73 @@ RUNNING -> STOPPED -> READY
 ANY -> ZOMBIE -> REAPED
 ```
 
-### State Contracts and Required Behavior
+### State Behavior Requirements
 
 | State | Required Behavior |
 |---|---|
-| `NEW` | PID allocated via race-free `PidAllocator`, address space initialized, credentials/capability tokens bound. |
-| `READY` | Placed in bounded SMP scheduler run queue (`BoundedRunQueue`), eligible for scheduling execution. |
-| `RUNNING` | Executes on assigned CPU core with defined preemption, time-slice quantum countdown, and interrupt safety. |
-| `SLEEPING` | Blocked on wait queue with explicit wake-event check; lost-wakeup protection active. |
-| `STOPPED` | Suspended by signal or debugger; removed from run queue until explicitly resumed. |
-| `ZOMBIE` | Process execution terminated; exit status and resource metrics retained until parent reaps. |
-| `REAPED` | PID, kernel stack, page tables, file descriptors, and accounting metrics released. |
+| **NEW** | PID allocated, address space, and credentials initialized. Task cannot execute until admitted to READY. |
+| **READY** | Placed in bounded scheduler run queue according to priority and CPU affinity mask. |
+| **RUNNING** | Executes on designated CPU core with explicit preemption and time-slice quantum tracking. |
+| **SLEEPING** | Blocked on wait queue with designated wakeup event path. Protected against lost wakeups via `wake_event_pending` tracking. |
+| **STOPPED** | Suspended by POSIX signal or debugger intervention. Removed from run queues. |
+| **ZOMBIE** | Execution terminated, exit status retained in process control block until parent reaps process. |
+| **REAPED** | PID returned to allocator, process control block removed, kernel resources released completely. |
 
-## Core Scheduling Dimensions
+A process must **never** be scheduled after it enters ZOMBIE or REAPED state, and a ZOMBIE process must eventually be reaped or reparented to init (PID 1).
 
-### 1. Scheduling Class Architecture
-- Hybrid Priority / CFS-like policy: Tasks are organized into 64 priority bands (0 = lowest, 63 = highest).
-- Real-time priority tasks (prio 48–63) receive preemptive fixed-priority scheduling.
-- Normal tasks (prio 0–47) receive dynamic time-slice scheduling based on vruntime tracking and nice level adjustments.
+---
+
+## Ten Core Scheduler Dimensions
+
+### 1. Scheduling Class
+SigmaOS uses a **hybrid priority / CFS-like scheduling class**. Interactive and real-time tasks utilize high multi-level priority levels, while general tasks use virtual runtime (`vruntime`) tracking to achieve red-black/fair slice execution.
 
 ### 2. Run-Queue Structure
-- Bounded capacity per CPU core (`MAX_RUNQUEUE_CAPACITY = 1024` or `4096`).
-- Bitmap-indexed priority arrays allowing $O(1)$ selection of highest-priority runnable process.
-- Lock-free / fine-grained spinlock protection per run queue to eliminate cross-core lock contention.
+Each CPU core maintains an independent `BoundedRunQueue` with a bounded capacity (`MAX_RUNQUEUE_CAPACITY = 1024`) across 64 discrete priority levels with 64-bit bitmap selection.
 
 ### 3. Time-Slice Policy
-- Default quantum: 10 timer ticks (100ms at 100Hz tick rate).
-- Real-time tasks receive configurable quanta (up to infinity for `SCHED_FIFO` or round-robin rotation for `SCHED_RR`).
-- Quanta are refreshed upon state transition back to `READY`.
+Time-slice quanta are allocated dynamically based on process priority and nice value (default 10 ticks per quantum for normal priority tasks). Timer ticks decrement remaining quantum; upon expiration, preemption occurs.
 
 ### 4. Priority and Nice Semantics
-- POSIX-compliant nice range (-20 to +19) mapped onto kernel priority bands.
-- Priority boosting applied automatically to starved tasks in lower bands.
+Nice levels range from -20 (highest priority) to +19 (lowest priority), mapped into 64 priority levels. Starvation boosting dynamically elevates processes waiting beyond the starvation threshold (`DEFAULT_STARVATION_THRESHOLD_TICKS = 50`).
 
 ### 5. Preemption Points
-- Timer interrupt ticks (`timer_tick`).
-- Explicit voluntary yields (`sched_yield`).
-- Task wakeup on higher-priority events (`wake_process`).
-- Syscall return boundaries (`sys_exit`, `sys_yield`).
+Preemption occurs at explicit preemption points:
+- Timer interrupt quantum expiration
+- Higher priority task arrival in run queue
+- Voluntary yield (`sys_yield`)
+- Transition to SLEEPING / STOPPED
+- Preemption guards (`PreemptGuard`) released
 
-### 6. Fairness Metric and Starvation Prevention
-- Virtual runtime tracking (`vruntime`) guarantees fair CPU time distribution.
-- Starvation threshold (`DEFAULT_STARVATION_THRESHOLD_TICKS = 50` ticks).
-- Periodic priority boosting shifts waiting processes to higher priority bands after threshold expiry.
+### 6. Fairness Metric
+Fairness is evaluated using virtual execution time (`vruntime`) normalized by task priority. Runnable-vs-waiting ratio is monitored continuously to ensure latency targets are met.
 
-### 7. Priority Inversion Handling
-- Priority inheritance protocol (PIP) elevates lock holder priority to match highest waiter priority.
+### 7. Starvation Prevention Strategy
+Per-CPU run queues scan for runnable tasks whose wait time exceeds 50 ticks. Starved tasks receive temporary priority boosting to level 15 to ensure bounded latency.
 
-### 8. CPU Affinity Behavior
-- 64-bit CPU affinity bitmask (`cpu_affinity`) per PCB.
-- Scheduler core selects least-loaded legal CPU core during `mark_ready`.
-- Strict affinity enforcement prevents illegal cross-CPU migration.
+### 8. Priority-Inversion Handling
+Priority inheritance and priority boost mechanisms prevent unbounded priority inversion when lower priority tasks hold synchronization locks required by higher priority tasks.
 
-### 9. Zero Runnable Tasks Behavior
-- When no task is in `READY` state for a CPU core, the scheduler executes the CPU idle loop (`hlt` instruction on x86_64, `wfi` on ARM64) to save energy.
+### 9. CPU-Affinity Behavior
+Each task carries a `CpuAffinityMask` (64-bit bitmask). Load balancing distributes ready tasks across permitted CPU cores based on run-queue depth, avoiding migration when CPU affinity is restricted.
+
+### 10. Zero Runnable Tasks Handling
+When a CPU run queue is empty, the core transitions to an idle task state (`CState::C1/C2`) to save power until woken by an interrupt or inter-processor interrupt (IPI).
+
+---
+
+## Periodic Subsystem Maintenance Calendar
+
+| Cadence | Task | Output | Required PR |
+|---|---|---|---|
+| **Every PR** | Build, lint, unit, and integration tests | CI pass result | `feat`, `fix`, `test`, `docs`, or `chore` |
+| **Daily** | CI/nightly triage | Root cause + fix | `fix(scheduler)` or `fix(ci)` |
+| **Weekly** | Subsystem review | Gap list + status update | `docs(scheduler)` |
+| **Weekly** | Linux/BSD scheduler study | Study notes | `docs(studies)` |
+| **Biweekly** | Fairness & preemption audit | Fairness findings | `fix(scheduler)` / `test(scheduler)` |
+| **Biweekly** | Priority & affinity audit | Semantics findings | `fix(scheduler)` |
+| **Monthly** | Boot-to-shell validation | Boot log + smoke report | `test(scheduler)` |
+| **Monthly** | Scheduler stress/fuzz triage | Crash reports + fixes | `fix(scheduler)` |
+| **Quarterly** | Subsystem architecture review | ADR + roadmap update | `docs(adr)` |
+| **Quarterly** | Security review | Threat-model update | `security(scheduler)` |
+| **Quarterly** | Release readiness review | Release checklist | `docs(release)` |
