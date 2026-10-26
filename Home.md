@@ -152,6 +152,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Rolling Release](Rolling-Release.md) - Rolling release model guide (Arch Linux inspired)
 - [Package Management](Package-Management.md) - Package management guide (Arch Linux inspired)
 - [Binary Package Repositories](Binary-Package-Repositories.md) - Binary package repositories guide (Arch Linux inspired)
+- [SIGBUILD](SIGBUILD.md) - SIGBUILD package build system guide (Arch Linux PKGBUILD inspired)
 - [SigmaUR](SigmaUR.md) - SigmaOS User Repository guide (AUR inspired)
 - [System Configuration](System-Configuration.md) - System configuration guide (Arch Linux inspired)
 - [Contributing](Contributing.md) - Contribution guidelines
@@ -201,7 +202,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (43 pages)
+- Wiki documentation complete (44 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
