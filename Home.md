@@ -167,6 +167,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Network Configuration](Network-Configuration.md) - Network configuration guide (Arch Linux inspired)
 - [Boot Configuration](Boot-Configuration.md) - Boot configuration guide (Arch Linux inspired)
 - [Locale Configuration](Locale-Configuration.md) - Locale configuration guide (Arch Linux inspired)
+- [User Management](User-Management.md) - User management guide (Arch Linux inspired)
 - [Contributing](Contributing.md) - Contribution guidelines
 - [Community](Community.md) - Community guide
 - [Troubleshooting](Troubleshooting.md) - Common issues and solutions
@@ -214,7 +215,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (56 pages)
+- Wiki documentation complete (57 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
