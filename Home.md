@@ -182,6 +182,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Backup and Restore](Backup-and-Restore.md) - Backup and restore guide (Arch Linux inspired)
 - [System Cleaning](System-Cleaning.md) - System cleaning guide (Arch Linux inspired)
 - [System Maintenance](System-Maintenance.md) - System maintenance guide (Arch Linux inspired)
+- [Security Hardening](Security-Hardening.md) - Security hardening guide (Arch Linux inspired)
 - [Power Management](Power-Management.md) - Power management guide (Arch Linux inspired)
 - [Hardware Configuration](Hardware-Configuration.md) - Hardware configuration guide (Arch Linux inspired)
 - [Virtualization](Virtualization.md) - Virtualization guide (Arch Linux inspired)
@@ -235,7 +236,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (77 pages)
+- Wiki documentation complete (78 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
