@@ -61,6 +61,10 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
   - System installer and setup wizard
   - Status: ✅ Extracted
 
+- **SigmaOS-klib**: https://github.com/AaryanSinghChauhan09/SigmaOS-klib
+  - Kernel library with common utilities and abstractions
+  - Status: ✅ Extracted
+
 ### Subsystem Services (Tier 1.5) - Depend on Tier 0
 - **SigmaOS-audio**: https://github.com/AaryanSinghChauhan09/SigmaOS-audio
   - Audio subsystem and management (PipeWire, ALSA)
@@ -132,6 +136,62 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
 
 - **SigmaOS-onboarding**: https://github.com/AaryanSinghChauhan09/SigmaOS-onboarding
   - User onboarding and welcome wizard
+  - Status: ✅ Extracted
+
+- **SigmaOS-panel**: https://github.com/AaryanSinghChauhan09/SigmaOS-panel
+  - Desktop panel and bar widgets
+  - Status: ✅ Extracted
+
+- **SigmaOS-session-manager**: https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager
+  - Session management
+  - Status: ✅ Extracted
+
+- **SigmaOS-display-manager**: https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager
+  - Display manager and screen management
+  - Status: ✅ Extracted
+
+- **SigmaOS-remote-desktop**: https://github.com/AaryanSinghChauhan09/SigmaOS-remote-desktop
+  - Remote desktop support
+  - Status: ✅ Extracted
+
+- **SigmaOS-automation**: https://github.com/AaryanSinghChauhan09/SigmaOS-automation
+  - Automation and scripting framework
+  - Status: ✅ Extracted
+
+- **SigmaOS-ai**: https://github.com/AaryanSinghChauhan09/SigmaOS-ai
+  - AI and ML integration
+  - Status: ✅ Extracted
+
+- **SigmaOS-gaming**: https://github.com/AaryanSinghChauhan09/SigmaOS-gaming
+  - Gaming support and optimization
+  - Status: ✅ Extracted
+
+- **SigmaOS-container**: https://github.com/AaryanSinghChauhan09/SigmaOS-container
+  - Container and virtualization support
+  - Status: ✅ Extracted
+
+- **SigmaOS-database**: https://github.com/AaryanSinghChauhan09/SigmaOS-database
+  - Database and storage engines
+  - Status: ✅ Extracted
+
+- **SigmaOS-sandbox**: https://github.com/AaryanSinghChauhan09/SigmaOS-sandbox
+  - Sandbox and confinement
+  - Status: ✅ Extracted
+
+- **SigmaOS-toolchain**: https://github.com/AaryanSinghChauhan09/SigmaOS-toolchain
+  - Toolchain and build system
+  - Status: ✅ Extracted
+
+- **SigmaOS-browser**: https://github.com/AaryanSinghChauhan09/SigmaOS-browser
+  - Browser and web integration
+  - Status: ✅ Extracted
+
+- **SigmaOS-creative**: https://github.com/AaryanSinghChauhan09/SigmaOS-creative
+  - Creative and media tools
+  - Status: ✅ Extracted
+
+- **SigmaOS-smartcard**: https://github.com/AaryanSinghChauhan09/SigmaOS-smartcard
+  - Smartcard and hardware token support
   - Status: ✅ Extracted
 
 ### Desktop Platform (Tier 2) - Depend on Tier 0-1
@@ -363,10 +423,11 @@ SigmaOS-crypto
 - Phase 16: Additional core services extraction (storage, bootloader, init, hardware, installer)
 - Phase 17: Graphics and UI extraction (gpu, compositor, brand-logo)
 - Phase 18: Desktop utilities extraction (locale, clipboard, notification, launcher, wallpaper, diagnostics, onboarding)
+- Phase 19: Extended subsystems extraction (panel, session-manager, display-manager, remote-desktop, automation, ai, gaming, container, database, sandbox, toolchain, browser, creative, smartcard)
 
 ### Pending ⏳
-- Remaining 150+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
-- Note: GitHub rate limit reached for repository creation; 9 repos ready locally to push when limit resets
+- Remaining 136+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
+- Note: GitHub rate limit reached for repository creation; 22 repos ready locally to push when limit resets
 
 ## References
 
