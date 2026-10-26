@@ -128,6 +128,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Principles](Principles.md) - Design and development principles
 - [Getting Started](Getting-Started.md) - Installation and setup guide
 - [Installation](Installation.md) - Detailed installation guide
+- [Installation Guide](Installation-Guide.md) - Step-by-step installation guide (Arch Linux inspired)
 - [Hardware Compatibility](Hardware-Compatibility.md) - Hardware compatibility list
 - [Development](Development.md) - Development guide
 - [API Reference](API-Reference.md) - API documentation
@@ -138,6 +139,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Internationalization](Internationalization.md) - Internationalization guide
 - [Release Process](Release-Process.md) - Release process guide
 - [Package Management](Package-Management.md) - Package management guide (Arch Linux inspired)
+- [SigmaUR](SigmaUR.md) - SigmaOS User Repository guide (AUR inspired)
 - [System Configuration](System-Configuration.md) - System configuration guide (Arch Linux inspired)
 - [Contributing](Contributing.md) - Contribution guidelines
 - [Community](Community.md) - Community guide
@@ -186,7 +188,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (28 pages)
+- Wiki documentation complete (30 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
