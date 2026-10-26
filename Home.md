@@ -150,6 +150,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Internationalization](Internationalization.md) - Internationalization guide
 - [Release Process](Release-Process.md) - Release process guide
 - [Rolling Release](Rolling-Release.md) - Rolling release model guide (Arch Linux inspired)
+- [Release Engineering](Release-Engineering.md) - Release engineering guide (Arch Linux inspired)
 - [Update News](Update-News.md) - Update news guide (Arch Linux inspired)
 - [Automatic Updates](Automatic-Updates.md) - Automatic updates guide (Arch Linux inspired)
 - [Partial Updates](Partial-Updates.md) - Partial updates guide (Arch Linux inspired)
@@ -231,7 +232,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (73 pages)
+- Wiki documentation complete (74 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
