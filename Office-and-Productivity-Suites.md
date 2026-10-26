@@ -269,83 +269,79 @@ graph TD
 - **IndexedDB Stores:** Dedicated `documents`, `revisions`, and `settings` stores persisting documents directly on the user's device.
 - **File System Access API:** Zero-copy local disk access in Chromium via `showOpenFilePicker()` and `showSaveFilePicker()`, allowing direct opening and saving of `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, and `.svg` files on the host filesystem without cloud intermediaries.
 
-### 5.3 Client-Side Pure JavaScript Engines (v2.4.0 Advancements)
+### 5.3 Client-Side Pure JavaScript Engines (v2.5.0 Multi-Suite Advancements)
 
-The offline web runtime features six fully interactive productivity applications running natively in Chromium with 0 external dependencies:
+The offline web runtime features six fully interactive productivity applications running natively in Chromium with 0 external dependencies, integrating premier inspirations from **LibreOffice**, **Apache OpenOffice**, **Google Docs/Sheets/Slides/Forms**, **Microsoft Word/Excel/PowerPoint/Access**, and **Odoo Documents/Knowledge**:
 
 #### 1. Writer Web (`web/js/writer_web.js`) — WordCraft
-- **Upstream Inspirations:** LibreOffice Writer, OnlyOffice Document Server, OpenOffice Writer, Obsidian, Notion.
+- **Upstream Inspirations:** LibreOffice Writer, OpenOffice Writer, Microsoft Word, Google Docs, Odoo Knowledge.
+- **Interactive Checklists & Tasks (`insertChecklist`):** Inline interactive checkboxes enabling task lists and to-dos directly within documents.
+- **Document Watermark Overlay (`setWatermark`):** Diagonal semi-transparent watermark overlays (`CONFIDENTIAL`, `DRAFT`, `INTERNAL ONLY`) styled with pure CSS.
+- **Line Spacing & Page Color (`setLineSpacing`, `setPageColor`):** Standard line pitch settings (1.0, 1.15, 1.5, 2.0) and custom canvas background hues.
+- **Template Tokens & Mail Merge (`mailMerge`):** Parameterized template token parsing (`{{name}}`, `{{role}}`, `{{company}}`) replaced with tabular records or key-value mappings.
 - **Split Markdown Live Editing:** Real-time bidirectional split view (`Split MD`) synchronizing raw Markdown source in a dedicated side editor pane with the WYSIWYG visual paper surface.
 - **Table of Contents (TOC) Generator:** Automatically parses document section hierarchies (`H1`, `H2`, `H3`), creates document anchor references, and renders an interactive, styled Table of Contents navigation block.
 - **Footnotes Architecture:** Seamless inline superscript citations (`[^n]`) linked to an automated footnotes section at the base of the document.
 - **Inline Math Equations:** Direct insertion of rendered mathematical formula pills (`📐 \sum_{i=1}^n x_i`) created in MathCraft into the active document flow.
 - **Page Setup & Margins:** Configurable page margins (Normal 40px, Narrow 20px, Wide 70px) and `@media print` layout formatting.
-- **Typography & Font Controls:** Font family selection (Serif, Sans-Serif, Monospace, Georgia, Arial, Times New Roman, Courier New), point size (10–48pt), bold, italic, underline, strikethrough.
-- **Color & Highlights:** Real-time font color and background highlighter color pickers via native HTML5 color inputs.
-- **Paragraph Formatting & Alignment:** 4-way alignment (Left, Center, Right, Justify/Full), bullet lists, numbered lists, indent / outdent buttons.
-- **Structural Blocks & Callouts:** Configurable $N \times M$ tables with header styling, horizontal rules (`<hr>`), hyperlinked anchors, inline image insertion via Chromium File API (DataURL), alert callout boxes (`[!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!IMPORTANT]`), and formatted monospace code blocks.
-- **Document Outline Navigator:** Built-in outline tree analyzer (`getOutline()`) identifying `H1`, `H2`, `H3` section hierarchies for instant document navigation.
-- **Live Statistics & Reading Time:** Dynamic word count, character count, and estimated reading time calculation (`~X min read`).
-- **Find & Replace:** Dedicated toggleable floating panel (Ctrl+H) supporting case-insensitive searching, single replacement, and replace-all with match counters.
-- **Export & Print Formats:** Direct export to native WordCraft (`.wcf`), GitHub Flavored Markdown (`.md`), standalone formatted HTML (`.html`), plain text (`.txt`), and dedicated `@media print` styling for clean paper/PDF printing (Ctrl+P).
+- **Formatting, Callouts & Find/Replace:** Bold, italic, underline, strikethrough, alignment, code blocks, GitHub-style callouts (`[!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!IMPORTANT]`), and interactive Find & Replace panel (<kbd>Ctrl+H</kbd>).
 
 #### 2. Calc Web (`web/js/calc_web.js`) — GridCraft
-- **Upstream Inspirations:** LibreOffice Calc, EtherCalc, OnlyOffice Sheets, Gnumeric, Excel.
-- **Pivot Table Generator (`generatePivotTable`):** Interactive pivot table engine allowing users to select rectangular tabular ranges, choose row dimension offsets, value offsets, and aggregate functions (`SUM`, `COUNT`, `AVERAGE`, `MIN`, `MAX`), automatically generating a dedicated `Pivot_<Sheet>` matrix.
-- **Conditional Formatting:** Rule-based cell highlighting (`>`, `<`, `=`, `CONTAINS`) applying custom background and text styling to highlight outliers and metrics.
-- **Multi-Row Range Sorting:** In-place sorting of arbitrary cell ranges ascending or descending based on any chosen column with auto-recalculation.
-- **Multi-Sheet Tabs:** Tabbed multi-sheet workbook structure (`Sheet1`, `Sheet2`, ...) with tab bar, interactive sheet creation (+), sheet switching, and deletion.
-- **Comprehensive 50+ Function Library:**
-  - *Statistical & Financial:* `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `COUNTA`, `STDEV`, `MEDIAN`, `MODE`, `PRODUCT`, `ABS`, `ROUND`, `FLOOR`, `CEILING`, `MOD`, `POWER`, `SQRT`, `PMT`, `FV`, `PV`, `NPV`.
-  - *Lookup & Reference:* `VLOOKUP` (table vertical search), `INDEX` (array coordinate retrieval), `MATCH` (relative position search).
-  - *Engineering & Bitwise:* `FACT`, `GCD`, `LCM`, `BIN2DEC`, `DEC2BIN`, `HEX2DEC`, `DEC2HEX`.
-  - *Logical & Conditional:* `IF`, `AND`, `OR`, `NOT`, `COUNTIF`, `SUMIF`, `IFERROR`, `ISERROR`.
-  - *Text & String:* `CONCAT`, `CONCATENATE`, `SUBSTITUTE`, `REPLACE`, `LEFT`, `RIGHT`, `MID`, `LEN`, `UPPER`, `LOWER`, `TRIM`.
-  - *Date & Time:* `NOW`, `TODAY`, `YEAR`, `MONTH`, `DAY`.
-- **Integrated SVG Chart Generator:** Built-in visual analytics tool (`generateSVGChart`) converting spreadsheet cell ranges into standalone, interactive SVG **Bar Charts**, **Line Charts**, and **Pie Charts** without external charting libraries.
-- **Cell Styling & Formatting:** Bold, italic, underline, text color, and cell background color toggles.
-- **Data Operations:** Fill-down range replication, multi-row sorting (ascending/descending by column index), and substring cell search (`findCell`).
-- **Keyboard Navigation:** Standard spreadsheet keyboard handling (Tab right, Shift+Tab left, Enter down, Arrow keys).
-- **Interchange Formats:** RFC 4180-compliant quoted CSV import/export, GridCraft `.gcf`, and SheetJS-compatible XLSX JSON representation.
+- **Upstream Inspirations:** Microsoft Excel, Google Sheets, LibreOffice Calc, EtherCalc, Gnumeric.
+- **In-Cell Sparklines (`=SPARKLINE(A1:A5, "line")` / `"bar"`):** Miniature SVG inline trendline and bar micro-charts rendered directly inside table cells without external dependencies.
+- **Text to Columns Wizard (`textToColumns`):** Splits delimited values (comma, tab, semicolon, space) across subsequent adjacent columns.
+- **Goal Seek Solver (`goalSeek`):** Iterative numerical root-finding algorithm (secant method) solving for the required input cell value to achieve a desired formula target value.
+- **Data Validation & In-Cell Dropdowns (`setDataValidation`):** Enforces allowed value constraints on cells (`Approved`, `Pending`, `Rejected`) with visual cell indicator tags.
+- **Pivot Table Generator (`generatePivotTable`):** Interactive pivot table engine allowing users to select tabular ranges, designate row dimension offsets, value offsets, and aggregate functions (`SUM`, `COUNT`, `AVERAGE`, `MIN`, `MAX`), automatically generating a dedicated `Pivot_<Sheet>` matrix.
+- **Conditional Formatting:** Rule-based cell highlighting (`>`, `<`, `=`, `CONTAINS`) applying custom background and text styling to highlight metrics and outliers.
+- **Multi-Row Range Sorting:** In-place sorting of arbitrary cell ranges ascending (`A-Z`) or descending (`Z-A`) based on any chosen column with auto-recalculation.
+- **Comprehensive Function Library (50+ Functions):** Statistical, Financial (`NPV`, `PMT`, `FV`, `PV`), Lookup & Reference (`VLOOKUP`, `INDEX`, `MATCH`), Engineering, Bitwise, String, and DateTime operations.
+- **Pure SVG Chart Generator:** Bar charts, Line charts, and Pie charts dynamically rendered into SVG.
 
 #### 3. Impress Web (`web/js/impress_web.js`) — DeckCraft
-- **Upstream Inspirations:** LibreOffice Impress, OnlyOffice Presentation, Reveal.js, Deckset.
-- **Presenter Console & Dual-Screen Mode (`startPresenterMode`):** Full featured presenter overlay displaying elapsed presentation stopwatch (`⏱ MM:SS`), audience slide view, next-slide thumbnail preview, and large speaker notes.
+- **Upstream Inspirations:** Microsoft PowerPoint, Google Slides, LibreOffice Impress, Reveal.js, Deckset.
+- **Master Slide Themes Gallery (`applyMasterTheme`):** One-click application of master slide themes across presentations:
+  - `executive-dark`: Navy slate (`#0f172a`) with warm gold accents.
+  - `emerald-clean`: Deep emerald forest (`#064e3b`) with fresh mint highlights.
+  - `crimson-modern`: Deep maroon (`#4c0519`) with rose accents.
+  - `cyber-neon`: Dark obsidian (`#030712`) with cyan neon gradients.
+  - `minimal-light`: High-contrast pure paper (`#ffffff`) with dark typography.
+- **Rehearse Timings Coach (`startRehearsal`):** Presentation rehearsal timing tracker logging seconds spent on each slide, generating an executive pace audit report upon conclusion.
+- **Presenter Console Dual-Screen Mode (`startPresenterMode`):** Full featured presenter overlay displaying elapsed presentation stopwatch (`⏱ MM:SS`), audience slide view, next-slide thumbnail preview, and large speaker notes.
 - **Slide Themes & Gradients:** Solid background colors and dual-color 135° linear gradient fills with automatic text contrast adaptation.
-- **Layout Presets:** One-click application of standard layouts (Title slide, Content slide, Two-column split, Comparison layout, Quote block, Big Stat/Metric).
-- **Slide Deck Lifecycle:** Interactive thumbnail sidebar, slide insertion, slide duplication, slide deletion, and reordering (move up/down).
-- **Layer Elements:** Programmatic text overlays and embedded raster images positioned with absolute coordinates.
-- **Presenter Mode & Live Stopwatch:** Fullscreen slideshow (F5) with animated transitions (`fade`, `slide`, `zoom`), slide counter indicator, speaker notes display, and a **live presenter elapsed stopwatch** (`⏱ MM:SS`).
-- **Standalone HTML Slideshow:** Direct export to self-contained HTML slideshows containing built-in keyboard navigation and zero external JavaScript requirements.
+- **Layout Presets:** Title slide, Content slide, Two-column split, Comparison layout, Quote block, and Big Stat/Metric.
+- **Presentation Transitions:** Animated CSS transitions (`fade`, `slide`, `zoom`, `none`) with fullscreen keyboard navigation.
 
 #### 4. Draw Web (`web/js/draw_web.js`) — VectorCraft
-- **Upstream Inspirations:** Excalidraw, diagrams.net (draw.io), LibreOffice Draw, Inkscape.
-- **Expanded Tool Palette:** Rectangle (with rounded corners), Ellipse, Line, Directional Arrow (SVG marker heads), **Decision Diamond** (flowchart node), **Sticky Notes** (`sticky`) with editable note text and drop-shadow, **Highlighter Marker** (`highlighter`) with translucent stroke, **Smart Connector** (`connector`), Editable Text blocks, and Freehand closed Polygon paths.
-- **Canvas Zoom Controls:** Zoom in (`+`), Zoom out (`-`), and Reset zoom (`1:1`) with dynamic SVG `viewBox` transformation and percentage zoom badge.
-- **Selection & Manipulation:** Dedicated Select & Move tool (↖) enabling drag-and-drop spatial relocation, resize outline indicators, and Escape to deselect.
-- **Layer & Object Operations:** 50-step undo/redo history stack (Ctrl+Z / Ctrl+Y), duplicate shape (Ctrl+D), bring to front, send to back, and delete selected shape (Del/Backspace).
-- **Canvas Features:** Interactive SVG grid pattern toggle for grid snap alignment, stroke color, fill color, and stroke width slider (1–20px).
-- **Export & Clipboard:** Vector W3C SVG export (`.svg`), native VectorCraft JSON (`.vcf`), offline canvas-rendered PNG export (`.png`), and **direct image copy to system clipboard** (`navigator.clipboard.write`).
+- **Upstream Inspirations:** LibreOffice Draw, Microsoft Visio, Excalidraw, diagrams.net (draw.io).
+- **Flowchart Shapes Library:**
+  - `terminator`: Rounded pill capsule (`rx=22`) for flowchart Start / End nodes.
+  - `io`: Parallelogram polygon for flowchart Input / Output data nodes.
+  - `diamond`: 4-point decision branching diamond.
+  - `rect`: Standard process step rectangle.
+- **Dimension Measurement Tool (`dimension`):** Technical drawing measurement lines with end witness marks and centered dynamic pixel distance labels (`|← 240px →|`).
+- **Sticky Notes Tool (`sticky`):** Creates colorful sticky notes with customizable background, drop-shadow, and editable text.
+- **Highlighter Tool (`highlighter`):** Translucent freehand drawing tool for markup and annotation.
+- **Smart Connector Tool (`connector`):** Dashed arrow connectors between flowchart nodes.
+- **Canvas Zoom Controls (`zoomIn`, `zoomOut`, `resetZoom`):** Real-time zoom with percentage indicator badge (`100%`) modifying SVG `viewBox`.
+- **Export & Clipboard:** Vector SVG export (`.svg`), VectorCraft JSON (`.vcf`), offline PNG export (`.png`), and direct image copy to system clipboard.
 
 #### 5. Math Web (`web/js/math_web.js`) — MathCraft
-- **Upstream Inspirations:** LibreOffice Math, KaTeX, MathJax, GeoGebra.
+- **Upstream Inspirations:** LibreOffice Math, Apache OpenOffice Math, KaTeX, MathJax.
+- **Matrix Generator Wizard (`generateMatrix`):** Automated syntax constructor generating $N \times M$ LaTeX matrices (`pmatrix`, `bmatrix`, `vmatrix`) with coordinate subscripts ($a_{11}, a_{12}, \dots$).
+- **Academic Equation Numbering (`insertNumberedEquation`):** Formats formulas with standard academic tag counters (`\tag{1}`, `\tag{2}`) for journal and scientific paper citations.
 - **MathML Exporter:** Full W3C MathML XML generator (`<math display="block">`) with `<mrow>`, `<mfrac>`, `<msqrt>`, `<msup>`, `<msub>`, `<mo>`, `<mi>`, `<mn>`.
 - **WordCraft Cross-App Insertion:** One-click formula injection (`➕ Insert in Writer`) injecting rendered equation pills directly into active Writer documents.
-- **Categorised Palette:** Dedicated symbol bars for Greek (lowercase & uppercase), Operators, Relational symbols, Set theory, and Directional Arrows.
-- **Template Gallery:** One-click insertion of complex formulas: Fractions (`\frac{a}{b}`), Definite Integrals (`\int_a^b`), Summations (`\sum`), Products (`\prod`), Limits (`\lim`), Derivatives (`\frac{d}{dx}`), $2 \times 2$ Matrices, Quadratic formula, and Euler's identity ($e^{i\pi} + 1 = 0$).
-- **Dual Representation Engine:** Client-side translation to formatted Unicode strings and valid W3C MathML XML trees.
-- **Workflow Tools:** One-click clipboard copying (Unicode & MathML) and local history buffer retaining the 10 most recent equations in localStorage.
+- **Categorised Palette & Templates:** Greek, Operators, Relational, Sets, Arrows, Fractions, Integrals, Summations, Products, Limits, Derivatives, and Euler's identity.
 
 #### 6. Base Web (`web/js/base_web.js`) — DataCraft
-- **Upstream Inspirations:** LibreOffice Base, Microsoft Access, SQLite Viewer, Datasette, Airtable.
-- **Record Form View:** Dedicated single-record form view card with record navigator stepper (`⏮ First`, `◀ Prev`, `Record X of Y`, `Next ▶`, `Last ⏭`, `+ New Record`, `🗑 Delete Record`) for structured data entry.
-- **SQL Query Console:** Interactive SQL editor executing `SELECT` queries with `WHERE`, `ORDER BY`, and `LIMIT` clauses, displaying tabular query results with instant CSV export.
+- **Upstream Inspirations:** Microsoft Access, LibreOffice Base, Google Forms, Odoo Studio, Datasette, Airtable.
+- **Visual Schema Relationships ER Diagram (`relations` mode):** Interactive entity-relationship visualizer mapping table schema cards, column types, primary key flags (`🔑`), and record volumes across all database tables.
+- **Executive Summary Report Generator (`report` mode):** Automated printable executive reports compiling table metadata, record totals, numerical column aggregations (`SUM`, `AVG`), and clean tabular layout.
+- **Record Form View (`form` mode):** Dedicated single-record form view card with record navigator stepper (`⏮ First`, `◀ Prev`, `Record X of Y`, `Next ▶`, `Last ⏭`, `+ New Record`, `🗑 Delete Record`) for structured data entry.
+- **SQL Query Console (`sql` mode):** Interactive SQL editor executing `SELECT` queries with `WHERE`, `ORDER BY`, and `LIMIT` clauses, displaying tabular query results with instant CSV export.
 - **CSV Data Import Wizard:** Parses external CSV datasets, detects column types (`INTEGER`, `REAL`, `BOOLEAN`, `TEXT`), and automatically constructs relational tables.
-- **Relational Schema Builder:** Interactive table creation, column definition with type constraints (`TEXT`, `INTEGER`, `REAL`, `BOOLEAN`, `DATE`), and Primary Key flags.
-- **Data Grid & Record Manipulation:** Inline cell editing, row additions, row deletions, and auto-increment primary keys.
-- **Dynamic Query & Filtering Engine:** Column-level filtering supporting operators (`=`, `!=`, `>`, `<`, `CONTAINS`, `STARTS_WITH`) with instant record counting.
-- **Aggregates Calculator:** In-memory aggregate calculations (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) for numerical datasets.
-- **Export Formats:** Standard SQL DDL/DML dump (`CREATE TABLE` and `INSERT INTO` statements), RFC 4180 CSV, and native DataCraft JSON (`.dbcf`).
+- **Export Formats:** Standard SQL DDL/DML dump (`CREATE TABLE` and `INSERT INTO`), RFC 4180 CSV, and native DataCraft JSON (`.dbcf`).
 
 #### 7. Storage Engine & Workspace Portability (`web/js/storage_engine.js`)
 - **Document Revisions & Snapshots:** Named snapshot checkpoints (`createSnapshot`, `listSnapshots`, `deleteSnapshot`) stored in IndexedDB `revisions` store.
@@ -353,10 +349,10 @@ The offline web runtime features six fully interactive productivity applications
 - **File System Access API:** Chromium native directory and file pickers (`showOpenFilePicker`, `showSaveFilePicker`) with fallback blob downloads.
 
 #### 8. Application Shell & Desktop Portal (`web/js/app.js`)
-- **Universal Command Palette (Ctrl+K):** Floating search overlay enabling instant switching between all six suite panels, triggering chart generation, pivot table dialogs, and workspace exports.
-- **Keyboard Shortcut Help (?):** Contextual shortcut cheat-sheet documenting all keybindings across Writer, Calc, Impress, Draw, Math, and Base.
+- **Universal Command Palette (Ctrl+K):** Floating search overlay enabling instant switching between all suite panels, triggering chart generation, pivot table dialogs, and workspace exports.
+- **Keyboard Shortcut Help (?):** Contextual shortcut cheat-sheet documenting keybindings across all six productivity engines.
 - **Theme Switcher:** Dark mode (Catppuccin Mocha) and Light mode (Catppuccin Latte) toggle button with live toast notification updates.
-- **Toast Notifications:** Non-intrusive top-right status alerts for file operations, auto-saves, and clipboard events.
+- **Toast Notifications:** Non-intrusive status alerts for file operations, auto-saves, and clipboard events.
 - **Auto-Detect Disk Loader:** Automatically opens `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, `.txt`, `.html`, and `.svg` files into their corresponding editor upon selection.
 
 ---
