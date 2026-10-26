@@ -83,15 +83,19 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
 ### System Utilities (Tier 4) - Depend on Tier 0-2
 - **SigmaOS-update**: https://github.com/AaryanSinghChauhan09/SigmaOS-update
   - System update manager with kernel selection
+  - Status: ✅ Extracted
 
 - **SigmaOS-backup-tool**: https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool
   - System backup and restore with snapshot support
+  - Status: ✅ Extracted
 
 - **SigmaOS-stick**: https://github.com/AaryanSinghChauhan09/SigmaOS-stick
   - USB image writer and formatter
+  - Status: ✅ Extracted
 
 - **SigmaOS-timeshift**: https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift
   - System snapshot and restore tool
+  - Status: ✅ Extracted
 
 ### Additional Repositories
 See `wiki/REPOSITORY_MIGRATION_MATRIX.md` for complete catalog of 195 repositories.
@@ -248,9 +252,11 @@ SigmaOS-package
 - Phase 10: Wiki consolidation
 - Phase 11: Documentation cleanup in main repo
 - Phase 12: Cross-repo CI/CD setup
+- Phase 13: Tier 1 core services extraction (package, drivers, security, network, filesystem)
+- Phase 14: Tier 4 system utilities extraction (update, backup, timeshift, stick)
 
 ### Pending ⏳
-- Remaining 180+ repository extractions (Tier 1-6 repos)
+- Remaining 175+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
 
 ## References
 
