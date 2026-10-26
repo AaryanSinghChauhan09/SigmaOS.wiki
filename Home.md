@@ -175,6 +175,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Command Line Tools](Command-Line-Tools.md) - Command line tools guide (Arch Linux inspired)
 - [Troubleshooting Guide](Troubleshooting-Guide.md) - Troubleshooting guide (Arch Linux inspired)
 - [Kernel Parameters](Kernel-Parameters.md) - Kernel parameters guide (Arch Linux inspired)
+- [System Monitoring](System-Monitoring.md) - System monitoring guide (Arch Linux inspired)
 - [Contributing](Contributing.md) - Contribution guidelines
 - [Community](Community.md) - Community guide
 - [Troubleshooting](Troubleshooting.md) - Common issues and solutions
@@ -222,7 +223,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (64 pages)
+- Wiki documentation complete (65 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
