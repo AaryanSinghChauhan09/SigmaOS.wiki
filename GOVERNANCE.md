@@ -194,6 +194,82 @@ SigmaOS is organized as a multi-repository architecture inspired by Linux Mint a
   - Smartcard and hardware token support
   - Status: ✅ Extracted
 
+- **SigmaOS-theming**: https://github.com/AaryanSinghChauhan09/SigmaOS-theming
+  - Theming system and UI styling
+  - Status: ✅ Extracted
+
+- **SigmaOS-virtualization**: https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization
+  - Virtualization and VM support
+  - Status: ✅ Extracted
+
+- **SigmaOS-testing**: https://github.com/AaryanSinghChauhan09/SigmaOS-testing
+  - Testing framework and validation suite
+  - Status: ✅ Extracted
+
+- **SigmaOS-tools**: https://github.com/AaryanSinghChauhan09/SigmaOS-tools
+  - System tools and utilities
+  - Status: ✅ Extracted
+
+- **SigmaOS-video**: https://github.com/AaryanSinghChauhan09/SigmaOS-video
+  - Video processing and codecs
+  - Status: ✅ Extracted
+
+- **SigmaOS-ui**: https://github.com/AaryanSinghChauhan09/SigmaOS-ui
+  - UI framework and quickshell
+  - Status: ✅ Extracted
+
+- **SigmaOS-userland**: https://github.com/AaryanSinghChauhan09/SigmaOS-userland
+  - Userland libraries and utilities
+  - Status: ✅ Extracted
+
+- **SigmaOS-support**: https://github.com/AaryanSinghChauhan09/SigmaOS-support
+  - Support and help system
+  - Status: ✅ Extracted
+
+- **SigmaOS-memory**: https://github.com/AaryanSinghChauhan09/SigmaOS-memory
+  - Memory management and thermal control
+  - Status: ✅ Extracted
+
+- **SigmaOS-warpinator**: https://github.com/AaryanSinghChauhan09/SigmaOS-warpinator
+  - LAN file sharing (Warpinator-inspired)
+  - Status: ✅ Extracted
+
+- **SigmaOS-logging**: https://github.com/AaryanSinghChauhan09/SigmaOS-logging
+  - Logging and tracing system
+  - Status: ✅ Extracted
+
+- **SigmaOS-usb**: https://github.com/AaryanSinghChauhan09/SigmaOS-usb
+  - USB and TPM support
+  - Status: ✅ Extracted
+
+- **SigmaOS-system**: https://github.com/AaryanSinghChauhan09/SigmaOS-system
+  - System management and systemd integration
+  - Status: ✅ Extracted
+
+- **SigmaOS-audit**: https://github.com/AaryanSinghChauhan09/SigmaOS-audit
+  - Audit and compliance system
+  - Status: ✅ Extracted
+
+- **SigmaOS-integration**: https://github.com/AaryanSinghChauhan09/SigmaOS-integration
+  - Integration framework and bridges
+  - Status: ✅ Extracted
+
+- **SigmaOS-workflow**: https://github.com/AaryanSinghChauhan09/SigmaOS-workflow
+  - Workflow and orchestration engine
+  - Status: ✅ Extracted
+
+- **SigmaOS-customization**: https://github.com/AaryanSinghChauhan09/SigmaOS-customization
+  - Customization and configuration framework
+  - Status: ✅ Extracted
+
+- **SigmaOS-plugin**: https://github.com/AaryanSinghChauhan09/SigmaOS-plugin
+  - Plugin and extension system
+  - Status: ✅ Extracted
+
+- **SigmaOS-virt**: https://github.com/AaryanSinghChauhan09/SigmaOS-virt
+  - VirtIO drivers and paravirtualization
+  - Status: ✅ Extracted
+
 ### Desktop Platform (Tier 2) - Depend on Tier 0-1
 - **SigmaOS-desktop-environment**: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment
   - Main desktop environment (Zenith/Cinnamon-based)
@@ -424,10 +500,11 @@ SigmaOS-crypto
 - Phase 17: Graphics and UI extraction (gpu, compositor, brand-logo)
 - Phase 18: Desktop utilities extraction (locale, clipboard, notification, launcher, wallpaper, diagnostics, onboarding)
 - Phase 19: Extended subsystems extraction (panel, session-manager, display-manager, remote-desktop, automation, ai, gaming, container, database, sandbox, toolchain, browser, creative, smartcard)
+- Phase 20: Advanced subsystems extraction (theming, virtualization, testing, tools, video, ui, userland, support, memory, warpinator, logging, usb, system, audit, integration, workflow, customization, plugin, virt)
 
 ### Pending ⏳
-- Remaining 136+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
-- Note: GitHub rate limit reached for repository creation; 22 repos ready locally to push when limit resets
+- Remaining 90+ repository extractions (Tier 2-6 repos, themes, documentation, etc.)
+- Note: GitHub rate limit reached for repository creation; 37 repos ready locally to push when limit resets
 
 ## References
 
