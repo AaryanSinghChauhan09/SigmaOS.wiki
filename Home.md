@@ -202,6 +202,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Package Downgrade Lock](Package-Downgrade-Lock.md) - Package downgrade lock guide (Arch Linux inspired)
 - [Package Downgrade by Version](Package-Downgrade-by-Version.md) - Package downgrade by version guide (Arch Linux inspired)
 - [Package Downgrade by Hash](Package-Downgrade-by-Hash.md) - Package downgrade by hash guide (Arch Linux inspired)
+- [Package Downgrade by File](Package-Downgrade-by-File.md) - Package downgrade by file guide (Arch Linux inspired)
 - [Package Database Refresh](Package-Database-Refresh.md) - Package database refresh guide (Arch Linux inspired)
 - [Package Snapshot](Package-Snapshot.md) - Package snapshot guide (Arch Linux inspired)
 - [Package Rollback](Package-Rollback.md) - Package rollback guide (Arch Linux inspired)
@@ -283,7 +284,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (125 pages)
+- Wiki documentation complete (126 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
