@@ -194,6 +194,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Development Guide](Development-Guide.md) - Development guide (Arch Linux inspired)
 - [Repository Management](Repository-Management.md) - Repository management guide (Arch Linux inspired)
 - [System Optimization](System-Optimization.md) - System optimization guide (Arch Linux inspired)
+- [Package Verification](Package-Verification.md) - Package verification guide (Arch Linux inspired)
 - [Package Hooks](Package-Hooks.md) - Package hooks guide (Arch Linux inspired)
 - [Package Queries](Package-Queries.md) - Package queries guide (Arch Linux inspired)
 - [Package Databases](Package-Databases.md) - Package databases guide (Arch Linux inspired)
@@ -258,7 +259,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (100 pages)
+- Wiki documentation complete (101 pages)
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
