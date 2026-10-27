@@ -290,6 +290,7 @@ SigmaOS draws inspiration from:
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
 - Wiki documentation complete (131 pages)
+- SigmaOS-package compilation fixed and pushed to GitHub
 
 ### Phase 2: Core Services 🔄 In Progress
 - Push remaining 299 repositories to GitHub
