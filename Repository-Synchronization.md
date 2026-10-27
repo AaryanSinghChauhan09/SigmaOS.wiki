@@ -321,7 +321,24 @@ These repositories have remotes that contain work not present locally. The remot
 5. Resolve any merge conflicts
 6. Push: `git push origin main`
 
-**Important:** Do not force-push (`git push -f`) without explicit authorization, as this will overwrite remote history.
+**Important Notes:**
+- Many of these repositories have **unrelated histories** (remote was initialized separately from local extraction)
+- For unrelated histories, use: `git merge origin/main --allow-unrelated-histories`
+- Expect merge conflicts in common files (.gitignore, LICENSE, README.md, Cargo.toml)
+- Each repository requires manual inspection to determine which version to keep or how to merge
+- Do not force-push (`git push -f`) without explicit authorization, as this will overwrite remote history
+
+**Sample Conflict Resolution Process (SigmaOS-actions example):**
+```bash
+cd SigmaOS-actions
+git fetch origin
+git log HEAD..origin/main          # Shows: "feat(sigmaos-actions): initial SigmaOS-actions component"
+git log origin/main..HEAD          # Shows: "Initial commit"
+# These are unrelated histories - manual decision needed
+# Option A: Keep remote version (recommended if remote has better structure)
+# Option B: Keep local version (recommended if local has SigmaOS-specific structure)
+# Option C: Manual merge preserving elements from both
+```
 
 ### 4. No Remote Configured (129 repositories) - ✅ REMOTES CONFIGURED
 
