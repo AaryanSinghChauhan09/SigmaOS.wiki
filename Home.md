@@ -231,6 +231,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 - [Package Build Release Management](Package-Build-Release-Management.md) - Package build release management guide (Arch Linux inspired)
 - [Package Build Lifecycle](Package-Build-Lifecycle.md) - Package build lifecycle guide (Arch Linux inspired)
 - [Package Build Quality Assurance](Package-Build-Quality-Assurance.md) - Package build quality assurance guide (Arch Linux inspired)
+- [Package Build Performance](Package-Build-Performance.md) - Package build performance guide (Arch Linux inspired)
 - [Package Database Refresh](Package-Database-Refresh.md) - Package database refresh guide (Arch Linux inspired)
 - [Package Snapshot](Package-Snapshot.md) - Package snapshot guide (Arch Linux inspired)
 - [Package Rollback](Package-Rollback.md) - Package rollback guide (Arch Linux inspired)
@@ -312,7 +313,7 @@ SigmaOS draws inspiration from:
 - Multi-repository architecture established
 - Core kernel extracted and compiling
 - 39 repositories pushed to GitHub
-- Wiki documentation complete (154 pages)
+- Wiki documentation complete (155 pages)
 - SigmaOS-package compilation fixed and pushed to GitHub
 
 ### Phase 2: Core Services 🔄 In Progress
