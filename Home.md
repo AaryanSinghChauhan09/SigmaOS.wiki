@@ -131,6 +131,7 @@ SigmaOS development follows these core principles:
 - cargo test --lib: ✅ Passed (155 passed, 0 failed, 4 ignored)
 - All mandatory verification commands now pass
 - Dependencies being resolved incrementally
+- run_sigma_tests.sh: ⚠️ Not found in repository (not blocking)
 
 **Documentation Status**: ✅ Consolidated
 - All documentation in SigmaOS.wiki
