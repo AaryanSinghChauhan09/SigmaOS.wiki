@@ -1,25 +1,25 @@
-# SigmaOS Dispatcher Master Architecture, Support Matrix, and Development Plan
+# SigmaOS Dispatcher Master Architecture & Support Matrix Plan
 
-SigmaOS’s repository has a **scheduler** with CFS-inspired, BORE, and real-time FIFO/RR models, plus x86_64 context-switch and APIC code. But the inventory still marks scheduler-to-context-switch integration and APIC timer calibration as next milestones; syscall dispatch is also only partial, and the general boot path is not validated. I could not verify a standalone component explicitly named “dispatcher,” so this plan first defines and audits that boundary rather than assuming it already exists.
+SigmaOS’s repository has a **scheduler** with CFS-inspired, BORE, and real-time FIFO/RR models, plus x86_64 context-switch and APIC code. But the inventory still marks scheduler-to-context-switch integration and APIC timer calibration as next milestones; syscall dispatch is also only partial, and the general boot path is not validated. This document defines and audits the dispatcher boundary.
 
-Here, **dispatcher** means the mechanism that hands execution to a selected task, including context save/restore, run-state transitions, interrupt/syscall return paths, and—separately—deferred kernel work dispatch. Keep it distinct from the scheduler, which selects the next runnable task, and the interrupt controller, which identifies and acknowledges hardware interrupts. Linux’s generic IRQ design separates driver API, interrupt-flow handling, and controller-specific operations; Linux workqueues and FreeBSD taskqueues provide useful references for deferred work.
+Here, **dispatcher** means the mechanism that hands execution to a selected task, including context save/restore, run-state transitions, interrupt/syscall return paths, and—separately—deferred kernel work dispatch. It is kept distinct from the scheduler, which selects the next runnable task, and the interrupt controller, which identifies and acknowledges hardware interrupts. Linux’s generic IRQ design separates driver API, interrupt-flow handling, and controller-specific operations; Linux workqueues and FreeBSD taskqueues provide useful references for deferred work.
 
-## Invariants and scope
+## Invariants and Scope
 
 Adopt these rules for dispatcher changes:
 
-- **Single scheduling decision path:** every context switch must be attributable to a scheduler decision or a defined architecture event; no driver or arbitrary subsystem may switch tasks directly.
-- **Context integrity:** save and restore all architecture-required state—general registers, stack pointer, instruction pointer, flags, address-space state, and enabled FPU/SIMD state—according to the ABI and configuration.
-- **Correct state ordering:** mark the outgoing task’s state and queue membership consistently before switching; mark the incoming task running only when it is actually selected and valid.
-- **Interrupt and preemption safety:** specify where interrupts are enabled, disabled, or masked; avoid holding locks across a context switch unless the lock handoff is explicitly designed and tested. Linux warns that preemptible kernels introduce concurrency and reentrancy hazards.
-- **Kernel/user return is a security boundary:** validate user mode, stack, page-table, and return-state values; a user task must not restore privileged CPU state or execute with kernel mappings/privileges unintentionally.
-- **No blocking work in hard-interrupt context:** keep top-half dispatch bounded, acknowledge/mask the source correctly, and defer sleeping or lengthy work to a task/workqueue. Linux generic IRQ supports distinct flow handlers and threaded handlers; Linux workqueues and FreeBSD taskqueues are models for deferred execution.
-- **No lost wakeups or double execution:** a task may be on at most one runnable queue and run on at most one CPU at a time; concurrent wakeup, timeout, signal, and exit must not lose or duplicate transitions.
-- **Feature claims follow test tier:** model tests, unit tests, booted QEMU, SMP QEMU, and physical hardware evidence are distinct. SigmaOS itself says unit tests do not prove runtime integration or bootability.
+- **Single scheduling decision path:** Every context switch must be attributable to a scheduler decision or a defined architecture event; no driver or arbitrary subsystem may switch tasks directly.
+- **Context integrity:** Save and restore all architecture-required state—general registers, stack pointer, instruction pointer, flags, address-space state, and enabled FPU/SIMD state—according to the ABI and configuration.
+- **Correct state ordering:** Mark the outgoing task’s state and queue membership consistently before switching; mark the incoming task running only when it is actually selected and valid.
+- **Interrupt and preemption safety:** Specify where interrupts are enabled, disabled, or masked; avoid holding locks across a context switch unless the lock handoff is explicitly designed and tested. Linux warns that preemptible kernels introduce concurrency and reentrancy hazards.
+- **Kernel/user return is a security boundary:** Validate user mode, stack, page-table, and return-state values; a user task must not restore privileged CPU state or execute with kernel mappings/privileges unintentionally.
+- **No blocking work in hard-interrupt context:** Keep top-half dispatch bounded, acknowledge/mask the source correctly, and defer sleeping or lengthy work to a task/workqueue. Linux generic IRQ supports distinct flow handlers and threaded handlers; Linux workqueues and FreeBSD taskqueues are models for deferred execution.
+- **No lost wakeups or double execution:** A task may be on at most one runnable queue and run on at most one CPU at a time; concurrent wakeup, timeout, signal, and exit must not lose or duplicate transitions.
+- **Feature claims follow test tier:** Model tests, unit tests, booted QEMU, SMP QEMU, and physical hardware evidence are distinct. SigmaOS itself says unit tests do not prove runtime integration or bootability.
 
-## Proposed PR sequence
+## Proposed PR Sequence Roadmap
 
-| PR | Proposed title | Scope | Acceptance criteria |
+| PR | Proposed Title | Scope | Acceptance Criteria |
 |---|---|---|---|
 | 1 | `docs(dispatch): define scheduler-dispatcher-IRQ boundaries` | Audit scheduler, context-switch code, APIC/timers, interrupt entry/return, syscall entry/return, task states, work queues, and architecture directories. Document ownership and status. | The component map identifies who selects, switches, acknowledges, and defers work; every current path is marked by actual evidence; no unverified “dispatcher” capability is claimed. |
 | 2 | `test(dispatch): add context-frame layout and invariant tests` | Add tests for initial task frames, saved-register layouts, stack alignment, flags masks, and task/run-queue invariants. | Layout checks match architecture code; invalid task states are rejected; tests identify themselves as unit/model rather than runtime evidence. |
@@ -40,9 +40,9 @@ Adopt these rules for dispatcher changes:
 
 **Prioritize PRs 1–8** first. They produce the first meaningful vertical slice: boot → idle → timer → scheduler chooses a task → dispatcher switches → task blocks or exits → another task runs. Only after that should SigmaOS expand SMP dispatch and generic deferred-work facilities.
 
-## Periodic maintenance PR cadence
+## Periodic Maintenance PR Cadence
 
-| Cadence | Proposed recurring PR/task | Required evidence |
+| Cadence | Proposed Recurring PR/Task | Required Evidence |
 |---|---|---|
 | Every PR | `ci(dispatch): run architecture and state-invariant checks` | Build, context-frame/layout tests, scheduler-state tests, and relevant QEMU checks; skipped checks explained. |
 | Weekly | `maint(dispatch): triage switch, interrupt, and workqueue regressions` | Reproducer, architecture/configuration, lifecycle stage, owner, and fix or tracked issue. |
@@ -52,23 +52,23 @@ Adopt these rules for dispatcher changes:
 | Monthly | `test(dispatch): run IRQ lifecycle and deferred-work suite` | Registration/removal, mask/ack/EOI, spurious IRQ, queued work, cancellation, drain, and saturation tests. |
 | Quarterly | `audit(dispatch): review SMP locks and migration safety` | Run only after SMP path exists; audit lock order, CPU migration, IPI reschedule, queue ownership, and memory ordering. |
 | Quarterly | `perf(dispatch): refresh latency and throughput baselines` | Repeat benchmark runs with fixed QEMU/hardware configuration and report median/tail latency, throughput, queue depth, and variance. |
-| Each release candidate | `release(dispatch): certify supported architecture claims` | Booted test results by architecture, dispatch/IRQ/workqueue tests, known limitations, and recovery path. |
-| After an incident | `fix(dispatch): prevent recurrence of <handoff or dispatch bug>` | Minimal reproducer, root cause, regression test, affected architecture, and release/backport decision. |
+| Each Release Candidate | `release(dispatch): certify supported architecture claims` | Booted test results by architecture, dispatch/IRQ/workqueue tests, known limitations, and recovery path. |
+| After an Incident | `fix(dispatch): prevent recurrence of <handoff or dispatch bug>` | Minimal reproducer, root cause, regression test, affected architecture, and release/backport decision. |
 
-Recurring tasks should create reviewed issues or candidate PRs; they should not auto-merge changes to context frames, interrupt flow, locking, or workqueue policy. Linux separates KUnit-style internal tests from userspace/system tests; apply the same distinction when reporting evidence.
+Recurring tasks should create reviewed issues or candidate PRs; they should not auto-merge changes to context frames, interrupt flow, locking, or workqueue policy.
 
-## Component-specific rules
+## Component-Specific Rules
 
 - **Scheduler interface:** Scheduler returns a valid runnable task and its policy metadata; dispatcher performs the actual handoff. Keep these responsibilities separate so scheduler tests do not pretend to validate assembly context switching.
 - **Context switch:** Specify which registers are saved by the caller versus switch routine; define stack ownership, FPU/SIMD state policy, address-space switch timing, and task canaries/debug assertions. Architecture implementations must pass the same contract tests.
-- **Interrupt entry/exit:** Keep controller operations (mask, acknowledge, EOI) distinct from generic flow policy. Handle edge/level semantics, shared interrupts, spurious interrupts, nesting, and per-CPU interrupts deliberately. Linux documents these as separate flow/controller layers.
-- **Deferred work:** Do not run sleeping or unbounded work in hard-interrupt context. Define whether a work item can be queued twice, run concurrently, canceled, flushed, or requeued; bound concurrency and queue depth. Linux workqueues support thread-context execution, ordering, affinity, and concurrency limits; FreeBSD taskqueues provide another model for asynchronous execution.
+- **Interrupt entry/exit:** Keep controller operations (mask, acknowledge, EOI) distinct from generic flow policy. Handle edge/level semantics, shared interrupts, spurious interrupts, nesting, and per-CPU interrupts deliberately.
+- **Deferred work:** Do not run sleeping or unbounded work in hard-interrupt context. Define whether a work item can be queued twice, run concurrently, canceled, flushed, or requeued; bound concurrency and queue depth.
 - **Task lifecycle:** A switch must not race with exit/reap, signal delivery, or service shutdown. Keep process-manager and scheduler changes in coordinated but independently testable PRs.
 - **CPU topology/SMP:** Add CPU affinity and per-CPU dispatch only after APIC/GIC/PLIC timer and IPI paths work; test migration and CPU online/offline behavior separately.
 - **Observability:** Record switch/dispatch reasons and latency with bounded, privacy-safe tracing. Do not print from hard-IRQ paths or make diagnostics change timing materially.
 - **Feature inventory:** Update `FEATURE_STATUS.toml`, component docs, and QEMU matrix in the same PR when evidence changes. Do not promote “working” model status to Integrated without a booted path.
 
-## PR template and merge gates
+## PR Template and Merge Gates
 
 ```text
 ## Summary
@@ -109,10 +109,10 @@ Link feature inventory, design docs, and test evidence.
 
 Require one maintainer approval for tests/docs and two qualified reviews for context-switch assembly, interrupt controller flow, SMP locking, or privileged return paths. Protect the default branch with required PR reviews, passing checks, and resolved conversations.
 
-## Completion criteria
+## Completion Criteria
 
-- **Prototype:** dispatcher logic is modeled or unit-tested but not exercised by real task switches.
-- **Integrated:** a booted QEMU target runs real tasks through timer/interrupt dispatch, context switching, block/wake, and return to user mode.
-- **Supported:** repeatable tests cover each advertised architecture, interrupt flow, SMP claims, deferred work, race/error paths, and published diagnostics.
+- **Prototype:** Dispatcher logic is modeled or unit-tested but not exercised by real task switches.
+- **Integrated:** A booted QEMU target runs real tasks through timer/interrupt dispatch, context switching, block/wake, and return to user mode.
+- **Supported:** Repeatable tests cover each advertised architecture, interrupt flow, SMP claims, deferred work, race/error paths, and published diagnostics.
 
-For SigmaOS, the immediate completion gate is x86_64 QEMU integration of scheduler selection, APIC timer preemption, and `context.rs`. The repository itself lists these as separate outstanding milestones; until they are joined in a running system, dispatcher status should remain Prototype rather than be inferred from source files or unit tests.
+For SigmaOS, the immediate completion gate is x86_64 QEMU integration of scheduler selection, APIC timer preemption, and `context.rs`. Until they are joined in a running system, dispatcher status remains Prototype rather than inferred from source files or unit tests.
