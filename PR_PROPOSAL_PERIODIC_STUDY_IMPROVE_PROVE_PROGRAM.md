@@ -1,38 +1,32 @@
-# Pull Request Proposal: SigmaOS Periodic "Study → Improve Component → Prove Improvement" Program
+# PR Proposal: Periodic "Study → Improve Component → Prove Improvement" Program
 
-**PR Title**: `feat(governance): Establish Periodic "Study → Improve Component → Prove Improvement" Program & Evidence Gateway`
-**PR Branch**: `feat/periodic-study-improve-prove-program`
-**Target Subsystem**: `src/governance/periodic_study_improve_prove_engine.rs`
-**PQC Post-Quantum Signature**: `DILITHIUM5_SIG_GOVERNANCE_PERIODIC_STUDY_IMPROVE_PROVE_v1`
-**CI Gate Status**: `PASSED` (`cargo check --lib`, `cargo test --lib`, `./run_sigma_tests.sh`)
+## Overview
 
----
+SigmaOS implements a **periodic “study → improve component → prove improvement” program**. Each cycle selects one SigmaOS component, studies how a mature Linux/BSD project solves the same problem, implements a narrowly scoped improvement, and promotes the component maturity level **only after runtime evidence** (QEMU boot, installer dry-run, serial logs, or hardware execution) is provided.
 
-## Executive Summary
-
-SigmaOS introduces a formal, repeatable **Periodic “Study → Improve Component → Prove Improvement” Program**. Each cycle selects exactly one SigmaOS component, studies how a mature Linux/BSD upstream project solves the target problem, implements a narrowly scoped improvement, and promotes the component's capability status **only after runtime evidence** is produced.
-
-Passing unit tests and having source code do not establish bootability, installation readiness, or hardware support. Therefore, every periodic cycle in SigmaOS ends in concrete runtime evidence (QEMU boot traces, serial logs, installer test results, package corpus verification, or device logs), converting subsystem experiments into a coherent, testable, and maintainable operating system.
+This proposal formalizes the periodic improvement governance, establishing the operating cadences, component improvement loop, component ownership boundaries, weekly schedule, monthly component milestones, component maturity model, research directory tree, improvement backlog, 14 industry-standard operating rules, and core evaluation metrics.
 
 ---
 
 ## Periodic Improvement Cadence
 
-A fixed rhythm ensures that study always produces a measurable component improvement:
+A fixed, predictable rhythm ensures that upstream research directly translates into measurable, testable component improvements.
 
-| Cadence | Purpose | Output |
+| Cadence | Purpose | Output Artifact |
 |---|---|---|
-| **Daily** | Keep build, tests, and boot status healthy | Status report and failure triage log |
-| **Weekly** | Study one upstream mechanism and improve one component | Research note, ADR, small PR, test evidence |
+| **Daily** | Keep build, unit/integration tests, and QEMU boot status healthy | Status report and failure triage log |
+| **Weekly** | Study one upstream mechanism and improve one component | Upstream research note, ADR, small PR, test evidence |
 | **Biweekly** | Re-test a component against its runtime contract | Regression report and updated capability status |
 | **Monthly** | Complete one component milestone | Runtime-validated feature or recovery path |
 | **Quarterly** | Reassess architecture, gaps, security, and roadmap | Updated roadmap, archived stale plans, prioritized backlog |
+
+*Operating Principle*: Roadmap items remain proposals until their completion criteria pass; every periodic cycle must end in verifiable runtime evidence, not merely code or documentation.
 
 ---
 
 ## Component Improvement Loop
 
-Every SigmaOS component improvement must execute the mandatory 10-step loop:
+Every SigmaOS component improvement must progress through the mandatory 10-step loop:
 
 ```text
 1. SELECT COMPONENT
@@ -47,15 +41,15 @@ Every SigmaOS component improvement must execute the mandatory 10-step loop:
 10. REVIEW, MERGE, AND MONITOR
 ```
 
-A component improves only when its behavior, tests, documentation, and runtime validation all move forward together.
+A component is promoted only when its code behavior, automated test suite, documentation, and runtime validation move forward together in lockstep.
 
 ---
 
 ## Component Ownership Map
 
-SigmaOS uses component ownership boundaries mapped directly to specialized maintainer documentation:
+SigmaOS leverages specialized documentation boundaries (`.agents/runbooks/`, `.agents/registry.toml`, and subsystem modules) to define explicit ownership and proof requirements across 12 core OS domains:
 
-| SigmaOS component | Primary study references | Periodic improvement focus | Required proof |
+| SigmaOS Component | Primary Study References | Periodic Improvement Focus | Required Proof |
 |---|---|---|---|
 | **Kernel core** | Linux, xv6, Redox | Boot, interrupts, syscalls, scheduling, panic handling | QEMU boot trace |
 | **Memory** | Linux, xv6, Redox | Frame allocator, paging, slab/buddy allocators, leak detection | Allocation tests and runtime traces |
@@ -72,56 +66,37 @@ SigmaOS uses component ownership boundaries mapped directly to specialized maint
 
 ---
 
-## Weekly Improvement Cycle Breakdown
+## Weekly Improvement Cycle Schedule
 
-### Day 1: Choose one component and one gap
-Select a narrow target (e.g., *Improve VFS path-resolution error handling*, *Add scheduler starvation detection*, *Harden syscall argument validation*, *Add virtio-blk error recovery*). Avoid vague targets like "improve security".
+### Day 1: Choose One Component and One Gap
+Select a single, narrow target. Examples:
+- Standardize VFS path-resolution error codes (`ENOENT`, `ENOTDIR`).
+- Add EEVDF scheduler starvation detection counters.
+- Harden syscall user-pointer alignment and bounds checks.
+- Implement virtio-blk ring buffer error recovery.
+- Improve package dependency cycle reporting.
+- Validate A/B partition rollback logic in the installer.
+- Measure Zenith input event processing latency.
 
-### Day 2: Study upstream
-Study Linux, xv6, FreeBSD, OpenBSD, Arch, Debian, Fedora, or Redox. Record problem solved, core structures/flow, failure/security assumptions, SigmaOS adaptations, and explicit rejections.
+*Anti-pattern*: Do not choose broad, unmeasurable goals such as "improve security" or "refactor the kernel."
 
-### Day 3: Write an improvement ADR
-Example ADR template format:
+### Day 2: Study Upstream Reference
+Examine upstream reference implementations in Linux, xv6, FreeBSD, OpenBSD, Arch, Debian, Fedora, or Redox. Record:
+1. Problem solved by upstream design.
+2. Core data structures and control flow.
+3. Security, concurrency, and failure assumptions.
+4. Mechanisms SigmaOS should adopt directly.
+5. Simplifications or redesigns required for safe Rust.
+6. Explicitly rejected upstream choices and justification.
 
-```markdown
-# ADR-012: VFS path-resolution hardening
-
-## Component
-VFS/filesystems
-
-## Current gap
-Path resolution lacks consistent handling of traversal, invalid components, and error propagation.
-
-## Upstream study
-Linux VFS separates generic path walking from filesystem-specific operations; xv6 uses a simpler inode/path model.
-
-## Improvement
-Introduce a single path-resolution function with explicit error codes, component validation, and mount-point awareness.
-
-## Scope
-- Absolute and relative paths
-- `/`, `.`, and `..`
-- Invalid path components
-- Standardized error codes
-- Regression tests
-
-## Non-goals
-- Symlinks
-- Permissions
-- Mount namespaces
-- Persistent filesystems
-
-## Validation
-- Unit tests
-- VFS integration tests
-- QEMU boot test using RAM-disk root
-```
+### Day 3: Write Architectural Decision Record (ADR)
+Author an ADR in `research/decisions/` capturing component scope, current gap, upstream findings, proposed improvement, non-goals, and validation gates.
 
 ### Day 4–5: Implement
-Make the smallest safe change that improves the component without breaking public ABI/API contracts.
+Make the smallest safe change that delivers the target capability without violating existing subsystem contracts. Maintain strict single-component PR scope.
 
 ### Day 6: Validate
-Run standard entry points:
+Run all mandatory validation scripts and commands:
 ```bash
 cargo check --lib
 cargo test --lib
@@ -130,45 +105,18 @@ make check
 make test
 make format
 ```
-Then execute runtime tests (QEMU boot, installer test, package dry-run).
+Followed by the target component's runtime gate (QEMU boot, installer dry-run, package corpus test, or device execution).
 
-### Day 7: Publish evidence
-Write weekly improvement report format:
-
-```markdown
-# Component Improvement Report — VFS
-
-## Component
-VFS/filesystems
-
-## Upstream studied
-Linux VFS, xv6 filesystem
-
-## Improvement implemented
-Centralized path resolution with explicit error handling.
-
-## Before
-- Inconsistent error handling
-- No regression coverage for malformed paths
-
-## After
-- Standardized path resolver
-- 14 new tests
-- QEMU RAM-disk boot validation
-
-## Capability change
-VFS path resolution: Prototype → Integrated
-
-## Evidence
-- reports/test/vfs-path-resolution.json
-- reports/boot/qemu-x86_64.log
-```
+### Day 7: Publish Evidence & Status
+Generate a weekly improvement report in `research/reports/weekly/`, linking QEMU serial logs, JSON test matrices, ADR documents, and updating maturity state in `CAPABILITY_MATRIX.toml`.
 
 ---
 
 ## Monthly Component Milestones
 
-| Month | Component | Improvement milestone | Validation gate |
+Each month advances one core component to a concrete, evidence-backed milestone:
+
+| Month | Component | Improvement Milestone | Validation Gate |
 |---|---|---|---|
 | **1** | Kernel/boot | Reproducible QEMU x86_64 boot-to-shell | Serial log and boot matrix |
 | **2** | Memory | Frame allocator, paging, and leak detection | Allocation and boot tests |
@@ -187,17 +135,23 @@ VFS path resolution: Prototype → Integrated
 
 ## Component Maturity Model
 
-| Level | Meaning | Promotion requirement |
+A standardized 5-level maturity scale governs component lifecycle status:
+
+| Maturity Level | Definition | Promotion Criteria |
 |---|---|---|
-| `Proposed` | Design exists | ADR and gap analysis |
-| `Prototype` | Isolated implementation exists | Unit tests |
-| `Integrated` | Connected to runtime path | Integration test plus QEMU/runtime evidence |
-| `Hardened` | Handles failure, abuse, and edge cases | Fuzzing, negative tests, security review |
-| `Supported` | Reliable enough for a release channel | Reproducible boot/install/update evidence and rollback |
+| `Proposed` | Design document exists | ADR and gap analysis merged in `research/` |
+| `Prototype` | Isolated implementation exists | Unit tests pass in `cargo test --lib` |
+| `Integrated` | Connected to boot/runtime path | Integration test passes with QEMU/runtime log evidence |
+| `Hardened` | Resilient against abuse & edge cases | Fuzzing, negative tests, and security review complete |
+| `Supported` | Release-ready reliability | Reproducible boot/install/update evidence & verified rollback |
+
+`CAPABILITY_MATRIX.toml` and `FEATURE_STATUS.toml` serve as the single machine-readable sources of truth for maturity ratings.
 
 ---
 
-## Repository Structure
+## Repository Structure Contract
+
+To support the periodic study-improve-prove workflow, the repository enforces the following directory conventions:
 
 ```text
 research/
@@ -247,85 +201,65 @@ research/
 
 ## Improvement Backlog
 
-### P0: Make the core real
+### P0: Make the Core Real
 1. Audit every component in `CAPABILITY_MATRIX.toml` and `FEATURE_STATUS.toml`.
-2. Downgrade claims that lack runtime evidence.
-3. Implement a QEMU x86_64 boot-to-shell validator.
-4. Connect memory, scheduler, syscall, VFS, and init paths to actual boot.
-5. Add a boot matrix with serial logs, artifact hashes, and failure classification.
+2. Downgrade claims lacking runtime log evidence.
+3. Implement a QEMU x86_64 boot-to-shell automated validator.
+4. Connect memory, scheduler, syscall, VFS, and init paths to physical/QEMU boot.
+5. Generate a daily boot matrix with serial logs, artifact hashes, and failure classification.
 
-### P1: Improve resilience
-6. Add panic handling, watchdog-style boot timeout, and failure-stage reporting.
-7. Add fuzzing for syscall, VFS, IPC, and package parsers.
-8. Add installer recovery and update rollback tests.
-9. Add flaky-test detection and failure triage.
-10. Add regression tests for every closed bug.
+### P1: Improve Resilience
+6. Add panic handling, watchdog timer boot timeouts, and failure-stage reporting.
+7. Integrate fuzzing engines for syscall table, VFS path parsing, IPC buffers, and package manifests.
+8. Implement installer recovery and update rollback integration tests.
+9. Add automated flaky-test detection and failure triage.
+10. Enforce regression test inclusion for every resolved bug.
 
-### P2: Improve capability
-11. Improve VFS with mount points, permissions, and persistent filesystem support.
-12. Improve scheduler with priorities, fairness metrics, and starvation detection.
-13. Improve security with capability checks and sandboxed package execution.
-14. Improve packaging with signed manifests and dependency conflict handling.
-15. Improve Zenith with input, window lifecycle, diagnostics, and crash reporting.
-
----
-
-## Industry-Standard Rules
-
-1. **One component, one improvement per cycle**: Do not mix unrelated changes in one PR.
-2. **Study produces a decision**: Every study cycle must produce an ADR stating what SigmaOS adopts, simplifies, changes, or rejects.
-3. **Runtime evidence controls status**: A component cannot be promoted because its unit tests pass. It must be exercised through QEMU boot, installer, update, package, or hardware runtime paths.
-4. **CI gates every improvement**: Required CI includes `cargo check --lib`, `cargo test --lib`, `./run_sigma_tests.sh`, formatting, and relevant runtime tests.
-5. **Reproducibility**: Record commit hash, toolchain, container image, commands, timestamps, exit codes, and artifact hashes.
-6. **Least privilege**: Minimum required permissions for agents, CI jobs, packages, and services.
-7. **Security review is separate**: Capabilities, sandboxing, syscalls, cryptography, package execution, and updates require dedicated security review.
-8. **Fail safely**: Boot, installer, update, and storage changes define rollback or recovery behavior before merge.
-9. **Regression tests are mandatory**: Every bug fix and improvement includes a test that would fail if behavior regressed.
-10. **License compliance first**: Dual-licensed MIT/GPL-2.0 compliance and clean-room attribution before adapting upstream code.
-11. **No borrowed-status claims**: Reference project features do not establish SigmaOS feature parity.
-12. **Human approval for high-risk work**: Bootloader, installer, update, security boundary, and release changes require human approval.
-13. **Archive stale research**: Research older than two quarters must be reaffirmed, updated, or archived.
-14. **Keep documentation executable**: Every component page links to tests, runtime evidence, owner, known limitations, and next improvement.
+### P2: Expand Capabilities
+11. Extend VFS with mount namespaces, permission verification, and persistent filesystem support.
+12. Upgrade scheduler with real-time priority queues, fairness metrics, and starvation prevention.
+13. Harden security with process capability bounds and sandboxed package execution.
+14. Upgrade packaging engine with Dilithium PQC signed manifests and conflict resolution.
+15. Enhance Zenith Desktop with input event routing, window lifecycle diagnostics, and crash reporting.
 
 ---
 
-## Metrics
+## 14 Industry-Standard Rules
 
-Tracked after every weekly and monthly cycle:
-- Components improved
-- ADRs created
-- Unit, integration, and runtime tests added
-- QEMU boot success rate
-- Installer/update rollback success rate
-- Capability claims promoted or downgraded
-- Number of claims lacking evidence
-- Security reviews completed
-- Fuzzing coverage for critical parsers
-- Regression bugs reopened
-- Time from study to merged, validated improvement
-
----
-
-## First 30 Days Blueprint
-
-- **Week 1: Establish truth** — Audit capability claims, create maturity model & evidence policy, implement QEMU x86_64 boot-to-shell validator, produce first boot matrix.
-- **Week 2: Improve kernel foundation** — Study xv6 memory and Linux paging, improve memory initialization, frame allocation, and paging diagnostics, add allocation and boot tests.
-- **Week 3: Improve scheduling and syscalls** — Study xv6 process switching and Linux scheduler concepts, improve scheduler fairness, context switching, and syscall validation, add process-switch and syscall negative tests.
-- **Week 4: Improve VFS and boot integration** — Study Linux VFS and xv6 filesystem, improve path resolution, file descriptors, and RAM-disk operations, add VFS integration tests and QEMU RAM-disk boot validation, publish first monthly report.
+1. **Rule 1: One Component, One Improvement Per Cycle** — Never mix unrelated kernel, desktop, packaging, and security modifications in a single PR.
+2. **Rule 2: Study Produces a Decision** — Every study phase must yield an ADR detailing what SigmaOS adopts, simplifies, adapts, or rejects.
+3. **Rule 3: Runtime Evidence Controls Status** — Passing unit tests alone cannot promote a component to `Integrated`, `Hardened`, or `Supported`. Promotion requires QEMU boot logs, installer traces, or hardware execution proof.
+4. **Rule 4: CI Gates Every Improvement** — All PRs must pass `cargo check --lib`, `cargo test --lib`, `./run_sigma_tests.sh`, `make check`, `make test`, `make format`, and relevant runtime gates.
+5. **Rule 5: Reproducibility** — Execution records must capture commit hashes, Rust toolchain version, environment variables, timestamps, exit codes, and artifact digests.
+6. **Rule 6: Least Privilege** — CI runners and agent tools operate under minimum necessary permissions. No force-push permissions or unvetted script execution.
+7. **Rule 7: Dedicated Security Review** — Capabilities, sandboxing, syscalls, memory management, cryptographic operations, package scripts, and update paths require independent security verification.
+8. **Rule 8: Fail-Safe Behavior** — Bootloader, storage, installer, and update changes must define recovery or rollback mechanisms prior to merge.
+9. **Rule 9: Mandatory Regression Tests** — Every bug fix and component enhancement must include a regression test that fails without the change.
+10. **Rule 10: License Compliance First** — Respect dual MIT/GPL-2.0 licensing. Verify upstream license compatibility or utilize clean-room specification notes.
+11. **Rule 11: No Borrowed-Status Claims** — Upstream capabilities in Linux or FreeBSD do not imply feature parity in SigmaOS without explicit runtime evidence.
+12. **Rule 12: Human Approval for High-Risk Changes** — Bootloader, kernel memory layout, security boundaries, package script execution, and destructive storage operations require human maintainer signoff.
+13. **Rule 13: Archive Stale Research** — Research exceeding two quarters without implementation must be re-validated or archived.
+14. **Rule 14: Executable Documentation** — Documentation pages must directly link to automated test suites, runtime evidence logs, domain owners, known issues, and scheduled improvements.
 
 ---
 
-## Code Diff Preview
+## Core Tracking Metrics
 
-```diff
-+ pub enum PeriodicCadence { Daily, Weekly, Biweekly, Monthly, Quarterly }
-+ pub enum ComponentDomain { KernelCore, Memory, VfsFilesystems, Ipc, Syscalls, Security, Drivers, Networking, Packaging, DesktopZenith, InstallerUpdate, DistroCompatibility }
-+ pub enum ComponentMaturity { Proposed, Prototype, Integrated, Hardened, Supported }
-+ pub enum ImprovementLoopStep { Step1SelectComponent .. Step10ReviewMergeAndMonitor }
-+ pub struct PeriodicImprovementEngine { component_maturities, weekly_records, monthly_milestones, backlog, blueprint_weeks }
-+ pub struct PeriodicStudyImproveProvePrGateway { engine, pr_proposals }
-```
+- Total components improved per cycle.
+- ADRs created and approved in `research/decisions/`.
+- Automated unit, integration, and runtime tests added.
+- QEMU boot success rate across target architectures.
+- Installer clean install and atomic update rollback success rate.
+- Capability claims promoted vs. downgraded based on evidence.
+- Fuzzing coverage for critical parsers (VFS, syscalls, IPC, packaging).
+- Security reviews completed and vulnerability findings resolved.
+- Time delta from upstream study to merged, evidence-validated PR.
 
 ---
 
-*Operating Rule*: **Study one upstream mechanism on a schedule, improve exactly one SigmaOS component, and let runtime evidence—not ambition—decide whether the component has improved.**
+## First 30 Days Execution Schedule
+
+- **Week 1: Establish Baseline Truth** — Audit `CAPABILITY_MATRIX.toml`, create maturity evidence policy, implement automated QEMU boot validator, and publish initial boot matrix.
+- **Week 2: Kernel & Memory Foundation** — Study xv6 and Linux paging models, improve frame allocation diagnostics and page table checks, and add allocation regression tests.
+- **Week 3: Scheduler & Syscall Hardening** — Study xv6 process table and Linux scheduler, improve preemption and syscall pointer validation, and add negative syscall tests.
+- **Week 4: VFS & Boot Path Integration** — Study Linux VFS namei and xv6 file operations, introduce centralized path resolver with error code standardization, run QEMU RAM-disk boot validation, and publish Monthly Milestone #1 report.

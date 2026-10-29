@@ -1,36 +1,18 @@
-# SigmaOS Autonomous Agent Instructions & Operating Rules
+# AGENTS.md - Instructions for Autonomous Agents Working on SigmaOS
 
-Welcome Agent! You are working on **SigmaOS**, an experimental Rust operating system encompassing kernel, userspace, desktop, packaging, and tooling subsystems.
-
----
-
-## Key Directives & Principles
-
-1. **Prioritize Proof of Behavior Over Feature Claims:**
-   - Unit-tested data structures are NOT proof of a bootable, installable OS.
-   - Never mark a feature "integrated" or "complete" without connected execution runtime path verification and test evidence.
-2. **Obey Subsystem Boundaries & Scope:**
-   - Keep PRs scoped to a single logical subsystem.
-   - Do not make sweeping, unverified global refactors across multiple kernel subsystems in one step.
-3. **Documentation Files Git Policy:**
-   - `.gitignore` ignores `*.md` files by default in this workspace.
-   - Whenever creating or editing documentation files (such as `docs/*.md`, `CONTRIBUTING.md`, `AGENTS.md`, or `.github/PULL_REQUEST_TEMPLATE.md`), you **must** force-stage them using `git add -f <filepath>`.
+Welcome to SigmaOS. As an automated engineering agent, you are responsible for maintaining high code quality, deterministic safety, and auditable status tracking across the repository.
 
 ---
 
-## Cadence & Task Execution Rules
+## Operating Directives for Agents
 
-Follow the engineering cadence program when selecting and implementing tasks:
-- **Daily:** Bug fixes, lint cleanups, test repair, lock ordering audits.
-- **Weekly:** Single subsystem feature addition (e.g. run queue, wait channel wakeup, priority inheritance).
-- **Biweekly:** Cross-subsystem integration tests and capability status audits (`FEATURE_STATUS.toml`).
-- **Monthly:** Concurrency/stress benchmarks, release-candidate builds, smoke tests.
+### 1. Scope & Plan Execution
+- Keep PRs focused on a single subsystem boundary or task.
+- Before making changes, formulate a plan and request plan review.
+- Always verify changes after modifying files using read-only tools or test runs.
 
----
-
-## Mandatory Pre-Commit Verification Command Sequence
-
-Before submitting any code or documentation changes, execute and verify:
+### 2. Mandatory Verification Suite
+Every change must pass the standard verification suite. Always run:
 
 ```bash
 cargo fmt --check
@@ -40,11 +22,17 @@ cargo test --lib
 ./run_sigma_tests.sh
 ```
 
----
+For subsystem-specific unit tests (e.g. Thread Manager):
+```bash
+rustc --test src/kernel/thread.rs --edition=2021 -o /tmp/test_thread && /tmp/test_thread
+```
 
-## Security & Code Rules
+### 3. Documentation & Status Honesty
+- Do not claim a subsystem or feature is "bootable" or "release-ready" if it is only unit-tested or modeled.
+- Always update `FEATURE_STATUS.toml` when subsystem status or test evidence changes.
+- Ensure documentation files in `docs/` or `wiki/` are force-added with `git add -f` if required by repository `.gitignore` patterns.
 
-- **Safety Comments:** Every `unsafe` block must include a `// SAFETY:` rationale explaining pointer validity, bounds checks, aliasing invariants, and panic safety.
-- **Lock Ordering:** Explicit lock ordering must be documented for every mutex/spinlock acquisition.
-- **Error Handling:** All error cases must be handled gracefully without silent swallow or unhandled kernel panics.
-- **Capability Updates:** Every change altering implementation status must update `FEATURE_STATUS.toml`.
+### 4. Safety & Coding Constraints
+- Document all `unsafe` Rust code blocks with explicit safety invariant comments.
+- Track lock ordering to prevent deadlocks.
+- Ensure all allocation and loop bounds in kernel context are bounded.

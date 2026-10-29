@@ -1,37 +1,18 @@
-# SigmaOS Security Architecture
+# SigmaOS Security Architecture & Security Baseline
 
-## Security Design Principles
+This document defines the security architecture, capability model, privilege boundaries, and threat mitigation strategies for the SigmaOS kernel.
 
-1. **Least Privilege**: Processes execute with the minimum required capabilities.
-2. **Capability-Based Authorization**: Resources are gated by capability security tokens validated at kernel entrypoints.
-3. **Memory Isolation & Protection**: Enforces W^X (Write XOR Execute), redzone overflow buffers, and ASan shadow memory validation.
-4. **Sandboxing & Seccomp Rules**: Userspace processes, package installers, and network services run within strict sandboxes.
-5. **Post-Quantum Cryptography (PQC)**: Signature verification uses Dilithium-5 / Kyber-1024 algorithms for package and release updates.
+## Core Security Directives
 
----
+1. **Least Privilege Principle:** Processes run with the minimum necessary capabilities required for their function.
+2. **W^X (Write XOR Execute):** Virtual memory pages cannot be simultaneously writable and executable.
+3. **Capability Tokens:** Access to hardware, IPC ports, and sensitive syscalls requires explicit 64-bit capability tokens.
+4. **Isolated Address Spaces:** User address space (`0x0000_0000_0000_0000` to `0x0000_7FFF_FFFF_FFFF`) is strictly isolated from kernel address space (`0xFFFF_8000_0000_0000` and above).
+5. **No Undocumented Unsafe:** Every `unsafe` block must document memory invariants, alignment bounds, and concurrency assumptions.
 
-## Security Architecture Overview
+## Security Controls Overview
 
-```
-               ┌────────────────────────┐
-               │    Userspace Process   │
-               └───────────┬────────────┘
-                           │ Syscall Entry (Fast Syscall)
-                           ▼
-               ┌────────────────────────┐
-               │ Capability Token Check │
-               └───────────┬────────────┘
-                           │ Valid Token
-                           ▼
-               ┌────────────────────────┐
-               │  Kernel Subsystem Ops  │
-               └────────────────────────┘
-```
-
----
-
-## Vulnerability Triage and Reporting
-
-- **Reporting**: Security vulnerabilities must be reported directly via security advisories or designated maintainer contacts.
-- **Triage Cadence**: Weekly security advisory review (`weekly_security`).
-- **Remediation**: Upgrades and regression tests must follow `.github/workflows/security.yml` procedures.
+- **Syscall Validation:** Bounds checking and pointer alignment checks on all user arguments prior to copy-in.
+- **Seccomp Filters:** System call filtering based on BPF-like state machine checks.
+- **PQC Attestation:** Dilithium-5 / Kyber-1024 cryptographic verification for package and binary signature checking.
+- **Kernel Memory Guard:** Double-free, use-after-free, and stack overflow guard pages.
