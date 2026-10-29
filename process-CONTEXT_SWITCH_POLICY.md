@@ -1,22 +1,26 @@
 # SigmaOS Context Switch Policy Specification
 
-## Purpose
-This document specifies register retention, stack transitions, page table switches, and safety guarantees during CPU context switching.
+## Context Switch Overview
+Context switching is the low-level mechanism that saves the execution state of a currently running process and restores the execution state of the next process selected by `schedule_next`.
 
----
+## Context Switch Sequence & Integrity Rules
 
-## 1. Register Save & Restore
-- **General-Purpose Registers**: Callee-saved registers (e.g., `rsp`, `rbp`, `rbx`, `r12`-`r15` on x86_64) are saved onto the process kernel stack.
-- **Instruction Pointer**: The return address (`rip`) is pushed onto the stack during context switch entry and restored during `ret`/`iret`.
+### 1. Register Preservation
+- Callee-saved general-purpose registers (x86_64: `rbx`, `rsp`, `rbp`, `r12`-`r15`; ARM64: `x19`-`x29`, `sp`) must be saved to the kernel task stack.
+- The instruction pointer (`rip` / `pc`) is saved as part of the call/return sequence.
 
-## 2. Address Space Switch
-- **Page Table Pointer**: If switching to a task in a different address space, the memory management unit page table register (CR3 on x86_64) is updated.
-- **Kernel Space Mapping**: Kernel higher-half mappings remain identical across all task page tables.
+### 2. Stack Switch
+- Kernel stack pointer is updated in the Thread Local Storage (TLS) or CPU Control Block.
+- Stack boundary assertions prevent kernel stack overflow.
 
-## 3. Vector & FPU State Handling
-- Extended state (`XSAVE`/`XRSTOR` or `FXSAVE`/`FXRSTOR`) is saved lazily or on demand upon first floating-point instruction usage in the new context.
+### 3. Address Space Switch
+- Page table directory base pointer (CR3 on x86_64, TTBR0_EL1 on ARM64) is switched if `next_process.mm != current_process.mm`.
+- Kernel space mappings remain identical across all processes.
+- TLB entries are selectively invalidated or preserved using PCID (Process Context Identifiers).
 
-## 4. Interrupt and Preemption Safety
-- **Interrupt Guarding**: Context switches execute with interrupts disabled to prevent re-entrant schedule calls.
-- **Active PID Tracking**: The per-CPU active PID table (`active_pids[cpu_id]`) is updated atomically prior to stack switch.
-- **Double-Switch Prevention**: A core must not initiate a context switch if a switch is already in progress.
+### 4. FPU / Extended State Handling
+- Floating-point, SSE, AVX, and NEON registers are lazily switched or saved via `xsave` / `xrstor` to minimize context switch overhead.
+
+### 5. Interrupt & Preemption Safety
+- Context switches must occur with interrupts disabled or within an atomic preempt-disabled region (`preempt_disable()`).
+- Double-switch prevention checks ensure a process is never context-switched onto two CPUs simultaneously.

@@ -1,83 +1,86 @@
-# SigmaOS Thread Manager Specification & Contract
+# SigmaOS Thread Manager Specification & Subsystem Contract
 
-## Overview
+## Executive Overview
 
-The SigmaOS Thread Manager provides the canonical thread lifecycle, context management, synchronization primitives, and scheduling contracts for kernel and userland threads. It transforms isolated threading experiments into a deterministic, auditable subsystem with explicit lifecycle invariants.
+The SigmaOS Thread Manager (`src/kernel/thread.rs`) defines the canonical thread lifecycle, context state, scheduling properties, wait-channel wakeup safety, signal masks, and stack bounds enforcement across kernel and user execution modes.
 
----
-
-## 1. Thread States & Lifecycle Contract
-
-The thread lifecycle enforces strict state transitions. Illegal state jumps (such as `New` directly to `Running` or `Terminated` directly to `Ready`) are rejected at runtime.
-
-### State Vocabulary
-
-| State | Encoding | Description | Legal Next States |
-|---|---|---|---|
-| `New` | 0 | Newly created thread object; metadata and stacks initialized, not yet enqueued in run queue. | `Ready`, `Terminated` |
-| `Ready` | 1 | Runnable and placed in CPU run queue waiting for scheduler dispatch. | `Running`, `Suspended`, `Zombie` |
-| `Running` | 2 | Actively executing on CPU core. | `Ready`, `Blocked`, `Suspended`, `Zombie` |
-| `Blocked` | 3 | Sleeping on wait channel, timer, or lock. | `Ready`, `Suspended`, `Zombie` |
-| `Suspended` | 4 | Paused by signal, debugger, or control API. | `Ready`, `Zombie` |
-| `Zombie` | 5 | Exited execution; retained in process table awaiting join/reaping. | `Terminated` |
-| `Terminated` | 6 | Resources fully reclaimed; TID safe for recycling. | *Terminal state* |
+This document serves as the formal specification for the Thread Manager subsystem contract under Phase 1 and Phase 2 of the SigmaOS Thread Manager Development Roadmap.
 
 ---
 
-## 2. Ownership Categories
+## Subsystem Contract & Guarantees
 
-SigmaOS categorizes thread ownership to dictate stack lifetime, address space association, and reaping mechanics:
+### 1. Thread Lifecycle States
 
-1. **Kernel Threads (`ThreadOwnership::Kernel`):**
-   - Pure kernel background workers executing within kernel space without a user address space.
-   - Stack memory allocated from kernel heap; non-swappable.
-2. **User Threads (`ThreadOwnership::User`):**
-   - Bound to an owning process PID. Stack metadata tracks kernel stack and user space stack memory.
-3. **Process Primary Threads (`ThreadOwnership::Process`):**
-   - Leader thread of a process group. Termination triggers process group teardown unless reparented.
-4. **Detached Threads (`ThreadOwnership::Detached`):**
-   - Independent execution threads that automatically transition from `Zombie` to `Terminated` on exit without requiring an explicit `join()` call.
+Every thread in SigmaOS is in exactly one of the following explicit states:
 
----
+- **`New`**: Newly created thread object; metadata initialized, not yet inserted into scheduler run queue.
+- **`Ready`**: Runnable state; present in or eligible for insertion into a CPU run queue.
+- **`Running`**: Currently executing on a CPU core.
+- **`Blocked`**: Sleeping on a wait channel (`WaitChannelId`), timer, or I/O primitive.
+- **`Suspended`**: Execution paused via signal (`SIGSTOP`) or administrative control.
+- **`Zombie`**: Execution terminated, exit status saved, waiting for parent process or joiner to reap.
+- **`Terminated`**: Resources fully reclaimed and state destroyed; ready for memory deallocation.
 
-## 3. Subsystem Guarantees & Constraints
+#### Legal State Transition Matrix
 
-- **Preemption Model:** Deterministic preemption support with priority levels 0 (highest) through 139 (lowest). Default normal priority is 120; default nice value is 0 (-20 to +19).
-- **CPU Affinity:** 64-bit affinity bitmask (`CpuAffinity`) restricting thread execution to designated CPU cores.
-- **Stack Memory & Bounds Guards:** `StackMeta` maintains explicit base addresses, stack sizes, and guard zones to detect stack overflows before corrupting kernel structures.
-- **Lock-Order Tracking:** Every lock acquisition (`acquire_lock`) and release (`release_lock`) is recorded in `locks_held` to detect lock inversion and potential deadlocks early.
-- **Wait Channels & Wakeup Safety:** Wait channel IDs (`WaitChannelId`) wrap sleeping threads; `wake_wait_channel` atomically transitions blocked threads back to `Ready`.
+| From State | Allowed Target States | Trigger Event |
+|---|---|---|
+| `New` | `Ready`, `Terminated` | Scheduler enqueue or creation abort |
+| `Ready` | `Running`, `Suspended`, `Zombie` | Context switch, signal suspend, early exit |
+| `Running` | `Ready`, `Blocked`, `Suspended`, `Zombie` | Timer preemption / yield, wait block, signal, exit |
+| `Blocked` | `Ready`, `Suspended`, `Zombie` | Wait channel wake / timeout, signal interruption, fatal signal |
+| `Suspended` | `Ready`, `Zombie` | `SIGCONT` resume, process termination |
+| `Zombie` | `Terminated` | `join()`, parent wait, or automatic reap for detached threads |
+| `Terminated` | *(None)* | Terminal state |
 
----
-
-## 4. Non-Goals & Compatibility Disclaimers
-
-> **IMPORTANT:**
-> SigmaOS explicitly distinguishes unit-tested data structures from complete, bootable operating system features.
-> - **POSIX Compatibility:** Do not claim POSIX `pthread` compliance until the corresponding syscall surface, signal delivery matrix, and C library integration are fully tested and verified.
-> - **Real-Time Guarantees:** Hard real-time scheduling ("SovereignSched") requires hardware evidence on target architectures before release claims.
+Direct jumps outside this transition table (e.g. `New` -> `Running`, `Blocked` -> `Running`) are strictly prohibited and return an error (`Err("invalid thread state transition")`).
 
 ---
 
-## 5. Development Roadmap & First 10 PR Sequence
+### 2. Ownership Categories
 
-1. `docs(thread): define thread-manager contract and acceptance criteria`
-2. `feat(thread): add canonical Thread object and lifecycle states`
-3. `test(thread): add lifecycle, join, detach, and exit tests`
-4. `feat(sched): add deterministic ready queue and scheduling-class hooks`
-5. `feat(sched): add preemptive scheduling and context-switch test harness`
-6. `fix(thread): add wait-channel wakeup and timeout race tests`
-7. `feat(signal): route signals to the correct target thread`
-8. `feat(proc): add process exit, orphan reparenting, and thread cleanup tests`
-9. `ci: enforce fmt, clippy, unit tests, and standalone SigmaOS suites`
-10. `docs(status): connect FEATURE_STATUS.toml to verified test evidence`
+- **`Kernel`**: Pure kernel-space thread without user-mode address space or page tables.
+- **`User`**: User-space thread bound to a process address space.
+- **`Process`**: Primary thread of a process group lifecycle.
+- **`Detached`**: Independent thread whose resources are automatically reclaimed upon exit without requiring explicit `join()`.
 
 ---
 
-## 6. Verification Commands
+### 3. Core Technical Invariants & Guarantees
+
+1. **Preemption & CPU Context**: Saved `CpuContext` preserves all x86_64 general-purpose registers (`rax`..`r15`), instruction pointer (`rip`), stack pointer (`rsp`), base pointer (`rbp`), flags (`rflags`), and segment selectors (`cs`, `ss`).
+2. **Stack Bounds & Guard Zones**: `StackMeta` maintains explicit base address, stack size, and guard size. Stack pointer validation functions `contains(ptr)` and `is_in_guard_zone(ptr)` detect stack overflow or guard violation prior to execution.
+3. **Priority & Affinity**: Priority is bounded between `0` (highest priority) and `139` (lowest priority). `CpuAffinity` bitmask governs multi-core scheduling placement up to 64 CPUs.
+4. **Wait-Channel Wakeup Safety**: Blocking on a wait channel sets `state = Blocked` and records `wait_channel = Some(wchan)`. Wakeup operations acquire state guards to prevent lost wakeups between concurrent timeouts, signal delivery, and wait channel wake calls.
+5. **Lock-Order Tracker**: `locks_held` tracks active lock memory addresses acquired by the thread to enforce strict lock ordering and detect lock inversion warnings.
+
+---
+
+## Current Status vs. Modeled Capabilities
+
+| Feature | Implementation Status | Evidence / Location |
+|---|---|---|
+| Canonical `Thread` object & metadata | **Unit-Tested** | `src/kernel/thread.rs` |
+| `ThreadState` legal transition guard | **Unit-Tested** | `ThreadState::is_valid_transition` |
+| `ThreadManager` wait-channel & signals | **Unit-Tested** | `ThreadManager::wake_wait_channel`, `deliver_signal` |
+| Stack guard zone checking | **Unit-Tested** | `StackMeta::is_in_guard_zone` |
+| Lock order tracking | **Unit-Tested** | `Thread::acquire_lock`, `release_lock` |
+| Preemptive CPU Run-Queue Dispatch | *Modeled / Pending Phase 3* | Target for scheduler integration PRs |
+| Hardware Interrupt Context Switching | *Modeled / Pending Phase 3* | Target for x86_64 IDT/APIC integration |
+
+---
+
+## Verification Procedures
+
+To run the standalone Thread Manager unit test suite:
 
 ```bash
-cargo check --lib
 rustc --test src/kernel/thread.rs --edition=2021 -o /tmp/test_thread && /tmp/test_thread
+```
+
+To run the complete SigmaOS test suite:
+
+```bash
 ./run_sigma_tests.sh
 ```

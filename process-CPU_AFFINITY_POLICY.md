@@ -1,22 +1,20 @@
 # SigmaOS CPU Affinity Policy Specification
 
-## Purpose
-This document defines CPU affinity mask representation, routing, load balancing, and migration semantics.
+## CPU Affinity Overview
+CPU affinity binds processes or threads to specific CPU cores, optimizing cache locality, reducing cross-socket NUMA interconnect traffic, and providing core isolation for real-time tasks.
 
----
+## Policy Rules
 
-## 1. Affinity Mask Representation
-- CPU affinity is stored as a 64-bit bitmask (`CpuAffinityMask`).
-- Bit $N$ set to `1` indicates CPU core $N$ is permitted to schedule the task.
+### 1. CPU Set Representation
+- CPU affinity is represented as a 64-bit bitmask (`cpu_affinity`).
+- Bit $k$ set to 1 indicates execution is permitted on CPU core $k$.
 
-## 2. Mask Validation & Rejection
-- Setting an affinity mask targeting non-existent CPU cores (e.g., bit 4 on a 2-CPU system) returns `Err(SchedulerError::InvalidCpuAffinity)`.
-- An affinity mask of `0` (no CPUs permitted) is invalid and rejected.
+### 2. Migration & Placement Semantics
+- When a process transitions to `READY`, `select_best_cpu` evaluates legal cores matching `cpu_affinity`.
+- The core with the minimum current run-queue depth (`len()`) is selected to balance load across cores while respecting affinity masks.
 
-## 3. Core Routing and Load Balancing
-- Tasks are routed to permitted CPUs with the lowest run-queue length.
-- If multiple permitted CPUs have equal load, routing prefers the current core or lowest CPU index to preserve cache locality.
+### 3. Capability & Permission Requirements
+- Setting cross-process CPU affinity via `sched_setaffinity` requires appropriate process ownership or `CAP_SYS_NICE` capability tokens.
 
-## 4. NUMA and Hotplug Safety
-- Affinity updates check topology constraints to minimize inter-socket NUMA bus transfers.
-- Core removal (hotplug) redistributes tasks whose affinity mask permitted other online CPUs; if affinity is exhausted, task affinity is updated to default online mask.
+### 4. CPU Hotplug & Affinity Exhaustion
+- If all CPUs in a process's affinity mask become offline or unavailable, the affinity mask automatically falls back to the default online CPU mask (e.g. `1u64 << default_cpu`).

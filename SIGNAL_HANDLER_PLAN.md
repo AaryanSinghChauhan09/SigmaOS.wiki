@@ -1,14 +1,15 @@
-# SigmaOS Signal Handler Master Architecture, Support Matrix, and PR Plan
+# SigmaOS Signal Handler Master Architecture & Development Plan
 
-## Executive Summary
+## Overview
 
-SigmaOS implements a signal handling architecture designed for safe, deterministic, and POSIX.1-2024 compliant asynchronous event notification across user processes and threads. Signal handling in modern operating systems provides process notifications, error reporting (such as arithmetic exceptions and memory faults), job control, and inter-process communication.
+SigmaOS includes signal-related code in kernel and compatibility modules (including root-level `signal` and `signalfd` components), with syscall ABI tracking in `FEATURE_STATUS.toml`. The syscall ABI provides numbers and libc wrappers, while kernel-side dispatch, per-thread pending state, and user-mode Ring 3 frame construction and return validation represent the integration boundary.
 
-A key distinction governs this architectural plan:
-- **Signal Subsystem:** The kernel-side mechanisms responsible for generating, queuing, masking, selecting, routing, and delivering signals to target processes or threads.
-- **Signal Handler:** The user-space callback entered via an architecture-specific user signal frame constructed by the kernel, and exited through a validated signal-return (`sigreturn`) trampoline.
+### Key Distinction
 
-Implementing `sigaction()` alone does not deliver a signal handler; complete handler execution requires end-to-end user frame construction, CPU context saved on the user stack, trampoline execution, and kernel frame validation during signal return.
+- **Signal Subsystem:** Generating, queuing, masking, selecting, and delivering signals across process and thread boundaries.
+- **Signal Handler:** The user-space callback entered by the architecture-specific signal frame and returned from through a trusted return trampoline (`sigreturn`).
+
+Implementing `sigaction()` alone does not deliver a handler. POSIX.1-2024 specifies the `sigaction()` contract, while Linux and FreeBSD provide implementation references. SigmaOS documents intentional differences rather than implying full compatibility.
 
 ---
 
@@ -25,7 +26,7 @@ Implementing `sigaction()` alone does not deliver a signal handler; complete han
 
 ---
 
-## Proposed 18-PR Implementation Sequence
+## Proposed PR Sequence Roadmap
 
 | PR | Title | Scope | Acceptance Criteria |
 |---|---|---|---|
@@ -47,31 +48,32 @@ Implementing `sigaction()` alone does not deliver a signal handler; complete han
 | 16 | `test(signal-handler): add fault-injection and concurrency suite` | Test nested signals, delivery during syscalls, task exit, mask changes, frame corruption, invalid handler addresses, repeated signals, and queue exhaustion. | Reproducible QEMU tests pass; no kernel panic, privilege escape, lost pending signal, use-after-free, or unbounded allocation; failure artifacts include task and signal state. |
 | 17 | `feat(signal-handler): validate AArch64 and RISC-V handler frames` | Add architecture-specific frame/trampoline/return paths as independent PRs once each architecture has real user-mode execution. | Each architecture separately passes handler, mask restoration, signal-return validation, and invalid-frame tests; x86_64 results do not imply cross-architecture support. |
 | 18 | `docs(signal-handler): publish API, safety, and support matrix` | Document signals, actions, handler arguments, async-signal-safe expectations, interruption/restart, architecture support, and known gaps. | Every claim links to a test and exact target; POSIX/Linux/BSD differences are stated; handler safety guidance is prominent. |
+| 19 | `test(signal-handler): complete end-to-end Ring 3 signal handler verification suite` | Execute master PR suite verifying signal model, ABI layouts, generation, masks, dispositions, delivery, sigreturn, and queue limits. | 100% of PR stages execute and pass in standalone and integration test suites; zero regressions. |
 
-**Implementation Priority:** Complete PRs **1–8** before attempting alternate stacks, real-time signals, or `signalfd`.
+> **Priority Rule:** Complete PRs **1–8** before adding alternate stacks, real-time signals, or Linux-specific `signalfd`. The immediate prerequisite is a real Ring 3 execution path and kernel syscall dispatch.
 
 ---
 
-## Periodic Maintenance Cadence
+## Periodic Maintenance PR Cadence
 
-| Cadence | Task | Required Evidence |
+| Cadence | Proposed Recurring PR/Task | Required Evidence |
 |---|---|---|
-| Every PR | `ci(signal): run ABI, frame, and handler-path checks` | Build, ABI layout tests, signal unit tests, and QEMU tests for changed paths. |
-| Weekly | `test(signal): triage handler crashes and delivery regressions` | Minimized reproducer, affected signal/arch, owner, severity, regression test or tracked issue. |
-| Weekly | `docs(signal): reconcile signal support claims with tests` | `FEATURE_STATUS.toml` accurately states whether behavior is modeled, integrated, or supported. |
-| Monthly | `audit(signal): review frame construction and return validation` | Audit user stack validation, instruction pointer sanity, register filtering, and mask restoration. |
-| Monthly | `test(signal): run syscall interruption and restart matrix` | Automated test suite results for blocking I/O, wait, sleep/timers, `EINTR`, and `SA_RESTART`. |
-| Monthly | `security(signal): review target authorization and DoS limits` | Review process permission checks, queue bounds, frame forgery rejection, and signal storms. |
-| Quarterly | `docs(signal): review POSIX and Linux/BSD differences` | Update documented API against POSIX.1-2024 and reference Linux/BSD implementations. |
-| Quarterly | `test(signal): run architecture and process-lifecycle matrix` | Validate handler delivery, return paths, child notifications, and task exit across supported targets. |
-| Each RC | `release(signal): certify signal-handler support claims` | Certified target list, passing test logs, known limitations, and release documentation. |
-| After Incident | `fix(signal): prevent recurrence of handler/return bug` | Root cause analysis, regression test case, affected platforms, and backport plan. |
+| Every PR | `ci(signal): run ABI, frame, and handler-path checks` | Build, ABI-layout tests, signal unit tests, and QEMU tests for changed paths; skipped tests explained. |
+| Weekly | `test(signal): triage handler crashes and delivery regressions` | Minimized reproducer, affected signal/architecture, owner, severity, and regression test or tracked issue. |
+| Weekly | `docs(signal): reconcile signal support claims with tests` | Feature inventory states whether behavior is model-only, syscall-integrated, QEMU-tested, or hardware-tested. |
+| Monthly | `audit(signal): review frame construction and return validation` | Review handler address, frame bounds, stack, flags, registers, masks, nested delivery, and architecture-specific assembly. |
+| Monthly | `test(signal): run syscall interruption and restart matrix` | Results for blocking I/O, wait, sleep/timers, `EINTR`, partial completion, and `SA_RESTART`. |
+| Monthly | `security(signal): review target authorization and denial-of-service limits` | Review permission checks, signal storms, queue caps, cross-process information leakage, and frame-forgery cases. |
+| Quarterly | `docs(signal): review POSIX and Linux/BSD differences` | Check the documented API against the chosen POSIX edition and selected Linux/FreeBSD references; record deviations. |
+| Quarterly | `test(signal): run architecture and process-lifecycle matrix` | Handler delivery/return, masks, child events, task exit, and invalid frames on each architecture claimed. |
+| Each release candidate | `release(signal): certify signal-handler support claims` | Exact target/revision, signal APIs, handler tests, known gaps, security findings, and release notes. |
+| After each incident | `fix(signal): prevent recurrence of <handler or return-path bug>` | Root cause, reproducer, regression test, affected versions/architectures, and backport decision. |
 
 ---
 
 ## PR Review and Merge Gates
 
-All signal-handler PRs must complete the following template checklist prior to maintainer review:
+All signal-handler pull requests must adhere to the standard PR review template:
 
 ```text
 ## Summary
@@ -81,15 +83,15 @@ What signal-handler behavior or correctness gap does this PR address?
 Disposition | mask/pending | delivery frame | sigreturn | libc | signalfd
 State what is intentionally not implemented.
 
-## Compatibility Profile
+## Compatibility profile
 POSIX subset | Linux-inspired extension | BSD-inspired behavior | SigmaOS-specific
 List the exact semantics and deviations.
 
-## Security and Failure Behavior
+## Security and failure behavior
 User-pointer handling, handler/frame validation, privilege state, authorization,
 queue limits, syscall interruption, and cleanup.
 
-## Runtime Evidence
+## Runtime evidence
 Unit/model | Ring 3 QEMU | SMP QEMU | physical hardware
 List architecture, boot configuration, signal, and observable result.
 
@@ -97,12 +99,12 @@ List architecture, boot configuration, signal, and observable result.
 Normal handler return, default action, masking, nested delivery, interruption,
 invalid pointers/frame, task exit, signal flood, and anything not tested.
 
-## Documentation and Status
+## Documentation and status
 Proposed | Prototype | Integrated | Supported
 Link ABI docs, feature inventory, examples, and tests.
 
 ## Checklist
-- [ ] sigaction semantics and ABI are explicit
+- [ ] `sigaction` semantics and ABI are explicit
 - [ ] SIGKILL/SIGSTOP cannot be blocked or caught
 - [ ] Frame/return state is validated
 - [ ] Handler path does not trust user-controlled privileged state
@@ -110,14 +112,13 @@ Link ABI docs, feature inventory, examples, and tests.
 - [ ] Required CI passes; review conversations resolved
 ```
 
-### Review Requirements
-- Standard tests and documentation changes require approval from **1 maintainer**.
-- Assembly frame layout, `sigreturn` validation, privilege checks, or register context modifications require approval from **2 qualified reviewers**.
+- **Reviewer Requirements:** 1 maintainer approval for ordinary unit/docs PRs; 2 qualified reviewers for signal frame assembly, `sigreturn`, syscall ABI, privilege checks, or architecture-specific return paths.
+- **Branch Protection:** Primary branch protected with required status checks, review approvals, and conversation resolution.
 
 ---
 
-## Completion Criteria Tiers
+## Completion Criteria
 
-- **Prototype:** Signal structures, dispositions, masks, and frame construction are modeled or unit-tested in isolation, but no real Ring 3 process executes a handler.
-- **Integrated:** On a specified boot target (e.g. x86_64 QEMU), an actual Ring 3 process receives a signal, enters a user-space handler, executes a return trampoline, and safely resumes or terminates execution.
-- **Supported:** Comprehensive, reproducible automated tests pass across all target architectures covering signal actions, masks, nested signals, interruption/restart, frame validation, permission checks, and queue bounds.
+- **Prototype:** Signal state or handler frames are modeled/unit-tested but no real user handler runs.
+- **Integrated:** On a named boot target, an actual user process receives a signal, enters a handler, returns through the validated trampoline, and resumes or exits as documented.
+- **Supported:** Repeatable tests cover actions, masks, pending signals, process/thread targeting, interrupt/restart behavior, malformed frames, permission checks, queue limits, and every architecture advertised.

@@ -1,26 +1,14 @@
-# SigmaOS Signal Handler Audit and ABI Profile Specification
+# SigmaOS Signal Subsystem Audit & ABI Profile
 
-## 1. Subsystem Audit
+## Executive Summary
 
-An audit of signal-related code across the SigmaOS codebase reveals several implementation components:
-
-1. **`src/signal/mod.rs` (`SignalDispatcher`):** Implements capability-gated asynchronous signal queuing (`SovereignSignal`: `Terminate`, `Interrupt`, `PageFault`, `PowerStateTransition`) with fixed 16-slot pending queues. Tests confirm capability gating, queue bounds, and FIFO polling.
-2. **`src/signal/sovereign_signal_development_and_pr_suite.rs` (`SovereignSignalDevelopmentAndPrSuite`):** Implements zero-dependency POSIX.1-2024 signal primitives, `SignalNumber` (1..64), `SigSet` (64-bit bitmask), `SigAction`, `SigInfo`, `UserSignalFrame` for x86_64, `sigreturn` frame validator, and PR execution engine.
-3. **`src/ipc/signals.rs` (`ProcessSignalState`, `SignalDeliverySystem`):** IPC-layer signal management supporting `SignalType`, `SignalDisposition` (`Default`, `Ignore`, `CustomHandler`), signal masking (`set_mask`), real-time signal payloads, and capability checks.
-4. **`src/compatibility/posix_signals.rs`:** Defines C-compatible `sigset_t`, `sigaction_t`, `stack_t`, `siginfo_t`, and POSIX constants (`SIG_BLOCK`, `SIG_UNBLOCK`, `SIG_SETMASK`, `SA_NOCLDSTOP`, `SA_SIGINFO`, `SA_RESTART`).
-5. **`src/kernel/signal.rs` & `src/kernel/sigma_signal.rs`:** Kernel-space signal pending sets, default actions (`Term`, `Ign`, `Core`, `Stop`, `Cont`), and process signal dispatch routines.
-6. **`src/kernel/signalfd.rs`:** Linux-compatible `signalfd` implementation allowing signals to be read as file descriptor events (`signalfd_siginfo`).
-7. **`tests/signal/signal_test.rs`:** Standalone contract test verifying that `SIGKILL` (signal 9) and `SIGSTOP` (signal 19) cannot be added to a blocked signal mask.
+This document provides the signal subsystem audit and architecture ABI profile for SigmaOS, establishing POSIX.1-2024 compliance baselines alongside explicit Linux and FreeBSD extension policies.
 
 ---
 
-## 2. Signal ABI Profile Specifications
+## 1. Subsystem Audit Matrix
 
-### 2.1 Signal Numbers and Dispositions
-
-SigmaOS defines standard POSIX signals (1..31) and Real-Time signals (32..64):
-
-| Number | Name | Default Action | Description |
+| Component | Audit Status | Current Architecture | Next Steps / Milestone |
 |---|---|---|---|
 | 1 | `SIGHUP` | Terminate | Hangup detected on controlling terminal |
 | 2 | `SIGINT` | Terminate | Interrupt from keyboard (`Ctrl+C`) |
@@ -135,29 +123,66 @@ When a signal handler completes and invokes `sys_sigreturn`, the kernel restores
 
 ---
 
-## 3. System Call Dispatch Integration
+## 2. ABI Profile & Layout Specification (x86_64)
 
-Signal system calls connect to kernel dispatch handlers through safety wrappers ensuring user-space memory access checks:
+### Signal Number Mapping
+- `1`: `SIGHUP` (Hangup) - Default: Terminate
+- `2`: `SIGINT` (Interrupt) - Default: Terminate
+- `3`: `SIGQUIT` (Quit) - Default: Core/Terminate
+- `4`: `SIGILL` (Illegal Instruction) - Default: Core/Terminate
+- `5`: `SIGTRAP` (Trace/Breakpoint) - Default: Core/Terminate
+- `6`: `SIGABRT` (Abort) - Default: Core/Terminate
+- `7`: `SIGBUS` (Bus Error) - Default: Core/Terminate
+- `8`: `SIGFPE` (Floating Point Exception) - Default: Core/Terminate
+- `9`: `SIGKILL` (Kill, Uncatchable) - Default: Terminate (Forced)
+- `10`: `SIGUSR1` (User Signal 1) - Default: Terminate
+- `11`: `SIGSEGV` (Segmentation Fault) - Default: Core/Terminate
+- `12`: `SIGUSR2` (User Signal 2) - Default: Terminate
+- `13`: `SIGPIPE` (Broken Pipe) - Default: Terminate
+- `14`: `SIGALRM` (Alarm Timer) - Default: Terminate
+- `15`: `SIGTERM` (Termination Signal) - Default: Terminate
+- `17`: `SIGCHLD` (Child Status Changed) - Default: Ignore
+- `18`: `SIGCONT` (Continue Stopped Process) - Default: Continue
+- `19`: `SIGSTOP` (Stop, Uncatchable) - Default: Stop (Forced)
+- `20`: `SIGTSTP` (Terminal Stop) - Default: Stop
+- `32..64`: Real-Time Signals (`SIGRTMIN` .. `SIGRTMAX`) - Default: Terminate
 
-- `sys_sigaction(sig: i32, act: *const SigAction, oact: *mut SigAction) -> i32`
-- `sys_sigprocmask(how: i32, set: *const SigSet, oset: *mut SigSet) -> i32`
-- `sys_kill(pid: i32, sig: i32) -> i32`
-- `sys_tgkill(tgid: i32, tid: i32, sig: i32) -> i32`
-- `sys_sigpending(set: *mut SigSet) -> i32`
-- `sys_sigreturn() -> !`
-- `sys_signalfd4(fd: i32, mask: *const SigSet, sizemask: usize, flags: i32) -> i32`
+### `sigset_t` Layout
+- 64-bit integer bitfield (`u64`). Bit $N-1$ represents signal number $N$.
+
+### `UserSignalFrame` Layout (x86_64)
+- **Offset `0x00`**: `rax` (Saved Return Value / Syscall Number)
+- **Offset `0x08`**: `rbx`
+- **Offset `0x10`**: `rcx`
+- **Offset `0x18`**: `rdx`
+- **Offset `0x20`**: `rsi`
+- **Offset `0x28`**: `rdi` (First argument to handler: signal number)
+- **Offset `0x30`**: `rbp`
+- **Offset `0x38`**: `rsp` (Saved User Stack Pointer)
+- **Offset `0x40`**: `r8` .. `r15`
+- **Offset `0x80`**: `rip` (Interrupted Instruction Pointer)
+- **Offset `0x88`**: `rflags` (Interrupted RFLAGS)
+- **Offset `0x90`**: `saved_mask` (Previous Thread Signal Mask `SigSet`)
+- **Offset `0x98`**: `siginfo` (`SigInfo` payload if `SA_SIGINFO`)
+- **Offset `0xC0`**: `trampoline_addr` (Address of Ring 3 `sigreturn` stub)
 
 ---
 
-## 4. POSIX Compatibility and Deviations
+## 3. Security & Validation Rules
 
-### Supported POSIX Subset
-- `sigaction` disposition control (`SIG_DFL`, `SIG_IGN`, custom handler pointers).
-- Signal masks (`SIG_BLOCK`, `SIG_UNBLOCK`, `SIG_SETMASK`).
-- Automatic self-blocking of delivered signal during handler execution.
-- Uncatchable signal restrictions for `SIGKILL` and `SIGSTOP`.
-- `SA_NODEFER`, `SA_RESETHAND`, `SA_SIGINFO`, and `SA_RESTART` flag handling.
+1. **User Pointer & Memory Bounds:**
+   - Saved user stack pointer (`rsp`) must be aligned to 16 bytes per System V x86_64 ABI.
+   - Stack region must lie strictly within user canonical address space (`0x0000_0000_0000_0000` .. `0x0000_7FFF_FFFF_FFFF`).
 
-### Deviations and Non-Standard Extensions
-- `signalfd4` is supported as a Linux-inspired extension; it is explicitly non-POSIX.
-- Capability-gated signal routing (`IPCCapability`) provides sovereign sandboxing constraints beyond standard POSIX permission models.
+2. **RFLAGS Security:**
+   - `sys_sigreturn` MUST NOT restore privileged hardware rflags bits (e.g. `IOPL`, `NT`, or kernel privilege levels). Ring 3 privilege flags (`0x202` - IF set, user mode) are forcibly masked during frame validation.
+
+3. **Frame Magic & Tamper Protection:**
+   - Frames contain a kernel magic cookie (`0x5349_4746_5241_4d45` / `"SIGFRAME"`). Forged or corrupted frames trigger immediate process termination (`SIGSEGV` / force kill).
+
+---
+
+## 4. Architecture Limitations & Future Work
+
+- **x86_64:** Fully modeled frame construction & sigreturn validation.
+- **AArch64 & RISC-V:** Signal numbers and POSIX dispositions defined; hardware frame layout deferred until Ring 3 execution for those architectures is integrated (PR 17).

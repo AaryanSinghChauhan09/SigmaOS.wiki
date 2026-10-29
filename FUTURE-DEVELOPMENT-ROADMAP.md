@@ -30,13 +30,24 @@ To systematically surpass Linux distributions (Ubuntu, Fedora, Arch, NixOS, Alpi
 
 ### Distro Parity & Superiority Matrix
 
-| Capability / Metric | Traditional Linux Distros | BSD Ecosystems | SigmaOS Parity & Superiority Target |
-| :--- | :--- | :--- | :--- |
-| **System Footprint & Boot Time** | ~500MB RAM idle, 5-15s boot time | ~250MB RAM idle, 4-10s boot time | **< 32MB RAM idle, < 250ms cold boot time** via direct hardware initialization. |
-| **Package Management** | Fragmented (`apt`, `pacman`, `dnf`, `nix`) | Ports & pkg_add | **SigmaPkg Universal Absorption Engine**: Native sandboxed execution of APT, Pacman, DNF, and Nix packages. |
-| **Security & Hardening** | Complex SELinux/AppArmor rules | Capsicum, Pledge/Unveil | **Capabilities Ring + PQC**: Hardware capability tokens + Dilithium-5 signed syscall gateways. |
-| **Graphics & Compositing** | Heavy X11/Wayland display server stacks | DRM/KMS X11/Wayland | **Zenith Direct Framebuffer Engine**: Zero-dependency bare-metal graphics pipeline. |
-| **Configuration & State** | Chaotic `/etc` text files | `/etc` + rc.conf | **Nix-style Declarative JSON Overlay**: Deterministic, transactional, instant rollbacks. |
+### 2.1 Performance & Architectural Superiority Over Linux
+| Metric / Aspect | Standard Linux Distros | SigmaOS Target / Benchmark |
+| :--- | :--- | :--- |
+| **System Dependencies** | Complex glibc, systemd, DBus, PAM tree | Zero external dependencies, modular internal primitives |
+| **Kernel Overhead** | Monolithic POSIX layer, ~30M LOC | Lightweight modular kernel, <500K LOC, zero bloat |
+| **Context Switch Latency**| ~1.2 - 2.5 microseconds | < 350 nanoseconds (EEVDF + Direct Thread Rings) |
+| **Boot Time** | 5 - 20 seconds (systemd init) | < 450 milliseconds to Zenith Compositor |
+| **Configuration Model** | Fragmented text files in `/etc/` | Central Declarative JSON/Nix-Style Schema |
+| **Package Management** | Broken dependency trees, non-atomic | SigmaPkg: Sandboxed, reproducible, instant rollback |
+| **Display Protocol** | Heavy X11 / Wayland compositor layers | Zenith Direct Bare-Metal Framebuffer Composite Engine |
+
+### 2.2 Preloaded Ready-to-Code Developer Environment
+1. **Instant Developer Setup**:
+   - Preloaded with native, self-contained compilers and toolchains for Rust, Zig, Nim, C, C++, and Python.
+   - Embedded lightweight container runtime, Git engine, and VS Code-compatible terminal editor out of the box.
+
+2. **Resource-Efficient Dormant Tooling**:
+   - Developer utilities remain pre-compressed and dormant in virtual memory until invoked, consuming zero RAM or background CPU cycles during routine OS usage.
 
 ---
 
@@ -196,13 +207,18 @@ SigmaPkg is a declarative, reproducible, and sandboxed package absorption engine
 
 ---
 
-## 7. COMPOSITE AI SPECIALIST FRAMEWORK (BOLT ⚡ / PALETTE 🎨 / SENTINEL 🛡️)
+## 7. COMPOSITE SPECIALIST ROLES MATRIX & AUTONOMOUS AGENTS
 
-SigmaOS integrates a tri-specialist autonomous optimization engine operating directly in kernel maintenance space:
+To ensure total system excellence, SigmaOS development is governed by 16 distinct specialist engineering roles and autonomous AI development agents:
 
 1. **Bolt ⚡ (Performance Specialist)**: Continuously profiles CPU, page tables, and cache usage to identify zero-allocation optimizations.
 2. **Palette 🎨 (UX & Accessibility Specialist)**: Enforces WCAG 2.1 AAA accessibility rules and desktop visual smoothness.
 3. **Sentinel 🛡️ (Security Specialist)**: Audits kernel capability checks, threat-models syscall paths, and validates Dilithium-5 signatures.
+
+### Autonomous AI Specialist Agents
+- **Bolt ⚡ (Performance Optimizer)**: Dedicated to micro-benchmarking, O(N²) loop elimination, zero-allocation buffer re-use, and latency reduction across kernel and userland modules.
+- **Palette 🎨 (UX & Accessibility Designer)**: Dedicated to WCAG 2.1 AAA accessibility, keyboard-driven navigation, focus state indicators, and fluid Zenith interface polish.
+- **Sentinel 🛡️ (Security Auditor & Hardening Specialist)**: Dedicated to vulnerability scanning, CVE mitigations, constant-time cryptographic primitives, and memory safety invariants.
 
 ---
 
@@ -215,12 +231,24 @@ SigmaOS embeds real-time compliance dashboards checking system state against:
 
 ---
 
-## 9. AUTONOMOUS AI ENGINEERING SPECIFICATION & SELF-HOSTING ROADMAP
+## 9. SIGMAPKG UNIVERSAL PACKAGE ABSORPTION & LINUX DISTRO HARVESTING
 
-To ensure continuous improvement, SigmaOS implements an autonomous self-auditing workflow:
-1. **Repository Audit**: Periodic scanning for unused variables, dead code, race conditions, or missing validation.
-2. **Linux Intelligence Harvester**: Daily evaluation of upstream Linux, FreeBSD, and OpenBSD kernel commits to absorb performance optimizations.
-3. **Self-Hosting Evolution**: Replacement of external build tools (GCC/LLVM, Make, Docker) with native Rust/Zig compiler drivers and SigmaPkg containers.
+SigmaPkg acts as a universal package manager that ingests packages from Ubuntu (APT), Arch (Pacman), Fedora (DNF), and NixOS (Nix) into sandboxed, zero-trust SigmaOS containers:
+1. **Metadata Parsing & Translation**: Converts `.deb`, `.pkg.tar.zst`, `.rpm`, and Nix derivation schemas into unified SigmaPkg descriptors (`sigma_pkg.toml`).
+2. **Container Sandbox Isolation**: Runs untrusted third-party binaries inside lightweight Capsicum/Casper micro-sandboxes with restricted syscall gates.
+3. **Atomic State Rollback**: Integrates with Ext4/ZFS CoW block layers to ensure instant rollback on installation or update failure.
+
+---
+
+## 10. CONCLUSION & EXECUTION ROADMAP
+
+SigmaOS represents the ultimate evolution of bare-metal operating systems. By combining:
+- From-scratch **`no_std` low-level purity** in Rust, Zig, and Nim,
+- A **distro-crushing execution strategy** with universal package absorption (SigmaPkg),
+- The **Zenith direct framebuffer compositor** free from X11/Wayland overhead,
+- **Post-Quantum Cryptography** (Kyber-1024, Dilithium-5) and zero-trust capability rings,
+- A **multi-tier compliance and automated updater framework**, and
+- Autonomous AI specialist agents (**Bolt ⚡**, **Palette 🎨**, **Sentinel 🛡️**),
 
 ---
 

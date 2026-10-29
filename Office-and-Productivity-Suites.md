@@ -236,7 +236,6 @@ graph TD
         IMPRESS_WEB["Impress Web (Slide Stage & Fullscreen F5)"]
         DRAW_WEB["Draw Web (Interactive SVG Surface)"]
         MATH_WEB["Math Web (LaTeX to Unicode/MathML)"]
-        BASE_WEB["Base Web (DataCraft Relational Grid)"]
     end
     
     BROWSER --> WRITER_WEB
@@ -244,20 +243,16 @@ graph TD
     BROWSER --> IMPRESS_WEB
     BROWSER --> DRAW_WEB
     BROWSER --> MATH_WEB
-    BROWSER --> BASE_WEB
     
     WRITER_WEB --> IDB["IndexedDB (SigmaOfficeDB)"]
     CALC_WEB --> IDB
     IMPRESS_WEB --> IDB
     DRAW_WEB --> IDB
     MATH_WEB --> IDB
-    BASE_WEB --> IDB
     
     WRITER_WEB --> FSA["Chromium File System Access API"]
     CALC_WEB --> FSA
     IMPRESS_WEB --> FSA
-    DRAW_WEB --> FSA
-    BASE_WEB --> FSA
 ```
 
 ### 5.1 Service Worker & Cache-First Strategy (`web/sw.js`)
@@ -267,99 +262,20 @@ graph TD
 
 ### 5.2 Local Persistence via IndexedDB & File System Access API (`web/js/storage_engine.js`)
 - **IndexedDB Stores:** Dedicated `documents`, `revisions`, and `settings` stores persisting documents directly on the user's device.
-- **File System Access API:** Zero-copy local disk access in Chromium via `showOpenFilePicker()` and `showSaveFilePicker()`, allowing direct opening and saving of `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, and `.svg` files on the host filesystem without cloud intermediaries.
+- **File System Access API:** Zero-copy local disk access in Chromium via `showOpenFilePicker()` and `showSaveFilePicker()`, allowing direct opening and saving of `.wcf`, `.gcf`, `.dcf`, `.csv`, `.md`, and `.svg` files on the host filesystem without cloud intermediaries.
 
-### 5.3 Client-Side Pure JavaScript Engines (v2.5.0 Multi-Suite Advancements)
-
-The offline web runtime features six fully interactive productivity applications running natively in Chromium with 0 external dependencies, integrating premier inspirations from **LibreOffice**, **Apache OpenOffice**, **Google Docs/Sheets/Slides/Forms**, **Microsoft Word/Excel/PowerPoint/Access**, and **Odoo Documents/Knowledge**:
-
-#### 1. Writer Web (`web/js/writer_web.js`) — WordCraft
-- **Upstream Inspirations:** LibreOffice Writer, OpenOffice Writer, Microsoft Word, Google Docs, Odoo Knowledge.
-- **Interactive Checklists & Tasks (`insertChecklist`):** Inline interactive checkboxes enabling task lists and to-dos directly within documents.
-- **Document Watermark Overlay (`setWatermark`):** Diagonal semi-transparent watermark overlays (`CONFIDENTIAL`, `DRAFT`, `INTERNAL ONLY`) styled with pure CSS.
-- **Line Spacing & Page Color (`setLineSpacing`, `setPageColor`):** Standard line pitch settings (1.0, 1.15, 1.5, 2.0) and custom canvas background hues.
-- **Template Tokens & Mail Merge (`mailMerge`):** Parameterized template token parsing (`{{name}}`, `{{role}}`, `{{company}}`) replaced with tabular records or key-value mappings.
-- **Split Markdown Live Editing:** Real-time bidirectional split view (`Split MD`) synchronizing raw Markdown source in a dedicated side editor pane with the WYSIWYG visual paper surface.
-- **Table of Contents (TOC) Generator:** Automatically parses document section hierarchies (`H1`, `H2`, `H3`), creates document anchor references, and renders an interactive, styled Table of Contents navigation block.
-- **Footnotes Architecture:** Seamless inline superscript citations (`[^n]`) linked to an automated footnotes section at the base of the document.
-- **Inline Math Equations:** Direct insertion of rendered mathematical formula pills (`📐 \sum_{i=1}^n x_i`) created in MathCraft into the active document flow.
-- **Page Setup & Margins:** Configurable page margins (Normal 40px, Narrow 20px, Wide 70px) and `@media print` layout formatting.
-- **Formatting, Callouts & Find/Replace:** Bold, italic, underline, strikethrough, alignment, code blocks, GitHub-style callouts (`[!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!IMPORTANT]`), and interactive Find & Replace panel (<kbd>Ctrl+H</kbd>).
-
-#### 2. Calc Web (`web/js/calc_web.js`) — GridCraft
-- **Upstream Inspirations:** Microsoft Excel, Google Sheets, LibreOffice Calc, EtherCalc, Gnumeric.
-- **In-Cell Sparklines (`=SPARKLINE(A1:A5, "line")` / `"bar"`):** Miniature SVG inline trendline and bar micro-charts rendered directly inside table cells without external dependencies.
-- **Text to Columns Wizard (`textToColumns`):** Splits delimited values (comma, tab, semicolon, space) across subsequent adjacent columns.
-- **Goal Seek Solver (`goalSeek`):** Iterative numerical root-finding algorithm (secant method) solving for the required input cell value to achieve a desired formula target value.
-- **Data Validation & In-Cell Dropdowns (`setDataValidation`):** Enforces allowed value constraints on cells (`Approved`, `Pending`, `Rejected`) with visual cell indicator tags.
-- **Pivot Table Generator (`generatePivotTable`):** Interactive pivot table engine allowing users to select tabular ranges, designate row dimension offsets, value offsets, and aggregate functions (`SUM`, `COUNT`, `AVERAGE`, `MIN`, `MAX`), automatically generating a dedicated `Pivot_<Sheet>` matrix.
-- **Conditional Formatting:** Rule-based cell highlighting (`>`, `<`, `=`, `CONTAINS`) applying custom background and text styling to highlight metrics and outliers.
-- **Multi-Row Range Sorting:** In-place sorting of arbitrary cell ranges ascending (`A-Z`) or descending (`Z-A`) based on any chosen column with auto-recalculation.
-- **Comprehensive Function Library (50+ Functions):** Statistical, Financial (`NPV`, `PMT`, `FV`, `PV`), Lookup & Reference (`VLOOKUP`, `INDEX`, `MATCH`), Engineering, Bitwise, String, and DateTime operations.
-- **Pure SVG Chart Generator:** Bar charts, Line charts, and Pie charts dynamically rendered into SVG.
-
-#### 3. Impress Web (`web/js/impress_web.js`) — DeckCraft
-- **Upstream Inspirations:** Microsoft PowerPoint, Google Slides, LibreOffice Impress, Reveal.js, Deckset.
-- **Master Slide Themes Gallery (`applyMasterTheme`):** One-click application of master slide themes across presentations:
-  - `executive-dark`: Navy slate (`#0f172a`) with warm gold accents.
-  - `emerald-clean`: Deep emerald forest (`#064e3b`) with fresh mint highlights.
-  - `crimson-modern`: Deep maroon (`#4c0519`) with rose accents.
-  - `cyber-neon`: Dark obsidian (`#030712`) with cyan neon gradients.
-  - `minimal-light`: High-contrast pure paper (`#ffffff`) with dark typography.
-- **Rehearse Timings Coach (`startRehearsal`):** Presentation rehearsal timing tracker logging seconds spent on each slide, generating an executive pace audit report upon conclusion.
-- **Presenter Console Dual-Screen Mode (`startPresenterMode`):** Full featured presenter overlay displaying elapsed presentation stopwatch (`⏱ MM:SS`), audience slide view, next-slide thumbnail preview, and large speaker notes.
-- **Slide Themes & Gradients:** Solid background colors and dual-color 135° linear gradient fills with automatic text contrast adaptation.
-- **Layout Presets:** Title slide, Content slide, Two-column split, Comparison layout, Quote block, and Big Stat/Metric.
-- **Presentation Transitions:** Animated CSS transitions (`fade`, `slide`, `zoom`, `none`) with fullscreen keyboard navigation.
-
-#### 4. Draw Web (`web/js/draw_web.js`) — VectorCraft
-- **Upstream Inspirations:** LibreOffice Draw, Microsoft Visio, Excalidraw, diagrams.net (draw.io).
-- **Flowchart Shapes Library:**
-  - `terminator`: Rounded pill capsule (`rx=22`) for flowchart Start / End nodes.
-  - `io`: Parallelogram polygon for flowchart Input / Output data nodes.
-  - `diamond`: 4-point decision branching diamond.
-  - `rect`: Standard process step rectangle.
-- **Dimension Measurement Tool (`dimension`):** Technical drawing measurement lines with end witness marks and centered dynamic pixel distance labels (`|← 240px →|`).
-- **Sticky Notes Tool (`sticky`):** Creates colorful sticky notes with customizable background, drop-shadow, and editable text.
-- **Highlighter Tool (`highlighter`):** Translucent freehand drawing tool for markup and annotation.
-- **Smart Connector Tool (`connector`):** Dashed arrow connectors between flowchart nodes.
-- **Canvas Zoom Controls (`zoomIn`, `zoomOut`, `resetZoom`):** Real-time zoom with percentage indicator badge (`100%`) modifying SVG `viewBox`.
-- **Export & Clipboard:** Vector SVG export (`.svg`), VectorCraft JSON (`.vcf`), offline PNG export (`.png`), and direct image copy to system clipboard.
-
-#### 5. Math Web (`web/js/math_web.js`) — MathCraft
-- **Upstream Inspirations:** LibreOffice Math, Apache OpenOffice Math, KaTeX, MathJax.
-- **Matrix Generator Wizard (`generateMatrix`):** Automated syntax constructor generating $N \times M$ LaTeX matrices (`pmatrix`, `bmatrix`, `vmatrix`) with coordinate subscripts ($a_{11}, a_{12}, \dots$).
-- **Academic Equation Numbering (`insertNumberedEquation`):** Formats formulas with standard academic tag counters (`\tag{1}`, `\tag{2}`) for journal and scientific paper citations.
-- **MathML Exporter:** Full W3C MathML XML generator (`<math display="block">`) with `<mrow>`, `<mfrac>`, `<msqrt>`, `<msup>`, `<msub>`, `<mo>`, `<mi>`, `<mn>`.
-- **WordCraft Cross-App Insertion:** One-click formula injection (`➕ Insert in Writer`) injecting rendered equation pills directly into active Writer documents.
-- **Categorised Palette & Templates:** Greek, Operators, Relational, Sets, Arrows, Fractions, Integrals, Summations, Products, Limits, Derivatives, and Euler's identity.
-
-#### 6. Base Web (`web/js/base_web.js`) — DataCraft
-- **Upstream Inspirations:** Microsoft Access, LibreOffice Base, Google Forms, Odoo Studio, Datasette, Airtable.
-- **Visual Schema Relationships ER Diagram (`relations` mode):** Interactive entity-relationship visualizer mapping table schema cards, column types, primary key flags (`🔑`), and record volumes across all database tables.
-- **Executive Summary Report Generator (`report` mode):** Automated printable executive reports compiling table metadata, record totals, numerical column aggregations (`SUM`, `AVG`), and clean tabular layout.
-- **Record Form View (`form` mode):** Dedicated single-record form view card with record navigator stepper (`⏮ First`, `◀ Prev`, `Record X of Y`, `Next ▶`, `Last ⏭`, `+ New Record`, `🗑 Delete Record`) for structured data entry.
-- **SQL Query Console (`sql` mode):** Interactive SQL editor executing `SELECT` queries with `WHERE`, `ORDER BY`, and `LIMIT` clauses, displaying tabular query results with instant CSV export.
-- **CSV Data Import Wizard:** Parses external CSV datasets, detects column types (`INTEGER`, `REAL`, `BOOLEAN`, `TEXT`), and automatically constructs relational tables.
-- **Export Formats:** Standard SQL DDL/DML dump (`CREATE TABLE` and `INSERT INTO`), RFC 4180 CSV, and native DataCraft JSON (`.dbcf`).
-
-#### 7. Storage Engine & Workspace Portability (`web/js/storage_engine.js`)
-- **Document Revisions & Snapshots:** Named snapshot checkpoints (`createSnapshot`, `listSnapshots`, `deleteSnapshot`) stored in IndexedDB `revisions` store.
-- **Full Workspace Backup & Restore:** Complete workspace export (`exportWorkspaceBundle`) and restore (`importWorkspaceBundle`) bundling all documents and revisions across all six suite modules into a unified JSON archive.
-- **File System Access API:** Chromium native directory and file pickers (`showOpenFilePicker`, `showSaveFilePicker`) with fallback blob downloads.
-
-#### 8. Application Shell & Desktop Portal (`web/js/app.js`)
-- **Universal Command Palette (Ctrl+K):** Floating search overlay enabling instant switching between all suite panels, triggering chart generation, pivot table dialogs, and workspace exports.
-- **Keyboard Shortcut Help (?):** Contextual shortcut cheat-sheet documenting keybindings across all six productivity engines.
-- **Theme Switcher:** Dark mode (Catppuccin Mocha) and Light mode (Catppuccin Latte) toggle button with live toast notification updates.
-- **Toast Notifications:** Non-intrusive status alerts for file operations, auto-saves, and clipboard events.
-- **Auto-Detect Disk Loader:** Automatically opens `.wcf`, `.gcf`, `.dcf`, `.dbcf`, `.sql`, `.csv`, `.md`, `.txt`, `.html`, and `.svg` files into their corresponding editor upon selection.
+### 5.3 Client-Side Pure JavaScript Engines
+- **Writer Web (`web/js/writer_web.js`):** Client-side rich text processor with heading levels, lists, tables, live word/character counters, auto-save to IndexedDB, and `.wcf` / `.md` export.
+- **Calc Web (`web/js/calc_web.js`):** Reactive spreadsheet grid with formula bar, computing `SUM`, `AVERAGE`, `MIN`, `MAX`, `COUNT`, `IF`, and arithmetic formulas in real-time, with streaming CSV and GridCraft `.gcf` export.
+- **Impress Web (`web/js/impress_web.js`):** Slide authoring canvas with thumbnail sidebar, speaker notes, fullscreen presentation mode (F5 shortcut), and DeckCraft `.dcf` export.
+- **Draw Web (`web/js/draw_web.js`):** Vector graphics tool supporting rectangles, ellipses, lines, and standard W3C SVG export.
+- **Math Web (`web/js/math_web.js`):** Interactive formula typesetter translating LaTeX tokens to Unicode and MathML with an on-screen Greek symbol palette.
 
 ---
 
 ## 6. Quality & Deterministic Verification
 
-All 79 unit tests in `tests/` execute in < 0.25 seconds with 0 network calls and 0 filesystem mutations outside temporary directories, strictly adhering to the **Arrange-Act-Assert (AAA)** and **FIRST** principles:
+All 78 unit tests in `tests/` execute in < 0.30 seconds with 0 network calls and 0 filesystem mutations outside temporary directories, strictly adhering to the **Arrange-Act-Assert (AAA)** and **FIRST** principles:
 - Document Engine, Spreadsheet & OpenFormula: 19 tests
 - Presentation & Slide Deck: 4 tests
 - Math & Equation Typesetting: 4 tests
@@ -370,60 +286,5 @@ All 79 unit tests in `tests/` execute in < 0.25 seconds with 0 network calls and
 - UNO Scripting & Macro Execution: 4 tests
 - Bibliography, Footnotes & TOC: 3 tests
 - Collaboration Security & Merkle Audit: 4 tests
-- Web Exporter & Offline PWA Assets (Sub-engine Integrity): 5 tests
+- Web Exporter & Offline PWA Assets: 4 tests
 - Core CLI Integration & Self-Tests: 13 tests
-
----
-
-### 5.4 Client-Side Pure JavaScript Engines — v2.6.0 Advancements
-
-Version 2.6.0 adds **35+ new features** across all six suite engines, achieving deeper parity with commercial office suites in areas of review, data management, presentation production, and drawing:
-
-#### Writer Web (v2.6.0) — WordCraft
-- **Document Comments & Annotations Sidebar** (`addComment`, `resolveComment`, `deleteComment`, `toggleCommentsPanel`): Inline `<mark>` anchors highlight selected text; collapsible sidebar renders comment cards with author, timestamp, snippet preview, resolve toggle, and delete. Resolve marks anchor green; clicking a card smooth-scrolls and flashes the anchor.
-- **Document Statistics & Readability Inspector** (`showDocumentStats`): Modal reporting word count, characters, paragraphs, sentences, words-per-sentence, reading time (200 wpm), speaking time (130 wpm), and **Flesch Reading Ease** score (0–100) with grade-level label.
-- **Format Painter** (`pickFormat`, `applyFormat`): Copies computed CSS style from current selection; next selection receives the same formatting via `surroundContents` span injection.
-- **Version History** (`captureVersion`, `showVersionHistory`, `_restoreVersion`): Up to 20 named HTML snapshots. Restore applies snapshot while capturing a safety "Before restore" checkpoint.
-- **Track Changes** (`enableTrackChanges`, `disableTrackChanges`, `acceptAllChanges`, `rejectAllChanges`): `.tracked-insertion` (green underline) and `.tracked-deletion` (red strikethrough) spans with bulk accept/reject.
-- **Page Break** (`insertPageBreak`): Non-editable `.page-break-marker` dashed divider at cursor; prints as `page-break-before: always`.
-- **Smart AutoCorrect** (`enableAutoCorrect`): `(c)→©`, `(r)→®`, `(tm)→™`, `--→—`, `...→…`, emoji shortcuts.
-- **Paragraph Styles Palette** (`applyParagraphStyle`): Heading1/2/3, Body, Preformatted, Quote, Caption — replaces the current block element in-place.
-
-#### Calc Web (v2.6.0) — GridCraft
-- **Freeze Panes** (`setFreezePanes`, `unfreezePanes`): CSS `position:sticky` for first N rows / M columns with corner z-index stacking.
-- **AutoFill Handle** (`autoFill`): Numeric increment and formula reference shifting (row and column) down or right across a range.
-- **Named Ranges** (`defineNamedRange`, `getNamedRange`, `listNamedRanges`, `promptNamedRange`): Human-readable name → range string registry.
-- **Cell Notes** (`addCellNote`, `removeCellNote`): Tooltip text on cells with `.has-note` 📝 corner indicator via CSS `::after`.
-- **Duplicate Row** (`duplicateRow`): Shifts rows down and copies raw values/formulas into the new position.
-- **Print Area** (`setPrintArea`, `clearPrintArea`): Stores designated range for CSS print media.
-
-#### Impress Web (v2.6.0) — DeckCraft
-- **Animation Pane** (`addSlideAnimation`, `removeSlideAnimation`, `showAnimationPane`): Per-slide registry with 6 types: `fade-in`, `fly-from-left`, `fly-from-bottom`, `zoom-in`, `bounce`, `typewriter`.
-- **Outline View** (`showOutlineView`, `_applyOutlineEdit`): Editable monospace textarea of all slide titles/content; parsed and written back on Apply.
-- **Summary Slide Generator** (`generateSummarySlide`): Auto-appends slide listing all titles as bullets with `executive-dark` theme.
-- **QR Code Embed** (`insertQRCode`): Adds offline `qr` element to slide elements array.
-
-#### Draw Web (v2.6.0) — VectorCraft
-- **Layer Manager** (`getLayers`, `showLayerManager`, `addLayer`, `setLayerVisible`, `setLayerLocked`, `moveLayerUp`, `moveLayerDown`): 3 default layers; modal with visibility/lock toggles and up/down reorder.
-- **Align & Distribute** (`alignSelected`): Aligns all selected shapes to canvas edges or centre (left/center-h/right/top/center-v/bottom) using `getBBox()`.
-- **Colour Presets** (`applyColourPreset`): 8 curated stroke+fill pairs (Material, Monochrome, Neon Cyber).
-- **Group / Ungroup** (`groupSelected`, `ungroupSelected`): SVG `<g data-group>` wrapping and unwrapping of multi-shape selections.
-
-#### Base Web (v2.6.0) — DataCraft
-- **Table Relationships Manager** (`defineRelationship`, `removeRelationship`, `showRelationshipsPanel`): Typed FK relationships (many-to-one, one-to-one, one-to-many) with modal registry.
-- **JOIN Query Engine** (`joinQuery`, `promptJoinQuery`): Inner-join two tables on key columns; results shown in SQL results view.
-- **Form Builder** (`buildFormView`, `_saveFormView`): Per-record CRUD modal with auto-typed inputs (number/checkbox/date/text), primary-key read-only guard, and prev/next navigation.
-- **Data Macros** (`addDataMacro`, `runMacro`): Named JS function callbacks registered against table events, executed in try/catch guard.
-
-#### UI / CSS (v2.6.0)
-- Shared Office Modal system (`.office-modal-backdrop`, `.office-modal-card`, `.office-modal-header/body/footer`)
-- Writer comments sidebar (`.writer-comments-sidebar`, `.comment-card`, `mark.doc-comment-anchor`)
-- Document stats grid (`.stats-grid`, `.stat-pill`)
-- Track-changes styles (`.tracked-insertion`, `.tracked-deletion`)
-- Page-break marker (`.page-break-marker`)
-- Freeze pane sticky CSS (`.frozen-row`, `.frozen-col`, `.frozen-corner`)
-- Cell note indicator (`td.has-note::after`)
-- Form view field styles (`.form-field-row`, `.form-field-label`, `.form-field-input`)
-- Service Worker cache: `sigma-office-v2.5.0` → `sigma-office-v2.6.0`
-
-> **Verification:** 79/79 unit tests pass · 0 `.md`/`.txt` on `main` · 0 external dependencies · commit `90e8cfc` pushed to `origin/main`.

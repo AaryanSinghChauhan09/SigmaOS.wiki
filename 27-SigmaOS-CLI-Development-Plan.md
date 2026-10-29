@@ -1,168 +1,129 @@
-# SigmaOS CLI Development Plan
+# SigmaOS CLI Development and Maintenance Plan
 
 ## Overview & Architecture
+This plan focuses on establishing a coherent, scriptable, robust Command-Line Interface (CLI) for SigmaOS that operates effectively from terminal environments and remains productive before and alongside the graphical desktop.
 
-SigmaOS provides a scriptable, reliable command-line environment designed to operate effectively from a terminal, maintaining complete utility prior to and independently of graphical desktop availability.
+To prevent architectural ambiguity and avoid premature assumptions about active runtime services, SigmaOS strictly distinguishes between two distinct CLI layers:
+1. **System CLI Utilities:** Standalone administration, inspection, configuration, package management, and diagnostic utilities (e.g., `sigma`, `sigma-info`, `sigpkg`, `sigmanet`).
+2. **Command Interpreter / Shell:** The shell environment (`sigma-sh` / `universal_cli_shell_system`) that parses command lines, handles quoting, variables, redirections, pipelines, built-ins, and manages process execution and job control.
 
-To maintain architectural clarity and avoid circular dependencies, SigmaOS strictly distinguishes between two distinct CLI layers:
-
-1. **System CLI Utilities Layer**: Standalone administrative, diagnostic, package, network, and system tools (e.g., `sigma`, system utilities, package queries, health monitors). These utilities communicate directly with kernel syscalls, IPC mechanisms, or typed backend service APIs.
-2. **Shell Engine Layer**: The command interpreter that parses interactive or scripted command pipelines, performs expansions, handles redirections, manages process execution, and coordinates job control.
-
-The CLI roadmap does not assume that shell pipelines, process execution, or graphical services already work; instead, administrative utilities function via direct typed IPC and syscall bindings.
+The CLI roadmap explicitly avoids assuming that process execution, pipelines, or graphical desktop services are fully operational. Each utility must degrade gracefully, report honest status errors, and operate independently of shell capabilities.
 
 ---
 
-## CLI Rules and Compatibility Goals
+## CLI Rules and Compatibility Profile
 
-1. **POSIX Baseline & Syntax**:
-   - Standard POSIX utility conventions serve as the baseline for syntax, option flags, positional operands, `--` end-of-options delimiters, standard I/O streams, and exit statuses.
-   - Any intentional deviation from POSIX standards must be explicitly documented in the command reference manual.
+1. **POSIX Utility Conventions Baseline:**
+   Use POSIX.1-2024 utility guidelines as the baseline for options (`-a`), flags, positional operands, and the `--` delimiter (end-of-options). State deviations explicitly in documentation.
 
-2. **Discoverability**:
-   - Standalone CLI utilities support `--help` and `--version`.
-   - Command trees support both `sigma help <subcommand>` and `sigma <subcommand> --help`.
-   - Options adhere to GNU Coding Standards for stable naming of long options.
+2. **Consistent Discoverability:**
+   Every standalone utility supports `--help` and `--version`. For sub-command trees (such as `sigma`), both `sigma help <command>` and `sigma <command> --help` must present consistent usage guidance. Follow GNU Coding Standards for option naming and standard help output.
 
-3. **Machine-Readable Output**:
-   - Standard output (`stdout`) contains human-readable output by default.
-   - Diagnostics, warnings, and errors are directed exclusively to standard error (`stderr`).
-   - Scriptable commands provide a stable JSON output option (`--json`) backed by a versioned schema.
+3. **Machine-Readable Standard Output:**
+   Human-readable summaries are output to `stdout` by default. Errors, warnings, and diagnostic telemetry are emitted to `stderr`. For scriptable tools, supply deterministic, schema-versioned JSON output when `--json` or `--format=json` is requested.
 
-4. **Typed APIs, Never Shell-String Composition**:
-   - Administrative commands interact with kernel and service APIs through strongly-typed Rust structures and IPC.
-   - User inputs are never passed into constructed shell strings or unvalidated system calls.
+4. **Typed APIs Over Shell-String Composition:**
+   Administrative tools must interact with system services and kernel interfaces via typed IPC, syscalls, or structured Rust APIs. Never format user arguments into raw shell command strings or execute privileged shell sub-shells.
 
-5. **Explicit and Recoverable Destructive Actions**:
-   - Mutating or destructive operations default to dry-run/preview mode or require explicit interactive confirmation (`--yes` flag for non-interactive execution).
-   - Read-only diagnostic commands are strictly separated from mutating state commands.
+5. **Explicit and Recoverable Mutating Operations:**
+   Destructive actions (e.g., package removal, disk formatting, service termination, network changes) require explicit interactive confirmation or a `--yes` / `--force` flag. Where applicable, provide `--dry-run` / `--preview` modes and clear status separation between read-only diagnostics and stateful mutations.
 
-6. **Honest Capability Reporting**:
-   - Utilities never simulate active service states. If a backend service or kernel subsystem is unavailable, the CLI returns an actionable "not supported / not connected" error with exit status rather than synthetic success.
+6. **Honest Status Reporting (No False Active States):**
+   If a backend service, kernel driver, or subsystem is unavailable or un-implemented, tools must fail closed and return an explicit, actionable "not supported / service unreachable" error with an exit status of 3 (`ENOSYS` / `UNAVAILABLE`). Simulated success is strictly prohibited.
 
-7. **Terminal & Non-Terminal Respect**:
-   - Output must not rely solely on color to convey meaning.
-   - Color formatting is disabled automatically when output is not attached to a TTY or when the `NO_COLOR` environment variable is set.
+7. **Terminal and Non-Terminal Usability:**
+   Do not rely on ANSI color for critical meaning. Disable color output automatically when `stdout` is not a TTY or when `NO_COLOR` is present in the environment. Never require an interactive TTY for script execution.
 
-8. **Comprehensive Documentation**:
-   - Every public utility is documented with a manual page detailing `SYNOPSIS`, `DESCRIPTION`, `OPTIONS`, `ENVIRONMENT`, `EXIT STATUS`, `EXAMPLES`, `COMPATIBILITY`, and `KNOWN LIMITATIONS`.
+8. **Comprehensive Documentation:**
+   Every public command installed in userspace must have manual pages (`man`) structured according to standard UNIX sections: `NAME`, `SYNOPSIS`, `DESCRIPTION`, `OPTIONS`, `ENVIRONMENT`, `EXIT STATUS`, `EXAMPLES`, `COMPATIBILITY`, and `KNOWN LIMITATIONS`.
 
-9. **Untrusted Input Handling**:
-   - All CLI parameters, paths, option arguments, and configuration keys are validated and bounded.
-   - Sensitive data (tokens, keys, passwords) are redacted from logs, errors, and output reports.
+9. **Untrusted Input Handling:**
+   Validate all numbers, filesystem paths, identifiers, and configuration inputs against standard limits. Avoid leaking credentials, auth tokens, or private paths in shell history, error streams, or diagnostic reports.
 
-10. **Reviewable PRs and Protected Gates**:
-    - All command implementations require PR review, passing CI checks, and maintainer approval.
+10. **Reviewable PRs and Protected Gates:**
+    All CLI modifications require atomic, focused PRs, unit/golden tests, maintainer code review, and passing CI gates. Privileged operations require double maintainer review.
 
 ---
 
-## Proposed PR Sequence
+## 18-PR Implementation Sequence Roadmap
 
-| PR | Title | Scope | Acceptance Criteria |
-|---|---|---|---|
-| **1** | `docs(cli): define CLI architecture and command compatibility profile` | Audit `src/tools/`, `src/userspace/`, `shell`, `sigpkg`, installer, and docs. Define naming, POSIX profile, exit status codes, and unsupported feature behavior. | Inventory separates shell functionality from utilities; every existing command listed with actual runtime status; no command claimed as supported without evidence. |
-| **2** | `docs(cli): publish command registry and CLI contribution rules` | Add command registry describing name, purpose, required privilege, mutability, backend API, arguments, output schema, and owner. | Every command has owner and test suite; duplicate names and alias collisions detected and documented. |
-| **3** | `feat(cli): add shared argument, diagnostics, and output framework` | Shared Rust helpers for option parsing, usage text, error formatting, exit status, JSON serialization, color/TTY detection, and `--` parsing. | Golden tests cover valid/invalid flags, machine JSON output, stderr routing, `NO_COLOR`/non-TTY behavior, and exit status. |
-| **4** | `feat(cli): add sigma command tree and help discovery` | Top-level `sigma` command with subcommand dispatch and nested help discovery. | `sigma --help`, `sigma help`, and `sigma help <subcommand>` work; unknown subcommands suggest valid names; unavailable backends fail cleanly. |
-| **5** | `feat(cli): add version and build-information command` | Expose version, git commit revision, target architecture, and feature status without leaking build secrets. | Output is deterministic in text and JSON modes; values generated from build metadata; `--version` exits with code 0. |
-| **6** | `feat(cli): integrate system information report command` | Convert host report generator into `sigma system info` command with text, JSON, and Markdown export modes distinguishing host vs SigmaOS runtime data. | Tests verify data sources; host execution explicitly labels host metrics vs SigmaOS metrics; unavailable metrics clearly marked. |
-| **7** | `feat(cli): add read-only system status and diagnostics commands` | Add `sigma status`, `sigma hardware`, `sigma logs` (read-only), and health summaries via typed providers. | Commands display provider source and freshness; unsupported subsystems marked unavailable; stable JSON output supported. |
-| **8** | `feat(cli): add package query commands` | Add `sigma pkg search`, `list`, `info` over repository metadata; no package mutation. | Search and list results are deterministic and scriptable; repository signatures validated; availability distinct from installation status. |
-| **9** | `feat(cli): add package install and removal with transaction preview` | Add package mutation commands after signing, dependency resolution, and transaction rollback are integrated. | Preview lists proposed state changes; signature verification enforced; failure triggers clean rollback; removal requires `--yes` confirmation. |
-| **10** | `feat(cli): add network status and safe configuration commands` | Read-only network status (`sigma net status`); mutation commands with auto-rollback added after network manager integration. | Read-only mode causes zero state changes; config validated prior to apply; safe auto-rollback tested; unsupported protocols reported. |
-| **11** | `feat(cli): add service status and lifecycle commands` | Expose service status, start, stop, restart once service supervisor IPC and process spawning are operational. | Dependency graph failures visible; state confirmed with service supervisor before reporting success; lifecycle timeouts tested. |
-| **12** | `feat(cli): add storage and installer inspection commands` | Read-only block device, partition table, mount, and installation target inspection (`sigma storage list`). | Device paths resolved through stable disk IDs; destructive partitioning isolated in distinct high-risk PRs with explicit confirmation. |
-| **13** | `feat(cli): add shell completions and command suggestions` | Generate bash/zsh/fish completions from command registry; add typo distance suggestions without auto-execution. | Completions derive from same source-of-truth registry as help; hidden/privileged commands handled safely; zero external network queries. |
-| **14** | `docs(cli): generate manuals and examples from command metadata` | Generate manual pages (`man`) and reference examples from command metadata. | Generated manuals match parser flags; man pages lint cleanly; every public utility documents exit statuses and examples. |
-| **15** | `test(cli): add command behavior and compatibility harness` | Golden test harness for help, argument syntax, exit statuses, stdout/stderr isolation, JSON schemas, and non-TTY execution. | Harness runs deterministically in CI; test vectors match POSIX/GNU compatibility claims; deviations recorded. |
-| **16** | `security(cli): audit privilege boundaries and sensitive output` | Audit privileged command handlers, auth/confirmation flows, file path traversal, secret handling, and diagnostic reports. | Authorization enforced by kernel/daemon, not UI; secrets redacted; read-only commands verified non-mutating; audit checks in CI. |
-| **17** | `ci(cli): add command matrix and release verification` | Test commands against hosted dev environment and QEMU SigmaOS boot target with output schema validation. | CI explicitly records test target; hosted evidence never misrepresented as native runtime evidence; release smoke tests pass. |
-| **18** | `docs(cli): publish CLI support matrix and troubleshooting guide` | Document supported commands, backends, environment variables, exit codes, permissions, and known limitations. | Integrated/Supported commands link to verified tests; errors include actionable resolution steps without false claims. |
-
-*Initial Priority focus: PRs 1–7 (clarifying command baseline, shared CLI framework, and truthful read-only system diagnostics).*
+| PR | Title | Scope & Objectives | Acceptance Criteria | Stage |
+|---|---|---|---|---|
+| **1** | `docs(cli): define CLI architecture and command compatibility profile` | Audit `src/tools/`, `src/userspace/`, shell, package manager, installer, and diagnostics. Define command naming, POSIX profile, status codes, and unsupported-feature policy. | Shell functionality separated from utilities; all existing commands cataloged with actual runtime status; no unverified claims. | Stage 1: Foundation |
+| **2** | `docs(cli): publish command registry and CLI contribution rules` | Add command registry specifying name, purpose, privilege requirements, mutability, API backend, arguments, output schema, and code owners. | Every command mapped to an owner and acceptance tests; duplicate names and conflicting aliases eliminated. | Stage 1: Foundation |
+| **3** | `feat(cli): add shared argument, diagnostics, and output framework` | Implement reusable Rust helpers for POSIX argument parsing, standard usage text, error formatting, standard exit codes, JSON serialization, and NO_COLOR/TTY detection. | Golden tests cover valid/invalid args, machine output, stderr routing, NO_COLOR/non-TTY handling, and exit codes. | Stage 1: Foundation |
+| **4** | `feat(cli): add sigma command tree and help discovery` | Build the top-level `sigma` command router with subcommands and nested help discovery; maintain usability regardless of backend availability. | `sigma --help`, `sigma help`, and `sigma help <subcommand>` work cleanly; unknown subcommands suggest fuzzy matches; unavailable backends fail with clear error. | Stage 1: Foundation |
+| **5** | `feat(cli): add version and build-information command` | Expose build version, source git revision, target architecture, and feature status profile without leaking build secrets. | Output is deterministic in text and versioned JSON; generated from build metadata; `--version` returns exit code 0. | Stage 1: Foundation |
+| **6** | `feat(cli): integrate system information report command` | Convert host/system report tools into `sigma info` / `sigma system report`; distinguish host data from SigmaOS native runtime metrics. | Golden tests verify report source tagging; host host metrics never falsely reported as SigmaOS kernel metrics. | Stage 1: Foundation |
+| **7** | `feat(cli): add read-only system status and diagnostics commands` | Add `sigma status`, `sigma hardware`, `sigma logs` (read-only), and health summaries using typed data providers. | Providers show source and freshness; unsupported subsystems explicitly marked unavailable; bounded logs support stable JSON. | Stage 2: Diagnostics & Operations |
+| **8** | `feat(cli): add package query commands` | Add `sigma pkg search`, `sigma pkg list`, and `sigma pkg info` over repository metadata; query-only (no install/remove). | Search/list results scriptable and stable; metadata validated; package availability strictly distinguished from installation state. | Stage 2: Diagnostics & Operations |
+| **9** | `feat(cli): add package install and removal with transaction preview` | Implement package mutation after signature verification (Dilithium5/Signify), dependency resolution, permission checks, and rollback integration. | Previews changes; enforces signature provenance; failure triggers atomic rollback; destructive removal requires explicit confirmation (`--yes`). | Stage 2: Diagnostics & Operations |
+| **10** | `feat(cli): add network status and safe configuration commands` | Add read-only interface/address/route/DNS status first; enable mutation only after transactional network config and rollback exist. | Read-only mode cannot mutate state; configuration validated prior to apply; rollback path tested; unsupported protocols reported cleanly. | Stage 2: Diagnostics & Operations |
+| **11** | `feat(cli): add service status and lifecycle commands` | Expose service supervisor status, `start`, `stop`, and `restart` once process spawning and dependency tracking are operational. | Dependency failures and permissions visible; commands do not claim service started unless runtime confirms; restart/stop timeouts tested. | Stage 2: Diagnostics & Operations |
+| **12** | `feat(cli): add storage and installer inspection commands` | Add read-only block device, partition, filesystem mount, and installation target inspection. High-risk formatting/partitioning handled separately. | Device paths resolved via immutable UUIDs; zero destructive ops in inspection mode; target drive clearly displayed prior to any mutation. | Stage 2: Diagnostics & Operations |
+| **13** | `feat(cli): add shell completions and command suggestions` | Generate completion scripts for `bash`, `zsh`, `fish`, and `sigma-sh` directly from command registry; provide typo suggestions. | Completions use command registry as single source of truth; hidden/privileged commands handled safely; offline execution guaranteed. | Stage 3: Polishing & Hardening |
+| **14** | `docs(cli): generate manuals and examples from command metadata` | Add automated man-page reference generation and practical command examples. | Manuals match parser options; pages pass `mandoc` linter; every public utility documents exit statuses and examples. | Stage 3: Polishing & Hardening |
+| **15** | `test(cli): add command behavior and compatibility harness` | Add golden tests for help/version, argument syntax, exit codes, stdout/stderr isolation, JSON schemas, and non-TTY behavior. | Tests run deterministically in CI; test vectors document target profile; intentional POSIX deviations explicitly recorded. | Stage 3: Polishing & Hardening |
+| **16** | `security(cli): audit privilege boundaries and sensitive output` | Audit privileged command handlers, auth/confirmation flows, path traversal guards, token redaction, and error outputs. | No authorization granted via UI checks; sensitive data redacted in logs/reports; security checks integrated into CI release gates. | Stage 3: Polishing & Hardening |
+| **17** | `ci(cli): add command matrix and release verification` | Test commands across hosted development environments and QEMU boot targets; run output schema regression tests. | CI explicitly labels test environment backend; host-only passes do not count as native kernel evidence; release claims match target test. | Stage 3: Polishing & Hardening |
+| **18** | `docs(cli): publish CLI support matrix and troubleshooting guide` | Document supported commands/backends, target requirements, permission matrices, exit codes, and known gaps. | Every "Integrated" or "Supported" command links to test vectors; error messages include actionable diagnostic steps. | Stage 3: Polishing & Hardening |
 
 ---
 
-## Periodic Maintenance PR Cadence
+## Periodic Maintenance Cadence
 
-- **Every PR**: `ci(cli): run command contract checks` — Formatter, clippy/compile tests, CLI golden tests, JSON schema verification, security linting.
-- **Weekly**: `maint(cli): review command failures and stale backend assumptions` — Assign new failures; update help text to ensure truthfulness regarding backend readiness.
-- **Weekly**: `docs(cli): sync command registry and help examples` — Align command registry, generated help, man pages, and examples.
-- **Monthly**: `test(cli): run command compatibility and output matrix` — Re-verify flag parsing, `--` option ending, stdin/stdout/stderr isolation, exit status codes, JSON schema compliance, and `NO_COLOR`/non-TTY behavior.
-- **Monthly**: `security(cli): review privileged and mutating commands` — Verify authorization checks, confirmation prompts, dry-run previews, path sanitization, and secret redaction.
-- **Monthly**: `audit(cli): review dependency and supply-chain changes` — Audit option parsers, serialization dependencies, MSRV, and licenses.
-- **Quarterly**: `docs(cli): review POSIX/Linux/BSD compatibility claims` — Reassess utility flags and standards compliance; update documented deviations.
-- **Quarterly**: `accessibility(cli): review terminal usability` — Keyboard navigation, screen-reader compatibility, color-independent status indicators, line wrapping, and localization.
-- **Release Candidate**: `release(cli): certify command support claims` — Matrix certification across build revision, target architecture, manual generation, and verified test reports.
-- **Post-Incident**: `fix(cli): prevent recurrence of <command issue>` — Add minimal reproducer test case, regression fix, docs update, and actionable error messages.
+- **Every PR:** Run formatting, compilation, CLI golden tests, JSON schema validation, and security path audits.
+- **Weekly:** Review command error rates, stale backend assumptions, and sync command registry help examples.
+- **Monthly:** Execute full CLI compatibility & output matrix tests (TTY, non-TTY, NO_COLOR, JSON schemas); review privileged/mutating command security.
+- **Quarterly:** Reassess POSIX/Linux/BSD utility compatibility claims and conduct terminal usability/accessibility reviews.
+- **Each Release Candidate:** Certify command support claims against physical or QEMU boot targets with generated release test matrices.
 
 ---
 
 ## Rules for Command Families
 
-- **System Information**: Explicitly label data source (host OS, kernel model, or native SigmaOS runtime). Never report build host metrics as native OS state.
-- **Package Management**: Enforce separation between query (`search`/`info`) and mutation (`install`/`remove`). Enforce signature verification and pre-transaction previews.
-- **Networking**: Keep status commands read-only. Configuration changes require explicit confirmation and safe rollback mechanisms. Redact Wi-Fi passphrases and auth tokens.
-- **Services and Processes**: Display authoritative state directly from service supervisor IPC. Never report state changes before supervisor confirmation.
-- **Storage and Installer**: Require exact disk identification by stable UID/serial. Default to preview/dry-run. Partitioning and formatting require explicit `--yes` confirmation.
-- **Security & Audit**: Output findings with clear severity, source module, and actionable remediation steps. Redact private keys, tokens, and credentials.
-- **Logs**: Bounded log queries with time and source filtering. Keep raw log streams unpolluted by human formatting when JSON is requested.
-- **JSON Output**: Schema versioning (`schema_version`). Stable key naming. Warnings and diagnostics routed to `stderr` or structured log fields.
-- **Help and Errors**: Concise syntax guidance on usage error, pointing to detailed help (`sigma help <subcommand>`). Exit status ranges adhere to standard POSIX conventions (0 for success, 1 for runtime failure, 2 for CLI usage/argument error).
-- **Manual Pages**: Standardized sections: `NAME`, `SYNOPSIS`, `DESCRIPTION`, `OPTIONS`, `ENVIRONMENT`, `EXIT STATUS`, `EXAMPLES`, `COMPATIBILITY`, `STANDARDS`, `SEE ALSO`, and `BUGS/LIMITATIONS`.
+1. **System Information:** Explicitly tag all data sources (`Host Environment`, `Model / Prototype`, `SigmaOS Native Kernel`).
+2. **Package Management:** Read-only queries separated from stateful mutations. All updates require cryptographic signature verification and transactional rollback.
+3. **Networking:** Read-only inspection default. Applying configuration requires explicit validation and auto-rollback timers. Secrets (Wi-Fi passwords, private keys) are redacted.
+4. **Services and Processes:** Query real runtime supervisor state (`systemd`, `openrc`, `runit`, `s6`). Do not claim success until supervisor state changes.
+5. **Storage and Installer:** Enforce UUID/ID device targeting. Confirm target drive before write operations. Default to dry-run.
+6. **Security and Audit:** Redact tokens, keys, private paths, and passwords in telemetry and output reports.
+7. **Logs:** Bounded output buffer limits. Support time range and source filtering. Keep JSON schema separate from stderr text stream.
+8. **JSON Output:** Version schemas (`schema_version: "1.0"`). Standardize status fields (`status: "ok" | "error"`).
+9. **Help and Error Messages:** Show concise syntax on usage errors; direct user to detailed help (`sigma help <subcommand>`). Standardize exit statuses (0=success, 1=general error, 2=invalid args, 3=unavailable backend, 126=permission denied, 127=command not found).
 
 ---
 
-## PR Template and Merge Gates
-
-All CLI pull requests must include the standard PR checklist and structure:
+## Standard PR Template & Merge Gates
 
 ```markdown
 ## Summary
 What command behavior or operational task does this PR add or fix?
 
 ## Scope
-Command(s), backend(s), privileges, and what is explicitly not implemented.
+Command(s), backend(s), privileges required, and explicit non-goals.
 
-## CLI contract
-Synopsis, options, operands, stdin/stdout/stderr, exit statuses,
-human/JSON output, and compatibility profile.
+## CLI Contract
+Synopsis, options, operands, stdin/stdout/stderr, exit statuses, human/JSON output format, and POSIX profile.
 
-## Backend and runtime evidence
-Hosted | unit/model | QEMU SigmaOS | physical target
-State the data source and exact test environment.
+## Backend and Runtime Evidence
+Hosted | Unit / Model | QEMU SigmaOS Target | Physical Bare-Metal Target
 
-## Safety and security
-Read-only or mutating; authorization, confirmation, dry-run, rollback,
-input validation, path handling, and secret redaction.
+## Safety and Security
+Read-only vs Mutating; authorization, confirmation flags, dry-run, rollback, path validation, secret redaction.
 
-## Tests and documentation
-Commands run, golden outputs, schema tests, manual pages, examples,
-and anything not tested.
+## Tests and Documentation
+Golden tests, schema tests, manual pages, usage examples.
 
-## Status
+## Support Status
 Proposed | Prototype | Integrated | Supported
-Explain the evidence for the status.
-
-## Checklist
-- [ ] Focused and reviewable change
-- [ ] Help/version and error behavior are tested
-- [ ] POSIX deviations and output schema are documented
-- [ ] No shell-string execution or false success on unavailable backends
-- [ ] Destructive actions have explicit preview/confirmation/recovery
-- [ ] Required CI passes; review conversations resolved
 ```
-
-**Merge Gates**: Requires 1 maintainer approval for read-only utility/docs changes; requires 2 maintainer approvals for privileged execution, package mutation, network changes, storage modification, or security-sensitive output handling.
 
 ---
 
-## Rollout Criteria
+## Rollout Criteria & Support Matrix Vocabulary
 
-A CLI command is marked according to four explicit maturity tiers:
-1. **Proposed**: Specification and interface defined in command registry.
-2. **Prototype**: Implementation exists in hosted or mock harness; backends are simulated.
-3. **Integrated**: Invokes native SigmaOS kernel/service backend and passes automated tests on a documented QEMU or hardware target.
-4. **Supported**: Contract, manual, permission enforcement, error paths, JSON schema, and release test matrix pass repeatably in production release testing.
-
-Until **Integrated** or **Supported** status is proven, tools must explicitly state their hosted/prototype status and clearly identify host vs native runtime data sources.
+- **Proposed:** Documented plan and interface contract; no code implementation.
+- **Prototype:** In-memory model or standalone test logic; incomplete backend connection.
+- **Integrated:** Connected to actual SigmaOS runtime services; passes automated test suite in QEMU or hosted target.
+- **Supported:** Fully integrated, documented with manual pages, schema-validated, audited for privilege boundaries, and verified on release boot target.

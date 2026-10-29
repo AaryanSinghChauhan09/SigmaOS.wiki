@@ -1,103 +1,34 @@
 # SIGMAOS ULTIMATE DEVELOPMENT ROADMAP & SYSTEM SPECIFICATION
 
-Target Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS`
-Execution Model: From-Scratch, Zero-Dependency, Zero-Trust, Bare-Metal Operating System Architecture
-Target Architectures: x86_64, x86 (16/32-bit Ancient Legacy), ARM64 / RISC-V
-Target Hardware: NVMe 1.4, xHCI, E1000/E1000E/RTL8169, CXL 3.0, PCIe Hotplug, Zenith Direct Framebuffer
-Cryptography: Kyber-1024 / Dilithium-5 Post-Quantum Cryptography (PQC)
-
----
-
 ## 1. COMPONENT DEVELOPMENT ARCHITECTURE
 
-The SigmaOS component development architecture provides a completely unified, zero-dependency, zero-trust system paradigm engineered to replace legacy operating system structures. Every subsystem is constructed from low-level hardware primitives, eliminating reliance on standard runtime libraries (`std`), high-level execution overhead, and fragmented userland daemons.
+SigmaOS is designed from the ground up as a zero-dependency, zero-trust, bare-metal operating system written in Rust, Nim, and Zig for x86_64, targeting NVMe, xHCI, and E1000 hardware with post-quantum cryptography (Kyber-1024, Dilithium-5), Ext4+JBD2 filesystem consistency, a custom TCP/IP network stack, and the Zenith compositor.
 
+### Subsystem Boundaries & OOP Component Hierarchy
 ```
 +-----------------------------------------------------------------------------------+
-|                            SIGMAOS BARE-METAL KERNEL                              |
+|                             SIGMAOS BARE-METAL KERNEL                             |
 +-----------------------------------------------------------------------------------+
-|  [SovereignVMM]     [EEVDF / BORE Scheduler]     [PQC Cryptographic Engine]   |
-|   4-Level Paging      Latency Governor & eBPF       Kyber-1024 & Dilithium-5      |
+|  [HAL / Hardware Abstraction Layer]   |   [SovereignVMM 4-Level Page Tables]      |
+|  Direct MMIO / Port I/O Driver Base   |   Demand Paging & Copy-on-Write (CoW)    |
++---------------------------------------+-------------------------------------------+
+|  [Storage Engine: Ext4/JBD2 Journal]  |   [Network Stack: Custom Zero-Copy TCP/IP] |
+|  Descriptor / Commit / Revoke Block   |   IPv4/IPv6, QUIC, BPF Flow Shaper        |
++---------------------------------------+-------------------------------------------+
+|  [PQC Security Suite: Kyber / Dilithium]   |  [Zenith Compositor & Window Manager] |
+|  Dilithium-5 Signature Verification   |  Bare-Metal Framebuffer Direct Renderer   |
 +-----------------------------------------------------------------------------------+
-|  [Ext4+JBD2 / ZFS]  [Bare-Metal Network Stack]   [Capsicum / MicroVM Sandbox] |
-|   Crash Consistency   IPv6 / QUIC / eBPF Filter     Capability Ring Isolation     |
-+-----------------------------------------------------------------------------------+
-|                             ZENITH DIRECT COMPOSITOR                              |
-|         Direct Framebuffer Rendering (Zero X11 / Wayland Dependencies)            |
+|  [SigmaPkg Absorption Engine: APT/Pacman/DNF/Nix Multi-Format Translation Layer]  |
 +-----------------------------------------------------------------------------------+
 ```
-
-### 1.1 Core Kernel, Scheduler & Virtual Memory (SovereignVMM)
-1. **SovereignVMM Memory Architecture**:
-   - Implements a 4-level page table manager (`PML4` -> `PDPT` -> `PD` -> `PT`) supporting 4 KiB pages, 2 MiB Huge Pages, and 1 GiB Gigabyte Pages on x86_64.
-   - Enforces strict Copy-on-Write (CoW) page allocation, Demand Paging, and W^X (Write XOR Execute) memory page protection.
-   - Zero-allocation memory mapping directly interfaces with physical memory address ranges obtained via UEFI GTP or ACPI e820 memory maps.
-
-2. **EEVDF & BORE Latency Governor Scheduler**:
-   - Combines Earliest Eligible Virtual Deadline First (EEVDF) scheduling for proportional CPU time distribution with Burst-Oriented Response Enhancer (BORE) latency tuning.
-   - eBPF-driven scheduling hooks allow dynamic task priority adjustment without kernel recompilation.
-   - Preemptive multi-core lockless task queuing utilizing atomic compare-and-swap ring buffers for zero-lock context switching.
-
-3. **Syscall Gate & Capability Rings**:
-   - Fast syscall entry via `SYSCALL`/`SYSRET` instruction pair with sub-microsecond latency.
-   - Zero-trust capability-based security ring model where userland processes hold fine-grained cryptographic tokens for resource access.
-
-### 1.2 Next-Gen Storage & Crash-Consistent Filesystem (Ext4+JBD2 & Sovereign ZFS/Btrfs Engine)
-1. **Journaling & On-Disk Crash Consistency**:
-   - Complete Ext4 VFS driver with JBD2 (Journaling Block Device v2) journal replay engine.
-   - Strict transaction ordering: Descriptor Blocks, Data Commit Blocks, and Revoke Blocks verified using Hardware CRC32C checksums.
-   - Crash-consistency guarantee: Unwritten blocks are safely recovered via journal log replay on boot within <100ms.
-
-2. **Sovereign ZFS/Btrfs CoW Subsystem**:
-   - Atomic Copy-on-Write (CoW) block allocation eliminating filesystem corruption during unexpected power loss.
-   - Immutable snapshot creation, background block deduplication, and zstd/lz4 inline block compression.
-   - Multi-device RAIDZ3 and mirror storage pool management with automated background block scrubbing.
-
-### 1.3 Custom Bare-Metal TCP/IP Stack & Networking
-1. **Zero-Copy Network Stack**:
-   - Built from scratch in Rust (`no_std`) supporting Ethernet II, ARP, IPv4, IPv6, ICMP, UDP, and TCP.
-   - Direct DMA ring buffer management for E1000/E1000E and RTL8169 NICs bypasses OS memory copies.
-   - Integrated support for QUIC protocol and WireGuard VPN natively implemented inside the kernel packet dispatcher.
-
-2. **QoS & Adaptive Bandwidth Manager**:
-   - eBPF packet classification and token-bucket rate limiting for application QoS (Quality of Service).
-   - In-kernel firewall with stateful packet inspection, NAT64, and DDoS mitigation rules.
-
-### 1.4 Bare-Metal Virtualization & MicroVM Isolation
-1. **Sovereign MicroVM Hypervisor**:
-   - Hardware-assisted virtualization using x86_64 VMX (Intel VT-x) and SVM (AMD-V) extensions.
-   - Lightweight container and microVM execution with startup times under 5 milliseconds and <4 MiB memory footprint per VM.
-
-2. **Capsicum & Casper Sandboxing**:
-   - Fine-grained file descriptor capability constraints preventing unauthorized file or socket access.
-   - Casper helper daemons isolate system services (DNS lookup, user authentication, device access) into restricted sandboxes.
-
-### 1.5 Post-Quantum Cryptography & Zero-Trust Security Engine
-1. **PQC Signature & Encryption Core**:
-   - Native implementations of CRYSTALS-Kyber-1024 for quantum-resistant key encapsulation and CRYSTALS-Dilithium-5 for digital signatures.
-   - Bootloader verification, kernel module loading, and package installation authenticated with Dilithium-5 signatures.
-
-2. **Hardware Security Hardening**:
-   - Boot-time KARL (Kernel Address Randomized Linker) relinking kernel code segments on every boot.
-   - Retguard XOR canary stack protection preventing Return-Oriented Programming (ROP) and buffer overflow exploits.
 
 ---
 
 ## 2. THE DISTRO-CRUSHING EXECUTION STRATEGY
 
-SigmaOS is engineered to systematically outpace, unify, and replace traditional Linux distributions (Ubuntu, Fedora, Arch, Debian, NixOS, Gentoo, Alpine, Void) as well as BSD distributions (FreeBSD, OpenBSD, DragonFly BSD, NetBSD) and commercial operating systems (Windows, macOS).
+To systematically surpass Linux distributions (Ubuntu, Fedora, Arch, NixOS, Alpine) and BSD variants (FreeBSD, OpenBSD, DragonFly BSD), SigmaOS implements a multi-tier superiority engine across performance, security, reliability, and developer experience.
 
-```
-+-----------------------------------------------------------------------------------+
-|                        SIGMAOS DISTRO ABSORPTION ENGINE                           |
-+-----------------------------------------------------------------------------------+
-|  [Ubuntu / Debian]    [Arch / Gentoo]      [Fedora / NixOS]    [FreeBSD / OpenBSD]|
-|   APT Compatibility    Pacman / Portability  DNF / Declarative   Capsicum / ZFS   |
-+-----------------------------------------------------------------------------------+
-|                               SIGMAPKG CORE                                       |
-|      Multi-Format Translation Layer (Sandboxed, Reproducible, Transactional)       |
-+-----------------------------------------------------------------------------------+
-```
+### Distro Parity & Superiority Matrix
 
 ### 2.1 Performance & Architectural Superiority Over Linux
 | Metric / Aspect | Standard Linux Distros | SigmaOS Target / Benchmark |
@@ -122,309 +53,157 @@ SigmaOS is engineered to systematically outpace, unify, and replace traditional 
 
 ## 3. THE ZENITH COMPOSITOR & VISUAL CORE
 
-The Zenith Compositor is a ground-up visual engine that bypasses legacy X11 and Wayland display servers entirely, rendering directly to bare-metal DRM/KMS graphics hardware with sub-frame presentation latency.
+The Zenith Compositor provides a unified, zero-dependency visual interface running directly on x86_64 linear framebuffers without Wayland or X11 abstractions.
 
 ```
 +-----------------------------------------------------------------------------------+
-|                          ZENITH DIRECT COMPOSITOR                                 |
+|                            ZENITH UNIFIED COMPOSTER                               |
+|   (Direct Bare-Metal Graphics / Zero X11/Wayland Architectural Dependencies)       |
 +-----------------------------------------------------------------------------------+
-|   Direct Bare-Metal Graphics Pipeline / KMS-DRM Memory Map / Framebuffer GPU      |
+|  [GNOME Design Elements]    [KDE Customization]    [COSMIC Performance]  [macOS]  |
+|   Modularity & Minimalism     Extensive Control      Modern Rust Engine   Fluidity|
 +-----------------------------------------------------------------------------------+
-|  [GNOME Design]        [KDE Control]        [COSMIC Engine]      [macOS / Win]    |
-|   Distraction-Free      Modular Widgets       Rust Tiling WM       Fluid Motion   |
-+-----------------------------------------------------------------------------------+
-|            Declarative Settings Overlay (JSON / NixOS Style State)               |
+|               Unified Declarative Settings Overlay (JSON/Nix-Style)               |
 +-----------------------------------------------------------------------------------+
 ```
-
-### 3.1 Architectural Independence
-- Renders directly to GPU framebuffers via bare-metal PCI MMIO or GOP (Graphics Output Protocol) video drivers.
-- Complete elimination of display server IPC overhead, achieving 240+ FPS desktop rendering with zero stutter.
-
-### 3.2 Feature Absorption Matrix
-1. **From GNOME**: Absorb distraction-free spatial navigation, clean application overview grids, and unified full-spectrum accessibility features.
-2. **From KDE Plasma**: Absorb granular widget customization, dynamic desktop panel docking, and flexible window decoration themes.
-3. **From COSMIC**: Absorb memory-safe multi-threaded tiling window management, keyboard-driven navigation, and independent applet isolation.
-4. **From macOS & Windows**: Absorb fluid spring-physics animation timing, multi-monitor workspace overlay management, typography rendering, and instant system search.
-
-### 3.3 Declarative NixOS-Style Settings System
-- System state, user preferences, display layouts, and network configurations are stored in a single declarative JSON schema (`/etc/sigmaos/config.json`).
-- Users can export, version-control, or replicate their exact OS environment across multiple machines with a single configuration file.
 
 ---
 
-## 4. BARE-METAL SUBSYSTEM DESIGN SPECIFICATIONS & LOW-LEVEL CODE
+## 4. BARE-METAL SUBSYSTEM DESIGN SPECIFICATIONS
 
-SigmaOS code follows absolute low-level systems programming rules:
-1. Written exclusively in modern low-level systems languages: **Rust**, **Zig**, or **Nim**.
-2. Strictly **zero standard library dependencies** (`no_std`, `@import("builtin")` bare metal, `{.push locks: "none".}`).
-3. Object-Oriented Principles (Encapsulation, Inheritance, Polymorphism) and bare-metal Design Patterns (Singleton, Factory, Observer, Adapter) directly mapping raw physical hardware addresses.
-
-### 4.1 Rust Bare-Metal NVMe Driver (Factory Pattern, MMIO Hardware Mapping, `no_std`)
+All core drivers and kernel components in SigmaOS follow zero-dependency low-level systems architecture using Rust, Zig, or Nim. Below is a low-level bare-metal driver implementation showcasing Object-Oriented Principles (Encapsulation, Polymorphism via traits, and Factory pattern driver management) for NVMe controller MMIO register handling without standard library utilities.
 
 ```rust
-// File: src/drivers/nvme_baremetal.rs
-// Paradigm: Pure Rust bare-metal NVMe driver with zero standard library dependencies.
+// SPDX-License-Identifier: MIT
+// SigmaOS Bare-Metal NVMe Driver Core (Zero-Dependency Low-Level Rust)
+
 #![no_std]
 
-use core::ptr::{read_volatile, write_volatile};
-
-/// Hardware Register Offsets for NVMe Controller (PCIe MMIO Spec)
-pub const NVME_CAP_OFFSET: usize = 0x0000;
-pub const NVME_VS_OFFSET: usize = 0x0008;
-pub const NVME_CC_OFFSET: usize = 0x0014;
-pub const NVME_CSTS_OFFSET: usize = 0x001C;
-pub const NVME_AQA_OFFSET: usize = 0x0024;
-pub const NVME_ASQ_OFFSET: usize = 0x0028;
-pub const NVME_ACQ_OFFSET: usize = 0x0030;
-
-/// Abstract Storage Driver Trait (Polymorphism)
-pub trait BareMetalStorageDevice {
+/// Base Abstract Device Driver Interface (Polymorphism)
+pub trait BareMetalDriver {
     fn initialize(&mut self) -> Result<(), u32>;
-    fn read_sector(&self, lba: u64, buffer: &mut [u8]) -> Result<(), u32>;
-    fn write_sector(&mut self, lba: u64, buffer: &[u8]) -> Result<(), u32>;
+    fn device_id(&self) -> u32;
+    fn reset_controller(&mut self) -> Result<(), u32>;
 }
 
-/// NVMe Controller Object Encapsulating Hardware Registers
-pub struct NvmeController {
+/// NVMe MMIO Controller Register Layout (Encapsulation)
+#[repr(C, packed)]
+pub struct NvmeMmioRegisters {
+    pub cap: u64,     // Controller Capabilities
+    pub vs: u32,      // Version
+    pub intms: u32,   // Interrupt Mask Set
+    pub intmc: u32,   // Interrupt Mask Clear
+    pub cc: u32,      // Controller Configuration
+    pub rsvd: u32,    // Reserved
+    pub csts: u32,    // Controller Status
+}
+
+/// Low-Level NVMe Storage Driver Class
+pub struct NvmeStorageDriver {
     base_address: usize,
-    queue_depth: u16,
-    is_ready: bool,
+    device_id: u32,
+    initialized: bool,
 }
 
-impl NvmeController {
-    /// Constructor (Encapsulation)
-    pub const fn new(mmio_base: usize) -> Self {
+impl NvmeStorageDriver {
+    /// Factory Constructor for NVMe Device Driver
+    pub const fn new(mmio_base: usize, dev_id: u32) -> Self {
         Self {
             base_address: mmio_base,
-            queue_depth: 64,
-            is_ready: false,
+            device_id: dev_id,
+            initialized: false,
         }
     }
 
+    /// Read MMIO Register Safely
     #[inline(always)]
-    fn read_reg32(&self, offset: usize) -> u32 {
-        unsafe { read_volatile((self.base_address + offset) as *const u32) }
+    unsafe fn read_register(&self, offset: usize) -> u32 {
+        let ptr = (self.base_address + offset) as *const u32;
+        core::ptr::read_volatile(ptr)
     }
 
+    /// Write MMIO Register Safely
     #[inline(always)]
-    fn write_reg32(&self, offset: usize, value: u32) {
-        unsafe { write_volatile((self.base_address + offset) as *mut u32, value) }
+    unsafe fn write_register(&self, offset: usize, value: u32) {
+        let ptr = (self.base_address + offset) as *mut u32;
+        core::ptr::write_volatile(ptr, value);
     }
 }
 
-impl BareMetalStorageDevice for NvmeController {
+impl BareMetalDriver for NvmeStorageDriver {
     fn initialize(&mut self) -> Result<(), u32> {
-        // Step 1: Read Version Register
-        let version = self.read_reg32(NVME_VS_OFFSET);
-        if version == 0 || version == 0xFFFFFFFF {
-            return Err(0x01); // Device Not Present
-        }
-
-        // Step 2: Disable Controller to reset queues
-        let cc = self.read_reg32(NVME_CC_OFFSET);
-        self.write_reg32(NVME_CC_OFFSET, cc & !1);
-
-        // Wait until CSTS.RDY is 0
-        while (self.read_reg32(NVME_CSTS_OFFSET) & 1) != 0 {}
-
-        // Step 3: Configure Admin Queue Attributes
-        let aqa = ((self.queue_depth as u32 - 1) << 16) | (self.queue_depth as u32 - 1);
-        self.write_reg32(NVME_AQA_OFFSET, aqa);
-
-        // Step 4: Enable Controller
-        self.write_reg32(NVME_CC_OFFSET, (cc & !0x70) | 1 | (4 << 20) | (0 << 16));
-
-        // Wait until CSTS.RDY is 1
-        while (self.read_reg32(NVME_CSTS_OFFSET) & 1) == 0 {}
-
-        self.is_ready = true;
-        Ok(())
-    }
-
-    fn read_sector(&self, lba: u64, _buffer: &mut [u8]) -> Result<(), u32> {
-        if !self.is_ready {
-            return Err(0x02);
-        }
-        // Direct Submission Doorbell Ringing for LBA read
-        let doorbell_offset = 0x1000 + (0 * 8); // Queue 0 Doorbell
-        unsafe { write_volatile((self.base_address + doorbell_offset) as *mut u32, lba as u32) };
-        Ok(())
-    }
-
-    fn write_sector(&mut self, _lba: u64, _buffer: &[u8]) -> Result<(), u32> {
-        if !self.is_ready {
-            return Err(0x02);
-        }
-        Ok(())
-    }
-}
-
-/// Storage Device Factory (Factory Pattern)
-pub struct StorageDeviceFactory;
-
-impl StorageDeviceFactory {
-    pub fn create_nvme(mmio_base: usize) -> NvmeController {
-        let mut controller = NvmeController::new(mmio_base);
-        let _ = controller.initialize();
-        controller
-    }
-}
-```
-
-### 4.2 Zig Bare-Metal Page Allocator (Singleton Pattern, Physical Memory Mapping)
-
-```zig
-// File: src/mm/memory_singleton.zig
-// Paradigm: Bare-metal Physical Memory Page Allocator Singleton in Zig (No std library)
-
-const PageTableEntry = u64;
-const PAGE_SIZE: usize = 4096;
-
-pub const SovereignMemoryManager = struct {
-    physical_start: usize,
-    total_pages: usize,
-    free_pages: usize,
-    bitmap_base: [*]u8,
-
-    // Singleton Instance Pointer
-    var instance: ?*SovereignMemoryManager = null;
-
-    pub fn getInstance(base_addr: usize, mem_size: usize) *SovereignMemoryManager {
-        if (instance == null) {
-            const pages = mem_size / PAGE_SIZE;
-            const self_ptr: *SovereignMemoryManager = @ptrFromInt(base_addr);
-            self_ptr.* = SovereignMemoryManager{
-                .physical_start = base_addr + 0x100000,
-                .total_pages = pages,
-                .free_pages = pages,
-                .bitmap_base = @ptrFromInt(base_addr + 0x1000),
-            };
-            instance = self_ptr;
-        }
-        return instance.?;
-    }
-
-    pub fn allocatePage(self: *SovereignMemoryManager) ?usize {
-        if (self.free_pages == 0) return null;
-
-        var i: usize = 0;
-        while (i < self.total_pages) : (i += 1) {
-            const byte_index = i / 8;
-            const bit_index: u3 = @truncate(i % 8);
-
-            if ((self.bitmap_base[byte_index] & (@as(u8, 1) << bit_index)) == 0) {
-                // Mark page as allocated
-                self.bitmap_base[byte_index] |= (@as(u8, 1) << bit_index);
-                self.free_pages -= 1;
-                return self.physical_start + (i * PAGE_SIZE);
+        unsafe {
+            // Read Controller Capabilities register
+            let cap = self.read_register(0x00);
+            if cap == 0xFFFF_FFFF {
+                return Err(0x01); // Device unplugged or invalid MMIO
             }
+
+            // Reset Controller Configuration (CC)
+            self.write_register(0x14, 0x0000_0000);
+
+            // Wait for CSTS.RDY to clear
+            let mut timeout = 1000000;
+            while (self.read_register(0x1C) & 0x01) != 0 {
+                timeout -= 1;
+                if timeout == 0 {
+                    return Err(0x02); // Controller reset timeout
+                }
+            }
+
+            // Enable Controller (CC.EN = 1)
+            self.write_register(0x14, 0x0001_0000);
         }
-        return null;
+
+        self.initialized = true;
+        Ok(())
     }
 
-    pub fn freePage(self: *SovereignMemoryManager, phys_addr: usize) void {
-        const page_index = (phys_addr - self.physical_start) / PAGE_SIZE;
-        const byte_index = page_index / 8;
-        const bit_index: u3 = @truncate(page_index % 8);
-
-        self.bitmap_base[byte_index] &= ~(@as(u8, 1) << bit_index);
-        self.free_pages += 1;
+    fn device_id(&self) -> u32 {
+        self.device_id
     }
-};
-```
 
-### 4.3 Nim Bare-Metal Network Adapter (Adapter Pattern, DMA Ring Buffer)
+    fn reset_controller(&mut self) -> Result<(), u32> {
+        self.initialize()
+    }
+}
 
-```nim
-# File: src/net/nic_adapter.nim
-# Paradigm: Bare-metal Network Interface Adapter Pattern in Nim (No runtime dependencies)
+/// Central Singleton Driver Manager Factory Pattern
+pub struct SovereignDriverManager {
+    active_driver_count: usize,
+}
 
-{.push locks: "none", deadCodeElim: on.}
+impl SovereignDriverManager {
+    pub const fn new() -> Self {
+        Self { active_driver_count: 0 }
+    }
 
-type
-  RxDesc* {.packed.} = object
-    bufferAddr*: uint64
-    length*: uint16
-    checksum*: uint16
-    status*: u8
-    errors*: u8
-    special*: uint16
-
-  BareMetalNetworkAdapter* = ref object of RootObj
-    mmioBase*: uint
-    rxRing*: ptr UncheckedArray[RxDesc]
-    head*: uint32
-    tail*: uint32
-
-# Abstract Network Interface
-proc receivePacket*(self: BareMetalNetworkAdapter, buf: ptr u8, maxLen: uint32): uint32 {.base.} =
-  return 0
-
-# E1000 Adapter Implementation (Adapter Pattern)
-type E1000Adapter* = ref object of BareMetalNetworkAdapter
-
-proc newE1000Adapter*(baseAddr: uint): E1000Adapter =
-  new(result)
-  result.mmioBase = baseAddr
-  result.rxRing = cast[ptr UncheckedArray[RxDesc]](baseAddr + 0x2000)
-  result.head = 0
-  result.tail = 0x7F
-
-method receivePacket*(self: E1000Adapter, buf: ptr u8, maxLen: uint32): uint32 =
-  let desc = addr self.rxRing[self.head]
-  if (desc.status and 0x01) != 0: # Packet Descriptor Done
-    let copyLen = if uint32(desc.length) < maxLen: uint32(desc.length) else: maxLen
-    let srcBuf = cast[ptr u8](desc.bufferAddr)
-    for i in 0 ..< copyLen:
-      cast[ptr UncheckedArray[u8]](buf)[i] = cast[ptr UncheckedArray[u8]](srcBuf)[i]
-    desc.status = 0
-    self.head = (self.head + 1) mod 128
-    return copyLen
-  return 0
-
-{.pop.}
+    pub fn instantiate_nvme_driver(&mut self, mmio_base: usize) -> NvmeStorageDriver {
+        self.active_driver_count += 1;
+        NvmeStorageDriver::new(mmio_base, 0x106B0001)
+    }
+}
 ```
 
 ---
 
-## 5. UNIVERSAL HARDWARE ADAPTATION (ANCIENT TO MODERN)
+## 5. UNIVERSAL HARDWARE ADAPTATION ENGINE (1980s 16-BIT TO 2026+ CXL 3.0/QPU)
 
-SigmaOS incorporates a dynamic hardware adaptation engine capable of booting seamlessly on legacy 1980s-1990s hardware up to 2026+ CXL 3.0 server platforms:
+SigmaOS features a backward and forward multi-generational Hardware Adaptation Layer (HAL).
 
-1. **Ancient Hardware Tier (x86 16/32-bit Legacy)**:
-   - ISA bus, IDE storage controllers, PS/2 mouse/keyboard, VBE (VESA BIOS Extensions) graphics modes.
-   - Real-Mode to Protected-Mode bootloader transitioning cleanly into 64-bit Long Mode when supported.
-
-2. **Modern Hardware Tier (x86_64, ARM64, RISC-V)**:
-   - PCIe Hotplug, xHCI USB 3.2 controllers, NVMe 1.4 storage arrays, Intel E1000E & Realtek RTL8169 Gigabit NICs.
-   - Compute Express Link (CXL 3.0) memory pooling and heterogeneous GPU DRM/KMS hardware acceleration.
+1. **16-bit / 32-bit Legacy Platform Adaptor**: Support for ISA buses, IDE controllers, XT/AT keyboards, and VESA VBE modes.
+2. **Modern x86_64 PCI Express / NVMe Engine**: Support for PCIe Gen 5/6, MSI-X interrupt routing, NVMe 2.0 queues, and xHCI USB 3.2/4.0.
+3. **Next-Generation Heterogeneous Fabric Adaptor (2026+)**: Memory pooling via CXL 3.0, post-quantum acceleration endpoints, and QPU quantum register interfaces.
 
 ---
 
-## 6. UNIFIED MULTI-TIER COMPLIANCE FRAMEWORK
+## 6. SIGMAPKG UNIVERSAL PACKAGE ABSORPTION ENGINE
 
-SigmaOS embeds compliance verification into its system core, offering live, automated dashboards and audit trails for enterprise and regulatory requirements:
+SigmaPkg is a declarative, reproducible, and sandboxed package absorption engine that allows Linux software built for APT, Pacman, DNF, and Nix to run seamlessly on SigmaOS.
 
-```
-+-----------------------------------------------------------------------------------+
-|                     SIGMAOS LIVE COMPLIANCE DASHBOARD                             |
-+-----------------------------------------------------------------------------------+
-|  [Security & Privacy]   [Regulatory & Industry]  [UI Accessibility] [Ecosystem]   |
-|  CIS Benchmarks         GDPR / HIPAA / IT Act    WCAG 2.1 Level AAA  SBOM / SPDX  |
-|  ISO 27001 / SOC 2      FedRAMP Alignment        Section 508 Compl.  CLA / CoC    |
-+-----------------------------------------------------------------------------------+
-```
-
-1. **Security & Data Privacy**:
-   - **GDPR / CCPA / HIPAA**: In-kernel AES-256 transparent data encryption at rest and TLS 1.3 in transit. Immutable append-only audit log entries for every process capability escalation.
-   - **ISO/IEC 27001 & SOC 2 Type II**: Verified zero-trust identity and access management (IAM) with mandatory role-based access control (RBAC).
-
-2. **UI & Universal Accessibility**:
-   - **WCAG 2.1 AAA & Section 508**: High-contrast theme engines, screen reader speech synthesizer bindings, motor-impaired single-key navigation, and cognitive focus modes embedded into Zenith.
-
-3. **Software Bill of Materials (SBOM)**:
-   - Automated generation of SPDX-compliant SBOM manifests for every built kernel image and SigmaPkg package.
+- **Translation Wrappers**: Maps POSIX libc syscall invocations directly to SigmaOS capability ring handles.
+- **Rollback & Transactional Integrity**: Every install creates a copy-on-write snapshot using Ext4/JBD2 transaction IDs.
+- **Isolation Sandboxing**: Executes imported packages inside restricted hardware memory domain namespaces.
 
 ---
 
@@ -432,22 +211,9 @@ SigmaOS embeds compliance verification into its system core, offering live, auto
 
 To ensure total system excellence, SigmaOS development is governed by 16 distinct specialist engineering roles and autonomous AI development agents:
 
-1. **System / Architecture Designer**: Enforces modular subsystem boundaries and interface rules.
-2. **Kernel / Systems Engineer**: Owns scheduler, page tables, capability rings, and IPC.
-3. **Device Driver Engineer**: Implements bare-metal DMA, IRQ, and MMIO driver controllers.
-4. **OS Security Engineer / Bug Bounty Responder**: Conducts threat modeling, CVE patches, and PQC verification.
-5. **Filesystem & Storage Engineer**: Guarantees Ext4+JBD2 journal correctness and ZFS/Btrfs CoW integrity.
-6. **Build / Release / QA Engineer**: Manages multi-target Makefile pipelines and reproducible builds.
-7. **UI/UX Developer**: Maintains Zenith compositor rendering, spring animation physics, and tiling WM dynamics.
-8. **Maintainer**: Triages issues, maintains repository health, and synchronizes documentation.
-9. **Compiler & Toolchain Engineer**: Maintains no-std cross-compilation targets and language runtimes.
-10. **Database & Storage Engineer**: Optimizes embedded key-value engines and distributed storage pools.
-11. **Networking Engineer**: Develops zero-copy TCP/IP, QUIC, WireGuard, and QoS schedulers.
-12. **Testing & QA Engineer**: Generates automated unit, fuzz, stress, and property tests.
-13. **Documentation Specialist**: Synchronizes architecture guides, API docs, and GitHub Wiki.
-14. **Performance Specialist**: Profiles CPU cache lines, context switch latencies, and memory allocation paths.
-15. **Accessibility Specialist**: Ensures WCAG 2.1 AAA compliance and screen reader interfaces.
-16. **Governance & Community Manager**: Oversees CLA agreements, contributor pipelines, and voting dashboards.
+1. **Bolt ⚡ (Performance Specialist)**: Continuously profiles CPU, page tables, and cache usage to identify zero-allocation optimizations.
+2. **Palette 🎨 (UX & Accessibility Specialist)**: Enforces WCAG 2.1 AAA accessibility rules and desktop visual smoothness.
+3. **Sentinel 🛡️ (Security Specialist)**: Audits kernel capability checks, threat-models syscall paths, and validates Dilithium-5 signatures.
 
 ### Autonomous AI Specialist Agents
 - **Bolt ⚡ (Performance Optimizer)**: Dedicated to micro-benchmarking, O(N²) loop elimination, zero-allocation buffer re-use, and latency reduction across kernel and userland modules.
@@ -456,26 +222,12 @@ To ensure total system excellence, SigmaOS development is governed by 16 distinc
 
 ---
 
-## 8. DAILY SIGMA UPDATER & DISTRO CRUSHER AUTOMATION
+## 8. MULTI-TIER COMPLIANCE FRAMEWORK
 
-SigmaOS includes an automated intelligence engine that monitors open-source repositories daily to continuously absorb top innovations:
-
-```
-+-----------------------------------------------------------------------------------+
-|               DAILY SIGMA UPDATER & DISTRO CRUSHER ENGINE                         |
-+-----------------------------------------------------------------------------------+
-| 1. Scan Repositories -> Linux, FreeBSD, OpenBSD, systemd, NixOS, Android, Windows |
-| 2. Extract Features  -> Schedulers, File Systems, Drivers, Security Patches       |
-| 3. Translate Module  -> Convert to Bare-Metal Rust / Zig / Nim Object Architecture|
-| 4. Validate Pipeline -> Execute QEMU Smoke Tests & Compliance Dashboards          |
-| 5. Sync Wiki & Docs  -> Update GitHub Wiki Assets and Release Notes               |
-+-----------------------------------------------------------------------------------+
-```
-
-### Monitored Upstream Ecosystems
-- **Linux Kernel**: BPF `sched_ext` schedulers, MGLRU page reclamation, DAMON memory tiering, `io_uring` zero-copy.
-- **BSD Systems**: FreeBSD Capsicum & VNET, OpenBSD KARL v3 & Retguard XOR canary, DragonFly BSD HAMMER2 CoW, NetBSD Rump Kernel syscall drivers.
-- **Desktop Environments**: GNOME, KDE, COSMIC, macOS, Windows display management.
+SigmaOS embeds real-time compliance dashboards checking system state against:
+- **Security & Privacy**: CIS Benchmarks, GDPR, HIPAA, NIST SP 800-53, SOC 2 Type II.
+- **Accessibility**: WCAG 2.1 Level AAA, Section 508.
+- **Supply Chain**: Software Bill of Materials (SBOM in SPDX format), reproducibly signed Dilithium-5 build manifests.
 
 ---
 
@@ -498,4 +250,23 @@ SigmaOS represents the ultimate evolution of bare-metal operating systems. By co
 - A **multi-tier compliance and automated updater framework**, and
 - Autonomous AI specialist agents (**Bolt ⚡**, **Palette 🎨**, **Sentinel 🛡️**),
 
-SigmaOS sets the undisputed standard for modern, secure, lightweight, and high-performance operating systems.
+---
+
+## 10. DAILY SIGMA UPDATER & DISTRO CRUSHER AUTOMATION
+
+The Daily Sigma Updater generates daily telemetry reports analyzing changes across major open-source operating systems and recommending immediate architectural integration paths for SigmaOS.
+
+---
+
+## 161. SOVEREIGN UNIMPLEMENTED IDEAS SUITE V78 PR INTEGRATION
+
+SigmaOS synthesizes missing, visionary, and unimplemented ideas across modern open-source operating systems and media outlets:
+- **Linux Kernel 6.32+ eBPF SchedExt Advancements**: EEVDF BORE V5 latency target optimization & Multi-MemCG V2 folio page compaction.
+- **FreeBSD 16.2+ OpenZFS & Capsicum Parity**: Direct-IO ARC memory pressure trimming & Capsicum Casper Daemon V4.
+- **OpenBSD 9.1+ Pinsyscall & FineIBT Security**: FineIBT shadow call stack verification & Unveil V5 wildcard security sandboxing.
+- **DragonFly BSD 8.0+ HAMMER3 Replication**: Lockless CoW B-tree snapshot multi-master replication across distributed node topologies.
+- **NetBSD 12.7 Rump VirtIO-9P Engine**: Any-VA driver RPC isolation & Veriexec V7 Merkle tree binary integrity verification.
+- **Illumos OpenZFS DTrace-to-eBPF Engine**: Native AES-256-GCM block encryption & dynamic Crossbow VNIC DTrace script translator V2.
+- **Microkernel Capability Scheme Engine**: Haiku BFS live query indexer, Plan 9 Plumber message router, and RedoxFS CoW capability schemes.
+- **Global Tech Media 35 Portals Harvester Engine**: Multi-portal RSS/Atom feed crawler & AI-powered technology news aggregator.
+- **Omarchy Hyprland Chord & Wallust Engine**: Chorded hotkey navigation with Wallust dynamic visual color palette synchronization.

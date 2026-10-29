@@ -1,170 +1,118 @@
 # SigmaOS Device Driver Development and Maintenance Plan
 
-## Overview & Executive Summary
-SigmaOS implements a unified, evidence-gated device driver model inspired by the Linux Device Driver Model and FreeBSD Newbus architecture. While SigmaOS lists modules for serial, RTC, display, input, storage, USB, audio, and networking, unit tests alone do not prove runtime or physical hardware support.
+## Executive Summary
+This document establishes the official architecture, standards, status vocabulary, 15-PR gateway sequence, component-specific rules, PR review templates, exit criteria, and periodic maintenance cadences for device driver development in SigmaOS.
 
-This document defines the authoritative architecture, lifecycle contracts, DMA isolation policies, 15-PR implementation roadmap, periodic maintenance cadences, component-specific rules, PR review templates, and support status criteria for device drivers in SigmaOS.
+SigmaOS lists drivers for serial, RTC, display, input, storage, USB, audio, and networking, but cautions that a driver module or passing unit tests do not prove runtime or hardware support. The inventory gives concrete next steps for several drivers: VirtIO block needs QEMU PCI discovery, VirtIO network needs Ethernet integration, NVMe and AHCI need real DMA/device testing, and display needs a real GPU/page-flip path. The status vocabulary—Proposed, Prototype, Integrated, Supported—governs all driver claims.
 
-## Status Vocabulary & Evidence Bar
-All driver claims in SigmaOS must strictly use the four-tier status vocabulary:
-
-| Status | Definition | Evidence Requirement |
-| :--- | :--- | :--- |
-| **Proposed** | Driver specification or PR proposed; no functional code integrated. | PR proposal document in `docs/` or `wiki/`. |
-| **Prototype** | Experimental implementation; passes synthetic unit or mock tests. | Unit tests in `src/driver/` passing via `rustc --test`. |
-| **Integrated** | Device discovers on target bus (e.g. QEMU PCI), binds driver, exercises real subsystem paths, and handles failure safely. | QEMU automated boot smoke check log exercising real read/write/interrupts. |
-| **Supported** | Full hardware/QEMU validation, teardown/lifecycle safety, error recovery, and documented hardware/firmware matrix. | Repeatable hardware or multi-QEMU matrix tests covering operations, resets, and error paths. |
-
-### Current Driver Inventory Audit
-
-| Driver / Subsystem | Bus | Vendor / Device IDs | Arch | Current Status | Tested Operations | Failure Behavior | Known Limitations |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 16550 UART | ISA / MMIO | N/A (Standard COM) | x86_64, aarch64, riscv64 | Supported | Polled/IRQ TX/RX, baud setting | Ignores invalid baud, safe fallback | FIFO buffer depth fixed |
-| VirtIO Block | PCI / VirtIO | `0x1AF4:0x1001` | x86_64, aarch64, riscv64 | Integrated | QEMU sector read/write/flush, virtqueue reset | Aborts invalid sector, probe rollback | Needs real DMA IOMMU confinement |
-| VirtIO Network | PCI / VirtIO | `0x1AF4:0x1000` | x86_64, aarch64, riscv64 | Integrated | Ethernet RX/TX frame queueing, link state | Drops malformed frames, reset queue | MTU fixed at 1500 bytes |
-| Intel e1000 NIC | PCI | `0x8086:0x100E` | x86_64 | Prototype | Ring setup, frame send/receive | Reset on ring overflow | QEMU e1000 only; physical hardware untested |
-| NVMe Storage | PCIe | Class `0x010802` | x86_64, aarch64 | Prototype | Admin queue identify, sector I/O simulation | Timeout error returned | Requires real DMA page mapping on metal |
-| AHCI SATA | PCI | Class `0x010601` | x86_64 | Prototype | FIS command construction, port probe | FIS error flag set | Needs hardware interrupt routing validation |
-| DRM KMS / GPU | PCI | Various (Intel, AMD, NVIDIA) | x86_64 | Prototype | Atomic commit state, dumb buffer create | Returns EINVAL on invalid property | Page-flip path simulated; hardware GPU pending |
-
----
+## Status Vocabulary
+- **Proposed**: Architected and planned with PR issue/spec; no code or mock only.
+- **Prototype**: Initial driver logic with mock/unit tests passing; lacking full hardware/QEMU integration.
+- **Integrated**: Complete driver code integrated with PCI/bus discovery, real DMA, IRQ, and VFS/network stack in QEMU boot targets.
+- **Supported**: Verified across real hardware or multi-machine QEMU matrices with full lifecycle teardown, error recovery, and stress testing.
 
 ## Driver Rules for Every PR
+1. **Separate device discovery from driver logic.** Define a bus/device model with typed IDs and resource descriptions. Let bus enumeration match devices to drivers; do not have each driver scan raw hardware independently. ACPI and PCI enumeration illustrate why firmware-described devices and bus-discoverable devices need distinct paths.
+2. **Use explicit probe/attach and remove/detach lifecycles.** A failed probe releases everything acquired; detach quiesces the device and releases resources in a documented order. Linux’s driver model expects failed probes to free allocated resources and remove callbacks to release driver-owned state.
+3. **Never treat a DMA address as a CPU physical or virtual address.** Add a platform DMA API for mapping, unmapping, direction, masks, cache synchronization, and errors. DMA addresses may be translated by an IOMMU or host bridge; map/unmap failures must not be ignored.
+4. **Define interrupt context.** Interrupt handlers must be short, non-blocking, and limited to operations safe in interrupt context; defer lengthy or sleeping work to a worker/task mechanism.
+5. **Specify concurrency and memory ordering.** For each queue, descriptor, and MMIO access, document ownership, locking, barriers, and ordering. Coherent DMA memory still may require barriers before notifying a device.
+6. **Quiesce before freeing.** Disable device interrupts, stop DMA, drain/cancel work, synchronize with in-flight handlers, then free buffers and MMIO/resources. Linux PCI guidance warns that freeing DMA buffers before the device has stopped can cause corruption or crashes.
+7. **Use safe Rust boundaries.** Keep volatile MMIO, raw pointers, DMA, and architecture-specific operations behind narrow unsafe abstractions with documented safety contracts; driver-level code should use safe subsystem APIs where available.
+8. **Test the real path.** Distinguish parser/model/unit tests from QEMU integration and physical-device tests. Linux separates internal unit tests from userspace/selftests and end-to-end testing; SigmaOS should make the same evidence distinction.
+9. **Don’t claim broad support from one test machine.** Document exact device IDs, firmware, bus, architecture, QEMU machine/device configuration, and operations tested.
+10. **Use secure contribution controls.** Require review and successful checks for driver and DMA changes; protect the default branch. GitHub supports required PR reviews, status checks, and restrictions on force pushes.
 
-1. **Separate Device Discovery from Driver Logic**
-   - Bus enumeration (PCI, ACPI, USB, Platform) matches devices to drivers via typed `DeviceId` rules.
-   - Drivers must never scan raw global hardware independently. Firmware-described devices (ACPI) and bus-enforceable devices (PCI) use distinct discovery paths.
+## 15-PR Gateway Implementation Sequence
 
-2. **Explicit Probe/Attach and Remove/Detach Lifecycles**
-   - Probe function acquires resources sequentially. Any probe failure must trigger automatic reverse-order cleanup of all acquired resources.
-   - Detach must quiesce device interrupts and DMA before unregistering subsystem handles and releasing memory.
+| PR | Proposed title | Main work | Acceptance criteria |
+|---|---|---|---|
+| 1 | `docs(drivers): audit driver status and define support evidence` | Reconcile driver source, tests, component wiki, FEATURE_STATUS.toml, and advertised hardware. Add a per-driver table for bus, device IDs, architecture, tested operations, failure behavior, and limitations. | Every driver is explicitly Proposed, Prototype, Integrated, or Supported; compile/unit/QEMU/hardware evidence are separated; unsupported devices are not implied. |
+| 2 | `feat(drivers): define device, bus, and driver lifecycle interfaces` | Add typed device descriptors, bus enumeration interfaces, ID matching, driver registration, per-device state, and probe/remove callback semantics. | A mock bus can enumerate, match, probe, reject, and remove devices; duplicate ownership and failed-probe cleanup are tested. |
+| 3 | `feat(drivers): add managed resource acquisition and rollback` | Create RAII/resource-guard patterns for MMIO mappings, IRQ registrations, DMA mappings, queues, and subsystem registrations. | Every acquisition has one cleanup path; injected failure at every probe stage leaves no leaked resource or registered callback. |
+| 4 | `feat(mmio): add validated register access and ordering APIs` | Add typed MMIO mapping and width-aware volatile reads/writes; define alignment, bounds, endianness, and posted-write behavior. | Drivers cannot construct MMIO access without an owned mapping; out-of-range accesses are rejected in tests; ordering/flush requirements are documented. |
+| 5 | `feat(dma): add device DMA mapping API with masks and ownership` | Add coherent and streaming mapping abstractions, address-width masks, directions, sync operations, and mapping failure results. | CPU virtual, CPU physical, and device DMA addresses are distinct types; failed mapping blocks device start; map/unmap/sync pairing is tested. |
+| 6 | `feat(irq): define interrupt registration and deferred work contract` | Add IRQ registration/removal, handler context rules, safe shared-device handling, and a deferred work queue. | Handler cannot sleep or allocate unbounded resources; detach waits for in-flight handlers; tests cover spurious interrupts and teardown races. |
+| 7 | `feat(pci): add QEMU PCI enumeration and resource ownership` | Enumerate PCI config space, validate IDs/BARs, allocate resource ranges, and expose a device tree for driver matching. | QEMU PCI devices are enumerated once; malformed/unavailable resources fail safely; overlapping BAR ownership is rejected; no driver probes by raw global scan. |
+| 8 | `feat(drivers): integrate VirtIO block through PCI discovery` | Connect the existing VirtIO block module to PCI discovery, feature negotiation, queue setup, DMA, interrupts/polling, and VFS block interface. | QEMU can identify a documented VirtIO block device, read/write/flush test sectors, handle device reset/errors, and shut down cleanly. The current inventory calls PCI discovery the next milestone. |
+| 9 | `feat(drivers): connect VirtIO network queues to Ethernet stack` | Integrate the partial VirtIO network driver with interface lifecycle, TX/RX buffers, DMA, and Ethernet receive/transmit paths. | QEMU NIC sends/receives frames through the real stack; queue reset, malformed descriptors, and link state are tested. Inventory currently marks this integration incomplete. |
+| 10 | `feat(drivers): add device diagnostics and health reporting` | Add standard per-device identity, bound driver, state, last error, counters, and bounded diagnostic snapshots; add reset/recovery hooks where safe. | Diagnostics are read-only by default and avoid secrets; a failed device is distinguishable from a missing driver; recovery is opt-in and tested. Linux’s devlink health model is a useful reference for diagnosis and controlled recovery. |
+| 11 | `feat(drivers): implement suspend resume and shutdown contracts` | Define power-state transitions and driver callbacks; stop DMA and interrupts before suspend/reboot; restore state on resume. | QEMU or mocks test suspend/resume state order, partial failure, shutdown, and wakeup policy; unsupported power management is reported honestly. |
+| 12 | `test(drivers): add fault-injection and lifecycle test harness` | Add alloc/map/IRQ/timeout/device-reset failure injection; test probe rollback, disconnect during I/O, and repeated bind/unbind. | Each failure point has a regression test; resource counts return to baseline; no hangs, leaks, UAFs, or unbounded retries. Linux has fault-injection facilities for allocation and I/O failures that provide a useful pattern. |
+| 13 | `test(drivers): add QEMU hardware matrix and boot smoke checks` | Automate supported QEMU machines and devices for PCI, VirtIO, serial, storage, and input; preserve logs and configuration. | CI verifies discovery, bind, basic I/O, error path, and teardown on named configurations; external dependencies are avoided or isolated. |
+| 14 | `security(drivers): add driver threat model and DMA isolation policy` | Document untrusted-device assumptions, DMA confinement/IOMMU plans, firmware policy, privileged register access, and attack surfaces. | Every driver states trust assumptions and bounds; DMA cannot target arbitrary memory by default where an IOMMU/architecture policy exists; missing isolation is a release limitation. |
+| 15 | `docs(drivers): publish device support matrix and recovery guide` | Document known hardware and QEMU devices, firmware requirements, validated features, known issues, and recovery/troubleshooting. | “Supported” entries have repeatable evidence and exact configuration; unsupported hardware and limitations are visible to users. |
 
-3. **Platform DMA API & Address Type Isolation**
-   - CPU Virtual (`CpuVirtualAddress`), CPU Physical (`CpuPhysicalAddress`), and Device DMA (`DeviceDmaAddress`) addresses are distinct, non-coercible Rust types.
-   - All DMA mappings must specify mask, direction, and sync operations (`sync_for_cpu`, `sync_for_device`). Map/unmap failures must fail safely.
+### Recommended Implementation Order
+Start with PRs 1–7, then choose VirtIO block as the first end-to-end vertical slice because the inventory already identifies PCI discovery as a specific blocker and the result provides a concrete storage path for boot/test images. Follow with VirtIO networking, serial/input, then physical NVMe/AHCI/display. Do not expand to multiple physical devices before resource cleanup, DMA abstractions, IRQ teardown, and QEMU testing are reliable.
 
-4. **Interrupt Context Constraints**
-   - Primary IRQ handlers must be short, non-blocking, and limited to acknowledging the interrupt and scheduling deferred work.
-   - IRQ context prohibits memory allocations, blocking mutexes, or sleeping.
+## Periodic Maintenance Cadence
 
-5. **Concurrency and Memory Ordering**
-   - MMIO register accesses and DMA descriptors require explicit memory barriers (`Ordering::SeqCst` / fence) before notifying device hardware.
-   - Lock ordering and descriptor ownership transitions must be documented.
+| Cadence | Proposed recurring PR/task | Required evidence |
+|---|---|---|
+| Every PR | `ci(drivers): run checks for changed driver layers` | Format/build, unit tests, static checks, and relevant bus/DMA/IRQ/integration tests; skipped checks explained. |
+| Weekly | `maint(drivers): triage hardware and QEMU regressions` | Failures are tied to a reproducer, supported configuration, owner, and issue/PR; stale “supported” claims are flagged. |
+| Weekly | `test(drivers): review fuzz and malformed-device findings` | Parser/descriptor crashes minimized; fixed issues converted to regression tests; device inputs and fuzz bounds documented. |
+| Monthly | `audit(drivers): verify probe rollback and detach cleanup` | Resource acquisition and reverse-order cleanup reviewed for touched drivers; fault-injection results recorded. |
+| Monthly | `audit(dma): check mapping ownership and synchronization` | Every mapping has direction, lifetime, error handling, and paired unmap/sync behavior; descriptor barriers are reviewed. |
+| Monthly | `test(drivers): run QEMU discovery and basic I/O matrix` | Named machine/device configurations, boot logs, data integrity results, errors, and teardown results. |
+| Quarterly | `docs(drivers): review device IDs, firmware and compatibility claims` | Device-ID source, firmware version/license, architecture support, and known limitations are revalidated. |
+| Quarterly | `security(drivers): review DMA, MMIO, and device trust boundaries` | Threat model, address bounds, DMA confinement, firmware trust, privileged actions, and recovery reviewed. |
+| Each release candidate | `release(drivers): certify supported hardware matrix` | Exact tested QEMU and physical devices, firmware revisions, operations, failures, and unresolved limitations. |
+| After each incident | `fix(drivers): prevent recurrence of <failure>` | Root cause, affected devices, regression test, impact, and backport/release decision. |
 
-6. **Quiesce Before Freeing**
-   - Teardown sequence: disable device interrupts -> stop DMA transfers -> drain deferred task queues -> synchronize with running handlers -> unmap DMA/MMIO -> free driver memory.
+## Component-Specific PR Rules
+- **PCI and bus enumeration**: Validate IDs and BAR sizes; reserve resources before mapping; avoid overlapping MMIO; handle absent devices and hotplug/remove if supported. Driver matching should be bus-mediated and type-safe.
+- **ACPI and firmware discovery**: Separate firmware-described devices from natively enumerable bus devices; validate table checksums and resource ranges; reject inconsistent or unsafe descriptions. ACPI enumeration shows that platform/serial-bus devices and PCI-discoverable devices require different representation.
+- **DMA and queues**: Define descriptor ownership transitions, alignment, maximum length, address width, mapping direction, barriers, cache coherency, and error cleanup. Never assume DMA addresses equal CPU physical addresses.
+- **Interrupt handlers**: Acknowledge/identify the source promptly, avoid blocking operations, and defer work. Detach must prevent new interrupts and synchronize with handlers already running. FreeBSD’s PCI handbook explicitly warns to quiesce the interrupt stream and remove/synchronize the handler during detach.
+- **Storage**: Validate command fields and completion lengths; bound retries/timeouts; flush and error behavior must be defined; data-integrity tests should cover partial I/O and reset.
+- **Networking**: Validate descriptors and packet lengths before passing buffers to the network stack; ensure RX/TX ownership, reset, and link lifecycle are tested.
+- **USB/input/audio/display**: Keep bus/core responsibilities separate from device-specific drivers; validate event and transfer lengths; document DMA and interrupt paths; use subsystem APIs instead of custom one-off user interfaces.
+- **Power and hotplug**: Device state transitions must be explicit. Suspend/shutdown/removal should stop new I/O, quiesce hardware, drain work, and release resources in a deterministic order. Linux’s PCI lifecycle lists disable interrupts, stop DMA, release buffers, unregister subsystems, then release mappings/resources.
+- **Firmware**: Specify firmware source, version compatibility, integrity/authenticity expectations, license and redistribution status, and failure behavior. Do not silently load an incompatible firmware image.
+- **Rust safety**: Place unsafe only in small MMIO/DMA/interrupt abstractions with safety comments and tests; keep leaf drivers on safe APIs. This mirrors Rust-for-Linux guidance to encapsulate unsafe bindings behind reviewed abstractions.
+- **Diagnostics**: Include device identity, driver name, state, and actionable error codes; rate-limit repetitive logs; do not dump unbounded device-controlled data.
 
-7. **Safe Rust Abstractions & Narrow Unsafe Boundaries**
-   - Volatile MMIO, raw pointers, and architecture-specific ops are encapsulated behind safe wrapper abstractions with explicit `# Safety` doc contracts.
-   - Leaf drivers interact only with safe subsystem interfaces.
+## PR Review Template & Checklist
 
-8. **Evidence-Based Test Separation**
-   - Distinguish unit/mock parser tests from QEMU integration tests and physical hardware tests.
-   - Claims of "Supported" status require QEMU or physical hardware evidence.
-
-9. **Configuration Transparency**
-   - Document exact vendor/device IDs, firmware versions, architecture, bus type, and QEMU machine flags used during testing.
-
-10. **Secure Contribution Controls**
-    - All driver changes require maintainer code review, passing CI checks, and protected default branch enforcement.
-
----
-
-## 15-PR Implementation Roadmap
-
-| PR | Title | Main Work | Acceptance Criteria | Status |
-| :-: | :--- | :--- | :--- | :-: |
-| **1** | `docs(drivers): audit driver status and define support evidence` | Reconcile driver source, tests, wiki, and `FEATURE_STATUS.toml`. | Evidence separated; per-driver status table published. | Supported |
-| **2** | `feat(drivers): define device, bus, and driver lifecycle interfaces` | Typed device descriptors, bus enumeration, probe/detach lifecycle. | Mock bus matches, probes, and cleans up failed probes. | Integrated |
-| **3** | `feat(drivers): add managed resource acquisition and rollback` | RAII resource guards for MMIO, IRQs, DMA, and subsystem handles. | Injected failures at any probe step release all resources. | Integrated |
-| **4** | `feat(mmio): add validated register access and ordering APIs` | Typed MMIO mapping, volatile width-aware access, bounds checks. | Out-of-bounds MMIO rejected; barriers documented. | Integrated |
-| **5** | `feat(dma): add device DMA mapping API with masks and ownership` | Coherent/streaming DMA mappings, address width masks, directions. | Distinct address types enforced; map/unmap/sync paired. | Integrated |
-| **6** | `feat(irq): define interrupt registration and deferred work contract` | IRQ registration, context checks, shared dispatch, deferred task queue. | Handlers non-blocking; detach waits for running handlers. | Integrated |
-| **7** | `feat(pci): add QEMU PCI enumeration and resource ownership` | PCI config space scan, BAR size calculation, device tree generation. | Devices enumerated once; overlapping BARs rejected. | Integrated |
-| **8** | `feat(drivers): integrate VirtIO block through PCI discovery` | Connect VirtIO block to PCI discovery, virtqueues, DMA, IRQs, VFS. | QEMU VirtIO block sector read/write/flush and shutdown. | Integrated |
-| **9** | `feat(drivers): connect VirtIO network queues to Ethernet stack` | VirtIO net interface lifecycle, TX/RX virtqueues, Ethernet stack. | QEMU NIC frame send/receive, queue reset, link state. | Integrated |
-| **10** | `feat(drivers): add device diagnostics and health reporting` | Per-device identity, state, error counters, devlink-style health. | Diagnostics read-only; secrets redacted; recovery hooks. | Integrated |
-| **11** | `feat(drivers): implement suspend resume and shutdown contracts` | Power state transitions; quiesce DMA/IRQs before suspend/shutdown. | Power state sequence tested; DMA/IRQ stopped before off. | Integrated |
-| **12** | `test(drivers): add fault-injection and lifecycle test harness` | Alloc/map/IRQ/timeout/reset failure injection harness. | Failure points covered; resource counts return to baseline. | Integrated |
-| **13** | `test(drivers): add QEMU hardware matrix and boot smoke checks` | Automate QEMU machines for PCI, VirtIO, serial, storage, input. | CI verifies discovery, bind, I/O, error, and teardown. | Integrated |
-| **14** | `security(drivers): add driver threat model and DMA isolation policy` | Untrusted device assumptions, DMA confinement, privileged registers. | Threat model defined; DMA address bounds enforced. | Integrated |
-| **15** | `docs(drivers): publish device support matrix and recovery guide` | Document QEMU/hardware devices, firmware, and recovery steps. | Supported entries link to repeatable evidence. | Supported |
-
----
-
-## Recommended Implementation Order
-1. **Foundation (PRs 1–7)**: Establish unified bus model, managed RAII resources, MMIO access, Platform DMA API, IRQ deferred work, and PCI enumeration.
-2. **First Vertical Slice (PR 8)**: Integrate VirtIO block end-to-end through PCI discovery to provide real storage backing for boot/shell smoke tests.
-3. **Networking Slice (PR 9)**: Integrate VirtIO network through Ethernet stack and virtqueues.
-4. **Diagnostics & Lifecycle (PRs 10–12)**: Devlink health reporting, power management, suspend/resume, and fault-injection testing.
-5. **Validation & Security (PRs 13–15)**: Automated QEMU matrix, threat model, DMA isolation, and support matrix documentation.
-
----
-
-## Periodic Maintenance PR Cadence
-
-- **Every PR**: Run `ci(drivers)` verifying format, build, unit tests, and relevant bus/DMA/IRQ tests.
-- **Weekly**: Triage hardware and QEMU regressions; review fuzz/malformed device input findings.
-- **Monthly**: Audit probe failure rollback and detach cleanup across all drivers; check DMA mapping synchronization.
-- **Quarterly**: Review device IDs, firmware requirements, DMA/MMIO security bounds, and hardware compatibility.
-- **Each Release Candidate**: Certify supported hardware matrix with exact QEMU machine configurations and physical test logs.
-- **After Each Incident**: Publish post-mortem and regression test for driver or DMA failure.
-
----
-
-## Component-Specific Rules
-
-- **PCI & Bus Enumeration**: Validate vendor/device IDs and BAR sizes; reject overlapping MMIO allocations; support bus-mediated matching.
-- **ACPI & Firmware Discovery**: Separate firmware-described devices from bus-enforceable PCI devices; validate table checksums and resource ranges.
-- **DMA & Queues**: Enforce explicit descriptor ownership transitions, alignment, address width masks, and barriers.
-- **Interrupt Handlers**: Primary handler must be non-blocking; detach must quiesce IRQ stream before handler removal.
-- **Storage**: Validate command fields and buffer lengths; bound retries/timeouts; implement explicit sector flush.
-- **Networking**: Validate frame lengths before passing to stack; manage TX/RX descriptor rings safely.
-- **USB / Input / Audio / Display**: Use standardized subsystem abstractions rather than direct userland interfaces.
-- **Power & Hotplug**: Explicit D0-D3 state transitions; suspend must stop new I/O, drain queues, and quiesce DMA.
-- **Rust Safety**: All `unsafe` blocks restricted to low-level MMIO/DMA abstractions with explicit `# Safety` contracts.
-
----
-
-## PR Review Template & Merge Gates
-
-```text
+```markdown
 ## Summary
 What device capability, bug, or integration gap does this PR address?
 
 ## Device and scope
-Bus, vendor/device IDs, architecture, subsystem, and target operations.
+Bus, vendor/device or compatible IDs, architecture, subsystem, and exact operations.
 
 ## Lifecycle
-Probe steps, resources acquired, failure rollback, remove/detach, reset, power transitions.
+Probe/attach steps, resources acquired, failure rollback, remove/detach, reset,
+suspend/resume, and shutdown behavior.
 
 ## DMA and concurrency
-DMA mask/direction, address types, sync/barriers, IRQ context, deferred work.
+DMA mask/direction, buffer ownership, sync/barriers, interrupt context,
+locking, and deferred work.
 
 ## Security and failure handling
-Untrusted device bounds, timeouts, retry limits, firmware assumptions, DMA isolation.
+Untrusted inputs, MMIO bounds, timeouts, retry limits, firmware assumptions,
+DMA isolation, and recovery behavior.
 
 ## Tests and evidence
-Unit/mock tests, fault injection, QEMU configuration, and physical device test evidence.
+Unit/mock, fault injection, QEMU, and physical-device tests.
+List exact device/machine/firmware configuration and anything not tested.
 
 ## Status and documentation
 Proposed | Prototype | Integrated | Supported
+Link updated support matrix, component page, and test evidence.
 
 ## Checklist
-- [ ] Probe failure releases every acquired resource in reverse order
+- [ ] Probe failure releases every acquired resource
 - [ ] Detach quiesces IRQs and DMA before freeing memory
-- [ ] DMA addresses are distinct types from CPU Virtual/Physical addresses
+- [ ] DMA addresses are distinct from CPU addresses
 - [ ] Interrupt handler is bounded and non-blocking
 - [ ] Malformed device input and timeout paths are tested
-- [ ] Required CI checks pass; documentation updated
+- [ ] Documentation and maturity status match evidence
+- [ ] Required CI passes; review conversations are resolved
 ```
 
-### Reviewer Requirements
-- **1 Maintainer Approval**: Required for isolated documentation, mock drivers, or diagnostic additions.
-- **2 Maintainer Approvals**: Mandatory for changes touching DMA mapping APIs, interrupt handling, unsafe Rust blocks, PCI bus resource allocation, or security confinement.
-
----
-
-## Industry References & Evidence Bar
-- **Linux Kernel**: PCI driver model (`drivers/pci`), DMA mapping guide (`Documentation/core-api/dma-api.rst`), devlink health framework (`net/core/devlink.c`), KUnit and kselftest suites.
-- **FreeBSD**: Newbus architecture (`sys/kern/subr_bus.c`), PCI resource management handbook, interrupt teardown contracts.
+## Exit Criteria
+- Mark a driver **Integrated** only after the documented boot target enumerates and binds the device, exercises its real subsystem path, and handles at least one failure safely.
+- Mark a driver **Supported** only after repeatable tests cover device operations, lifecycle/teardown, error recovery, and exact hardware/firmware scope.
