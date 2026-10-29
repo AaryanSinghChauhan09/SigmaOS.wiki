@@ -5,13 +5,13 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 ## 📊 Summary Statistics
 
 - **Total Ecosystem Repositories**: 5733
-- **Total Repositories Synchronized on GitHub**: 253
-- **Total Repositories Ready Locally (Awaiting Quota)**: 5480
+- **Total Repositories Synchronized on GitHub**: 263
+- **Total Repositories Ready Locally (Awaiting Quota)**: 5470
 - **Conflicts**: 0 (all resolved with -Xtheirs / remote integrity)
 - **Branches**: Single `main` branch across core repos (redundant branches pruned)
 - **Root Documentation**: Kept free of root `.md`/`.txt` files; consolidated into `docs/` and GitHub Wiki
 
-## ✅ Successfully Synchronized on GitHub (253 repositories)
+## ✅ Successfully Synchronized on GitHub (263 repositories)
 
 - ✅ [AaryanSinghChauhan09](https://github.com/AaryanSinghChauhan09/AaryanSinghChauhan09) — Config files for my GitHub profile.
 - ✅ [FORM](https://github.com/AaryanSinghChauhan09/FORM) — A FORM
@@ -149,6 +149,9 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 - ✅ [SigmaOS-libappindicator](https://github.com/AaryanSinghChauhan09/SigmaOS-libappindicator) — Sys-tray appindicator library
 - ✅ [SigmaOS-linuxmint](https://github.com/AaryanSinghChauhan09/SigmaOS-linuxmint) — SigmaOS Linux Mint compatibility and integration layer
 - ✅ [SigmaOS-live-session](https://github.com/AaryanSinghChauhan09/SigmaOS-live-session) — Live-session bootstrap for the try-before-install ISO
+- ✅ [SigmaOS-loader](https://github.com/AaryanSinghChauhan09/SigmaOS-loader) — SigmaOS module loader and dynamic library support
+- ✅ [SigmaOS-location](https://github.com/AaryanSinghChauhan09/SigmaOS-location) — SigmaOS location services and geolocation support
+- ✅ [SigmaOS-logging](https://github.com/AaryanSinghChauhan09/SigmaOS-logging) — SigmaOS structured logging and observability framework
 - ✅ [SigmaOS-mac-run](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-run) — Run SigmaOS tooling on macOS host
 - ✅ [SigmaOS-memory](https://github.com/AaryanSinghChauhan09/SigmaOS-memory) — Memory component for SigmaOS
 - ✅ [SigmaOS-menus](https://github.com/AaryanSinghChauhan09/SigmaOS-menus) — Application menu & menu database
@@ -158,11 +161,18 @@ This document tracks the status of all SigmaOS repositories in the multi-reposit
 - ✅ [SigmaOS-mintinstall](https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall) — Mint install component for SigmaOS
 - ✅ [SigmaOS-mintlocale](https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale) — Part of SigmaOS multi-repository architecture
 - ✅ [SigmaOS-mintstick](https://github.com/AaryanSinghChauhan09/SigmaOS-mintstick) — Mint stick component for SigmaOS
+- ✅ [SigmaOS-mintupdate](https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate) — SigmaOS software update manager inspired by mintupdate
 - ✅ [SigmaOS-mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) — Mirror speed tester & automatic selector
+- ✅ [SigmaOS-ml](https://github.com/AaryanSinghChauhan09/SigmaOS-ml) — SigmaOS machine learning integration and AI subsystem
+- ✅ [SigmaOS-mm](https://github.com/AaryanSinghChauhan09/SigmaOS-mm) — SigmaOS memory management and virtual memory subsystem
+- ✅ [SigmaOS-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-monitor) — SigmaOS display monitor configuration and management
+- ✅ [SigmaOS-monitoring](https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring) — SigmaOS system monitoring metrics and telemetry
 - ✅ [SigmaOS-mozjs](https://github.com/AaryanSinghChauhan09/SigmaOS-mozjs) — SpiderMonkey (mozjs) build wrapper
 - ✅ [SigmaOS-nemo](https://github.com/AaryanSinghChauhan09/SigmaOS-nemo) — Nemo file manager component for SigmaOS
 - ✅ [SigmaOS-network](https://github.com/AaryanSinghChauhan09/SigmaOS-network) — SigmaOS Network Subsystem - TCP/IP stack, netfilter, network namespaces, BPF/XDP
 - ✅ [SigmaOS-network-discovery](https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery) — Discover hosts & services on the LAN
+- ✅ [SigmaOS-networking](https://github.com/AaryanSinghChauhan09/SigmaOS-networking) — SigmaOS networking stack and protocol implementations
+- ✅ [SigmaOS-nightlight](https://github.com/AaryanSinghChauhan09/SigmaOS-nightlight) — SigmaOS night light and blue-light filter
 - ✅ [SigmaOS-Node.js-Binary](https://github.com/AaryanSinghChauhan09/SigmaOS-Node.js-Binary) — Node.js binary distribution manager
 - ✅ [SigmaOS-notification](https://github.com/AaryanSinghChauhan09/SigmaOS-notification) — Notification daemon (d-Bus org.freedesktop.Notifications)
 - ✅ [SigmaOS-notification-center-plugin](https://github.com/AaryanSinghChauhan09/SigmaOS-notification-center-plugin) — Notification centre plugin (history, do-not-disturb)
