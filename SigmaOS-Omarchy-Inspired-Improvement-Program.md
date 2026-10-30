@@ -388,6 +388,22 @@ non-empty README CI gate. All commits were pushed to GitHub:
 - `SigmaOS-functions` — `61308c3`
 - `SigmaOS-futuristic` — `a91d32a`
 
+### Manifest-described component documentation batch three
+
+The next ten clean, origin-tracked repositories received manifest-derived scope
+READMEs and the README CI gate; all changes were pushed:
+
+- `SigmaOS-distro` — `92c5773`
+- `SigmaOS-governance` — `7e2e9bb`
+- `SigmaOS-graphics` — `579be7d`
+- `SigmaOS-input` — `f7989ec`
+- `SigmaOS-integration` — `8ebbd10`
+- `SigmaOS-interrupt` — `8f01c6a`
+- `SigmaOS-io` — `e52b411`
+- `SigmaOS-ipc` — `785321d`
+- `SigmaOS-iso-root` — `7b5b460`
+- `SigmaOS-klib` — `809665c`
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
