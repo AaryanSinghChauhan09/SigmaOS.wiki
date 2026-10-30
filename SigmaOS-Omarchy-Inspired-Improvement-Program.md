@@ -578,6 +578,14 @@ avoids claiming implemented behavior. Central commit `6be88c222d` and component
 commit `37977f5` are pushed. The duplicate-name group count is now 45, with zero
 exact duplicate groups.
 
+`SigmaOS-desktop` now has a root README describing its Rust crate, Python test
+suite, side-by-side kernel checkout requirement, and local commands. Its
+existing CI checks out the private `SigmaOS-kernel` dependency before running
+Cargo. This requires a GitHub Actions repository secret named
+`SIGMAOS_REPO_TOKEN` with read access to that repository. Commit `b69da65` is
+pushed to `main`; the workflow will need that secret configured before its
+cross-repository checkout can succeed.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
