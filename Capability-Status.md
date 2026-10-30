@@ -34,6 +34,9 @@ implementation, or compatibility model is not treated as a shipped feature.
 - x86_64 syscall MSR configuration now has a validated `STAR`/`LSTAR`/`FMASK`
   abstraction and an explicit unsafe installation boundary; boot integration
   and a real Ring-3 workload remain outstanding.
+- The Multiboot proof kernel now configures a 32-bit GDT/TSS/IDT DPL3 gate and
+  attempts a real `iret` transition into a test workload; CI must observe the
+  userspace-to-kernel `int 0x80` marker before this is promoted.
 
 ## Parity priorities
 
