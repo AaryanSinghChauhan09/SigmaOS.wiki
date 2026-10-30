@@ -433,6 +433,18 @@ pushed to GitHub:
 - `SigmaOS-nightlight` — `7585114`
 - `SigmaOS-printing` — `9a7b2c5`
 
+### Project-specific workflow batch
+
+`SigmaOS-bulk-renamer` now documents its preview-first rename flow, collision
+checks, and development commands. Its GitHub Actions workflow runs the existing
+unit-test and compile-check targets. Commit `21acdb6` is pushed to `main`.
+
+The refreshed account-wide audit left one clean, origin-tracked repository
+without a README: `SigmaOS--Dante`. Its local branch has no commits and GitHub
+reports the tracked branch as gone, so there is no source evidence to document
+or safe change to sync there. It remains an availability issue rather than a
+completed repository improvement.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
