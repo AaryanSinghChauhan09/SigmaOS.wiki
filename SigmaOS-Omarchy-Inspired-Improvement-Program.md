@@ -535,6 +535,17 @@ contract (`COMPONENT.toml`), records unknown language/engine as unclassified,
 uses `NOASSERTION` rather than guessing a license, and validates its metadata
 and README in CI. Commit `206f4a5` is pushed to `main`.
 
+Three registry repos with preserved local artifacts/source edits were also
+missing tracked CI workflows. Additive, dependency-aware Rust validation
+workflows were pushed without staging those pre-existing changes:
+
+- `SigmaOS-filesystem` — `36fa843`
+- `SigmaOS-installer` — `d7d0f95`
+- `SigmaOS-shell` — `ad0c9c1`
+
+The installer worktree's existing `src/lib.rs` modification and generated
+`Cargo.lock` files in the three worktrees remain untouched.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
