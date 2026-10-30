@@ -462,6 +462,10 @@ different existing repository name in the account. This rules out a simple
 label mismatch as a source of recoverable checkouts; the remotes remain
 unpublished or unavailable according to the current inventory.
 
+On 2026-10-31, all 25 local checkouts lacking an `origin` were rechecked against
+their registry-declared URLs with `git ls-remote`; none resolved. No remote was
+added to those worktrees, and their local data remains intact.
+
 ### SigmaOS-tools history reconciliation
 
 `SigmaOS-tools` had two unrelated Git roots: the local root contained the tools
@@ -518,6 +522,8 @@ checks confirmed both URLs still resolve to GitHub HEADs, so the recursive
 checkout workflow can fetch them; `SigmaOS-timeshift` is the consumer of the
 filesystem sibling. This confirms repository reachability, while the queued CI
 runs remain the authoritative check for whether the manifests and builds work.
+As of 2026-10-31, GitHub still reports the backup Rust validation job queued
+without a runner name or started steps, so workflow execution remains pending.
 
 The remaining non-Rust registry component, `SigmaOS-terminal`, had only a
 placeholder README and no implementation. It now has an explicit scaffold
