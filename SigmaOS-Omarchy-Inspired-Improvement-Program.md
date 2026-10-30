@@ -114,6 +114,28 @@ Ten more repositories were synchronized:
 
 All ten updates were pushed to their GitHub `main` branches.
 
+### Authoritative scaffold contract batch — published
+
+The eight authoritative scaffold repositories now share a pull-request and
+`main`-branch workflow that validates `COMPONENT.toml`, requires the canonical
+`main` branch and a supported lifecycle status, and requires a repository
+`README.md`. This makes the component contract executable and keeps new
+repositories reviewable before implementation work begins.
+
+| Repository | Published commit |
+|---|---|
+| `SigmaOS-apps` | `287e065` |
+| `SigmaOS-brand` | `d56379f` |
+| `SigmaOS-core` | `ae5e01e` |
+| `SigmaOS-desktop-session` | `a92e13d` |
+| `SigmaOS-docs` | `6472109` |
+| `SigmaOS-nvme` | `65a9114` |
+| `SigmaOS-services` | `c242293` |
+| `SigmaOS-wifi` | `98d2e3f` |
+
+The workflow is a governance and reproducibility baseline; these repositories
+remain `scaffold` until implementation evidence exists.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
@@ -140,9 +162,9 @@ The first read-only fleet audit found:
 - 1,586 registry declarations and 1,475 unique component names;
 - 288 local managed checkouts;
 - 29 local checkouts without an `origin` remote;
-- 6 dirty worktrees at the latest audit (the active batch worktrees account for the change);
+- 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
 - 249 checkouts with a README and 177 with a license file;
-- 141 checkouts with a `.github/workflows` directory;
+- 149 checkouts with a `.github/workflows` directory;
 - 101 duplicate registry names.
 
 The central repository now provides `make registry-audit` and
