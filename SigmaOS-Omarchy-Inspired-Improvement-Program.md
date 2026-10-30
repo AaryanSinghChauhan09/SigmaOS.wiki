@@ -90,6 +90,14 @@ made self-contained; the fix is published in
 The broader central test gate still requires a fresh complete run after this
 repair.
 
+The next central test failure was a missing system-utilities development plan.
+The plan is now synchronized across docs/SYSTEM_UTILITIES_DEVELOPMENT_PLAN.md,
+wiki/SYSTEM_UTILITIES_DEVELOPMENT_PLAN.md, and
+wiki/26-System-Utilities-Development-Plan.md. Its focused verification suite
+passes all 15 tests, including parser, registry, privilege, mutation, and
+periodic-maintenance contracts. Published in
+[fdaed59873](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/fdaed59873).
+
 ### Cross-repository baseline batch — complete
 
 Six clean, origin-tracking component repositories received focused improvements:
