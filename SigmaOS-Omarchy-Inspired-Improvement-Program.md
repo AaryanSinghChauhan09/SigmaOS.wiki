@@ -136,6 +136,18 @@ repositories reviewable before implementation work begins.
 The workflow is a governance and reproducibility baseline; these repositories
 remain `scaffold` until implementation evidence exists.
 
+### Documented-repository hygiene batch — published
+
+The same low-assumption hygiene workflow was added to 56 clean,
+origin-tracking repositories that already had a README. It runs on pull
+requests and pushes to `main`, and requires the README to remain non-empty.
+This keeps documentation discoverable without guessing at language-specific
+build commands for repositories whose source contracts are not yet classified.
+
+Two local registry checkouts in this batch could not be published because their
+GitHub remotes returned `Repository not found`: `SigmaOS-pipewire` and
+`SigmaOS-sway`. They remain local-only until an authoritative remote exists.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
@@ -164,7 +176,7 @@ The first read-only fleet audit found:
 - 29 local checkouts without an `origin` remote;
 - 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
 - 249 checkouts with a README and 177 with a license file;
-- 149 checkouts with a `.github/workflows` directory;
+- 218 checkouts with a `.github/workflows` directory;
 - 101 duplicate registry names.
 
 The central repository now provides `make registry-audit` and
