@@ -524,6 +524,10 @@ filesystem sibling. This confirms repository reachability, while the queued CI
 runs remain the authoritative check for whether the manifests and builds work.
 As of 2026-10-31, GitHub still reports the backup Rust validation job queued
 without a runner name or started steps, so workflow execution remains pending.
+The repository Actions permission endpoints for both `SigmaOS-backup` and
+`SigmaOS-kernel` report Actions enabled with all actions allowed. The queue delay
+therefore is not explained by Actions being disabled or restricted at either
+repository; no workflow run is claimed successful until a runner executes it.
 
 The remaining non-Rust registry component, `SigmaOS-terminal`, had only a
 placeholder README and no implementation. It now has an explicit scaffold
