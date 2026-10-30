@@ -494,7 +494,11 @@ component, and runs `cargo test --all-targets --locked`. It has been pushed to
 the same remote as `SigmaOS-gtk-plus`; its push race resolved to the canonical
 branch, which contains the workflow. Workflow execution results are pending
 GitHub Actions runs; the files were pushed, but CI has not yet been confirmed
-green.
+green. A source review found transitive local-path dependencies, so the workflow
+was updated to walk and clone the full sibling dependency graph recursively
+before testing. The correction has been pushed to all 29 repositories. The
+backup repository's current Rust validation run is queued at the corrected
+commit; no green result is claimed yet.
 
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
