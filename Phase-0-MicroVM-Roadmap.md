@@ -2,6 +2,9 @@
 
 Last reviewed: **2026-10-30**
 
+The active scope is frozen in [[Development-Scope]] until the Phase-0 exit
+criterion is met.
+
 SigmaOS will establish a reliable virtual-machine host before expanding into
 desktop and multi-distro breadth. This sequence follows the critical gaps found
 in the repository’s own status documents.
