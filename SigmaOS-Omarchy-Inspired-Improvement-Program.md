@@ -193,11 +193,20 @@ The central repository now provides `make registry-audit` and
 `scripts/audit_component_fleet.py` to repeat this check without cloning or
 modifying repositories. The GitHub sync helper also fails closed when
 `GITHUB_TOKEN` is not provided; credentials are never embedded in the script.
+The audit now reports missing local checkouts separately from local repositories
+that lack an `origin`, so synchronization coverage cannot be inferred from a
+single checkout count. This change is published in
+[`08933fbfff`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/08933fbfff).
 
 Eight authoritative GitHub scaffold repositories were added to the central
 registry: `apps`, `brand`, `core`, `desktop-session`, `docs`, `nvme`, `services`,
 and `wifi`. Their current status remains `scaffold` until implementation evidence
 exists.
+
+The latest audit reports 1,222 unique registry names without local checkouts and
+29 registry declarations whose local checkout has no `origin`. All 25 unique
+URLs tested for those no-origin checkouts returned `Repository not found`, so
+they cannot be synchronized until an authoritative remote is supplied.
 
 ## Registry availability audit
 
