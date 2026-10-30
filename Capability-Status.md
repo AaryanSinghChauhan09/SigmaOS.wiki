@@ -37,6 +37,9 @@ implementation, or compatibility model is not treated as a shipped feature.
 - The Multiboot proof kernel now configures a 32-bit GDT/TSS/IDT DPL3 gate and
   attempts a real `iret` transition into a test workload; CI must observe the
   userspace-to-kernel `int 0x80` marker before this is promoted.
+- The ELF path now has a bounds-checked ELF64/x86_64 `PT_LOAD` validation plan
+  with W^X and executable-entry checks. It does not yet map or execute a
+  userspace image.
 
 ## Parity priorities
 
