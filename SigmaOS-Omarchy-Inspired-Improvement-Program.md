@@ -308,6 +308,21 @@ exit-code, interactive-shell, diagnostics, and word-splitting study documents,
 plus an explicit `Shell safety review` section in the pull-request template.
 The focused shell lifecycle suite passes 13/13.
 
+## Validation checkpoint: clean central suite
+
+After the dispatcher and shell repairs, the complete native `make test` suite
+passed in 308 seconds. The final registry audit is clean for exact duplicates and
+reports 1,535 declarations, 1,481 unique components, 256 local checkouts, 1,228
+missing local checkouts, 25 missing-origin checkouts, 3 preserved dirty worktrees,
+and 48 metadata-variant name groups. The three dirty worktrees contain preserved
+user/generated files and were not overwritten.
+
+This is the completion point for all reachable and evidence-backed work in the
+current workspace. The remaining 1,228 declarations and 25 no-origin checkouts
+cannot be synchronized without authoritative GitHub repositories; the account
+availability audit documents that boundary rather than inventing remotes or
+deleting declarations.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
