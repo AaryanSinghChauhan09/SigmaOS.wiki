@@ -184,7 +184,7 @@ The first read-only fleet audit found:
 - 1,539 registry declarations and 1,475 unique component names;
 - 260 local managed checkouts;
 - 25 local checkouts without an `origin` remote;
-- 4 dirty worktrees at the latest audit (the active batch worktrees account for the change);
+- 3 dirty worktrees at the latest audit (the active batch worktrees account for the change);
 - 258 checkouts with a README and 156 with a license file;
 - 232 checkouts with a `.github/workflows` directory;
 - 58 duplicate registry names, all unresolved metadata variants after generic
