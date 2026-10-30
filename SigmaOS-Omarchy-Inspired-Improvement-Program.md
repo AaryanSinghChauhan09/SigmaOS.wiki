@@ -456,6 +456,15 @@ README gaps occur in dirty, untracked, or unavailable repository states and need
 to be handled individually. No license has been added because the intended
 license cannot be inferred safely from repository contents.
 
+### SigmaOS-tools history reconciliation
+
+`SigmaOS-tools` had two unrelated Git roots: the local root contained the tools
+implementation, while GitHub's root contained `COMPONENT.toml` and a lifecycle
+scope README. Both roots are now preserved in the `main` history. The README
+describes the actual `src/tools/` implementation and records the additional
+contract responsibilities without claiming they are complete. Reconciled commit
+`21f98d1` is pushed to GitHub.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
