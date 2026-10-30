@@ -227,8 +227,8 @@ The collision cleanup is
 ## Registry availability audit
 
 An account-level GitHub audit found 294 repositories under the SigmaOS account.
-All 1,214 stale registry declarations without local checkouts were absent from that
-account, including the first 10 Omarchy-focused remotes tested. GitHub returned
+The current 1,292 registry names absent from that account are treated as stale or
+unpublished, including the first 10 Omarchy-focused remotes tested. GitHub returned
 `Repository not found` for those declarations, so they are currently treated as
 stale or unpublished rather than cloneable repositories.
 
