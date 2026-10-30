@@ -1,0 +1,43 @@
+# SigmaOS Capability Status
+
+Last verified: **2026-10-30**
+
+This page is the operational truth source for comparisons with Debian, Arch,
+Linux Mint, Omarchy, and other operating systems. A design document, mock
+implementation, or compatibility model is not treated as a shipped feature.
+
+## Verification levels
+
+| Level | Meaning |
+| --- | --- |
+| Implemented | Code exists and has a repeatable test or integration result. |
+| Partial | A bounded subset works; important hardware or integration work remains. |
+| Prototype | Experimental code exists but is not release-ready. |
+| Model-only | The repository contains an architectural model, not a working implementation. |
+| Unimplemented | No verified implementation exists yet. |
+
+## Current evidence
+
+- The main library passes `CARGO_BUILD_JOBS=1 cargo check --lib`.
+- The full workspace test build is resource-intensive and must be run in CI or
+  on a suitably provisioned builder.
+- Formatting is not currently clean across the whole repository.
+- The checked-in capability evidence in `reports/capability/truth_table.json`
+  records boot, scheduler, VFS, desktop, installer, networking, storage, and
+  graphics gaps. Those entries take precedence over aspirational roadmap text.
+- Package installation now resolves the dependency closure before commit,
+  records the previous package state, and supports exact transaction rollback.
+
+## Parity priorities
+
+1. Bootable x86_64 image and repeatable QEMU smoke test.
+2. Hardware discovery, storage, networking, graphics, audio, suspend, and
+   installer workflows.
+3. Stable package/update APIs with signature verification and rollback tests.
+4. Wayland desktop session, accessibility, notifications, settings, and power
+   management.
+5. Reproducible releases, security response, documentation, and component
+   repository synchronization.
+
+Each milestone should add code, tests, and evidence together. Claims should be
+updated only after the corresponding check passes.
