@@ -5,6 +5,12 @@ are created only when a component has a stable interface, an owner, tests, a
 license, and a release path. The machine-readable source is
 `components/SIGMAOS_COMPONENT_REGISTRY.toml` in the main repository.
 
+The nine canonical repositories are now published: `SigmaOS-core`,
+`SigmaOS-shell`, `SigmaOS-services`, `SigmaOS-desktop`, `SigmaOS-config`,
+`SigmaOS-apps`, `SigmaOS-tools`, `SigmaOS-docs`, and `SigmaOS-brand`. The
+repositories currently contain initial responsibility contracts; implementation
+extraction and release integration remain evidence-gated.
+
 ## Critical first
 
 | Component | Proposed repository | Current status | Capability |

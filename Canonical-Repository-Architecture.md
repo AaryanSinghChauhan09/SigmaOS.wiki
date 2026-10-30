@@ -24,3 +24,7 @@ and avoid unmanaged repository islands.
 
 All repositories use `main` as their canonical integration branch. Pull
 requests remain review- and CI-gated.
+
+The canonical component repositories have been published with initial
+contracts. They are intentionally small starting points, not claims of full
+component implementation.
