@@ -506,6 +506,12 @@ with Cargo allowed to resolve the lockfile during CI: `SigmaOS-desktop-environme
 `SigmaOS-security`, `SigmaOS-software-manager`, `SigmaOS-stick`,
 `SigmaOS-timeshift`, and `SigmaOS-update`. All twelve commits were pushed.
 
+The remaining non-Rust registry component, `SigmaOS-terminal`, had only a
+placeholder README and no implementation. It now has an explicit scaffold
+contract (`COMPONENT.toml`), records unknown language/engine as unclassified,
+uses `NOASSERTION` rather than guessing a license, and validates its metadata
+and README in CI. Commit `206f4a5` is pushed to `main`.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
