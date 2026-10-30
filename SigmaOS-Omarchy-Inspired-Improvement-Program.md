@@ -300,6 +300,14 @@ integrity, hard-interrupt non-blocking rules, deferred-work saturation behavior,
 PR gates, and completion criteria. The focused dispatcher suite passes 3/3, and
 the two copies are required to remain byte-for-byte identical.
 
+## Verification repair: shell lifecycle documentation
+
+The native suite then required the shell lifecycle evidence surface. The central
+repository now includes shell maintenance, conformance, grammar, builtin,
+exit-code, interactive-shell, diagnostics, and word-splitting study documents,
+plus an explicit `Shell safety review` section in the pull-request template.
+The focused shell lifecycle suite passes 13/13.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
