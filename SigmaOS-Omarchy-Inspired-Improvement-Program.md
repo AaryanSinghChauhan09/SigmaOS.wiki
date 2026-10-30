@@ -555,6 +555,20 @@ workflows were pushed without staging those pre-existing changes:
 The installer worktree's existing `src/lib.rs` modification and generated
 `Cargo.lock` files in the three worktrees remain untouched.
 
+## Evidence-backed registry metadata cleanup
+
+Local source inspection resolved two additional duplicate groups and one
+inaccurate multi-language description. The redundant Timeshift declaration was
+removed, while its remaining entry now reflects the Rust crate's rsync-style
+and Btrfs modes and its Linux Mint inspiration. The two desktop-environment
+declarations were consolidated into one record describing the observed Rust,
+Zig, and Nim source tree and combining the Cinnamon and Arch inspirations. The
+corresponding README was clarified, and `SigmaOS-timeshift` now documents its
+snapshot modes and integration boundary. Commits `23bfa1922c` (central registry),
+`17f1d44` (desktop environment), and `d8ab355` (Timeshift) were pushed.
+The Zsh duplicate remains because its local checkout has no implementation
+source to support choosing between the two engine labels.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
