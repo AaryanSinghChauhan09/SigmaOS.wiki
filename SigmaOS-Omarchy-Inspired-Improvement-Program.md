@@ -73,6 +73,16 @@ The implementation is commit
 The compositor/session integration and user-facing shortcut overlay remain open;
 there is no claim of full desktop integration yet.
 
+### Central verification repair — published
+
+The central verification gate had four failing interrupt-plan checks because the
+referenced master plan was missing. The plan is now published identically under
+docs/ and wiki/, with bounded hard-IRQ rules, architecture/controller
+contracts, evidence tiers, maintenance cadence, and a 17-PR delivery sequence.
+The focused suite passes all five tests, and the files are explicitly exempted
+from the repository's broad Markdown ignore rule. Published in
+[8f8b009925](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/8f8b009925).
+
 ### Cross-repository baseline batch — complete
 
 Six clean, origin-tracking component repositories received focused improvements:
