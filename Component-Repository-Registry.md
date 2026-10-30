@@ -11,6 +11,13 @@ The nine canonical repositories are now published: `SigmaOS-core`,
 repositories currently contain initial responsibility contracts; implementation
 extraction and release integration remain evidence-gated.
 
+Missing capabilities are assigned to canonical owners before repository
+extraction: bootloader, kernel, init, and ACPI belong to `SigmaOS-core`; NVMe,
+Wi-Fi, storage, and network management belong to `SigmaOS-services`; graphics
+and the session belong to `SigmaOS-shell`; accessibility belongs to
+`SigmaOS-desktop`; installer, packages, updates, and rollback belong to
+`SigmaOS-tools`; applications belong to `SigmaOS-apps`.
+
 ## Critical first
 
 | Component | Proposed repository | Current status | Capability |
@@ -30,7 +37,8 @@ extraction and release integration remain evidence-gated.
 The registry also tracks desktop session, accessibility, network management,
 package management, update/rollback, backup/recovery, software-center, and
 documentation components. “Planned” is not an implementation claim; it is a
-coordination entry for future repository creation.
+coordination entry for future implementation or independently justified
+repository extraction.
 
 ## Repository rules
 
