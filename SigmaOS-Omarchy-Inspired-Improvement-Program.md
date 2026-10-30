@@ -445,6 +445,17 @@ reports the tracked branch as gone, so there is no source evidence to document
 or safe change to sync there. It remains an availability issue rather than a
 completed repository improvement.
 
+### Refreshed account hygiene counts
+
+The latest account-wide inventory contains 291 SigmaOS-named GitHub repositories,
+with all but two having local Git checkouts. Among those local checkouts, 48 lack
+a README, 148 lack a recognized license file, 52 lack a workflows directory, 4
+worktrees are dirty, 2 lack an origin, and 171 local branches have no configured
+upstream. Only two clean, tracked repositories lack a README; the remaining
+README gaps occur in dirty, untracked, or unavailable repository states and need
+to be handled individually. No license has been added because the intended
+license cannot be inferred safely from repository contents.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
