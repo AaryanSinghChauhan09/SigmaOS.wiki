@@ -404,6 +404,23 @@ READMEs and the README CI gate; all changes were pushed:
 - `SigmaOS-iso-root` — `7b5b460`
 - `SigmaOS-klib` — `809665c`
 
+### Manifest-described component documentation batch four
+
+Ten more components received scope READMEs generated from their declared
+manifest descriptions, plus the readme-presence CI gate. All changes are on
+GitHub:
+
+- `SigmaOS-lang` — `cff1caa`
+- `SigmaOS-launch-ready` — `376efe4`
+- `SigmaOS-launcher` — `9b3c542`
+- `SigmaOS-legal` — `17d0c3b`
+- `SigmaOS-linuxmint` — `c4eb0c7`
+- `SigmaOS-loader` — `84a7532`
+- `SigmaOS-location` — `2ac59bf`
+- `SigmaOS-logging` — `70a3c94`
+- `SigmaOS-mintupdate` — `72509d7`
+- `SigmaOS-ml` — `8dca846`
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
