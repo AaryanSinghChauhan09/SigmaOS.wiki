@@ -335,6 +335,24 @@ present on `main` to merge. The latest fleet audit still finds all 188 registry
 repositories present in the SigmaOS account checked out locally, with the
 remaining missing registry entries and unavailable origins documented above.
 
+## Account-wide hygiene batch
+
+The account-wide audit identified seven clean repositories with an existing
+README and a tracked GitHub `main` branch but no workflow. Each now has a minimal
+GitHub Actions documentation gate that requires a non-empty README:
+
+- `SigmaOS-cinnamon-menus` — `eb4cafe`
+- `SigmaOS-cinnamon-settings-daemon` — `4ebfde1`
+- `SigmaOS-cinnamon-themes` — `7bf10c3`
+- `SigmaOS-continue-check` — `c0922c3`
+- `SigmaOS-mintdrivers` — `2f8753d`
+- `SigmaOS-mintlocale` — `e8d36e6`
+- `SigmaOS-quickpanel` — `73abc04`
+
+All seven commits were pushed to their respective GitHub repositories. This
+extends the lightweight repository hygiene gate to documented account repos
+outside the component registry while preserving each project's implementation.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
