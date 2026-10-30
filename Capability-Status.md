@@ -44,6 +44,9 @@ implementation, or compatibility model is not treated as a shipped feature.
 - The musl relocation engine now applies checked `R_X86_64_RELATIVE` entries,
   resolves indexed symbols through the global symbol table, and fails closed
   for unresolved symbols; dynamic linking is not yet verified end-to-end.
+- SigmaOS now has a release-channel policy for signed, architecture-specific
+  manifests with forward-only `edge` → `rc` → `stable` promotion gates. The
+  publishing service and installer integration are still outstanding.
 
 ## Parity priorities
 
