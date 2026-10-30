@@ -372,6 +372,22 @@ documentation gate. All commits were pushed:
 - `SigmaOS-creative` — `7aff3d8`
 - `SigmaOS-crypto` — `beace71`
 
+### Manifest-described component documentation batch two
+
+Ten more eligible components now have manifest-derived scope READMEs and the
+non-empty README CI gate. All commits were pushed to GitHub:
+
+- `SigmaOS-customization` — `3afbeef`
+- `SigmaOS-dashboard` — `6ff9add`
+- `SigmaOS-database` — `c09a0dd`
+- `SigmaOS-desklet-manager` — `006f1de`
+- `SigmaOS-distro-inspirations` — `9ca930d`
+- `SigmaOS-expanded-wiki` — `9e6da40`
+- `SigmaOS-extended-distro` — `9843b71`
+- `SigmaOS-fs` — `19751e3`
+- `SigmaOS-functions` — `61308c3`
+- `SigmaOS-futuristic` — `a91d32a`
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
