@@ -105,6 +105,14 @@ preemption, fairness, and CPU affinity. The focused scheduler verification
 passes both tests. Published in
 [222c7369be](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/222c7369be).
 
+The next central test boundary was the IPC handler suite. The IPC architecture
+plan is now mirrored under docs/ipc-handler.md and wiki/ipc-handler.md, and the
+repository PR template now requires IPC semantics, blocking/non-blocking
+behavior, EOF/closure behavior, security review, capability checks, verification,
+capability status, and integration impact. All three focused IPC tests pass.
+Published in
+[0a86153469](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/0a86153469).
+
 ### Cross-repository baseline batch — complete
 
 Six clean, origin-tracking component repositories received focused improvements:
