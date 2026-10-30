@@ -586,6 +586,24 @@ Cargo. This requires a GitHub Actions repository secret named
 pushed to `main`; the workflow will need that secret configured before its
 cross-repository checkout can succeed.
 
+## Registry integrity update — 2026-10-31
+
+The central registry contained three empty `[[component]]` records, each an
+extra section header immediately before a valid component. They have been
+removed. The read-only fleet audit now detects and reports unnamed declarations
+instead of treating the empty name as a checkout. Central commit
+[`6a28e9a8e8`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/6a28e9a8e8)
+is pushed and the post-push audit reports 1,532 declarations, 1,481 unique
+component names, zero unnamed entries, 253 local checkout declarations, 1,228
+missing local checkouts, 25 missing origins, three dirty component worktrees,
+and 45 metadata-variant duplicate groups (zero exact duplicates).
+
+A fresh account inventory found 303 GitHub repositories. Comparing exact names
+against all missing local registry names found no matches; all 1,228 remain
+unpublished or unavailable under their declared names. No replacement remote
+was inferred. The remaining 25 local checkouts without origins still need
+authoritative repository URLs before they can be synchronized.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
