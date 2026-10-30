@@ -456,6 +456,12 @@ README gaps occur in dirty, untracked, or unavailable repository states and need
 to be handled individually. No license has been added because the intended
 license cannot be inferred safely from repository contents.
 
+A URL-to-account reconciliation of the 1,228 registry labels without local
+checkouts found no cases where the declared repository name resolves to a
+different existing repository name in the account. This rules out a simple
+label mismatch as a source of recoverable checkouts; the remotes remain
+unpublished or unavailable according to the current inventory.
+
 ### SigmaOS-tools history reconciliation
 
 `SigmaOS-tools` had two unrelated Git roots: the local root contained the tools
