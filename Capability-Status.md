@@ -55,6 +55,10 @@ implementation, or compatibility model is not treated as a shipped feature.
   confirmation, supports dry-run validation, handles NVMe/mmc partition names,
   refuses host-package installation, and fails if the bootloader cannot be
   installed. The script is locally validated; no real disk has been modified.
+- SigmaOS now has one graphical-session entry point with explicit Hyprland/UWSM
+  and Zenith backends, plus a persistent shell-controller service mode. The
+  launcher fails clearly when the selected backend is unavailable; a live
+  compositor session still requires hardware/runtime verification.
 
 ## Parity priorities
 
