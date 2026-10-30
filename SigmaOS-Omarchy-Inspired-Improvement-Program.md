@@ -277,6 +277,20 @@ The central registry now records this distinction. A repository cannot be marked
 implemented, synchronized, or release-ready until an authoritative remote exists
 and its checkout passes the applicable evidence gate.
 
+## Verification repair: research PR template
+
+The full native suite reached the periodic PR-only research pipeline and found that
+the pull-request template lacked explicit upstream-study evidence and rollback
+fields. The template now requires:
+
+- a reference study and upstream behavior reviewed;
+- what SigmaOS adopts and what remains intentionally different;
+- risks, rollback, and recovery details; and
+- a kernel safety review entry.
+
+The focused six-test suite passes after this repair. This keeps Omarchy-inspired
+research traceability in the review workflow rather than leaving it implicit.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
