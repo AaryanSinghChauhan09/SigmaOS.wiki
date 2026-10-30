@@ -89,6 +89,19 @@ Six clean, origin-tracking component repositories received focused improvements:
 The changes were published to each repository's `main` branch. Dirty, unlinked,
 or diverged repositories were left untouched until their state can be reviewed.
 
+### Cross-repository baseline batch 2 — published
+
+Ten additional clean, origin-tracking repositories were synchronized:
+
+| Repository group | Result |
+|---|---|
+| `SigmaOS-GTK+`, `SigmaOS-cinnamon`, `SigmaOS-hardware` | README baselines added; tests passed (9, 5, and 88 tests respectively) |
+| `SigmaOS-mintinstall`, `SigmaOS-mintstick`, `SigmaOS-nemo`, `SigmaOS-backup` | README, lockfile/build hygiene, and stale public-export fixes; 7, 20, 17, and 61 tests passed |
+| `SigmaOS-scheduler`, `SigmaOS-runtime`, `SigmaOS-productivity` | README, lockfile/build hygiene, and baseline metadata added; source compilation remains blocked by existing module-boundary errors |
+
+The failing repositories remain explicitly marked for implementation follow-up;
+documentation commits do not claim that their source is release-ready.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
