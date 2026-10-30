@@ -60,6 +60,19 @@ An improvement is complete only when all of the following exist:
 - security and rollback impact review;
 - linked evidence in the pull request or release record.
 
+## Progress
+
+### Slice B — registry validation: complete
+
+The central repository now validates shortcut collisions before the registry is
+handed to a compositor. The default registry and duplicate-binding failure path
+are covered by standalone tests, and the capability is recorded as `unit-tested`.
+The implementation is commit
+[`51f3de93db`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/51f3de93db).
+
+The compositor/session integration and user-facing shortcut overlay remain open;
+there is no claim of full desktop integration yet.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
