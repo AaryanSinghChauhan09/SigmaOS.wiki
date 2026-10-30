@@ -31,6 +31,9 @@ implementation, or compatibility model is not treated as a shipped feature.
   graphics gaps. Those entries take precedence over aspirational roadmap text.
 - Package installation now resolves the dependency closure before commit,
   records the previous package state, and supports exact transaction rollback.
+- x86_64 syscall MSR configuration now has a validated `STAR`/`LSTAR`/`FMASK`
+  abstraction and an explicit unsafe installation boundary; boot integration
+  and a real Ring-3 workload remain outstanding.
 
 ## Parity priorities
 
