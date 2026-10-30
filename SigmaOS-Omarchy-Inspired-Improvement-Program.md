@@ -291,6 +291,15 @@ fields. The template now requires:
 The focused six-test suite passes after this repair. This keeps Omarchy-inspired
 research traceability in the review workflow rather than leaving it implicit.
 
+## Verification repair: dispatcher plan
+
+The native suite then reached the dispatcher boundary and required an explicit
+architecture/support-matrix plan. Matching `docs/DISPATCHER_PLAN.md` and
+`wiki/DISPATCHER_PLAN.md` now define the single scheduling decision path, context
+integrity, hard-interrupt non-blocking rules, deferred-work saturation behavior,
+PR gates, and completion criteria. The focused dispatcher suite passes 3/3, and
+the two copies are required to remain byte-for-byte identical.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
