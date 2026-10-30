@@ -181,13 +181,13 @@ components named by its registry.
 
 The first read-only fleet audit found:
 
-- 1,586 registry declarations and 1,475 unique component names;
-- 288 local managed checkouts;
-- 29 local checkouts without an `origin` remote;
+- 1,567 registry declarations and 1,475 unique component names;
+- 282 local managed checkouts;
+- 26 local checkouts without an `origin` remote;
 - 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
-- 285 checkouts with a README and 177 with a license file;
-- 254 checkouts with a `.github/workflows` directory;
-- 101 duplicate registry names.
+- 279 checkouts with a README and 176 with a license file;
+- 252 checkouts with a `.github/workflows` directory;
+- 82 duplicate registry names, all metadata variants after exact duplicates were removed.
 
 The central repository now provides `make registry-audit` and
 `scripts/audit_component_fleet.py` to repeat this check without cloning or
@@ -204,9 +204,14 @@ and `wifi`. Their current status remains `scaffold` until implementation evidenc
 exists.
 
 The latest audit reports 1,222 unique registry names without local checkouts and
-29 registry declarations whose local checkout has no `origin`. All 25 unique
+26 registry declarations whose local checkout has no `origin`. All 25 unique
 URLs tested for those no-origin checkouts returned `Repository not found`, so
 they cannot be synchronized until an authoritative remote is supplied.
+
+The exact-duplicate cleanup removed 19 redundant declarations without merging
+metadata variants; the central registry now records 1,567 declarations and
+1,475 unique component names. The published cleanup is
+[`4485afba45`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/4485afba45).
 
 ## Registry availability audit
 
