@@ -19,6 +19,10 @@ implementation, or compatibility model is not treated as a shipped feature.
 ## Current evidence
 
 - The main library passes `CARGO_BUILD_JOBS=1 cargo check --lib`.
+- The repository now contains a real QEMU boot harness that builds a
+  Multiboot ISO, launches `qemu-system-x86_64`, sends `status` over serial, and
+  requires kernel markers. It no longer treats a timed Python simulation as a
+  boot pass.
 - The full workspace test build is resource-intensive and must be run in CI or
   on a suitably provisioned builder.
 - Formatting is not currently clean across the whole repository.
