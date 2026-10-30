@@ -604,6 +604,38 @@ unpublished or unavailable under their declared names. No replacement remote
 was inferred. The remaining 25 local checkouts without origins still need
 authoritative repository URLs before they can be synchronized.
 
+## Metadata scaffold and CI corrections — 2026-10-31
+
+Source inspection found six connected component repositories whose Rust
+libraries returned the same generic `"SigmaOS Component"` string despite having
+different package identities. The Cinnamon control-center, screensaver, and
+session crates now expose their Cargo package name and explicitly report
+`scaffold`; their READMEs state which operational behavior is not implemented.
+Their existing Rust workflows no longer require `Cargo.lock`, which these
+library repositories do not track. Commits `6b67b0f`, `5c7aa47`, and `fd11797`
+are pushed. GitHub Actions runs for these commits remain queued, so no green
+result is claimed.
+
+The GTK crate received the same accurate metadata API and scaffold boundary,
+plus a Rust formatting and compilation workflow. Its canonical repository is
+`SigmaOS-GTK`; GitHub redirects the previous lowercase URL to that name. The
+case-only `SigmaOS-gtk` registry alias pointed to the same remote and local
+symlink, so it was removed and the remaining entry now reflects the Rust
+manifest. Component commit `1f96a34` and central registry commit `3313624e79`
+are pushed. The new Rust workflow remains queued; an existing workflow failure
+has no retrievable job details or logs.
+
+`SigmaOS-pipewire` and `SigmaOS-sway` had configured `origin` URLs, but fetches
+returned `Repository not found`. Their local scaffold clarifications are still
+unpublished; creating replacement GitHub repositories would require explicit
+authorization. These are additional unavailable remotes beyond the 25
+checkouts with no configured origin. The post-push central audit reports 1,531
+declarations, 1,480 unique names, zero unnamed records, 252 checkout
+declarations, 1,228 missing local checkouts, 25 missing origins, five dirty
+component worktrees (three preserved pre-existing worktrees and the two
+unpublished PipeWire/Sway edits), 45 metadata-variant duplicate groups, and
+zero exact duplicates.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
