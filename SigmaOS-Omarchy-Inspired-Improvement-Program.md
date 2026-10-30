@@ -465,6 +465,14 @@ describes the actual `src/tools/` implementation and records the additional
 contract responsibilities without claiming they are complete. Reconciled commit
 `21f98d1` is pushed to GitHub.
 
+### Central repository overview
+
+The central `SigmaOS` repository now has a root README describing its role,
+development entry points, component boundaries, and the project practice of
+recording upstream inspiration with rationale, compatibility impact, and
+rollback notes. The root README is explicitly exempted from the repository's
+Markdown ignore rule. Commit `390baa0` is pushed to `main`.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
