@@ -150,6 +150,18 @@ The central repository now provides `make registry-audit` and
 modifying repositories. The GitHub sync helper also fails closed when
 `GITHUB_TOKEN` is not provided; credentials are never embedded in the script.
 
+## Registry availability audit
+
+An account-level GitHub audit found 294 repositories under the SigmaOS account.
+All 1,222 registry declarations without local checkouts were absent from that
+account, including the first 10 Omarchy-focused remotes tested. GitHub returned
+`Repository not found` for those declarations, so they are currently treated as
+stale or unpublished rather than cloneable repositories.
+
+The central registry now records this distinction. A repository cannot be marked
+implemented, synchronized, or release-ready until an authoritative remote exists
+and its checkout passes the applicable evidence gate.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
