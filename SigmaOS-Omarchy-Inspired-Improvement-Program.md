@@ -181,14 +181,14 @@ components named by its registry.
 
 The first read-only fleet audit found:
 
-- 1,539 registry declarations and 1,481 unique component names;
-- 260 local managed checkouts;
+- 1,535 registry declarations and 1,481 unique component names;
+- 256 local managed checkouts;
 - 25 local checkouts without an `origin` remote;
 - 3 dirty worktrees at the latest audit (the active batch worktrees account for the change);
-- 258 checkouts with a README and 156 with a license file;
-- 232 checkouts with a `.github/workflows` directory;
-- 52 duplicate registry names, all unresolved metadata variants after generic
-  duplicate records were removed; the audit reports 0 exact duplicates and 52
+- 254 checkouts with a README and 154 with a license file;
+- 228 checkouts with a `.github/workflows` directory;
+- 48 duplicate registry names, all unresolved metadata variants after generic
+  duplicate records were removed; the audit reports 0 exact duplicates and 48
   metadata-variant groups separately.
 
 The central repository now provides `make registry-audit` and
@@ -206,16 +206,17 @@ and `wifi`. Their current status remains `scaffold` until implementation evidenc
 exists.
 
 The latest audit reports 1,228 unique registry names without local checkouts and
-26 registry declarations whose local checkout has no `origin`. All 25 unique
+25 registry declarations whose local checkout has no `origin`. All 25 unique
 URLs tested for those no-origin checkouts returned `Repository not found`, so
 they cannot be synchronized until an authoritative remote is supplied.
 
 The exact-duplicate cleanup removed 19 redundant declarations, the enriched
 metadata cleanup removed 28 generic records without merging metadata variants.
-The central registry now records 1,539 declarations and 1,481 unique component
-names. Six multi-repository alias collisions were then assigned canonical
+Six multi-repository alias collisions were then assigned canonical
 repository-derived names, leaving no registry name mapped to multiple remotes.
-The central registry now records 1,481 unique names. The audit classification enhancement is published
+Four further generic variants were removed only where local README evidence
+contradicted the generic metadata. The central registry now records 1,535
+declarations and 1,481 unique names. The audit classification enhancement is published
 in [`0c9fda872f`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/0c9fda872f),
 and the published cleanup is
 [`4485afba45`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/4485afba45),
