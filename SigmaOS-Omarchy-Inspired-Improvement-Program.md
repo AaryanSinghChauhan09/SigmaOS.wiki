@@ -353,6 +353,25 @@ All seven commits were pushed to their respective GitHub repositories. This
 extends the lightweight repository hygiene gate to documented account repos
 outside the component registry while preserving each project's implementation.
 
+### Manifest-described component documentation batch
+
+Ten additional clean account repositories lacked a README. Their README scope
+statements use the Cargo package descriptions, identify the manifest and source
+tree as the implementation authority, describe the development workflow, and
+avoid claiming feature completion. Each also received the same read-only CI
+documentation gate. All commits were pushed:
+
+- `SigmaOS-auth` — `c9be112`
+- `SigmaOS-clipboard` — `e1d42e9`
+- `SigmaOS-community` — `1894272`
+- `SigmaOS-compatibility` — `18d0c1a`
+- `SigmaOS-compiler` — `e55fc1f`
+- `SigmaOS-compositor` — `9679824`
+- `SigmaOS-container` — `34f8ed1`
+- `SigmaOS-contributing` — `d99f1e2`
+- `SigmaOS-creative` — `7aff3d8`
+- `SigmaOS-crypto` — `beace71`
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
