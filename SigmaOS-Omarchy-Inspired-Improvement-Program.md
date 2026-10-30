@@ -506,6 +506,13 @@ with Cargo allowed to resolve the lockfile during CI: `SigmaOS-desktop-environme
 `SigmaOS-security`, `SigmaOS-software-manager`, `SigmaOS-stick`,
 `SigmaOS-timeshift`, and `SigmaOS-update`. All twelve commits were pushed.
 
+A follow-up static dependency audit found two sibling names (`SigmaOS-kernel` and
+`SigmaOS-filesystem`) absent from the account-list response. Direct Git remote
+checks confirmed both URLs still resolve to GitHub HEADs, so the recursive
+checkout workflow can fetch them; `SigmaOS-timeshift` is the consumer of the
+filesystem sibling. This confirms repository reachability, while the queued CI
+runs remain the authoritative check for whether the manifests and builds work.
+
 The remaining non-Rust registry component, `SigmaOS-terminal`, had only a
 placeholder README and no implementation. It now has an explicit scaffold
 contract (`COMPONENT.toml`), records unknown language/engine as unclassified,
