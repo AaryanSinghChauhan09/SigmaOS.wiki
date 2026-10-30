@@ -17,6 +17,7 @@ Welcome to the official, consolidated GitHub Wiki for **SigmaOS** — a sovereig
 - **Workspace all-target check**: ⚠️ Resource constrained in the current environment; it was terminated by the OS.
 - **Formatting**: ⚠️ `cargo fmt --check` reports existing formatting drift.
 - **Capability truth**: See [[Capability-Status]]; model-only and unimplemented features are explicitly marked instead of being presented as production-ready.
+- **Execution roadmap**: See [[Phase-0-MicroVM-Roadmap]] for the boot, userspace, virtio, ELF, and evidence-gated milestones.
 
 ### Current Engineering Focus
 - ✅ Transactional package installation now prepares dependency closure before mutating local state.
