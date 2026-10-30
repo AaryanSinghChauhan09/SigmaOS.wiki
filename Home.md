@@ -24,6 +24,7 @@ Welcome to the official, consolidated GitHub Wiki for **SigmaOS** — a sovereig
 - ✅ Package rollback is journaled per transaction instead of clearing the entire package database.
 - ✅ Open PRs remain subject to review, CI, conflict resolution, and branch protection.
 - 🔄 Boot, hardware, desktop, networking, installer, and package capabilities are being advanced through evidence-gated milestones.
+- 🧩 The [Component Repository Registry](Component-Repository-Registry) tracks missing distro capabilities and their extraction criteria.
 
 ---
 
