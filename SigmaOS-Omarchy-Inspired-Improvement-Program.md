@@ -98,6 +98,13 @@ passes all 15 tests, including parser, registry, privilege, mutation, and
 periodic-maintenance contracts. Published in
 [fdaed59873](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/fdaed59873).
 
+The next central test failure was a missing scheduler policy documentation
+baseline. Seven scheduler policy/ADR documents are now published under
+docs/process/, covering lifecycle state, run queues, context switching,
+preemption, fairness, and CPU affinity. The focused scheduler verification
+passes both tests. Published in
+[222c7369be](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/222c7369be).
+
 ### Cross-repository baseline batch — complete
 
 Six clean, origin-tracking component repositories received focused improvements:
