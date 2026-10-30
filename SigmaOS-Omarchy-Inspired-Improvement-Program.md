@@ -473,6 +473,29 @@ recording upstream inspiration with rationale, compatibility impact, and
 rollback notes. The root README is explicitly exempted from the repository's
 Markdown ignore rule. Commit `390baa0` is pushed to `main`.
 
+### Dependency-aware Rust CI rollout
+
+The audit found Rust component workflows that only checked README presence,
+while their Cargo manifests referenced sibling SigmaOS crates by local path. A
+standalone `cargo test` job would fail because those siblings are absent from a
+GitHub runner. The new Rust validation workflow parses manifest path
+dependencies, checks out the corresponding SigmaOS repositories beside the
+component, and runs `cargo test --all-targets --locked`. It has been pushed to
+29 distinct eligible repositories: `Sigma`, `SigmaOS-accessibility`,
+`SigmaOS-backup`, `SigmaOS-backup-tool`, `SigmaOS-bluetooth`,
+`SigmaOS-bootloader`, `SigmaOS-brand-logo`, `SigmaOS-cinnamon`,
+`SigmaOS-cinnamon-control-center`, `SigmaOS-cinnamon-desktop`,
+`SigmaOS-cinnamon-screensaver`, `SigmaOS-cinnamon-session`, `SigmaOS-device`,
+`SigmaOS-driver`, `SigmaOS-gpu`, `SigmaOS-gtk-plus`, `SigmaOS-hardware`,
+`SigmaOS-kernel`, `SigmaOS-mintinstall`, `SigmaOS-mintstick`, `SigmaOS-nemo`,
+`SigmaOS-package`, `SigmaOS-pacman`, `SigmaOS-process`,
+`SigmaOS-productivity`, `SigmaOS-runtime`, `SigmaOS-scheduler`, `SigmaOS-sign`,
+`SigmaOS-system-info`, and `SigmaOS-thingy`. The `SigmaOS-GTK+` checkout aliases
+the same remote as `SigmaOS-gtk-plus`; its push race resolved to the canonical
+branch, which contains the workflow. Workflow execution results are pending
+GitHub Actions runs; the files were pushed, but CI has not yet been confirmed
+green.
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
