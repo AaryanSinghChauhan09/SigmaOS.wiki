@@ -51,6 +51,10 @@ implementation, or compatibility model is not treated as a shipped feature.
   builder are present; it no longer substitutes a host Linux kernel or emits a
   tar archive under an ISO filename. Local ISO construction is verified, while
   full boot/install integration remains pending.
+- The installer now requires an explicit target and destructive-action
+  confirmation, supports dry-run validation, handles NVMe/mmc partition names,
+  refuses host-package installation, and fails if the bootloader cannot be
+  installed. The script is locally validated; no real disk has been modified.
 
 ## Parity priorities
 
