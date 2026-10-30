@@ -498,7 +498,13 @@ green. A source review found transitive local-path dependencies, so the workflow
 was updated to walk and clone the full sibling dependency graph recursively
 before testing. The correction has been pushed to all 29 repositories. The
 backup repository's current Rust validation run is queued at the corrected
-commit; no green result is claimed yet.
+commit; no green result is claimed yet. Twelve additional Rust components without
+committed lockfiles received the same recursive dependency checkout workflow,
+with Cargo allowed to resolve the lockfile during CI: `SigmaOS-desktop-environment`,
+`SigmaOS-drivers`, `SigmaOS-mintbackup`, `SigmaOS-network`,
+`SigmaOS-power-manager`, `SigmaOS-screen-recorder`, `SigmaOS-screen-shot`,
+`SigmaOS-security`, `SigmaOS-software-manager`, `SigmaOS-stick`,
+`SigmaOS-timeshift`, and `SigmaOS-update`. All twelve commits were pushed.
 
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
