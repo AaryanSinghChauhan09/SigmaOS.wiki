@@ -102,6 +102,18 @@ Ten additional clean, origin-tracking repositories were synchronized:
 The failing repositories remain explicitly marked for implementation follow-up;
 documentation commits do not claim that their source is release-ready.
 
+### Cross-repository baseline batch 3 — published
+
+Ten more repositories were synchronized:
+
+| Result | Repositories |
+|---|---|
+| Tests passed after source fixes | `SigmaOS-pacman` (2), `SigmaOS-sign` (3), `SigmaOS-thingy` (3) |
+| Tests passed with baseline documentation | `SigmaOS-gpu` (140), `SigmaOS-accessibility` (13), `Sigma` (3) |
+| Baseline documentation published; source follow-up remains | `SigmaOS-device`, `SigmaOS-driver`, `SigmaOS-package`, `SigmaOS-process` |
+
+All ten updates were pushed to their GitHub `main` branches.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
