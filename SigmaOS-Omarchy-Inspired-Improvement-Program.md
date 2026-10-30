@@ -73,6 +73,22 @@ The implementation is commit
 The compositor/session integration and user-facing shortcut overlay remain open;
 there is no claim of full desktop integration yet.
 
+### Cross-repository baseline batch — complete
+
+Six clean, origin-tracking component repositories received focused improvements:
+
+| Repository | Improvement | Evidence |
+|---|---|---|
+| `SigmaOS-kernel` | Added development README | 155 library tests + 1 binary test passed |
+| `SigmaOS-system` | Added README; corrected Python build/test Makefile | 1 test passed |
+| `SigmaOS-packages` | Added README; corrected Python build/test Makefile | 1 test passed |
+| `SigmaOS-office` | Added development README | 79 tests passed |
+| `SigmaOS-shell` | Added development README | Build remains blocked by missing crate modules |
+| `SigmaOS-system-info` | Added README; fixed public manager export | 10 tests passed |
+
+The changes were published to each repository's `main` branch. Dirty, unlinked,
+or diverged repositories were left untouched until their state can be reviewed.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
