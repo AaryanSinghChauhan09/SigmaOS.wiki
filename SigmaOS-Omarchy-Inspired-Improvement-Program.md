@@ -181,14 +181,14 @@ components named by its registry.
 
 The first read-only fleet audit found:
 
-- 1,539 registry declarations and 1,475 unique component names;
+- 1,539 registry declarations and 1,481 unique component names;
 - 260 local managed checkouts;
 - 25 local checkouts without an `origin` remote;
 - 3 dirty worktrees at the latest audit (the active batch worktrees account for the change);
 - 258 checkouts with a README and 156 with a license file;
 - 232 checkouts with a `.github/workflows` directory;
-- 58 duplicate registry names, all unresolved metadata variants after generic
-  duplicate records were removed; the audit reports 0 exact duplicates and 58
+- 52 duplicate registry names, all unresolved metadata variants after generic
+  duplicate records were removed; the audit reports 0 exact duplicates and 52
   metadata-variant groups separately.
 
 The central repository now provides `make registry-audit` and
@@ -205,20 +205,24 @@ registry: `apps`, `brand`, `core`, `desktop-session`, `docs`, `nvme`, `services`
 and `wifi`. Their current status remains `scaffold` until implementation evidence
 exists.
 
-The latest audit reports 1,222 unique registry names without local checkouts and
+The latest audit reports 1,228 unique registry names without local checkouts and
 26 registry declarations whose local checkout has no `origin`. All 25 unique
 URLs tested for those no-origin checkouts returned `Repository not found`, so
 they cannot be synchronized until an authoritative remote is supplied.
 
-The exact-duplicate cleanup removed 19 redundant declarations, and the enriched
+The exact-duplicate cleanup removed 19 redundant declarations, the enriched
 metadata cleanup removed 28 generic records without merging metadata variants.
-The central registry now records 1,539 declarations and 1,475 unique component
-names. The audit classification enhancement is published
+The central registry now records 1,539 declarations and 1,481 unique component
+names. Six multi-repository alias collisions were then assigned canonical
+repository-derived names, leaving no registry name mapped to multiple remotes.
+The central registry now records 1,481 unique names. The audit classification enhancement is published
 in [`0c9fda872f`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/0c9fda872f),
 and the published cleanup is
 [`4485afba45`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/4485afba45),
 and the enriched metadata cleanup is
 [`c3ae3be388`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/c3ae3be388).
+The collision cleanup is
+[`e47dc694f5`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/e47dc694f5).
 
 ## Registry availability audit
 
