@@ -26,6 +26,7 @@ Welcome to the official, consolidated GitHub Wiki for **SigmaOS** — a sovereig
 - 🔄 Boot, hardware, desktop, networking, installer, and package capabilities are being advanced through evidence-gated milestones.
 - 🧩 The [Component Repository Registry](Component-Repository-Registry) tracks missing distro capabilities and their extraction criteria.
 - 🏗️ The [Canonical Repository Architecture](Canonical-Repository-Architecture) defines the intentional platform boundaries.
+- 🧭 The [Module Ownership](Module-Ownership) page maps main-branch source modules to those boundaries.
 
 ---
 
