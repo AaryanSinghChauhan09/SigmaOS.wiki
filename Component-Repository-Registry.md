@@ -12,9 +12,9 @@ repositories currently contain initial responsibility contracts; implementation
 extraction and release integration remain evidence-gated.
 
 Additional component repositories now published: `SigmaOS-nvme`,
-`SigmaOS-wifi`, and `SigmaOS-desktop-session`. `SigmaOS-network-manager` is
-pending GitHub repository-creation rate limiting and is not counted as
-published until verified.
+`SigmaOS-wifi`, and `SigmaOS-desktop-session`. `SigmaOS-network-manager` and
+`SigmaOS-guide` are pending GitHub repository-creation rate limiting and are
+not counted as published until verified.
 
 Missing capabilities are assigned to canonical owners before repository
 extraction: bootloader, kernel, init, and ACPI belong to `SigmaOS-core`; NVMe,
