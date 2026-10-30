@@ -187,7 +187,8 @@ The first read-only fleet audit found:
 - 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
 - 279 checkouts with a README and 176 with a license file;
 - 252 checkouts with a `.github/workflows` directory;
-- 82 duplicate registry names, all metadata variants after exact duplicates were removed.
+- 82 duplicate registry names, all metadata variants after exact duplicates were removed;
+  the audit now reports 0 exact duplicates and 82 metadata-variant groups separately.
 
 The central repository now provides `make registry-audit` and
 `scripts/audit_component_fleet.py` to repeat this check without cloning or
@@ -210,7 +211,9 @@ they cannot be synchronized until an authoritative remote is supplied.
 
 The exact-duplicate cleanup removed 19 redundant declarations without merging
 metadata variants; the central registry now records 1,567 declarations and
-1,475 unique component names. The published cleanup is
+1,475 unique component names. The audit classification enhancement is published
+in [`0c9fda872f`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/0c9fda872f),
+and the published cleanup is
 [`4485afba45`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/4485afba45).
 
 ## Registry availability audit
