@@ -456,14 +456,17 @@ README gaps occur in dirty, untracked, or unavailable repository states and need
 to be handled individually. No license has been added because the intended
 license cannot be inferred safely from repository contents.
 
-The refreshed registry audit still reports 1,535 declarations and 1,481 unique
-names, with 256 checkout declarations, 1,228 missing local checkouts, 25 missing
-origins, and 3 preserved dirty worktrees. README coverage is 255 and 231 local
-checkouts have a workflow directory. A deeper coverage check found 46 registry
-checkouts with the dependency-aware Rust workflow; the remaining two local Rust
-manifests are the central repository (native `make` verification) and
-`SigmaOS-common` (Python build and unittest workflow). All tracked registry
-branches checked are synchronized with their upstreams.
+After the metadata cleanup, the current registry audit reports 1,535 declarations
+and 1,482 unique names, with 254 local checkout declarations, 1,229 missing local
+checkouts, 25 missing origins, and 3 preserved dirty worktrees. README coverage is
+253 declarations and 229 local checkout declarations have a workflow directory.
+A deeper coverage check found 46 registry checkouts with the dependency-aware Rust
+workflow; the other locally present Rust manifests are the central repository
+(native `make` verification) and `SigmaOS-common` (Python build and unittest
+workflow). All tracked registry branches checked are synchronized with their
+upstreams. Two duplicate declaration groups were removed in the latest cleanup;
+the audit counts declarations, so duplicate removals also reduce checkout and
+README totals.
 
 A URL-to-account reconciliation of the 1,228 registry labels without local
 checkouts found no cases where the declared repository name resolves to a
