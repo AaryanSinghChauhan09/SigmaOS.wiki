@@ -39,8 +39,8 @@ implementation, or compatibility model is not treated as a shipped feature.
   userspace-to-kernel `int 0x80` marker before this is promoted.
 - The ELF path now has a bounds-checked ELF64/x86_64 `PT_LOAD` validation plan
   with W^X and executable-entry checks, plus a checked zero-initialized image
-  materialization step. It does not yet install page-table mappings or execute
-  a userspace image.
+  materialization step and a page-level mapping plan with merged permissions.
+  It does not yet install page-table mappings or execute a userspace image.
 
 ## Parity priorities
 
