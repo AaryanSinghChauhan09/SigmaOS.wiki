@@ -421,6 +421,18 @@ GitHub:
 - `SigmaOS-mintupdate` — `72509d7`
 - `SigmaOS-ml` — `8dca846`
 
+### Manifest-described component documentation batch five
+
+Six further components have scope READMEs and a README CI gate; all commits were
+pushed to GitHub:
+
+- `SigmaOS-mm` — `a92f622`
+- `SigmaOS-monitor` — `ad6ce71`
+- `SigmaOS-monitoring` — `eb8645c`
+- `SigmaOS-networking` — `996cf6e`
+- `SigmaOS-nightlight` — `7585114`
+- `SigmaOS-printing` — `9a7b2c5`
+
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
