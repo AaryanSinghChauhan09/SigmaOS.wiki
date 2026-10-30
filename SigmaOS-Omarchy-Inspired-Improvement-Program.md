@@ -148,6 +148,16 @@ Two local registry checkouts in this batch could not be published because their
 GitHub remotes returned `Repository not found`: `SigmaOS-pipewire` and
 `SigmaOS-sway`. They remain local-only until an authoritative remote exists.
 
+### Documentation-first batch — partially published
+
+Thirty-six additional clean local checkouts received a minimal
+repository-specific README and the hygiene workflow. Seven were published
+successfully: `SigmaOS-diagnostics`, `SigmaOS-automation`,
+`SigmaOS-virtualization`, `SigmaOS-browser`, `SigmaOS-gaming`,
+`SigmaOS-memory`, and `SigmaOS-storage`. The other 29 remotes returned
+`Repository not found`; their local commits are retained for later
+reconciliation if authoritative GitHub repositories are created.
+
 ## Repository synchronization checklist
 
 Before syncing a component or wiki page:
@@ -175,8 +185,8 @@ The first read-only fleet audit found:
 - 288 local managed checkouts;
 - 29 local checkouts without an `origin` remote;
 - 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
-- 249 checkouts with a README and 177 with a license file;
-- 218 checkouts with a `.github/workflows` directory;
+- 285 checkouts with a README and 177 with a license file;
+- 254 checkouts with a `.github/workflows` directory;
 - 101 duplicate registry names.
 
 The central repository now provides `make registry-audit` and
