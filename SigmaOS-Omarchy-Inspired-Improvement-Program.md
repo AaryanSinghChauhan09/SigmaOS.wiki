@@ -137,11 +137,11 @@ components named by its registry.
 
 The first read-only fleet audit found:
 
-- 1,578 registry declarations and 1,467 unique component names;
-- 280 local managed checkouts;
+- 1,586 registry declarations and 1,475 unique component names;
+- 288 local managed checkouts;
 - 29 local checkouts without an `origin` remote;
-- 5 dirty worktrees at the latest audit (the active batch worktrees account for the change);
-- 241 checkouts with a README and 177 with a license file;
+- 6 dirty worktrees at the latest audit (the active batch worktrees account for the change);
+- 249 checkouts with a README and 177 with a license file;
 - 141 checkouts with a `.github/workflows` directory;
 - 101 duplicate registry names.
 
@@ -150,10 +150,15 @@ The central repository now provides `make registry-audit` and
 modifying repositories. The GitHub sync helper also fails closed when
 `GITHUB_TOKEN` is not provided; credentials are never embedded in the script.
 
+Eight authoritative GitHub scaffold repositories were added to the central
+registry: `apps`, `brand`, `core`, `desktop-session`, `docs`, `nvme`, `services`,
+and `wifi`. Their current status remains `scaffold` until implementation evidence
+exists.
+
 ## Registry availability audit
 
 An account-level GitHub audit found 294 repositories under the SigmaOS account.
-All 1,222 registry declarations without local checkouts were absent from that
+All 1,214 stale registry declarations without local checkouts were absent from that
 account, including the first 10 Omarchy-focused remotes tested. GitHub returned
 `Repository not found` for those declarations, so they are currently treated as
 stale or unpublished rather than cloneable repositories.
