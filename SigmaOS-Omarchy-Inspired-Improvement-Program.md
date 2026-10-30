@@ -456,10 +456,11 @@ README gaps occur in dirty, untracked, or unavailable repository states and need
 to be handled individually. No license has been added because the intended
 license cannot be inferred safely from repository contents.
 
-After the metadata cleanup, the current registry audit reports 1,535 declarations
-and 1,482 unique names, with 254 local checkout declarations, 1,229 missing local
-checkouts, 25 missing origins, and 3 preserved dirty worktrees. README coverage is
-253 declarations and 229 local checkout declarations have a workflow directory.
+After the latest metadata cleanup, the current registry audit reports 1,535
+declarations and 1,482 unique names, with 253 local checkout declarations, 1,229
+missing local checkouts, 25 missing origins, and 3 preserved dirty worktrees.
+README coverage is 252 declarations and 228 local checkout declarations have a
+workflow directory.
 A deeper coverage check found 46 registry checkouts with the dependency-aware Rust
 workflow; the other locally present Rust manifests are the central repository
 (native `make` verification) and `SigmaOS-common` (Python build and unittest
@@ -569,8 +570,13 @@ Zig, and Nim source tree and combining the Cinnamon and Arch inspirations. The
 corresponding README was clarified, and `SigmaOS-timeshift` now documents its
 snapshot modes and integration boundary. Commits `23bfa1922c` (central registry),
 `17f1d44` (desktop environment), and `d8ab355` (Timeshift) were pushed.
-The Zsh duplicate remains because its local checkout has no implementation
-source to support choosing between the two engine labels.
+The remaining `SigmaOS-zsh` duplicate was then consolidated into one shell
+component record combining its declared Zsh configuration/plugin scope and
+Omarchy, Arch, and upstream Zsh inspirations. Since the repository contains no
+implementation source, its README now explicitly marks it as a scaffold and
+avoids claiming implemented behavior. Central commit `6be88c222d` and component
+commit `37977f5` are pushed. The duplicate-name group count is now 45, with zero
+exact duplicate groups.
 
 - [Omarchy parity lessons](Omarchy-Parity)
 - [Component Registry](Component-Registry)
