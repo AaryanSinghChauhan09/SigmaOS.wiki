@@ -38,8 +38,9 @@ implementation, or compatibility model is not treated as a shipped feature.
   attempts a real `iret` transition into a test workload; CI must observe the
   userspace-to-kernel `int 0x80` marker before this is promoted.
 - The ELF path now has a bounds-checked ELF64/x86_64 `PT_LOAD` validation plan
-  with W^X and executable-entry checks. It does not yet map or execute a
-  userspace image.
+  with W^X and executable-entry checks, plus a checked zero-initialized image
+  materialization step. It does not yet install page-table mappings or execute
+  a userspace image.
 
 ## Parity priorities
 
