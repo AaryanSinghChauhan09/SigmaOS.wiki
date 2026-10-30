@@ -47,6 +47,10 @@ implementation, or compatibility model is not treated as a shipped feature.
 - SigmaOS now has a release-channel policy for signed, architecture-specific
   manifests with forward-only `edge` → `rc` → `stable` promotion gates. The
   publishing service and installer integration are still outstanding.
+- The ISO builder now fails closed unless a SigmaOS kernel and a real ISO9660
+  builder are present; it no longer substitutes a host Linux kernel or emits a
+  tar archive under an ISO filename. Local ISO construction is verified, while
+  full boot/install integration remains pending.
 
 ## Parity priorities
 
