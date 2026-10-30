@@ -83,6 +83,11 @@ The focused suite passes all five tests, and the files are explicitly exempted
 from the repository's broad Markdown ignore rule. Published in
 [8f8b009925](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/8f8b009925).
 
+The focused interrupt suite passes all five tests. The broader central make test
+run progresses through the repaired suite and many later suites, but currently
+stops at the Cachy Linux V83 test with 19 undeclared engine types; the overall
+central test gate therefore remains incomplete.
+
 ### Cross-repository baseline batch — complete
 
 Six clean, origin-tracking component repositories received focused improvements:
