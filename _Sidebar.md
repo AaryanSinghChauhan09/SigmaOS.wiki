@@ -81,6 +81,7 @@
 
 ### Governance & Ecosystem Parity
 - [[Sovereign-Apex-Dominance|Sovereign-Mint-Omarchy-Apex-Dominance-V30]]
+- [[SigmaOS-Omarchy-Inspired-Improvement-Program|Omarchy-Inspired Improvement Program]]
 - [[LinuxMint-Parity|LinuxMint-Parity]]
 - [[Omarchy-Parity|Omarchy-Parity]]
 - [[Community-Toolkit|Community-Toolkit-Components]]

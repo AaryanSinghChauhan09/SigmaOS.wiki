@@ -17,6 +17,7 @@
 | [Principles](Principles) | Engineering and design principles |
 | [Contributing](Contributing) | How to contribute to SigmaOS |
 | [Roadmap](Roadmap) | Short-, medium-, and long-term plans |
+| [Omarchy-Inspired Improvement Program](SigmaOS-Omarchy-Inspired-Improvement-Program) | Evidence-gated desktop and repository improvements |
 | [Installation](Installation) | QEMU development setup and future hardware install |
 | [Signal-Handler](Signal-Handler) | Signal subsystem architecture and ABI |
 | [Dispatcher](Dispatcher) | Syscall dispatcher design |
@@ -69,6 +70,13 @@ SigmaOS is a **multi-repository ecosystem** with 164 specialized component repos
 | **OpenBSD** | Security-first defaults, pledge/unveil |
 | **FreeBSD** | Capsicum capabilities, ZFS, jails |
 | **Redox OS** | Pure Rust OS design patterns |
+
+## Current improvement focus
+
+The project is now prioritizing a small number of demonstrable vertical slices over
+large parity claims. The [Omarchy-Inspired Improvement Program](SigmaOS-Omarchy-Inspired-Improvement-Program)
+defines the first slices, their evidence requirements, and the repository-wide
+operating model for the SigmaOS component ecosystem.
 
 ---
 

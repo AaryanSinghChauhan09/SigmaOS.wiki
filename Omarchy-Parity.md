@@ -1,78 +1,35 @@
-# Omarchy Parity
+# Omarchy parity: what SigmaOS should learn
 
-## Overview and Purpose
-This page documents the SigmaOS components: How SigmaOS surpasses Omarchy. These components form a crucial part of the SigmaOS ecosystem, providing robust, high-performance, and secure foundations.
+This page records **inspirations and acceptance criteria**, not claims that SigmaOS
+already implements Omarchy features. Omarchy is an opinionated Arch-based desktop
+project whose public materials emphasize fast installation, keyboard-first
+navigation, coherent theming, simple updates, and agent-friendly customization.
 
-SigmaOS aims to build a comprehensive system that matches and exceeds standard distributions, offering deep integration and modern APIs.
+## Useful patterns to borrow
 
-## Key Structs/Engines Implemented
-The architecture is designed around several core structures:
-- `EngineManager`: Coordinates the lifecycle of the components.
-- `ComponentState`: Tracks internal state and transitions.
-- `DataBus`: For high-speed data transfer.
+| Omarchy pattern | SigmaOS adaptation | Evidence required |
+|---|---|---|
+| Opinionated defaults | Publish a small, tested SigmaOS default profile | Bootable or QEMU demonstration and a reproducible configuration |
+| One theme changes the whole desktop | Define a versioned theme contract shared by shell, notifications, terminal, and lock screen | Screenshot plus automated configuration validation |
+| Discoverable keyboard navigation | Maintain a single shortcut registry and expose it from the desktop | Registry test and an interactive smoke test |
+| Fast installation and recovery | Make install, update, and rollback one documented workflow | QEMU install/update/rollback transcript |
+| Agent-assisted troubleshooting | Expose read-only diagnostics with least-privilege boundaries | Security review and failure-mode tests |
+| Small, composable extensions | Treat components and plugins as signed, versioned interfaces | Metadata validation, provenance, and upgrade tests |
 
-```c
-struct SigmaComponent {
-    uint32_t id;
-    char name[64];
-    void (*init)(void);
-    void (*teardown)(void);
-};
-```
+## What we will not copy blindly
 
-## Comparison to Linux Mint / Omarchy Equivalent
-While Linux Mint and Omarchy provide traditional monolithic integrations, SigmaOS offers a modular, hyper-optimized approach.
-- **Performance:** 20-30% less overhead.
-- **Security:** Integrated pledge and unveil mechanics.
-- **Modularity:** Hot-swappable components without rebooting.
+SigmaOS should not claim feature parity from a design document, import another
+project's branding, or trade away security for convenience. Every parity item must
+identify an implementation location, an owner, a test, and a user-visible result.
 
-## API Reference
+## Relationship to the broader program
 
-### Initialization
-```c
-int omarchy_init(struct SigmaComponent* comp);
-```
-Initializes the subsystem. Returns 0 on success.
+The repository-wide sequencing, component tiers, and definition of done are in
+[SigmaOS-Omarchy-Inspired-Improvement-Program](SigmaOS-Omarchy-Inspired-Improvement-Program).
 
-### Configuration
-```c
-int omarchy_set_config(const char* key, const char* value);
-```
-Updates configuration dynamically.
+## References
 
-### Teardown
-```c
-void omarchy_shutdown(void);
-```
-Safely shuts down the subsystem, freeing resources.
-
-## Usage Examples
-
-### Basic Usage
-```python
-import sigma_omarchy
-
-engine = sigma_omarchy.Engine()
-engine.start()
-print("Engine started successfully!")
-```
-
-### Advanced Configuration
-```python
-engine.configure({"cache_size": 1024, "mode": "async"})
-```
-
-## Testing Information
-Unit tests are located in `/tests/omarchy_tests/`.
-Run tests via the build system:
-```bash
-make test COMPONENT=omarchy
-```
-Integration testing requires the full SigmaOS QA harness.
-
-## Additional Notes
-- Ensure kernel modules are loaded before initializing this component.
-- Review security logs via `journalctl -u sigma_omarchy`.
-- Further documentation can be found in the source files.
-- Remember to check memory constraints on embedded targets.
+- [Omarchy project](https://github.com/omacom/omarchy)
+- [Omarchy website](https://omarchy.org/)
+- [SigmaOS capability matrix](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/CAPABILITY_MATRIX.toml)
 

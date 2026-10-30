@@ -1,0 +1,87 @@
+# SigmaOS Omarchy-Inspired Improvement Program
+
+## Purpose
+
+Turn useful Omarchy ideas into small, testable SigmaOS improvements while keeping
+the project's Rust, security, rollback, and evidence-gated goals intact. This is a
+delivery plan for the central repository and its component repositories; it is not a
+promise that every locally checked-out `SigmaOS-*` directory is production-ready.
+
+## Operating model for the repository ecosystem
+
+1. **Inventory before implementation.** Every component gets an owner, upstream,
+   license, build command, test command, status, and integration boundary.
+2. **Use tiers.** Tier 0 is boot-critical; Tier 1 is required for a usable desktop;
+   Tier 2 is supported system functionality; Tier 3 is optional ecosystem parity.
+   Work proceeds in tier order.
+3. **Prefer vertical slices.** A slice must cross the smallest useful path from
+   configuration to implementation to test to documentation.
+4. **Keep status honest.** `planned`, `in-progress`, `verified`, and `released` are
+   distinct states. A design page is not implementation evidence.
+5. **Synchronize deliberately.** Code repositories remain authoritative for code;
+   this wiki is the human-facing index and operating manual. A wiki update must
+   link to the implementation and its evidence.
+
+## First improvement slices
+
+### Slice A — coherent defaults
+
+- Define one supported desktop profile and its configuration contract.
+- Connect theme, launcher, notifications, terminal, and lock-screen settings.
+- Add a configuration validation test and a QEMU smoke path.
+
+### Slice B — keyboard-first discoverability
+
+- Generate a single shortcut registry from the desktop configuration.
+- Expose the registry through the shell and documentation.
+- Test that advertised shortcuts resolve to real actions.
+
+### Slice C — update and recovery confidence
+
+- Document the update state machine and rollback boundary.
+- Exercise update interruption, boot failure, and rollback in QEMU.
+- Record hashes, commands, and outcomes as release evidence.
+
+### Slice D — safe agent diagnostics
+
+- Provide read-only diagnostics for logs, hardware, failed services, and recent
+  update state.
+- Keep mutations explicit, audited, and separately permissioned.
+- Add tests for path, privilege, and secret redaction boundaries.
+
+## Definition of done
+
+An improvement is complete only when all of the following exist:
+
+- implementation in the owning repository;
+- machine-readable capability/status entry;
+- deterministic test or smoke command;
+- documented user workflow;
+- security and rollback impact review;
+- linked evidence in the pull request or release record.
+
+## Repository synchronization checklist
+
+Before syncing a component or wiki page:
+
+- inspect local changes and upstream drift;
+- preserve unrelated user work;
+- run the repository's declared checks;
+- update the component registry and status only when evidence supports it;
+- update the relevant wiki index/page;
+- push code and wiki as separate, reviewable commits.
+
+## Current limitation
+
+The local checkout contains thousands of component directories, many of which are
+mirrors, experiments, or unclassified repositories. Bulk-editing all of them would
+create noise and make status less trustworthy. The next implementation pass should
+start with the central `SigmaOS` repository and the smallest set of Tier 0/Tier 1
+components named by its registry.
+
+## References
+
+- [Omarchy parity lessons](Omarchy-Parity)
+- [Component Registry](Component-Registry)
+- [Capability Status](Capability-Status)
+- [Development Stages](Development-Stages)
