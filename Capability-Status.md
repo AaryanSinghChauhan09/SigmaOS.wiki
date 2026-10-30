@@ -41,6 +41,9 @@ implementation, or compatibility model is not treated as a shipped feature.
   with W^X and executable-entry checks, plus a checked zero-initialized image
   materialization step and a page-level mapping plan with merged permissions.
   It does not yet install page-table mappings or execute a userspace image.
+- The musl relocation engine now applies checked `R_X86_64_RELATIVE` entries and
+  fails closed for unresolved symbol relocations; dynamic linking is not yet
+  verified end-to-end.
 
 ## Parity priorities
 
