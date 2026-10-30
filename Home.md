@@ -56,7 +56,7 @@ SigmaOS is a **multi-repository ecosystem** with 164 specialized component repos
 
 - **Central repo:** [AaryanSinghChauhan09/SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 - **Kernel:** [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
-- **All components:** [Component Registry](Component-Registry)
+- **All components:** [Component Registry](Component-Registry) (1,467 unique names across 1,578 registry declarations; audit baseline)
 
 ---
 

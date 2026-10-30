@@ -92,6 +92,23 @@ create noise and make status less trustworthy. The next implementation pass shou
 start with the central `SigmaOS` repository and the smallest set of Tier 0/Tier 1
 components named by its registry.
 
+## Fleet audit baseline
+
+The first read-only fleet audit found:
+
+- 1,578 registry declarations and 1,467 unique component names;
+- 280 local managed checkouts;
+- 29 local checkouts without an `origin` remote;
+- 4 dirty worktrees at audit time;
+- 209 checkouts with a README and 177 with a license file;
+- 141 checkouts with a `.github/workflows` directory;
+- 101 duplicate registry names.
+
+The central repository now provides `make registry-audit` and
+`scripts/audit_component_fleet.py` to repeat this check without cloning or
+modifying repositories. The GitHub sync helper also fails closed when
+`GITHUB_TOKEN` is not provided; credentials are never embedded in the script.
+
 ## References
 
 - [Omarchy parity lessons](Omarchy-Parity)
