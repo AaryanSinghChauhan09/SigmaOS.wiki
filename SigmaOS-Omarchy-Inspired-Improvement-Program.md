@@ -1765,6 +1765,14 @@ selection or `--limit` when `--apply` is used. Its default is read-only.
 The authenticated dry run listed 25 eligible public checkouts in its bounded
 sample and made no GitHub changes. The previously identified 44 local commits
 across unpublished destinations still await synchronization; GitHub had
-recently returned its repository creation throttle. The [central publisher
-commit](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/fcc16dcada) is
-on `main`, and the README documents the invocation and safeguards.
+recently returned its repository creation throttle. A single explicitly
+selected `SigmaOS-driver-manager` publish attempt also received the same
+GraphQL throttle response; the publisher stopped without pushing. The [central
+publisher commit](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/fcc16dcada)
+is on `main`, and the README documents the invocation and safeguards.
+
+The refreshed local audit reports 1,635 declarations, 1,584 unique component
+names, 356 local checkouts, 1,228 missing local checkouts, 15 missing origins,
+zero origin mismatches, seven dirty worktrees, 356 README files and workflow
+directories, and 353 recognized licenses. The seven dirty sibling worktrees
+were preserved.
