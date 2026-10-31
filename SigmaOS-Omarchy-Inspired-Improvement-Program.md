@@ -848,3 +848,22 @@ No tests were run for this documentation-only batch.
 There are now 28 repositories without a README out of 298. The full hygiene
 follow-up tally remains 156 because missing license and workflow files still
 need resolution; continue with the remaining README inventory.
+
+### README batch 4 — 2026-10-31
+
+Added and pushed source-checked READMEs to five more clean repositories:
+
+- [`SigmaOS-acronis`](https://github.com/AaryanSinghChauhan09/SigmaOS-acronis/commit/d54108b)
+- [`SigmaOS-adaware`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaware/commit/50e97ce)
+- [`SigmaOS-adium`](https://github.com/AaryanSinghChauhan09/SigmaOS-adium/commit/273b1cb)
+- [`SigmaOS-adobe-fonts`](https://github.com/AaryanSinghChauhan09/SigmaOS-adobe-fonts/commit/dd49b82)
+- [`SigmaOS-activeandroid`](https://github.com/AaryanSinghChauhan09/SigmaOS-activeandroid/commit/f2bd45c)
+
+These guides distinguish empty crates and identity scaffolds from actual
+backup, antivirus, messaging, font, or Android framework functionality. The
+repository commits were pushed to `main`; `git diff --check` passed before
+commit, and no tests were run for this documentation-only batch.
+
+The README gap is down to 23 repositories out of 298. The total hygiene queue
+still requires resolving workflow and license coverage alongside the remaining
+README gaps.
