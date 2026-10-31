@@ -1684,3 +1684,16 @@ three are `SigmaOS--Dante` (no license declaration), `SigmaOS-terminal`
 (`NOASSERTION`), and the central `SigmaOS` root, whose Cargo expression and
 per-file SPDX set need a consistent package-level license decision before
 adding root license text.
+
+### Initial workflow visibility for newly published repositories — 2026-10-31
+
+GitHub Actions lists the `Rust validation` workflow for each of the ten newly
+created repositories. The initial runs are queued at the same `main` commits
+that were verified against the local tips. No run has completed yet; these
+repositories are not reported as build-passing.
+
+The pending publish set is now 44 local commits across 31 distinct declared
+public repositories: 15 from the remote-less baseline batch, 27 repositories
+with declared-license updates, and `SigmaOS-pipewire` plus `SigmaOS-sway` with
+source-backed Apache updates. `Sigma` is already synced. GitHub's repository
+creation throttle remains the blocker for the uncreated destinations.
