@@ -903,3 +903,23 @@ The guides describe each crate's current `Component` identity and state which
 namesake protocol, tool, or adaptive behavior is not implemented. `git diff
 --check` passed before commit; no tests were run for this documentation-only
 batch. The remaining README gap is 13 of 298 repositories.
+
+### README batch 7 — 2026-10-31
+
+Added and pushed guides for five repositories:
+
+- [`SigmaOS-adaptive-server`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-server/commit/4ab61f4)
+- [`SigmaOS-bar-widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar-widgets/commit/b77a242)
+- [`SigmaOS-bar_widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets/commit/8111dc2)
+- [`SigmaOS-bin`](https://github.com/AaryanSinghChauhan09/SigmaOS-bin/commit/ebf82e6)
+- [`SigmaOS-boot-config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-config/commit/261b230)
+
+The guides distinguish the adaptive-server scaffold from actual server
+behavior, describe bar-widget and boot configuration models without claiming
+desktop rendering or boot installation, and mark the command suite as
+prototype code. The `SigmaOS-bar_widgets` checkout's origin URL incorrectly
+points at the separate hyphenated repository; ancestry was verified against
+its matching underscore GitHub repository, and the commit was pushed there
+without rewriting local remote configuration. All five changes are live;
+`git diff --check` passed before commits, and no tests were run for this
+documentation-only batch. Eight account repositories remain without READMEs.
