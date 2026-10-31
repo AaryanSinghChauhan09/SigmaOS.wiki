@@ -887,3 +887,19 @@ passed before commit, and no tests were run for this documentation-only batch.
 There are now 18 repositories without a README. The wider hygiene backlog also
 includes missing CI workflows, missing license metadata, unavailable remotes,
 and existing dirty worktrees that remain preserved.
+
+### README batch 6 — 2026-10-31
+
+Added source-checked scaffold documentation to five clean repositories and
+pushed the changes to `main`:
+
+- [`SigmaOS-activitypub`](https://github.com/AaryanSinghChauhan09/SigmaOS-activitypub/commit/4b5c41f)
+- [`SigmaOS-ad`](https://github.com/AaryanSinghChauhan09/SigmaOS-ad/commit/4adf45c)
+- [`SigmaOS-ada`](https://github.com/AaryanSinghChauhan09/SigmaOS-ada/commit/03fcb1b)
+- [`SigmaOS-adaptability`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptability/commit/d79f3db)
+- [`SigmaOS-adaptation`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptation/commit/c770d57)
+
+The guides describe each crate's current `Component` identity and state which
+namesake protocol, tool, or adaptive behavior is not implemented. `git diff
+--check` passed before commit; no tests were run for this documentation-only
+batch. The remaining README gap is 13 of 298 repositories.
