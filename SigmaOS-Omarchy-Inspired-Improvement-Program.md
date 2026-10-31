@@ -1174,3 +1174,20 @@ GitHub queued the hygiene workflow; the Python CI run for the merge was marked
 failed without publishing jobs or logs, so its failure cause could not be
 verified from Actions. The local branch was fast-forwarded to the merge commit
 after push. No source files from either history were dropped.
+
+### Declared-license text batch 1 — 2026-10-31
+
+Added the standard Apache-2.0 license text to five repositories whose Cargo
+manifests already explicitly declare `Apache-2.0`:
+
+- [`SigmaOS-ab`](https://github.com/AaryanSinghChauhan09/SigmaOS-ab/commit/b3e34de)
+- [`SigmaOS-abduco`](https://github.com/AaryanSinghChauhan09/SigmaOS-abduco/commit/4e8f7e3)
+- [`SigmaOS-abiword`](https://github.com/AaryanSinghChauhan09/SigmaOS-abiword/commit/1266df8)
+- [`SigmaOS-accelerate`](https://github.com/AaryanSinghChauhan09/SigmaOS-accelerate/commit/ef452d1)
+- [`SigmaOS-acceleration`](https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration/commit/573c09c)
+
+The files were copied from the system's canonical Apache-2.0 text and pushed
+to `main`; no license metadata or source was changed. The 146 recognized-file
+gaps are reduced by five. The remaining license batch will follow only
+existing manifest declarations; undeclared-license repositories remain
+untouched.
