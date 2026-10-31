@@ -1061,6 +1061,21 @@ workflow performs manifest, README, and entry-point validation, then runs the
 library compile only when the private dependency token exists. All commits
 were pushed; 10 repositories remain without workflows.
 
+### Private-path Rust CI batch 4 — 2026-10-31
+
+Published the same token-gated build workflow for:
+
+- [`SigmaOS-adaptive-server`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-server/commit/7460427)
+- [`SigmaOS-browser-handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff/commit/2e2cbe9)
+- [`SigmaOS-browser_handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff/commit/8472c82)
+- [`SigmaOS-cli-router`](https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router/commit/018c9b6)
+- [`SigmaOS-init`](https://github.com/AaryanSinghChauhan09/SigmaOS-init/commit/06ddbf0)
+
+The underscore browser-handoff remote now points to its matching account
+repository. In `SigmaOS-init`, the workflow was staged separately, preserving
+the existing source edit. All five pushes succeeded; five account repositories
+remain without workflows.
+
 ### Standalone Rust CI batch 4 — 2026-10-31
 
 Added and pushed compile-only workflows for five more standalone crates:
