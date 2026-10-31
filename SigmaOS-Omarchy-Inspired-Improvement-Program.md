@@ -1742,3 +1742,11 @@ reproduce this comparison without changing the default offline audit. The
 updated registry comment and audit are pushed at
 [`152fd56`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/152fd56).
 The live audit also found zero account repositories missing registry records.
+
+### Diagnose queued Actions job permissions — 2026-10-31
+
+For `SigmaOS-gdebi`, GitHub reports Actions enabled and `allowed_actions: all`.
+Its validation job `124451322215`, on commit `f4332e5`, remains queued with no
+runner assigned. This rules out the repository's Actions permission setting as
+the cause; it does not establish why GitHub has not assigned a runner. No job
+was manually triggered.
