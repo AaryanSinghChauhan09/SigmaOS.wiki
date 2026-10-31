@@ -687,3 +687,12 @@ returns `false` until image execution exists, and its README documents that
 boundary. Commit `a7fae91` is pushed. Rust formatting passed; `cargo check
 --lib` remains blocked by existing missing `crate::kernel` and `runtime::Runtime`
 exports elsewhere in the crate.
+
+`SigmaOS-access`'s in-memory LDAP demo previously marked any nonempty
+credentials as authenticated and served a seeded Alice entry. Bind now returns
+an explicit backend-unavailable error and leaves the client unauthenticated;
+the README identifies fixture-only status and the need for protected real
+LDAP integration. Commit `4583b7d` is pushed. Formatting passed. Its library
+compile remains blocked by existing missing filesystem module exports and an
+unresolved `AccessControl` export; no errors were reported in the modified
+LDAP module.
