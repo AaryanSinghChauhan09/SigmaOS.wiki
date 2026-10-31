@@ -1287,3 +1287,16 @@ Added the declared GPL-3.0-or-later license text to:
 
 The license files match existing Cargo metadata; all five pushes succeeded.
 The recognized-license-file gap is down to 106.
+
+### Declared-license text batch 9 — 2026-10-31
+
+Added GPL-3.0-or-later texts matching each repository's Cargo metadata:
+
+- [`SigmaOS-dashboard`](https://github.com/AaryanSinghChauhan09/SigmaOS-dashboard/commit/b599ee1)
+- [`SigmaOS-database`](https://github.com/AaryanSinghChauhan09/SigmaOS-database/commit/8d41c9f)
+- [`SigmaOS-desklet-manager`](https://github.com/AaryanSinghChauhan09/SigmaOS-desklet-manager/commit/ef5eb93)
+- [`SigmaOS-device`](https://github.com/AaryanSinghChauhan09/SigmaOS-device/commit/1b37cd6)
+- [`SigmaOS-diagnostics`](https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostics/commit/dcfd297)
+
+All five changes are pushed; 101 account repositories remain without a
+recognized license file.
