@@ -1938,3 +1938,26 @@ commits and this wiki update remain local pending GitHub synchronization.
 Descriptions were checked against the crate source and manifests;
 `git diff --check` passed. No builds or tests were run. These component commits
 and this wiki entry remain local pending GitHub synchronization.
+
+### Document nine more repository contracts — 2026-10-31
+
+- `SigmaOS-accerciser` (`84be8ed`) models an active flag; it does not inspect
+  accessibility trees or connect to AT-SPI.
+- `SigmaOS-ISO` (`6740399`) documents its exported builder API and the missing
+  reproducible image build and boot evidence in its user-facing instructions.
+- `SigmaOS-xapp` (`004a408`) and `SigmaOS-xreader` (`d104da0`) contain only a
+  README and license, with no source or package manifest.
+- `SigmaOS-stick` (`ee3cc11`) records that discovery and checksum are mocked,
+  while write and format requests only enter in-memory lists.
+- `SigmaOS-update` (`8d8fd8c`) distinguishes simulated update records from
+  downloading or installing packages and calls out the need for recovery proof.
+- `SigmaOS-drivers` (`fa1dfeb`) states that a large driver module tree is not
+  evidence of hardware validation.
+- `SigmaOS-bluetooth` (`b9f33bd`) distinguishes in-memory adapter state from
+  physical radio discovery and control.
+- `SigmaOS-brand-logo` (`50b5f1c`) documents the metadata model without
+  implying that it renders logo assets or screensavers.
+
+These summaries were checked against each checkout's tracked source, manifests,
+and file inventory. `git diff --check` passed; no builds or tests were run.
+Component and wiki commits remain local pending GitHub synchronization.
