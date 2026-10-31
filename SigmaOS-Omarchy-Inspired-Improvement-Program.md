@@ -672,3 +672,11 @@ verify publishers or artifacts. Commit `2455e23` compiles with
 `cargo check --lib`, but could not be pushed: its configured GitHub origin
 returns `Repository not found`. It remains committed locally pending a valid
 remote URL or repository access.
+
+`SigmaOS-accessibility` previously returned success for speech requests even
+though it did not invoke a speech backend. Its simple reader now reports
+`BackendUnavailable`, and its in-memory Braille display clears leftover cells
+when replacing longer content. The README states the real integration status.
+Commit `4cd8a5c` is pushed; `cargo check --lib`, rustfmt, and `git diff --check`
+passed. No accessibility certification or user-facing speech behavior is
+claimed.
