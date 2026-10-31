@@ -1818,3 +1818,27 @@ declare `status = "scaffold"` and whose tracked content is limited to
 The component validation workflow checks required metadata fields, the branch
 name, allowed status values, and README presence. It does not test runtime
 behavior. These five commits are local and remain pending GitHub synchronization.
+
+### Improve eight more thin component READMEs — 2026-10-31
+
+Recorded implementation scope and limits for another eight repositories:
+
+- `SigmaOS-brand` (`b4dbba9`) and `SigmaOS-nvme` (`3037519`) are declared
+  scaffolds; their READMEs now state their asset or driver contract and the
+  evidence required before claiming those capabilities exist.
+- `SigmaOS-gpu` (`b64cf23`) documents that frequency and power setters update
+  in-memory models rather than programming physical hardware.
+- `SigmaOS-package` (`5e9c190`) documents the broad module surface, disabled
+  modules, and the need to verify signing, transactions, and recovery before
+  using an installation path on a host.
+- `SigmaOS-driver` (`a258d97`), `SigmaOS-device` (`01664c1`), and
+  `SigmaOS-process` (`a278da6`) distinguish public models and simulations from
+  demonstrated hardware or operating-system behavior.
+- `SigmaOS-thingy` (`95e0813`) stops implicitly invoking `sh -c` for actions,
+  reports whether process creation was accepted, and returns an explicit
+  unsupported error for its unimplemented D-Bus service. Its binary now exits
+  with an error instead of silently appearing to start.
+
+The changes were reviewed against source and CI workflow files, with
+`git diff --check`; no build or tests were run. These commits remain local,
+pending GitHub synchronization.
