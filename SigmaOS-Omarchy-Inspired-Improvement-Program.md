@@ -1234,3 +1234,15 @@ Added the declared GPL-3.0-or-later text to:
 Each license matches the repository's Cargo declaration; no source or license
 metadata changed. All commits were pushed to their matching `main` branches.
 The license-file gap is now 126.
+
+### Declared-license text batch 5 — 2026-10-31
+
+Added matching GPL-3.0-or-later text to the declared-license repositories:
+
+- [`SigmaOS-boot`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot/commit/0aa37ec)
+- [`SigmaOS-boot-config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-config/commit/ae37d24)
+- [`SigmaOS-boot_config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config/commit/bfb654b)
+- [`SigmaOS-branding`](https://github.com/AaryanSinghChauhan09/SigmaOS-branding/commit/332b491)
+- [`SigmaOS-browser`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser/commit/df49831)
+
+All five commits were pushed; license-file gaps are now 121.
