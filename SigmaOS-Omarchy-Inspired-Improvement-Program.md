@@ -1697,3 +1697,19 @@ public repositories: 15 from the remote-less baseline batch, 27 repositories
 with declared-license updates, and `SigmaOS-pipewire` plus `SigmaOS-sway` with
 source-backed Apache updates. `Sigma` is already synced. GitHub's repository
 creation throttle remains the blocker for the uncreated destinations.
+
+### Replace simulated Omarchy bootstrap with safe config staging — 2026-10-31
+
+Updated `scripts/sigma_omarchy_bootstrap.sh` to remove simulated font installs,
+placeholder symlink steps, sleeps, and false completion claims. It now defaults
+to a dry run and supports `--apply` to copy the repository's existing
+Hyprland, Waybar, and Ghostty defaults only when targets are absent. It honors
+`XDG_CONFIG_HOME`, preserves conflicting files, and reports font availability
+without installing packages. The change is pushed at
+[`8ad44ea`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/8ad44ea).
+
+This follows Omarchy's documented separation of install stages and its
+requirement for idempotent hardware setup leaves; see the [upstream install
+guide](https://github.com/omacom/omarchy/blob/quattro/agents/skills/install-scripts.md)
+and the [SigmaOS parity adaptation](Omarchy-Parity). The script was reviewed
+statically; it was not run, and desktop runtime integration remains unverified.
