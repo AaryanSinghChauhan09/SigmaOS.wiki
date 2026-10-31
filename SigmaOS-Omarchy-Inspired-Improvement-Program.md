@@ -1514,3 +1514,38 @@ Both license files were downloaded from the official Creative Commons legal
 code endpoint and pushed. The refreshed inventory leaves 16 license-file gaps:
 15 repositories with no declared license and `SigmaOS-terminal`, whose
 component contract says `NOASSERTION`.
+
+### Source-declared Apache license alignment — 2026-10-31
+
+Aligned Cargo metadata and added the standard Apache-2.0 license text in seven
+additional repositories whose source headers explicitly say
+`SPDX-License-Identifier: Apache-2.0`:
+
+- [`SigmaOS-abs`](https://github.com/AaryanSinghChauhan09/SigmaOS-abs/commit/775293b)
+- [`SigmaOS-accerciser`](https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser/commit/5216553)
+- [`SigmaOS-access-log`](https://github.com/AaryanSinghChauhan09/SigmaOS-access-log/commit/8cf9294)
+- [`SigmaOS-activity-log`](https://github.com/AaryanSinghChauhan09/SigmaOS-activity-log/commit/98deed9)
+- [`SigmaOS-mintbackup`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup/commit/123e48f)
+- [`SigmaOS-mintdrivers`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintdrivers/commit/5c6c94f)
+- [`SigmaOS-mintlocale`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale/commit/c7f547e)
+
+The same source-header evidence was used for seven Cinnamon packages:
+`cinnamon-control-center` (`1ccd262`), `cinnamon-desktop` (`7534121`),
+`cinnamon-menus` (`c780f09`), `cinnamon-screensaver` (`db3f355`),
+`cinnamon-session` (`0a38d70`), `cinnamon-settings-daemon` (`e62bbe4`), and
+`cinnamon-themes` (`e9f4431`). Their package metadata and root license files
+now match their SPDX headers. The only remaining gaps in the exact-account
+inventory are `SigmaOS--Dante` (no license declaration) and `SigmaOS-terminal`
+(`NOASSERTION`); neither received an inferred license.
+
+### Fleet audit refresh — 2026-10-31
+
+The central registry audit script now recognizes `README`, `README.rst`, and
+`readme.md`, and accepts the standard paired `LICENSE-MIT` plus
+`LICENSE-APACHE` files used by dual-license crates. The refreshed local audit
+reports 1,531 registry entries, 1,480 unique component names, 252 local
+checkouts, 1,228 missing local checkouts, 25 missing origins, five dirty
+worktrees, and no unnamed registry entries. This registry coverage report is
+broader than the exact 298-repository SigmaOS GitHub account inventory. README
+and workflow coverage are complete for that account; the audit identifies
+remaining registry scale and checkout/origin work for continued passes.
