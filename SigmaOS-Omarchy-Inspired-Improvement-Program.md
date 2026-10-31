@@ -1339,3 +1339,16 @@ license declaration:
 - [`SigmaOS-input`](https://github.com/AaryanSinghChauhan09/SigmaOS-input/commit/21ae1df)
 
 Every commit was pushed. The license-file gap is now 86.
+
+### Declared-license text batch 13 — 2026-10-31
+
+Added the existing GPL-3.0-or-later license text to:
+
+- [`SigmaOS-integration`](https://github.com/AaryanSinghChauhan09/SigmaOS-integration/commit/2645fa1)
+- [`SigmaOS-interrupt`](https://github.com/AaryanSinghChauhan09/SigmaOS-interrupt/commit/f800b29)
+- [`SigmaOS-io`](https://github.com/AaryanSinghChauhan09/SigmaOS-io/commit/7007304)
+- [`SigmaOS-ipc`](https://github.com/AaryanSinghChauhan09/SigmaOS-ipc/commit/dee840d)
+- [`SigmaOS-iso-root`](https://github.com/AaryanSinghChauhan09/SigmaOS-iso-root/commit/78a1bd9)
+
+These five commits are pushed to `main`. The recognized-license-file gap is
+now 81.
