@@ -1046,6 +1046,21 @@ separate project. Only the workflow was staged in `SigmaOS-audio`, preserving
 its preexisting untracked artifacts. These five changes are pushed. The
 missing-workflow count is 15 of 298.
 
+### Private-path Rust CI batch 3 — 2026-10-31
+
+Published gated compile workflows for five more crates:
+
+- [`SigmaOS-bin`](https://github.com/AaryanSinghChauhan09/SigmaOS-bin/commit/f578b91)
+- [`SigmaOS-boot`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot/commit/7d74268)
+- [`SigmaOS-boot-config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-config/commit/af0f61f)
+- [`SigmaOS-boot_config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config/commit/17663b6)
+- [`SigmaOS-branding`](https://github.com/AaryanSinghChauhan09/SigmaOS-branding/commit/3f881f7)
+
+The underscore `boot_config` remote now targets the matching repository. Each
+workflow performs manifest, README, and entry-point validation, then runs the
+library compile only when the private dependency token exists. All commits
+were pushed; 10 repositories remain without workflows.
+
 ### Standalone Rust CI batch 4 — 2026-10-31
 
 Added and pushed compile-only workflows for five more standalone crates:
