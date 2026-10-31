@@ -1709,8 +1709,8 @@ without installing packages. The change is pushed at
 [`80495d1`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/80495d1).
 The CLI rejects extra arguments and returns an error status when conflicting
 files were preserved.
-The central [README](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/447e078599/README.md)
-now documents the dry-run and apply behavior.
+The central [README](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/270abb3a7a/README.md)
+documents the dry-run/apply behavior and the authenticated `--github` audit.
 
 This follows Omarchy's documented separation of install stages and its
 requirement for idempotent hardware setup leaves; see the [upstream install
