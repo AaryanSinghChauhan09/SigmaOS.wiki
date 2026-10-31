@@ -980,3 +980,17 @@ manual dispatch, with read-only repository permissions. It does not run tests.
 All five changes were pushed; the missing-workflow queue is now 45 of 298.
 Private path-dependency crates need a separately designed credential strategy
 before receiving compile jobs.
+
+### Standalone Rust CI batch 2 — 2026-10-31
+
+Added the same read-only `cargo check --lib` workflow to five more standalone
+libraries:
+
+- [`SigmaOS-accelerate`](https://github.com/AaryanSinghChauhan09/SigmaOS-accelerate/commit/68e491e)
+- [`SigmaOS-acceleration`](https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration/commit/8a71df4)
+- [`SigmaOS-access-control`](https://github.com/AaryanSinghChauhan09/SigmaOS-access-control/commit/930cc6e)
+- [`SigmaOS-accomplishment`](https://github.com/AaryanSinghChauhan09/SigmaOS-accomplishment/commit/e8c947e)
+- [`SigmaOS-accountability`](https://github.com/AaryanSinghChauhan09/SigmaOS-accountability/commit/52e4b1e)
+
+All commits are pushed to `main`. The no-workflow inventory is down to 40 of
+298 repositories. No tests were added or run.
