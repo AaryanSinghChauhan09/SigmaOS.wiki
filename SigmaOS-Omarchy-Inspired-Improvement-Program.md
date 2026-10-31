@@ -1426,4 +1426,20 @@ Added GPL-3.0-or-later license texts to:
 - [`SigmaOS-storage`](https://github.com/AaryanSinghChauhan09/SigmaOS-storage/commit/79aeef3)
 
 Only the license was staged in `SigmaOS-shell`; its untracked build artifacts
-remain untouched. All pushes succeeded. The recognized-file gap is now 51.
+remain untouched. All pushes succeeded. A later re-audit revised this estimate;
+see the current count below.
+
+### Declared-license text batch 20 — 2026-10-31
+
+Added Apache-2.0 text to five crates whose manifests explicitly declare it:
+
+- [`SigmaOS-access-control`](https://github.com/AaryanSinghChauhan09/SigmaOS-access-control/commit/009a7ac)
+- [`SigmaOS-accomplishment`](https://github.com/AaryanSinghChauhan09/SigmaOS-accomplishment/commit/2392a3e)
+- [`SigmaOS-accountability`](https://github.com/AaryanSinghChauhan09/SigmaOS-accountability/commit/aa02ba8)
+- [`SigmaOS-achievement`](https://github.com/AaryanSinghChauhan09/SigmaOS-achievement/commit/a2f575f)
+- [`SigmaOS-activeandroid`](https://github.com/AaryanSinghChauhan09/SigmaOS-activeandroid/commit/8601366)
+
+All five changes were pushed to `main`. A refreshed local inventory before
+this batch found 52 missing recognized license files: 27 declared SPDX
+licenses and 25 undeclared repositories. After the batch, 47 gaps remain;
+the next step continues with the remaining explicit declarations.
