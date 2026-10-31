@@ -749,6 +749,14 @@ implemented `SigmaPAM`. Commit `75e5cdd` is pushed; formatting and
 `cargo check --lib` passed, with the remaining mutable-static warning documented
 in compiler output. No tests were run.
 
+`SigmaOS-boot` had a verified-boot stage that accepted every signature, an
+empty chain that returned verified, and a software flag that claimed secure
+boot was enabled without firmware enforcement. These paths now fail closed;
+the README documents that signature checks, firmware enforcement, and
+measurements still need real backends. The crate root also re-exports existing
+boot manager types in place of a nonexistent `Boot` type. Commit `2bb3efc` is
+pushed; formatting and `cargo check --lib` passed with existing warnings.
+
 ## Latest remote verification status
 
 The local `main` revisions for pushed repositories matched their `origin/main`
