@@ -1246,3 +1246,17 @@ Added matching GPL-3.0-or-later text to the declared-license repositories:
 - [`SigmaOS-browser`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser/commit/df49831)
 
 All five commits were pushed; license-file gaps are now 121.
+
+### Declared-license text batch 6 — 2026-10-31
+
+Added the declared GPL-3.0-or-later text to:
+
+- [`SigmaOS-browser-handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff/commit/9b5383c)
+- [`SigmaOS-browser_handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff/commit/05683e3)
+- [`SigmaOS-cinnamon`](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon/commit/5ca6593)
+- [`SigmaOS-cli-router`](https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router/commit/a80d152)
+- [`SigmaOS-clipboard`](https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard/commit/41e966f)
+
+Each destination was checked against its configured `origin`; the two
+browser-handoff variants remain separate GitHub repositories. All changes are
+pushed, reducing the license-file gap to 116.
