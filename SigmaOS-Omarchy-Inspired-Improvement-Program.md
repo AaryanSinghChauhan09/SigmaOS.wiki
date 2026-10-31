@@ -939,5 +939,28 @@ tracking without process launch, boot config as in-memory generation, and CLI
 route discovery as a zero-result placeholder. The underscore repos had
 mispointed origins; their matching account repositories and `main` branches
 were verified before pushing to the correct destinations. All five commits
-are live. Three repositories remain without a README; these are the known
-dirty `SigmaOS-audio` and `SigmaOS-init` worktrees plus `SigmaOS-config`.
+are live. Three repositories remained without a README at that point:
+`SigmaOS-audio`, `SigmaOS-init`, and `SigmaOS-config`.
+
+### README coverage complete — 2026-10-31
+
+The final three account repositories now have guides:
+
+- [`SigmaOS-audio`](https://github.com/AaryanSinghChauhan09/SigmaOS-audio/commit/15030c5)
+- [`SigmaOS-init`](https://github.com/AaryanSinghChauhan09/SigmaOS-init/commit/aafffc1)
+- [`SigmaOS-config`](https://github.com/AaryanSinghChauhan09/SigmaOS-config/commit/45e45e2)
+
+For audio and init, only `README.md` was staged and committed; preexisting
+untracked build artifacts and the existing `SigmaOS-init` source edit were
+left out of the commits. The config checkout had unrelated local and remote
+histories. Its remote `main` contained only `COMPONENT.toml` and a README, so
+the update was based on that verified remote branch and clarifies the component
+manifest's scaffold status without force pushing or replacing history.
+
+A fresh account inventory confirms 298 repositories beginning with
+`SigmaOS-`, all 298 with local checkouts, and zero remaining README gaps. This
+closes the README documentation phase. It does not close the overall fleet
+improvement program: the account audit still identifies missing license
+metadata and CI workflows, unavailable or mispointed remotes, CI failures, and
+existing source work that needs its own review. License terms remain a
+maintainer decision; no license files were invented.
