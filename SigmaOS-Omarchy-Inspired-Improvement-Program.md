@@ -1864,3 +1864,29 @@ pending GitHub synchronization.
 Static review against the source files and `git diff --check` found no whitespace
 errors. No build or tests were run. These commits remain local pending GitHub
 synchronization.
+
+### Clarify ten media, desktop, and system component scopes — 2026-10-31
+
+- `SigmaOS-player-library` (`a0c4faa`) and `SigmaOS-player` (`55736ac`): the
+  commands plan mpv playback but do not launch it.
+- `SigmaOS-mintstick` (`62cfdab`): device discovery, image writing, formatting,
+  and checksum results are mocked; no block device is changed.
+- `SigmaOS-notification` (`c8d7ae7`): the CLI uses `notify-send` rather than
+  implementing the D-Bus daemon; active state is not persistent, and the body
+  is not passed to the external command.
+- `SigmaOS-backup` (`9a94d4f`): archive, deduplication, encryption, and restore
+  fields are models rather than user-data backup operations.
+- `SigmaOS-plugin-registry` (`7b1fb5e`): manifest validation and indexing do
+  not install, sign, sandbox, or execute plugin code.
+- `SigmaOS-productivity` (`65facf0`): the large public module tree is not
+  represented as a single verified office suite.
+- `SigmaOS-cinnamon` (`8f867ec`): panel and applet APIs are in-memory models
+  without a graphical or desktop-session backend.
+- `SigmaOS-network-discovery` (`8f365b0`): `scan-plan` prints a bounded nmap
+  plan; it sends no packets and does not run scans.
+- `SigmaOS-scheduler` (`a4b4b29`): run queues and scheduling state do not prove
+  kernel context switching, deadline enforcement, or eBPF installation.
+
+These descriptions were checked against their source and build/workflow files;
+`git diff --check` passed. No tests were run. All ten commits are local and
+pending GitHub synchronization.
