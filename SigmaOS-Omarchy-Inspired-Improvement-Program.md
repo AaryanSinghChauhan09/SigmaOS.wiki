@@ -756,6 +756,11 @@ the README documents that signature checks, firmware enforcement, and
 measurements still need real backends. The crate root also re-exports existing
 boot manager types in place of a nonexistent `Boot` type. Commit `2bb3efc` is
 pushed; formatting and `cargo check --lib` passed with existing warnings.
+Follow-up commit `5fb24c7` also disabled pseudo secure-boot signing, fabricated
+ACPI addresses, synthetic SMBIOS identity, and simulated capsule/microcode
+updates. Those firmware operations now report unavailable or no result until
+their cryptographic and hardware backends exist; `cargo check --lib` passed
+with the same existing warnings. No tests were run.
 
 ## Latest remote verification status
 
