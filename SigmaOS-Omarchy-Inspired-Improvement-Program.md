@@ -1715,3 +1715,12 @@ requirement for idempotent hardware setup leaves; see the [upstream install
 guide](https://github.com/omacom/omarchy/blob/quattro/agents/skills/install-scripts.md)
 and the [SigmaOS parity adaptation](Omarchy-Parity). The script was reviewed
 statically; it was not run, and desktop runtime integration remains unverified.
+
+### Count linked Git worktrees in fleet audits — 2026-10-31
+
+Updated the read-only fleet audit to recognize both `.git` directories and
+linked-worktree `.git` files. The pushed commit is
+[`bf6ec53`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/bf6ec53).
+The current totals remain 356 local registry checkouts, 15 missing origins,
+zero origin URL mismatches, 353 recognized license files, and 1,228 registry
+names without local checkouts.
