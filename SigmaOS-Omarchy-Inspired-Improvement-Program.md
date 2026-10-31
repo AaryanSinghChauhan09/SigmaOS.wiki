@@ -1916,3 +1916,25 @@ pending GitHub synchronization.
 The descriptions were checked against tracked source and workflow files, and
 `git diff --check` passed. No builds or tests were run. The ten component
 commits and this wiki update remain local pending GitHub synchronization.
+
+### Clarify eight desktop and system component scopes — 2026-10-31
+
+- `SigmaOS-activity-log` (`3854733`): its only behavior is constructing a
+  named component; it does not record or persist activity.
+- `SigmaOS-mintbackup` (`a270fa7`): backup creation increments an in-memory
+  counter, while restore returns success without restoring data.
+- `SigmaOS-mintlocale` (`4a40ad7`) and `SigmaOS-mintdrivers` (`43d4641`) are
+  identity scaffolds without locale management or driver discovery.
+- `SigmaOS-cinnamon-menus` (`4eaaa32`) stores a fixed name but does not parse
+  or render application menus.
+- `SigmaOS-cinnamon-themes` (`ac3f6ec`) is an identity scaffold without theme
+  assets or a style loader.
+- `SigmaOS-cinnamon-desktop` (`468ba6b`) models session settings; its
+  successful `initialize()` is a placeholder with no display or session
+  startup.
+- `SigmaOS-cinnamon-settings-daemon` (`a5df8c0`) is an identity scaffold and
+  does not read or apply settings.
+
+Descriptions were checked against the crate source and manifests;
+`git diff --check` passed. No builds or tests were run. These component commits
+and this wiki entry remain local pending GitHub synchronization.
