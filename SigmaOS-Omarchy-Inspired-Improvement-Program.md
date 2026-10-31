@@ -663,3 +663,12 @@ the compiler reported no errors in the edited password/entropy modules. Its
 GitHub workflow also needs the `SIGMAOS_REPO_TOKEN` secret to clone private
 path dependencies. GitHub Actions status could not be queried during this
 update because the API connection was unavailable.
+
+`SigmaOS-plugin` also treated a nonzero integer as a valid marketplace
+signature and seeded listings as officially signed. The marketplace now marks
+the examples unverified, rejects installs while no cryptographic verifier is
+available, and documents that the separate in-process plugin manager does not
+verify publishers or artifacts. Commit `2455e23` compiles with
+`cargo check --lib`, but could not be pushed: its configured GitHub origin
+returns `Repository not found`. It remains committed locally pending a valid
+remote URL or repository access.
