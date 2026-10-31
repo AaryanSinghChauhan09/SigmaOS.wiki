@@ -1020,3 +1020,16 @@ Added and pushed compile-only workflows for five more standalone crates:
 
 These workflows use the same read-only `cargo check --lib` gate. The current
 missing-workflow count is 30 of 298; no tests were added or run.
+
+### Standalone Rust CI batch 5 — 2026-10-31
+
+Published compile-only workflows in five more repositories:
+
+- [`SigmaOS-adaptation`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptation/commit/cd1cb62)
+- [`SigmaOS-adaware`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaware/commit/f46d1f4)
+- [`SigmaOS-adium`](https://github.com/AaryanSinghChauhan09/SigmaOS-adium/commit/5b335e9)
+- [`SigmaOS-adler32`](https://github.com/AaryanSinghChauhan09/SigmaOS-adler32/commit/11f0091)
+- [`SigmaOS-adobe-fonts`](https://github.com/AaryanSinghChauhan09/SigmaOS-adobe-fonts/commit/3c7afaf)
+
+Each runs `cargo check --lib` with read-only permissions, without tests. All
+changes are pushed to `main`; the missing-workflow inventory is now 25 of 298.
