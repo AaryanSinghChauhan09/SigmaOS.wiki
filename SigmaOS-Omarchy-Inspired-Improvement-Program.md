@@ -1454,4 +1454,18 @@ Added matching Apache-2.0 text to five crates with explicit manifest terms:
 - [`SigmaOS-ad`](https://github.com/AaryanSinghChauhan09/SigmaOS-ad/commit/70d3b44)
 - [`SigmaOS-ada`](https://github.com/AaryanSinghChauhan09/SigmaOS-ada/commit/d69ac71)
 
-All pushes succeeded. The remaining recognized-file gap is 42.
+All pushes succeeded. The remaining recognized-file gap was 42 before the next
+Apache batch.
+
+### Declared-license text batch 22 — 2026-10-31
+
+Added Apache-2.0 license text to:
+
+- [`SigmaOS-adaptability`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptability/commit/aa38177)
+- [`SigmaOS-adaptation`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptation/commit/19dd79b)
+- [`SigmaOS-adaptive-server`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-server/commit/058963b)
+- [`SigmaOS-adaware`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaware/commit/eae5352)
+- [`SigmaOS-adium`](https://github.com/AaryanSinghChauhan09/SigmaOS-adium/commit/4d6d06a)
+
+All terms were already present in Cargo metadata. These pushes reduce the
+recognized-file gap to 37.
