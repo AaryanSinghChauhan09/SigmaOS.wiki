@@ -725,3 +725,12 @@ closed and are documented as unavailable. The layout follows the
 Commit `50313e5` is pushed; rustfmt, `git diff --check`, and `cargo check
 --lib` passed. The compile emits existing naming warnings for legacy status
 constants. No firmware or hardware behavior is claimed.
+
+`SigmaOS-network`'s two exported WireGuard tunnel modules could mark peers
+established without a cryptographic handshake and emitted plaintext payloads
+with a constant fake authentication tag. Both now reject handshake and
+transport operations, use zero placeholders instead of deterministic pseudo
+keys, and document that these APIs are not secure VPNs. Commit `e5a89ab` is
+pushed. Rust formatting passed. `cargo check --lib` remains blocked by
+pre-existing missing `klib`, `crypto`, and `stubs` modules plus an unresolved
+`NetworkManager` export; no tests were run.
