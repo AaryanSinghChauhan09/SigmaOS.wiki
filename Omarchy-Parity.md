@@ -39,6 +39,16 @@ For SigmaOS, these are design cues. They become acceptance criteria only when
 an implementation location, owner, and observable verification path are
 recorded above.
 
+## Current SigmaOS adaptation
+
+[`scripts/sigma_omarchy_bootstrap.sh`](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/8ad44ea1cd/scripts/sigma_omarchy_bootstrap.sh)
+is now a dry-run-first configuration stager. With `--apply`, it copies only
+the bundled Hyprland, Waybar, and Ghostty files when their destinations are
+absent, preserves existing conflicting files, and uses `XDG_CONFIG_HOME` when
+set. It does not install packages or fonts. This establishes repeatable,
+non-destructive staging behavior; desktop runtime integration has not yet been
+verified.
+
 ## What we will not copy blindly
 
 SigmaOS should not claim feature parity from a design document, import another
