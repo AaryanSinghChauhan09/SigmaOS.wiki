@@ -1979,3 +1979,19 @@ Component and wiki commits remain local pending GitHub synchronization.
 The descriptions were checked against the tracked file inventories and source
 implementations. `git diff --check` passed; no builds or tests were run. These
 component commits and the wiki entry are local pending GitHub synchronization.
+
+### Replace nine generic component READMEs with source-level scope — 2026-10-31
+
+- `SigmaOS-task` (`8b9a864`), `SigmaOS-event` (`fdd6068`),
+  `SigmaOS-music` (`8dff92f`), `SigmaOS-stack` (`6f94393`),
+  `SigmaOS-editor` (`d9cd209`), `SigmaOS-mobile` (`bec5e8e`), and
+  `SigmaOS-server` (`f2ed159`) each expose only a named identity component.
+  Their READMEs now state the corresponding missing runtime behavior.
+- `SigmaOS-gaming` (`1c60a22`) documents its module names while distinguishing
+  those API surfaces from verified game installation, launch, and tuning.
+- `SigmaOS-memory` (`2c68c7a`) documents its exported subsystem boundaries
+  without claiming kernel or hardware integration.
+
+The descriptions were compared with each repository's library root and source
+inventory. `git diff --check` passed; no builds or tests were run. The component
+commits and wiki update remain local pending GitHub synchronization.
