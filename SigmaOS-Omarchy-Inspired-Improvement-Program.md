@@ -1388,3 +1388,15 @@ Added GPL-3.0-or-later text matching the Cargo declarations in:
 - [`SigmaOS-mm`](https://github.com/AaryanSinghChauhan09/SigmaOS-mm/commit/93f1e02)
 
 All license-only commits were pushed. The recognized-file gap is now 66.
+
+### Declared-license text batch 17 — 2026-10-31
+
+Added the manifest-declared GPL-3.0-or-later text to:
+
+- [`SigmaOS-monitor`](https://github.com/AaryanSinghChauhan09/SigmaOS-monitor/commit/d26de01)
+- [`SigmaOS-monitoring`](https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring/commit/d7c6077)
+- [`SigmaOS-nemo`](https://github.com/AaryanSinghChauhan09/SigmaOS-nemo/commit/6d9a6fa)
+- [`SigmaOS-networking`](https://github.com/AaryanSinghChauhan09/SigmaOS-networking/commit/6dd13a5)
+- [`SigmaOS-nightlight`](https://github.com/AaryanSinghChauhan09/SigmaOS-nightlight/commit/d0c3e91)
+
+All five pushes succeeded. The recognized-license-file gap is now 61.
