@@ -696,3 +696,21 @@ LDAP integration. Commit `4583b7d` is pushed. Formatting passed. Its library
 compile remains blocked by existing missing filesystem module exports and an
 unresolved `AccessControl` export; no errors were reported in the modified
 LDAP module.
+
+## Fleet scope clarification — 2026-10-31
+
+The GitHub account inventory contains 298 repositories whose names start with
+`SigmaOS-`. A comparison against local `.git` directories found all 298
+matching local checkouts. The central component registry is a larger roadmap:
+its 1,228 names without checkouts had no exact-name match in the account
+inventory, so they are not missing GitHub clones. Twenty-five registry-listed
+local checkouts still have no `origin`, and two configured component remotes
+remain unavailable; those cannot be pushed until their authoritative GitHub
+destinations are known or restored.
+
+Recent pushed work beyond the prior registry corrections includes Ed25519
+signing (`SigmaOS-sign`), Argon2id PAM password storage (`SigmaOS-security`),
+fail-closed marketplace verification (`SigmaOS-plugin`, local commit only
+because its configured remote is missing), explicit unsupported speech status
+(`SigmaOS-accessibility`), fail-closed process execution (`SigmaOS-runtime`),
+and rejecting LDAP binds without a backend (`SigmaOS-access`).
