@@ -1220,3 +1220,17 @@ Added the manifest-declared GPL license text to five more repositories:
 The existing untracked build artifacts in `SigmaOS-audio` were not staged;
 only `LICENSE` was committed. All pushes succeeded. The license-file gap is
 now 131 of 298.
+
+### Declared-license text batch 4 — 2026-10-31
+
+Added the declared GPL-3.0-or-later text to:
+
+- [`SigmaOS-automation`](https://github.com/AaryanSinghChauhan09/SigmaOS-automation/commit/08ff74d)
+- [`SigmaOS-backup`](https://github.com/AaryanSinghChauhan09/SigmaOS-backup/commit/7636dce)
+- [`SigmaOS-bar-widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar-widgets/commit/74d64e5)
+- [`SigmaOS-bar_widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets/commit/2a36f0a)
+- [`SigmaOS-bin`](https://github.com/AaryanSinghChauhan09/SigmaOS-bin/commit/b9c976a)
+
+Each license matches the repository's Cargo declaration; no source or license
+metadata changed. All commits were pushed to their matching `main` branches.
+The license-file gap is now 126.
