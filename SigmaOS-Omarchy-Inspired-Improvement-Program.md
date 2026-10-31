@@ -2043,6 +2043,23 @@ These statements were checked against each checkout's library root and source
 inventory. `git diff --check` passed; no builds or tests were run. Changes
 remain local pending GitHub synchronization.
 
+### Fail closed in all three boot signature models — 2026-10-31
+
+Matching first bytes of a signature and key previously produced `Verified` in
+the central repo, `SigmaOS-kernel`, and `SigmaOS-bootloader`. Commits
+`1fa7c53bd5`, `26e5e9e`, and `001c0a3` add explicit `VerifierUnavailable` and
+`VerificationDisabled` outcomes, reject all signed inputs when no cryptographic
+backend exists, and update the existing expectations and READMEs. Static review
+and `git diff --check` were performed; no tests or builds were run. These commits
+are local and pending GitHub synchronization.
+
+The same audit found a package-signing model that accepted any non-revoked
+trusted key and emitted an empty signature. Central commit `1de7fe10a2` makes
+signing return an explicit unavailable error, makes verification fail closed,
+and prevents empty signature lists from passing aggregate verification. The
+README states this boundary. Static review and `git diff --check` were done;
+no tests or builds were run. The commit is local and pending GitHub sync.
+
 ## Fleet status and GitHub sync — 2026-10-31
 
 The latest local registry audit reports 1,635 declarations across 1,584 unique
