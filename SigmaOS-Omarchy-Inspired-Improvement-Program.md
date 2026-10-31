@@ -1610,3 +1610,38 @@ Of those 15 origin gaps, ten repositories have now been created and their
 `main` tips verified against the local commits. GitHub's repository-creation
 throttle stopped the remaining 15 creations in the separate prepared batch;
 those local commits are ready to publish after GitHub permits more creations.
+
+### Declared-license coverage in registry checkouts — 2026-10-31
+
+The next local audit found 28 clean checkouts with declared Cargo license
+terms but no matching root license text. Added standard license files for 23
+Apache-2.0 crates, four `MIT OR Apache-2.0` crates, and one
+GPL-3.0-or-later crate. The `Sigma` GPL-3.0-or-later update was pushed and
+verified on `main` at
+[`eee9c76`](https://github.com/AaryanSinghChauhan09/Sigma/commit/eee9c76).
+
+The other 27 commits are local and ready, but the registry-declared public
+GitHub repositories do not currently exist: `SigmaOS-cjs`, `SigmaOS-drawing`,
+`SigmaOS-restore`, `SigmaOS-security-utility`,
+`SigmaOS-security-integration`, `SigmaOS-penetration-testing`,
+`SigmaOS-security-audit`, `SigmaOS-embedded`, `SigmaOS-mobile`,
+`SigmaOS-server`, `SigmaOS-library`, `SigmaOS-editor`, `SigmaOS-building`,
+`SigmaOS-research`, `SigmaOS-learning`, `SigmaOS-music`, `SigmaOS-festival`,
+`SigmaOS-event`, `SigmaOS-strategy`, `SigmaOS-firmware`,
+`SigmaOS-framework`, `SigmaOS-service`, `SigmaOS-task`, `SigmaOS-stack`,
+`SigmaOS-arch-chroot`, `SigmaOS-firewall`, and `SigmaOS-antivirus`. Their
+local origins point at the declared URLs, but the live account inventory does
+not contain those repositories. GitHub again rejected creation due to its
+temporary repository-creation throttle.
+
+The refreshed registry audit reports 351 of 356 local checkouts with recognized
+license files. Five gaps remain: `SigmaOS--Dante` and `SigmaOS-terminal` have
+no affirmative license declaration; `SigmaOS` contains mixed package/source
+license metadata requiring resolution; and the pre-existing dirty
+`SigmaOS-pipewire` and `SigmaOS-sway` worktrees have Apache SPDX headers. The
+last two were left untouched to preserve their existing work.
+
+After the central registry commit, its worktree is clean; the current audit
+finds seven dirty sibling worktrees: `SigmaOS-audio`, `SigmaOS-filesystem`,
+`SigmaOS-init`, `SigmaOS-installer`, `SigmaOS-pipewire`, `SigmaOS-shell`, and
+`SigmaOS-sway`. These were not modified in this license pass.
