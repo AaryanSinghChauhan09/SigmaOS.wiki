@@ -1007,3 +1007,16 @@ Published the library compile workflow for five more independent crates:
 
 Each workflow runs `cargo check --lib` only and grants read-only repository
 permissions. Changes are pushed; the no-workflow backlog is now 35 of 298.
+
+### Standalone Rust CI batch 4 — 2026-10-31
+
+Added and pushed compile-only workflows for five more standalone crates:
+
+- [`SigmaOS-activemq`](https://github.com/AaryanSinghChauhan09/SigmaOS-activemq/commit/f38fe5a)
+- [`SigmaOS-activitypub`](https://github.com/AaryanSinghChauhan09/SigmaOS-activitypub/commit/fd0c2d3)
+- [`SigmaOS-ad`](https://github.com/AaryanSinghChauhan09/SigmaOS-ad/commit/10192d7)
+- [`SigmaOS-ada`](https://github.com/AaryanSinghChauhan09/SigmaOS-ada/commit/61f79c7)
+- [`SigmaOS-adaptability`](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptability/commit/3ba688f)
+
+These workflows use the same read-only `cargo check --lib` gate. The current
+missing-workflow count is 30 of 298; no tests were added or run.
