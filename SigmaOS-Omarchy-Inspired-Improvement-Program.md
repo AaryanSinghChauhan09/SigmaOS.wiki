@@ -1499,4 +1499,18 @@ declare `MIT OR Apache-2.0`:
 Each repository now carries `LICENSE-MIT` and `LICENSE-APACHE`, matching its
 dual-license expression; all pushes succeeded. The remaining unlicensed set
 is 27: two additional dual-license crates and 25 repositories without declared
-license metadata. Those 25 stay for maintainer review.
+license metadata. That was an intermediate count; the next inventory includes
+the remaining dual-license and component-contract cases.
+
+### Component-declared CC BY-SA text — 2026-10-31
+
+Added the official Creative Commons Attribution-ShareAlike 4.0 legal code to
+two repositories whose `COMPONENT.toml` explicitly declares `CC-BY-SA-4.0`:
+
+- [`SigmaOS-brand`](https://github.com/AaryanSinghChauhan09/SigmaOS-brand/commit/3237bb0)
+- [`SigmaOS-docs`](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/commit/1392c1a)
+
+Both license files were downloaded from the official Creative Commons legal
+code endpoint and pushed. The refreshed inventory leaves 16 license-file gaps:
+15 repositories with no declared license and `SigmaOS-terminal`, whose
+component contract says `NOASSERTION`.
