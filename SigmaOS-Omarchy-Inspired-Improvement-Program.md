@@ -775,3 +775,11 @@ passed, but its Rust-validation job failed before cloning dependencies because
 the `SIGMAOS_REPO_TOKEN` secret is empty/unconfigured. Configure that repository
 secret with read access to the private SigmaOS path dependencies, then rerun
 the workflow. No queued result is described as a pass.
+
+The account-wide source hygiene pass flags 156 of the 298 repositories for at
+least one follow-up: 43 have no README, 147 have no recognized license file,
+and 50 have no GitHub Actions workflow directory. Two local account checkouts,
+`SigmaOS-access-log` and `SigmaOS-activity-log`, have no configured origin;
+five account worktrees contain existing local changes and remain untouched.
+No license files were generated because the SPDX terms need maintainer
+confirmation. The README and CI gaps are the next fleet-wide work queue.
