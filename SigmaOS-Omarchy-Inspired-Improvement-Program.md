@@ -1400,3 +1400,17 @@ Added the manifest-declared GPL-3.0-or-later text to:
 - [`SigmaOS-nightlight`](https://github.com/AaryanSinghChauhan09/SigmaOS-nightlight/commit/d0c3e91)
 
 All five pushes succeeded. The recognized-license-file gap is now 61.
+
+### Declared-license text batch 18 — 2026-10-31
+
+Added GPL-3.0-or-later texts to five repositories with matching manifest
+metadata:
+
+- [`SigmaOS-package`](https://github.com/AaryanSinghChauhan09/SigmaOS-package/commit/37704a1)
+- [`SigmaOS-pacman`](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman/commit/17bcb78)
+- [`SigmaOS-printing`](https://github.com/AaryanSinghChauhan09/SigmaOS-printing/commit/41cbded)
+- [`SigmaOS-process`](https://github.com/AaryanSinghChauhan09/SigmaOS-process/commit/389bce3)
+- [`SigmaOS-productivity`](https://github.com/AaryanSinghChauhan09/SigmaOS-productivity/commit/128b018)
+
+All five commits are live on `main`; 56 repositories remain without a
+recognized license file.
