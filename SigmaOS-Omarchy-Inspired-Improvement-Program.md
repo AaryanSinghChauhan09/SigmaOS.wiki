@@ -1961,3 +1961,21 @@ and this wiki entry remain local pending GitHub synchronization.
 These summaries were checked against each checkout's tracked source, manifests,
 and file inventory. `git diff --check` passed; no builds or tests were run.
 Component and wiki commits remain local pending GitHub synchronization.
+
+### Clarify seven media and system integration boundaries — 2026-10-31
+
+- `SigmaOS-screen-shot` (`2dc14c3`) generates output paths and increments a
+  counter; it does not capture or save image data.
+- `SigmaOS-xapp-python` (`08afb7b`), `SigmaOS-xorg-server` (`6826c15`), and
+  `SigmaOS-xapp-thumbnailers` (`82fbb4d`) currently contain no source or
+  package manifest.
+- `SigmaOS-power-manager` (`b1eb80c`) changes model values without reading
+  sensors or programming CPU/GPU hardware.
+- `SigmaOS-screen-recorder` (`8fad585`) implements state transitions only;
+  it does not capture frames or encode media.
+- `SigmaOS-software-manager` (`51f1aae`) delegates through registered package
+  backends; its sample APT backend is test-only and does not install packages.
+
+The descriptions were checked against the tracked file inventories and source
+implementations. `git diff --check` passed; no builds or tests were run. These
+component commits and the wiki entry are local pending GitHub synchronization.
