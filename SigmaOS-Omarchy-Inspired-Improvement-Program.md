@@ -734,3 +734,17 @@ keys, and document that these APIs are not secure VPNs. Commit `e5a89ab` is
 pushed. Rust formatting passed. `cargo check --lib` remains blocked by
 pre-existing missing `klib`, `crypto`, and `stubs` modules plus an unresolved
 `NetworkManager` export; no tests were run.
+
+`SigmaOS-crypto` exported a nonexistent `CryptoManager`, preventing dependent
+crates from compiling. Its root now exports the implemented
+`PostQuantumCryptoManager` type; commit `3697b57` is pushed and
+`cargo check --lib` passed with two pre-existing FFI `free` signature warnings.
+
+`SigmaOS-auth` replaced its hard-coded expiry threshold with explicit trusted
+time checks, made password-hash comparison constant-time, and stopped reporting
+success for session or password operations that have no backend. Authentication
+now checks account status first; expiring accounts without a trusted timestamp
+fail with `ServiceError`. The root `AuthManager` alias now resolves to the
+implemented `SigmaPAM`. Commit `75e5cdd` is pushed; formatting and
+`cargo check --lib` passed, with the remaining mutable-static warning documented
+in compiler output. No tests were run.
