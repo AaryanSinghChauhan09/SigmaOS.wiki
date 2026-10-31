@@ -1191,3 +1191,18 @@ to `main`; no license metadata or source was changed. The 146 recognized-file
 gaps are reduced by five. The remaining license batch will follow only
 existing manifest declarations; undeclared-license repositories remain
 untouched.
+
+### Declared-license text batch 2 — 2026-10-31
+
+Added the canonical GNU GPL version 3 license text to five crates already
+declaring `GPL-3.0-or-later` in their Cargo manifests:
+
+- [`SigmaOS-access`](https://github.com/AaryanSinghChauhan09/SigmaOS-access/commit/8e5a245)
+- [`SigmaOS-accessibility`](https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility/commit/4a54c00)
+- [`SigmaOS-acpi`](https://github.com/AaryanSinghChauhan09/SigmaOS-acpi/commit/08824c3)
+- [`SigmaOS-ai`](https://github.com/AaryanSinghChauhan09/SigmaOS-ai/commit/7253be5)
+- [`SigmaOS-allocators`](https://github.com/AaryanSinghChauhan09/SigmaOS-allocators/commit/1505626)
+
+The license text was copied from the system's canonical GPL-3 text; metadata
+and source were unchanged. All commits are pushed. The unlicensed-file count
+is reduced from 141 to 136 using the current audit baseline.
