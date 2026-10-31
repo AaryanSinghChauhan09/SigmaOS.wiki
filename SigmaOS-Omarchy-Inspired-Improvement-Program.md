@@ -680,3 +680,10 @@ when replacing longer content. The README states the real integration status.
 Commit `4cd8a5c` is pushed; `cargo check --lib`, rustfmt, and `git diff --check`
 passed. No accessibility certification or user-facing speech behavior is
 claimed.
+
+`SigmaOS-runtime`'s process `exec_process` previously returned `true` after
+checking permissions without loading or running the requested binary. It now
+returns `false` until image execution exists, and its README documents that
+boundary. Commit `a7fae91` is pushed. Rust formatting passed; `cargo check
+--lib` remains blocked by existing missing `crate::kernel` and `runtime::Runtime`
+exports elsewhere in the crate.
