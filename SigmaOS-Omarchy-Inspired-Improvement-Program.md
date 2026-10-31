@@ -1776,3 +1776,24 @@ names, 356 local checkouts, 1,228 missing local checkouts, 15 missing origins,
 zero origin mismatches, seven dirty worktrees, 356 README files and workflow
 directories, and 353 recognized licenses. The seven dirty sibling worktrees
 were preserved.
+
+### Document four thin local component checkouts — 2026-10-31
+
+Expanded short READMEs using each crate's current source API and explicit
+integration limits:
+
+- `SigmaOS-chromium` (`3013fe1`): command construction, profile and flag
+  surfaces, and a clear statement that switches do not make a hardened browser
+  or create a security boundary.
+- `SigmaOS-clock-global` (`3e8da53`): fixed UTC offset calculations, manual
+  DST adjustment, and the absence of IANA transition data.
+- `SigmaOS-continue-check` (`117aa14`): ordered in-memory checkpoint behavior,
+  rollback semantics, and the lack of durable recovery or external side-effect
+  rollback.
+- `SigmaOS-quickpanel` (`f06e26c`): widget and panel APIs, ID ordering, and the
+  absence of a graphical, Wayland, or X11 backend.
+
+The examples were checked against the current public APIs; no build or test
+suite was run. These commits are local and await authorization to sync to their
+GitHub repositories. The first two checkouts have configured origins but no
+upstream tracking branch; the latter two track `origin/main`.
