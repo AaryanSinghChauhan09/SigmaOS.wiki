@@ -1469,3 +1469,20 @@ Added Apache-2.0 license text to:
 
 All terms were already present in Cargo metadata. These pushes reduce the
 recognized-file gap to 37.
+
+### Explicit-license text pass complete — 2026-10-31
+
+Added standard license texts to the final five manifest-declared repositories:
+
+- [`SigmaOS-init`](https://github.com/AaryanSinghChauhan09/SigmaOS-init/commit/289fe6a)
+- [`SigmaOS-system-info`](https://github.com/AaryanSinghChauhan09/SigmaOS-system-info/commit/88642cd)
+- [`SigmaOS-tools`](https://github.com/AaryanSinghChauhan09/SigmaOS-tools/commit/56a7ca1)
+- [`SigmaOS-virtualization`](https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization/commit/13c6ce3)
+- [`SigmaOS-adler32`](https://github.com/AaryanSinghChauhan09/SigmaOS-adler32/commit/324e1a1)
+
+The GPL texts match `GPL-3.0-or-later` metadata; the adler32 text matches
+`Apache-2.0`. The existing `SigmaOS-init` source edit and untracked build
+artifacts were preserved; only `LICENSE` was staged. All five changes were
+pushed. The remaining 32 repositories have either dual-license metadata that
+needs both texts or no declared license metadata and require individual
+review.
