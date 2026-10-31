@@ -1645,3 +1645,24 @@ After the central registry commit, its worktree is clean; the current audit
 finds seven dirty sibling worktrees: `SigmaOS-audio`, `SigmaOS-filesystem`,
 `SigmaOS-init`, `SigmaOS-installer`, `SigmaOS-pipewire`, `SigmaOS-shell`, and
 `SigmaOS-sway`. These were not modified in this license pass.
+
+### Verify registry origin mappings — 2026-10-31
+
+Extended `scripts/audit_component_fleet.py` to compare each configured origin
+with the repository URL declared in `COMPONENTS.toml`, normalizing HTTPS, SSH,
+and optional `.git` suffixes. The audit found two intentional path aliases
+whose checkouts are the same history as canonical repos; their declared URLs
+now point to the real GitHub paths `SigmaOS-gtk-plus` and
+`SigmaOS-Github-Action`. The update is pushed in
+[`10c795c`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/10c795c).
+
+Current audit: 1,635 registry entries, 1,584 unique names, 356 local
+checkouts, 1,228 names without local checkouts, 15 origins missing, zero
+origin-to-registry mismatches, 351 recognized license files, README and
+workflow coverage in all 356 local checkouts, and seven dirty pre-existing
+worktrees. No tests were run.
+
+The repository-creation throttle remains active. Ten of the 25 previously
+remote-less public repos are live; 15 remain local-only. Separately, 27 of the
+28 license-file commits are local-only because their registered public GitHub
+destinations do not exist yet. The one existing `Sigma` repository is synced.
