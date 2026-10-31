@@ -1312,3 +1312,17 @@ Added the declared GPL-3.0-or-later text to:
 - [`SigmaOS-extended-distro`](https://github.com/AaryanSinghChauhan09/SigmaOS-extended-distro/commit/b340470)
 
 All license-only changes are pushed. The recognized-file gap is now 96.
+
+### Declared-license text batch 11 — 2026-10-31
+
+Added matching GPL-3.0-or-later text to five declared repositories:
+
+- [`SigmaOS-filesystem`](https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem/commit/cdbcc5f)
+- [`SigmaOS-fs`](https://github.com/AaryanSinghChauhan09/SigmaOS-fs/commit/9623719)
+- [`SigmaOS-functions`](https://github.com/AaryanSinghChauhan09/SigmaOS-functions/commit/7ec1f96)
+- [`SigmaOS-futuristic`](https://github.com/AaryanSinghChauhan09/SigmaOS-futuristic/commit/670438c)
+- [`SigmaOS-gaming`](https://github.com/AaryanSinghChauhan09/SigmaOS-gaming/commit/4d7f393)
+
+Only `LICENSE` was staged in `SigmaOS-filesystem`; its preexisting untracked
+`Cargo.lock` remains untouched. All five pushes succeeded. The license-file
+gap is down to 91.
