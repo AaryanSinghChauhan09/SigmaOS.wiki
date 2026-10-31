@@ -714,3 +714,14 @@ fail-closed marketplace verification (`SigmaOS-plugin`, local commit only
 because its configured remote is missing), explicit unsupported speech status
 (`SigmaOS-accessibility`), fail-closed process execution (`SigmaOS-runtime`),
 and rejecting LDAP binds without a backend (`SigmaOS-access`).
+
+`SigmaOS-acpi` had malformed RSDP offsets and signature checks, unsafe
+checksum reads that could exceed the header object, unchecked table lengths,
+and an RSDT path that panicked during DSDT extraction. RSDP/RSDT/XSDT parsing
+now checks bounds, little-endian fields, signatures, and checksums from the
+caller-provided bytes. Physical table mapping and FADT field decoding now fail
+closed and are documented as unavailable. The layout follows the
+[UEFI-hosted ACPI specification](https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html).
+Commit `50313e5` is pushed; rustfmt, `git diff --check`, and `cargo check
+--lib` passed. The compile emits existing naming warnings for legacy status
+constants. No firmware or hardware behavior is claimed.
