@@ -2058,6 +2058,20 @@ remain local pending GitHub synchronization.
 The source and descriptor contracts were reviewed; `git diff --check` passed.
 No builds or tests were run. The changes remain local pending GitHub sync.
 
+### Remove stale maturity and blanket testing claims from eight READMEs — 2026-10-31
+
+- `SigmaOS-cinnamon-desktop` (`bd2c569`), `SigmaOS-mintbackup`
+  (`73d3192`), and `SigmaOS-cinnamon-menus` (`fa20eb8`) no longer pair
+  source-checked behavior with generic `planned` or `designed` maturity labels.
+- `SigmaOS-network` (`2c7fd13`), `SigmaOS-security` (`fad90ee`),
+  `SigmaOS-desktop-environment` (`f1611a9`), `SigmaOS-actions` (`c7ab4bf`),
+  and `SigmaOS-zsh` (`021a5b9`) no longer claim “comprehensive test coverage”
+  through boilerplate principles sections.
+
+The removals preserve each repository's substantive scope and implementation
+notes. `git diff --check` passed; no tests were run. Changes remain local pending
+GitHub synchronization.
+
 ### Document six more automation, security, and application boundaries — 2026-10-31
 
 - `SigmaOS-automation` (`31b937d`) now describes its script, hotkey, macro,
