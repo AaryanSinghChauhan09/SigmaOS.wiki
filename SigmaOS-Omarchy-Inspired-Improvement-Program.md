@@ -1260,3 +1260,17 @@ Added the declared GPL-3.0-or-later text to:
 Each destination was checked against its configured `origin`; the two
 browser-handoff variants remain separate GitHub repositories. All changes are
 pushed, reducing the license-file gap to 116.
+
+### Declared-license text batch 7 — 2026-10-31
+
+Added GPL-3.0-or-later license text to five more repositories with matching
+manifest declarations:
+
+- [`SigmaOS-community`](https://github.com/AaryanSinghChauhan09/SigmaOS-community/commit/b440f0c)
+- [`SigmaOS-compatibility`](https://github.com/AaryanSinghChauhan09/SigmaOS-compatibility/commit/b2ad40d)
+- [`SigmaOS-compiler`](https://github.com/AaryanSinghChauhan09/SigmaOS-compiler/commit/73a379a)
+- [`SigmaOS-compositor`](https://github.com/AaryanSinghChauhan09/SigmaOS-compositor/commit/0cd215d)
+- [`SigmaOS-container`](https://github.com/AaryanSinghChauhan09/SigmaOS-container/commit/bcc88cc)
+
+All five license-only commits were pushed to `main`; the verified gap is now
+111 repositories.
