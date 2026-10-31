@@ -1692,7 +1692,7 @@ created repositories. The initial runs are queued at the same `main` commits
 that were verified against the local tips. No run has completed yet; these
 repositories are not reported as build-passing.
 
-The pending publish set is now 44 local commits across 31 distinct declared
+The pending publish set is now 44 local commits across 44 distinct declared
 public repositories: 15 from the remote-less baseline batch, 27 repositories
 with declared-license updates, and `SigmaOS-pipewire` plus `SigmaOS-sway` with
 source-backed Apache updates. `Sigma` is already synced. GitHub's repository
