@@ -2042,3 +2042,21 @@ and this wiki update remain local pending GitHub synchronization.
 These statements were checked against each checkout's library root and source
 inventory. `git diff --check` passed; no builds or tests were run. Changes
 remain local pending GitHub synchronization.
+
+### Document six more automation, security, and application boundaries — 2026-10-31
+
+- `SigmaOS-automation` (`31b937d`) now describes its script, hotkey, macro,
+  scheduler, and orchestration APIs and identifies execution controls that
+  need review before user or privileged integration.
+- `SigmaOS-security-audit` (`2396f5f`),
+  `SigmaOS-penetration-testing` (`dc48cbe`), and
+  `SigmaOS-security-integration` (`2be39ed`) are identity scaffolds, not
+  security controls or testing tools.
+- `SigmaOS-virtualization` (`cac19b2`) identifies VM and Firecracker source
+  modules while calling out missing runtime, isolation, and cleanup evidence.
+- `SigmaOS-office` (`718f569`) distinguishes module names from verified
+  compatibility with upstream office applications.
+
+The changes were checked against each repo's README, library root, and source
+inventory. `git diff --check` passed; no builds or tests were run. Changes
+remain local pending GitHub synchronization.
