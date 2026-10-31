@@ -748,3 +748,13 @@ fail with `ServiceError`. The root `AuthManager` alias now resolves to the
 implemented `SigmaPAM`. Commit `75e5cdd` is pushed; formatting and
 `cargo check --lib` passed, with the remaining mutable-static warning documented
 in compiler output. No tests were run.
+
+## Latest remote verification status
+
+The local `main` revisions for pushed repositories matched their `origin/main`
+refs. GitHub Actions for SigmaOS-sign, accessibility, runtime, network, crypto,
+and auth were queued when checked. SigmaOS-security's repository-hygiene job
+passed, but its Rust-validation job failed before cloning dependencies because
+the `SIGMAOS_REPO_TOKEN` secret is empty/unconfigured. Configure that repository
+secret with read access to the private SigmaOS path dependencies, then rerun
+the workflow. No queued result is described as a pass.
