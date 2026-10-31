@@ -1443,3 +1443,15 @@ All five changes were pushed to `main`. A refreshed local inventory before
 this batch found 52 missing recognized license files: 27 declared SPDX
 licenses and 25 undeclared repositories. After the batch, 47 gaps remain;
 the next step continues with the remaining explicit declarations.
+
+### Declared-license text batch 21 — 2026-10-31
+
+Added matching Apache-2.0 text to five crates with explicit manifest terms:
+
+- [`SigmaOS-activedirectory`](https://github.com/AaryanSinghChauhan09/SigmaOS-activedirectory/commit/9f89206)
+- [`SigmaOS-activemq`](https://github.com/AaryanSinghChauhan09/SigmaOS-activemq/commit/8982ad4)
+- [`SigmaOS-activitypub`](https://github.com/AaryanSinghChauhan09/SigmaOS-activitypub/commit/7d58f45)
+- [`SigmaOS-ad`](https://github.com/AaryanSinghChauhan09/SigmaOS-ad/commit/70d3b44)
+- [`SigmaOS-ada`](https://github.com/AaryanSinghChauhan09/SigmaOS-ada/commit/d69ac71)
+
+All pushes succeeded. The remaining recognized-file gap is 42.
