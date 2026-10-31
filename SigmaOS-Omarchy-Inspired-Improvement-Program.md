@@ -1750,3 +1750,21 @@ Its validation job `124451322215`, on commit `f4332e5`, remains queued with no
 runner assigned. This rules out the repository's Actions permission setting as
 the cause; it does not establish why GitHub has not assigned a runner. No job
 was manually triggered.
+
+### Make registry publishing dry-run first — 2026-10-31
+
+Replaced the hardcoded `scripts/create_repository.sh` implementation, which
+could create empty checkouts and misleading partial license files, with a
+compatibility wrapper around `scripts/publish_registry_repositories.py`. The
+publisher reads `COMPONENTS.toml`, compares URLs with the authenticated GitHub
+account, and only considers existing clean local checkouts on `main` whose
+origin matches the registry. It preserves repository casing, skips ambiguous
+aliases and dirty trees, and refuses to publish without an explicit `--name`
+selection or `--limit` when `--apply` is used. Its default is read-only.
+
+The authenticated dry run listed 25 eligible public checkouts in its bounded
+sample and made no GitHub changes. The previously identified 44 local commits
+across unpublished destinations still await synchronization; GitHub had
+recently returned its repository creation throttle. The [central publisher
+commit](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/fcc16dcada) is
+on `main`, and the README documents the invocation and safeguards.
