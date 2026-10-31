@@ -761,6 +761,10 @@ ACPI addresses, synthetic SMBIOS identity, and simulated capsule/microcode
 updates. Those firmware operations now report unavailable or no result until
 their cryptographic and hardware backends exist; `cargo check --lib` passed
 with the same existing warnings. No tests were run.
+Follow-up commit `2f6fca1` also makes the Multiboot2 scaffold report
+`is_verified = false` and return unavailable for kernel loading, handoff,
+memory setup, and architecture initialization. Its byte-slice header and MBI
+parsers remain available. `cargo check --lib` passed with pre-existing warnings.
 
 ## Latest remote verification status
 
