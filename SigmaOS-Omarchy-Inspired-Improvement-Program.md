@@ -1414,3 +1414,16 @@ metadata:
 
 All five commits are live on `main`; 56 repositories remain without a
 recognized license file.
+
+### Declared-license text batch 19 — 2026-10-31
+
+Added GPL-3.0-or-later license texts to:
+
+- [`SigmaOS-quickpanel`](https://github.com/AaryanSinghChauhan09/SigmaOS-quickpanel/commit/af12f21)
+- [`SigmaOS-runtime`](https://github.com/AaryanSinghChauhan09/SigmaOS-runtime/commit/f8ea4e4)
+- [`SigmaOS-scheduler`](https://github.com/AaryanSinghChauhan09/SigmaOS-scheduler/commit/fae4cdc)
+- [`SigmaOS-shell`](https://github.com/AaryanSinghChauhan09/SigmaOS-shell/commit/4e69ec0)
+- [`SigmaOS-storage`](https://github.com/AaryanSinghChauhan09/SigmaOS-storage/commit/79aeef3)
+
+Only the license was staged in `SigmaOS-shell`; its untracked build artifacts
+remain untouched. All pushes succeeded. The recognized-file gap is now 51.
