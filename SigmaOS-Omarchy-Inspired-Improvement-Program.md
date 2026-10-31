@@ -867,3 +867,23 @@ commit, and no tests were run for this documentation-only batch.
 The README gap is down to 23 repositories out of 298. The total hygiene queue
 still requires resolving workflow and license coverage alongside the remaining
 README gaps.
+
+### README batch 5 — 2026-10-31
+
+Added and pushed guides for the following five repositories:
+
+- [`SigmaOS--Dante`](https://github.com/AaryanSinghChauhan09/SigmaOS--Dante/commit/5c1e942)
+- [`SigmaOS-ab`](https://github.com/AaryanSinghChauhan09/SigmaOS-ab/commit/412e7b5)
+- [`SigmaOS-ac`](https://github.com/AaryanSinghChauhan09/SigmaOS-ac/commit/19cd438)
+- [`SigmaOS-activedirectory`](https://github.com/AaryanSinghChauhan09/SigmaOS-activedirectory/commit/d0ab432)
+- [`SigmaOS-activemq`](https://github.com/AaryanSinghChauhan09/SigmaOS-activemq/commit/1a63814)
+
+The Dante checkout was empty, so its README records the absence of tracked
+source, manifest, and license metadata rather than inventing a build or license
+claim. The other four guides accurately mark their libraries as identity or
+empty scaffolds. All five commits were pushed to `main`; `git diff --check`
+passed before commit, and no tests were run for this documentation-only batch.
+
+There are now 18 repositories without a README. The wider hygiene backlog also
+includes missing CI workflows, missing license metadata, unavailable remotes,
+and existing dirty worktrees that remain preserved.
