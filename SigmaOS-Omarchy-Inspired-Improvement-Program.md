@@ -2069,6 +2069,14 @@ cannot be synchronized to their declared remotes until the repositories become
 available or authoritative remotes are supplied. No dirty worktree was fetched
 or modified in this check.
 
+### Fail closed in the ELF signature placeholder — 2026-10-31
+
+`SigmaOS-compatibility` commit `230a4bf` removes a one-byte comparison that
+could incorrectly accept an ELF signature. Non-empty signatures are now
+rejected until a real verifier and trusted key are configured. The existing
+expectation was updated to reflect rejection. `git diff --check` passed; no
+tests or builds were run. The commit is local and pending GitHub synchronization.
+
 ### Correct five more security and desktop README claims — 2026-10-31
 
 - `SigmaOS-security-utility` (`6902e39`) is an identity scaffold, not an
