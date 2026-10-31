@@ -1028,6 +1028,24 @@ read-only repository permissions and add or run no tests. The missing-workflow
 inventory is now 20 of 298; compile status remains conditional on each
 repository's secret configuration.
 
+### Private-path Rust CI batch 2 — 2026-10-31
+
+Added the manifest-validation and token-gated compile workflow to five
+repositories:
+
+- [`SigmaOS-arch-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-kernel/commit/5a95364)
+- [`SigmaOS-audio`](https://github.com/AaryanSinghChauhan09/SigmaOS-audio/commit/fe1eae8)
+- [`SigmaOS-audit`](https://github.com/AaryanSinghChauhan09/SigmaOS-audit/commit/c6bbdbf)
+- [`SigmaOS-bar-widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar-widgets/commit/ec44c2d)
+- [`SigmaOS-bar_widgets`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets/commit/d5dd5a2)
+
+The audit workflow checks out both kernel and security siblings when its token
+is present. The underscore bar-widget checkout's `origin` now points to its
+matching underscore GitHub repository; the hyphenated repository remains a
+separate project. Only the workflow was staged in `SigmaOS-audio`, preserving
+its preexisting untracked artifacts. These five changes are pushed. The
+missing-workflow count is 15 of 298.
+
 ### Standalone Rust CI batch 4 — 2026-10-31
 
 Added and pushed compile-only workflows for five more standalone crates:
