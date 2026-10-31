@@ -2027,3 +2027,18 @@ run. All changes remain local pending GitHub synchronization.
 The descriptions were compared with each library root and source inventory.
 `git diff --check` passed; no builds or tests were run. The repository commits
 and this wiki update remain local pending GitHub synchronization.
+
+### Clarify six more software and security repository scopes — 2026-10-31
+
+- `SigmaOS-research` (`39fdd14`), `SigmaOS-strategy` (`b1f903c`),
+  `SigmaOS-antivirus` (`d2b471c`), and `SigmaOS-framework` (`3c8feaf`) are
+  identity-only crates, not the research, strategy, security, or framework
+  implementations their names suggest.
+- `SigmaOS-arch-chroot` (`2465d22`) contains no chroot or installation
+  behavior; its inline test checks arithmetic only.
+- `SigmaOS-diagnostics` (`82d213b`) documents the diagnostics module tree
+  without claiming live kernel or host monitoring.
+
+These statements were checked against each checkout's library root and source
+inventory. `git diff --check` passed; no builds or tests were run. Changes
+remain local pending GitHub synchronization.
