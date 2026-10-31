@@ -1598,11 +1598,11 @@ derived from the repository README lead paragraph. The pushed central commit is
 All 308 live SigmaOS-prefixed account repositories now have a registry record.
 
 The central audit now reports 1,635 declarations and 1,584 unique registry
-names. There are still 1,276 names without a matching live account repository;
-these have no local checkout and remain unpublished component entries. The
+names. At this point, local checkout and repository-name counts were tracked
+separately; a later live URL audit refines the unpublished total below. The
 audit finds 356 local registry checkouts, with README and workflow files in all
 356, recognized license files in 323, and 15 missing origins. Eight worktrees
-are dirty from pre-existing changes (`SigmaOS`, `SigmaOS-audio`,
+were dirty at this point from pre-existing changes (`SigmaOS`, `SigmaOS-audio`,
 `SigmaOS-filesystem`, `SigmaOS-init`, `SigmaOS-installer`, `SigmaOS-pipewire`,
 `SigmaOS-shell`, and `SigmaOS-sway`); they were left untouched.
 
@@ -1724,3 +1724,19 @@ linked-worktree `.git` files. The pushed commit is
 The current totals remain 356 local registry checkouts, 15 missing origins,
 zero origin URL mismatches, 353 recognized license files, and 1,228 registry
 names without local checkouts.
+
+### Reconcile unique registry URLs with GitHub — 2026-10-31
+
+The live inventory showed that component-name counts overstate the number of
+distinct GitHub destinations: 1,582 prefixed component names map to 1,557
+unique repository URLs, with 25 additional names sharing URLs. All 308 live
+SigmaOS-prefixed GitHub repositories are represented by those URLs; 1,249
+distinct declared URLs are absent from the account. This corrects the earlier
+name-only inference of 1,276 unpublished entries. Separately, 1,228 component
+names still have no local checkout.
+
+Added authenticated `--github` mode to `scripts/audit_component_fleet.py` to
+reproduce this comparison without changing the default offline audit. The
+updated registry comment and audit are pushed at
+[`152fd56`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/152fd56).
+The live audit also found zero account repositories missing registry records.
