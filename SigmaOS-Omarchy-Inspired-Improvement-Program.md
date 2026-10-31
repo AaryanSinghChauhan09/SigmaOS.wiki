@@ -1706,7 +1706,9 @@ to a dry run and supports `--apply` to copy the repository's existing
 Hyprland, Waybar, and Ghostty defaults only when targets are absent. It honors
 `XDG_CONFIG_HOME`, preserves conflicting files, and reports font availability
 without installing packages. The change is pushed at
-[`8ad44ea`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/8ad44ea).
+[`80495d1`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/80495d1).
+The CLI rejects extra arguments and returns an error status when conflicting
+files were preserved.
 
 This follows Omarchy's documented separation of install stages and its
 requirement for idempotent hardware setup leaves; see the [upstream install

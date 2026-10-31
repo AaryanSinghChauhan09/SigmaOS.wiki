@@ -41,7 +41,7 @@ recorded above.
 
 ## Current SigmaOS adaptation
 
-[`scripts/sigma_omarchy_bootstrap.sh`](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/8ad44ea1cd/scripts/sigma_omarchy_bootstrap.sh)
+[`scripts/sigma_omarchy_bootstrap.sh`](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/80495d15d4/scripts/sigma_omarchy_bootstrap.sh)
 is now a dry-run-first configuration stager. With `--apply`, it copies only
 the bundled Hyprland, Waybar, and Ghostty files when their destinations are
 absent, preserves existing conflicting files, and uses `XDG_CONFIG_HOME` when
