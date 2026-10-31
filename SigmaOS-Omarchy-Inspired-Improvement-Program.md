@@ -1300,3 +1300,15 @@ Added GPL-3.0-or-later texts matching each repository's Cargo metadata:
 
 All five changes are pushed; 101 account repositories remain without a
 recognized license file.
+
+### Declared-license text batch 10 — 2026-10-31
+
+Added the declared GPL-3.0-or-later text to:
+
+- [`SigmaOS-distro`](https://github.com/AaryanSinghChauhan09/SigmaOS-distro/commit/129e897)
+- [`SigmaOS-distro-inspirations`](https://github.com/AaryanSinghChauhan09/SigmaOS-distro-inspirations/commit/0cd8b9d)
+- [`SigmaOS-driver`](https://github.com/AaryanSinghChauhan09/SigmaOS-driver/commit/e24d868)
+- [`SigmaOS-expanded-wiki`](https://github.com/AaryanSinghChauhan09/SigmaOS-expanded-wiki/commit/ae1cefe)
+- [`SigmaOS-extended-distro`](https://github.com/AaryanSinghChauhan09/SigmaOS-extended-distro/commit/b340470)
+
+All license-only changes are pushed. The recognized-file gap is now 96.
