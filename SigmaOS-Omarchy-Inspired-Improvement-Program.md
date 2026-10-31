@@ -1666,3 +1666,21 @@ The repository-creation throttle remains active. Ten of the 25 previously
 remote-less public repos are live; 15 remain local-only. Separately, 27 of the
 28 license-file commits are local-only because their registered public GitHub
 destinations do not exist yet. The one existing `Sigma` repository is synced.
+
+### Preserve dirty worktrees while aligning source-declared licenses — 2026-10-31
+
+Both `SigmaOS-pipewire` and `SigmaOS-sway` have committed source headers that
+declare Apache-2.0, while their Cargo manifests were clean. Added matching
+Cargo metadata and standard Apache text in commits
+[`401b7b1`](https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire/commit/401b7b1)
+and
+[`652e578`](https://github.com/AaryanSinghChauhan09/SigmaOS-sway/commit/652e578).
+Only `Cargo.toml` and `LICENSE` were staged; their pre-existing README, source,
+and workflow edits remain unstaged. GitHub confirms neither declared public
+repository exists yet, so both commits await remote creation.
+
+License files now cover 353 of 356 local registry checkouts. The remaining
+three are `SigmaOS--Dante` (no license declaration), `SigmaOS-terminal`
+(`NOASSERTION`), and the central `SigmaOS` root, whose Cargo expression and
+per-file SPDX set need a consistent package-level license decision before
+adding root license text.
