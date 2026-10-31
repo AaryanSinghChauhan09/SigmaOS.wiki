@@ -1995,3 +1995,20 @@ component commits and the wiki entry are local pending GitHub synchronization.
 The descriptions were compared with each repository's library root and source
 inventory. `git diff --check` passed; no builds or tests were run. The component
 commits and wiki update remain local pending GitHub synchronization.
+
+### Improve five browser, boot, and data handling READMEs — 2026-10-31
+
+- `SigmaOS-cjs` (`e8edba1`) states that the crate is an identity scaffold and
+  does not provide a CommonJS runtime.
+- `SigmaOS-browser` (`5937ce8`) documents URL handoff and browser selection as
+  caller-driven mechanisms, without claiming to launch a browser engine.
+- `SigmaOS-drawing` (`f6cd080`) records that the crate has no drawing API and
+  its arithmetic test does not exercise graphics behavior.
+- `SigmaOS-bootloader` (`ca1a54e`) describes its UEFI and boot data APIs while
+  making firmware and emulator evidence explicit readiness requirements.
+- `SigmaOS-backup-tool` (`c50b037`) documents in-memory archive records, fixed
+  timestamps, estimated deduplication, and ID-only restore behavior.
+
+The statements were checked against each repository's source, public library
+root, and package manifest. `git diff --check` passed; no builds or tests were
+run. All changes remain local pending GitHub synchronization.
