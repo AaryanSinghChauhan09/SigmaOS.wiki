@@ -1158,3 +1158,19 @@ their build status is still unknown. The account-level hygiene audit has zero
 README, workflow-directory, or origin-URL gaps. The remaining verified gap is
 146 repositories without a recognized license file, plus functional review
 and validation of all 298 repositories.
+
+### GitHub Action history reconciliation — 2026-10-31
+
+Reconciled the divergent `SigmaOS-Github-Action` histories with a normal merge
+commit [`b838d0d`](https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action/commit/b838d0d).
+The merge retains the upstream Python manifest registry, its test suite,
+workflow, Makefile, and GPL-3 license while also retaining the Rust component
+scaffold and README hygiene check. The Cargo package metadata and Rust SPDX
+header now agree with the existing GPL-3-only license; the README describes
+both the working Python CLI and the identity-only Rust library. `cargo check
+--lib` passed with a pre-existing dead-code warning. No tests were run.
+
+GitHub queued the hygiene workflow; the Python CI run for the merge was marked
+failed without publishing jobs or logs, so its failure cause could not be
+verified from Actions. The local branch was fast-forwarded to the merge commit
+after push. No source files from either history were dropped.
