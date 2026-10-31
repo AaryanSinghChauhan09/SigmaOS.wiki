@@ -964,3 +964,19 @@ improvement program: the account audit still identifies missing license
 metadata and CI workflows, unavailable or mispointed remotes, CI failures, and
 existing source work that needs its own review. License terms remain a
 maintainer decision; no license files were invented.
+
+### Standalone Rust CI batch 1 — 2026-10-31
+
+Added a minimal GitHub Actions workflow to five dependency-free Rust libraries:
+
+- [`SigmaOS-ab`](https://github.com/AaryanSinghChauhan09/SigmaOS-ab/commit/3bdd710)
+- [`SigmaOS-abduco`](https://github.com/AaryanSinghChauhan09/SigmaOS-abduco/commit/b5c5d58)
+- [`SigmaOS-abiword`](https://github.com/AaryanSinghChauhan09/SigmaOS-abiword/commit/0c99009)
+- [`SigmaOS-abs`](https://github.com/AaryanSinghChauhan09/SigmaOS-abs/commit/6185962)
+- [`SigmaOS-ac`](https://github.com/AaryanSinghChauhan09/SigmaOS-ac/commit/d9eb3e2)
+
+The workflow runs `cargo check --lib` on pushes to `main`, pull requests, and
+manual dispatch, with read-only repository permissions. It does not run tests.
+All five changes were pushed; the missing-workflow queue is now 45 of 298.
+Private path-dependency crates need a separately designed credential strategy
+before receiving compile jobs.
