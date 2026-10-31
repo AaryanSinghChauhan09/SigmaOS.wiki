@@ -640,3 +640,26 @@ zero exact duplicates.
 - [Component Registry](Component-Registry)
 - [Capability Status](Capability-Status)
 - [Development Stages](Development-Stages)
+
+## Cryptography improvements — 2026-10-31
+
+`SigmaOS-sign` previously generated an all-zero 64-byte signature and treated
+any 64-byte input as valid. It now uses Ed25519, verifies with strict
+verification, loads explicit raw 32-byte key files, and fails closed if a key
+is missing. Its CLI supports `keygen`, `sign`, and `verify`; generated Unix
+private key files use mode `0600` and are never overwritten. Commit
+[`3f59eb1`](https://github.com/AaryanSinghChauhan09/SigmaOS-sign/commit/3f59eb140056e925cc177d44f2490cb6d902e18f)
+is pushed. `cargo check --all-targets`, rustfmt, and `git diff --check` passed;
+the test suite was not run.
+
+`SigmaOS-security` replaced its time-seeded pseudo-random salt and reversible
+XOR password transform with OS-backed entropy and PHC-encoded Argon2id hashes
+for PAM registration and authentication. Freestanding targets fail closed
+until a platform entropy provider exists. Commit
+[`5abd856`](https://github.com/AaryanSinghChauhan09/SigmaOS-security/commit/5abd8561a2955267d8fee8a70ca3d6ca9424c82c)
+is pushed. Formatting passed. A crate-wide Cargo check still fails on
+pre-existing module wiring/type errors in unrelated parts of this repository;
+the compiler reported no errors in the edited password/entropy modules. Its
+GitHub workflow also needs the `SIGMAOS_REPO_TOKEN` secret to clone private
+path dependencies. GitHub Actions status could not be queried during this
+update because the API connection was unavailable.
