@@ -1364,3 +1364,15 @@ Added GPL-3.0-or-later text to five repositories whose manifests declare it:
 - [`SigmaOS-legal`](https://github.com/AaryanSinghChauhan09/SigmaOS-legal/commit/183b2a6)
 
 All changes are pushed. The remaining recognized-license gap is now 76.
+
+### Declared-license text batch 15 — 2026-10-31
+
+Added GPL-3.0-or-later texts to these manifest-declared crates:
+
+- [`SigmaOS-linuxmint`](https://github.com/AaryanSinghChauhan09/SigmaOS-linuxmint/commit/5b81d67)
+- [`SigmaOS-loader`](https://github.com/AaryanSinghChauhan09/SigmaOS-loader/commit/79db5cd)
+- [`SigmaOS-location`](https://github.com/AaryanSinghChauhan09/SigmaOS-location/commit/0a33c25)
+- [`SigmaOS-logging`](https://github.com/AaryanSinghChauhan09/SigmaOS-logging/commit/683a218)
+- [`SigmaOS-memory`](https://github.com/AaryanSinghChauhan09/SigmaOS-memory/commit/e914a26)
+
+All five commits were pushed to `main`. The recognized-file gap is down to 71.
