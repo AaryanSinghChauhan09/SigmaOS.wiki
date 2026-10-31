@@ -1797,3 +1797,24 @@ The examples were checked against the current public APIs; no build or test
 suite was run. These commits are local and await authorization to sync to their
 GitHub repositories. The first two checkouts have configured origins but no
 upstream tracking branch; the latter two track `origin/main`.
+
+### Make five component scaffold states explicit — 2026-10-31
+
+Expanded the READMEs for five registry-managed repositories whose manifests
+declare `status = "scaffold"` and whose tracked content is limited to
+`COMPONENT.toml`, `LICENSE`, `README.md`, and a metadata validation workflow:
+
+- `SigmaOS-docs` (`5ee1640`): documentation evidence, audience separation, and
+  versioned operational guidance.
+- `SigmaOS-desktop-session` (`5d514be`): intended lifecycle boundary, owner,
+  and implementation evidence needed before readiness claims.
+- `SigmaOS-wifi` (`9129585`): hardware/device boundary, ownership, and
+  hardware-specific readiness evidence.
+- `SigmaOS-services` (`0e8959f`): planned service scope, least-privilege
+  contract expectations, and the fact that services are not implemented here.
+- `SigmaOS-apps` (`ba9e3a1`): app selection boundary, package ownership, and
+  catalog/install evidence still needed.
+
+The component validation workflow checks required metadata fields, the branch
+name, allowed status values, and README presence. It does not test runtime
+behavior. These five commits are local and remain pending GitHub synchronization.
