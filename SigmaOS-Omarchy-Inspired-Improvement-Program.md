@@ -1586,3 +1586,27 @@ The refreshed component registry audit now reports 252 local checkouts, 1,228
 unique names without local checkouts, 15 checkout origins missing, 252
 checkouts with a README and workflow, and 220 with recognized license files.
 Five pre-existing dirty worktrees remain untouched.
+
+### Reconcile the live account inventory into the registry — 2026-10-31
+
+Queried the live GitHub account and compared all `SigmaOS-*` repository names
+with `COMPONENTS.toml`. Added 104 missing component records using each repo's
+canonical GitHub URL, default branch, visibility, and language. Where GitHub's
+description was only the generic account placeholder, the registry summary was
+derived from the repository README lead paragraph. The pushed central commit is
+[`4800a1e`](https://github.com/AaryanSinghChauhan09/SigmaOS/commit/4800a1e).
+All 308 live SigmaOS-prefixed account repositories now have a registry record.
+
+The central audit now reports 1,635 declarations and 1,584 unique registry
+names. There are still 1,276 names without a matching live account repository;
+these have no local checkout and remain unpublished component entries. The
+audit finds 356 local registry checkouts, with README and workflow files in all
+356, recognized license files in 323, and 15 missing origins. Eight worktrees
+are dirty from pre-existing changes (`SigmaOS`, `SigmaOS-audio`,
+`SigmaOS-filesystem`, `SigmaOS-init`, `SigmaOS-installer`, `SigmaOS-pipewire`,
+`SigmaOS-shell`, and `SigmaOS-sway`); they were left untouched.
+
+Of those 15 origin gaps, ten repositories have now been created and their
+`main` tips verified against the local commits. GitHub's repository-creation
+throttle stopped the remaining 15 creations in the separate prepared batch;
+those local commits are ready to publish after GitHub permits more creations.
