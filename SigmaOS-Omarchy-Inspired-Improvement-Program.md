@@ -1890,3 +1890,29 @@ synchronization.
 These descriptions were checked against their source and build/workflow files;
 `git diff --check` passed. No tests were run. All ten commits are local and
 pending GitHub synchronization.
+
+### Clarify ten more registry component contracts — 2026-10-31
+
+- `SigmaOS-gtk-plus` (`8a17237`): its binaries print model state and exit; the
+  checkout has no GTK, Bluetooth, or media playback integration.
+- `SigmaOS-core` (`01b814e`) is an identity scaffold, as declared by its
+  component manifest.
+- `SigmaOS-mintinstall` (`bfee113`): install, remove, and update mutate only
+  in-memory package records.
+- `SigmaOS-nvim` (`e43a9be`): installation emits a clone plan without running
+  it; configuration generation emits text, while health checks may invoke
+  `nvim --version` and inspect directories.
+- `SigmaOS-notification-center-plugin` (`7e56707`): the adapter has no D-Bus
+  integration or persistent cross-process notification state.
+- `SigmaOS-system-info` (`28f5202`) stores caller-supplied facts rather than
+  probing the host.
+- `SigmaOS-plugin-marketplace` (`892dc9f`) emits a plan and can write local
+  enablement JSON; it does not fetch or execute plugins or verify publishers.
+- `SigmaOS-abs` (`2900452`) and `SigmaOS-ad` (`02a06f1`) are identity scaffolds;
+  their prior README wording overstated implementation status.
+- `SigmaOS-access-log` (`db549a3`) is likewise an identity scaffold, not a
+  working access log implementation.
+
+The descriptions were checked against tracked source and workflow files, and
+`git diff --check` passed. No builds or tests were run. The ten component
+commits and this wiki update remain local pending GitHub synchronization.
