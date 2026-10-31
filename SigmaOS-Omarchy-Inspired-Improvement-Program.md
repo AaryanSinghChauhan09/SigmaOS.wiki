@@ -2043,6 +2043,21 @@ These statements were checked against each checkout's library root and source
 inventory. `git diff --check` passed; no builds or tests were run. Changes
 remain local pending GitHub synchronization.
 
+### Correct five more security and desktop README claims — 2026-10-31
+
+- `SigmaOS-security-utility` (`6902e39`) is an identity scaffold, not an
+  active security checker.
+- `SigmaOS-timeshift` (`9136591`) documents in-memory snapshot records and
+  status-only restore behavior, with no rsync, Btrfs, or file restoration.
+- `SigmaOS-cinnamon-control-center` (`1d6174c`),
+  `SigmaOS-cinnamon-screensaver` (`932d9ee`), and
+  `SigmaOS-cinnamon-session` (`241b04f`) now clarify that their descriptor
+  tests do not establish working settings UI, screen locking, or session
+  lifecycle behavior.
+
+The source and descriptor contracts were reviewed; `git diff --check` passed.
+No builds or tests were run. The changes remain local pending GitHub sync.
+
 ### Document six more automation, security, and application boundaries — 2026-10-31
 
 - `SigmaOS-automation` (`31b937d`) now describes its script, hotkey, macro,
