@@ -1483,6 +1483,20 @@ Added standard license texts to the final five manifest-declared repositories:
 The GPL texts match `GPL-3.0-or-later` metadata; the adler32 text matches
 `Apache-2.0`. The existing `SigmaOS-init` source edit and untracked build
 artifacts were preserved; only `LICENSE` was staged. All five changes were
-pushed. The remaining 32 repositories have either dual-license metadata that
-needs both texts or no declared license metadata and require individual
-review.
+pushed. At that point 32 repositories still had no root `LICENSE` file.
+
+### Dual-license text batch 1 — 2026-10-31
+
+Added both standard license texts to five crates whose manifests explicitly
+declare `MIT OR Apache-2.0`:
+
+- [`SigmaOS-ac`](https://github.com/AaryanSinghChauhan09/SigmaOS-ac/commit/f15b8c2)
+- [`SigmaOS-acct`](https://github.com/AaryanSinghChauhan09/SigmaOS-acct/commit/4a8bd5d)
+- [`SigmaOS-acronis`](https://github.com/AaryanSinghChauhan09/SigmaOS-acronis/commit/65c9585)
+- [`SigmaOS-adobe-fonts`](https://github.com/AaryanSinghChauhan09/SigmaOS-adobe-fonts/commit/bb17f3b)
+- [`SigmaOS-gtk-plus`](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-plus/commit/822a57a)
+
+Each repository now carries `LICENSE-MIT` and `LICENSE-APACHE`, matching its
+dual-license expression; all pushes succeeded. The remaining unlicensed set
+is 27: two additional dual-license crates and 25 repositories without declared
+license metadata. Those 25 stay for maintainer review.
