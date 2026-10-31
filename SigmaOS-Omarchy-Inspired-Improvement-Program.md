@@ -1376,3 +1376,15 @@ Added GPL-3.0-or-later texts to these manifest-declared crates:
 - [`SigmaOS-memory`](https://github.com/AaryanSinghChauhan09/SigmaOS-memory/commit/e914a26)
 
 All five commits were pushed to `main`. The recognized-file gap is down to 71.
+
+### Declared-license text batch 16 — 2026-10-31
+
+Added GPL-3.0-or-later text matching the Cargo declarations in:
+
+- [`SigmaOS-mintinstall`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall/commit/8a897c1)
+- [`SigmaOS-mintstick`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintstick/commit/4a416dd)
+- [`SigmaOS-mintupdate`](https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate/commit/6f3e8c5)
+- [`SigmaOS-ml`](https://github.com/AaryanSinghChauhan09/SigmaOS-ml/commit/49288af)
+- [`SigmaOS-mm`](https://github.com/AaryanSinghChauhan09/SigmaOS-mm/commit/93f1e02)
+
+All license-only commits were pushed. The recognized-file gap is now 66.
