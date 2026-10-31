@@ -1206,3 +1206,17 @@ declaring `GPL-3.0-or-later` in their Cargo manifests:
 The license text was copied from the system's canonical GPL-3 text; metadata
 and source were unchanged. All commits are pushed. The unlicensed-file count
 is reduced from 141 to 136 using the current audit baseline.
+
+### Declared-license text batch 3 — 2026-10-31
+
+Added the manifest-declared GPL license text to five more repositories:
+
+- [`SigmaOS-arch`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch/commit/7b998fd)
+- [`SigmaOS-arch-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-kernel/commit/38cd6c1)
+- [`SigmaOS-audio`](https://github.com/AaryanSinghChauhan09/SigmaOS-audio/commit/d9f33c0)
+- [`SigmaOS-audit`](https://github.com/AaryanSinghChauhan09/SigmaOS-audit/commit/80053b4)
+- [`SigmaOS-auth`](https://github.com/AaryanSinghChauhan09/SigmaOS-auth/commit/6e8dc30)
+
+The existing untracked build artifacts in `SigmaOS-audio` were not staged;
+only `LICENSE` was committed. All pushes succeeded. The license-file gap is
+now 131 of 298.
