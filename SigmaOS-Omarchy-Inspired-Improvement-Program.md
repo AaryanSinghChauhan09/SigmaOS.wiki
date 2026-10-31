@@ -994,3 +994,16 @@ libraries:
 
 All commits are pushed to `main`. The no-workflow inventory is down to 40 of
 298 repositories. No tests were added or run.
+
+### Standalone Rust CI batch 3 — 2026-10-31
+
+Published the library compile workflow for five more independent crates:
+
+- [`SigmaOS-acct`](https://github.com/AaryanSinghChauhan09/SigmaOS-acct/commit/f7e0a6f)
+- [`SigmaOS-achievement`](https://github.com/AaryanSinghChauhan09/SigmaOS-achievement/commit/6854a69)
+- [`SigmaOS-acronis`](https://github.com/AaryanSinghChauhan09/SigmaOS-acronis/commit/40a1940)
+- [`SigmaOS-activeandroid`](https://github.com/AaryanSinghChauhan09/SigmaOS-activeandroid/commit/cc41972)
+- [`SigmaOS-activedirectory`](https://github.com/AaryanSinghChauhan09/SigmaOS-activedirectory/commit/9f5d46a)
+
+Each workflow runs `cargo check --lib` only and grants read-only repository
+permissions. Changes are pushed; the no-workflow backlog is now 35 of 298.
