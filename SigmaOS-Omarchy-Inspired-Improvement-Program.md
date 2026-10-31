@@ -2012,3 +2012,18 @@ commits and wiki update remain local pending GitHub synchronization.
 The statements were checked against each repository's source, public library
 root, and package manifest. `git diff --check` passed; no builds or tests were
 run. All changes remain local pending GitHub synchronization.
+
+### Replace ten generic component pages with implementation scope — 2026-10-31
+
+- `SigmaOS-library` (`e85827c`), `SigmaOS-restore` (`a9b4c5a`),
+  `SigmaOS-service` (`42bbe93`), `SigmaOS-building` (`289eb7a`),
+  `SigmaOS-embedded` (`3ee4bf9`), `SigmaOS-festival` (`8c525e7`),
+  `SigmaOS-firewall` (`d682106`), `SigmaOS-firmware` (`426d855`), and
+  `SigmaOS-learning` (`6e1fb5e`) each document their identity-only or empty
+  crate state and the behavior their names might otherwise imply.
+- `SigmaOS-storage` (`0c280c7`) documents the exported storage module and
+  distinguishes source APIs from mounted filesystems and durable host data.
+
+The descriptions were compared with each library root and source inventory.
+`git diff --check` passed; no builds or tests were run. The repository commits
+and this wiki update remain local pending GitHub synchronization.
