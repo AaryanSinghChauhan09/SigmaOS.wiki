@@ -1274,3 +1274,16 @@ manifest declarations:
 
 All five license-only commits were pushed to `main`; the verified gap is now
 111 repositories.
+
+### Declared-license text batch 8 — 2026-10-31
+
+Added the declared GPL-3.0-or-later license text to:
+
+- [`SigmaOS-continue-check`](https://github.com/AaryanSinghChauhan09/SigmaOS-continue-check/commit/c18eb5e)
+- [`SigmaOS-contributing`](https://github.com/AaryanSinghChauhan09/SigmaOS-contributing/commit/2e7a7d5)
+- [`SigmaOS-creative`](https://github.com/AaryanSinghChauhan09/SigmaOS-creative/commit/c8c02e0)
+- [`SigmaOS-crypto`](https://github.com/AaryanSinghChauhan09/SigmaOS-crypto/commit/5219c4c)
+- [`SigmaOS-customization`](https://github.com/AaryanSinghChauhan09/SigmaOS-customization/commit/0f71130)
+
+The license files match existing Cargo metadata; all five pushes succeeded.
+The recognized-license-file gap is down to 106.
