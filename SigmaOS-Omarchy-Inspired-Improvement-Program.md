@@ -1842,3 +1842,25 @@ Recorded implementation scope and limits for another eight repositories:
 The changes were reviewed against source and CI workflow files, with
 `git diff --check`; no build or tests were run. These commits remain local,
 pending GitHub synchronization.
+
+### Clarify five more component behaviors — 2026-10-31
+
+- `SigmaOS-panel` (`746d837`) documents that CLI add/remove commands only edit
+  the JSON layout and that layout rendering does not create a graphical panel
+  or launch applets.
+- `SigmaOS-pacman` (`28adbc5`) records that the current `sync`, `install`, and
+  `remove` methods are no-ops returning success, while `search` is empty. The
+  README also flags the conflicting Cargo and source SPDX declarations for
+  resolution before redistribution.
+- `SigmaOS-hardware` (`c2b2b22`) distinguishes device models from demonstrated
+  hardware operations and calls out the need for scoped platform evidence.
+- `SigmaOS-nemo` (`bcb8e76`) documents that file refresh clears state instead
+  of scanning, file operations are not implemented, and formatted action
+  strings are not a shell-safe execution boundary.
+- `Sigma` (`cb73a8b`) changes CLI output from “Applied” to “Configured” because
+  the program formats sysctl values and stores a persona selection without
+  changing host settings.
+
+Static review against the source files and `git diff --check` found no whitespace
+errors. No build or tests were run. These commits remain local pending GitHub
+synchronization.
