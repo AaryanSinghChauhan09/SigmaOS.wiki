@@ -801,8 +801,31 @@ arch-kernel source's inaccurate `no_std` comment. All five commits were pushed
 to `main`; `git diff --check` passed before commit. No tests were run for this
 documentation-only batch.
 
-After this batch, 38 of the 298 account repositories remain without a README.
+After the first batch, 38 of the 298 account repositories remained without a README.
 The overall follow-up count remains 156 because the outstanding license and CI
 gaps continue to affect many of the same repositories. The next pass is the
 remaining README inventory, followed by workflow coverage and repository
 synchronization gaps.
+
+### README batch 2 — 2026-10-31
+
+Added source-checked guides to five more clean repositories and pushed each
+commit to `main`:
+
+- [`SigmaOS-abduco`](https://github.com/AaryanSinghChauhan09/SigmaOS-abduco/commit/daf9131)
+- [`SigmaOS-abiword`](https://github.com/AaryanSinghChauhan09/SigmaOS-abiword/commit/8ab0933)
+- [`SigmaOS-acct`](https://github.com/AaryanSinghChauhan09/SigmaOS-acct/commit/ef233c0)
+- [`SigmaOS-adler32`](https://github.com/AaryanSinghChauhan09/SigmaOS-adler32/commit/c75f121)
+- [`SigmaOS-audit`](https://github.com/AaryanSinghChauhan09/SigmaOS-audit/commit/6d32376)
+
+Four guides accurately identify minimal component scaffolds and state which
+upstream named functionality is absent. The audit guide describes the existing
+Rust data types and policy prototypes while avoiding claims of effective or
+production security enforcement. `git diff --check` passed before each commit;
+no tests were run for this documentation-only batch.
+
+The account inventory now has 33 repositories without a README (down from 43
+at the start of this pass). The overall 156-repository follow-up count is
+unchanged because license and workflow gaps remain. Continue through the
+remaining README list, then close the workflow and remote synchronization
+backlog.
