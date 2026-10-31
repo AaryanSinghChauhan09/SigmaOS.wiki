@@ -923,3 +923,21 @@ its matching underscore GitHub repository, and the commit was pushed there
 without rewriting local remote configuration. All five changes are live;
 `git diff --check` passed before commits, and no tests were run for this
 documentation-only batch. Eight account repositories remain without READMEs.
+
+### README batch 8 — 2026-10-31
+
+Added and pushed five source-specific guides:
+
+- [`SigmaOS-branding`](https://github.com/AaryanSinghChauhan09/SigmaOS-branding/commit/89b06e3)
+- [`SigmaOS-browser-handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff/commit/ab0031d)
+- [`SigmaOS-browser_handoff`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff/commit/0d1cdf1)
+- [`SigmaOS-boot_config`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config/commit/8a93957)
+- [`SigmaOS-cli-router`](https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router/commit/4d772c8)
+
+The docs describe branding as data only, browser handoff as state/outcome
+tracking without process launch, boot config as in-memory generation, and CLI
+route discovery as a zero-result placeholder. The underscore repos had
+mispointed origins; their matching account repositories and `main` branches
+were verified before pushing to the correct destinations. All five commits
+are live. Three repositories remain without a README; these are the known
+dirty `SigmaOS-audio` and `SigmaOS-init` worktrees plus `SigmaOS-config`.
