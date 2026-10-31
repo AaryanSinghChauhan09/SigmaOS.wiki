@@ -1008,6 +1008,26 @@ Published the library compile workflow for five more independent crates:
 Each workflow runs `cargo check --lib` only and grants read-only repository
 permissions. Changes are pushed; the no-workflow backlog is now 35 of 298.
 
+### Private-path Rust CI batch 1 — 2026-10-31
+
+Added workflows to `SigmaOS-access`, `SigmaOS-acpi`, `SigmaOS-ai`,
+`SigmaOS-allocators`, and `SigmaOS-arch`:
+
+- [access](https://github.com/AaryanSinghChauhan09/SigmaOS-access/commit/03463ce)
+- [acpi](https://github.com/AaryanSinghChauhan09/SigmaOS-acpi/commit/171d78c)
+- [ai](https://github.com/AaryanSinghChauhan09/SigmaOS-ai/commit/fff43cb)
+- [allocators](https://github.com/AaryanSinghChauhan09/SigmaOS-allocators/commit/84f63f2)
+- [arch](https://github.com/AaryanSinghChauhan09/SigmaOS-arch/commit/36bf422)
+
+Each workflow always parses the Cargo manifest and confirms the README and
+library entry point. It checks out the private `SigmaOS-kernel` sibling and
+runs `cargo check --lib` only when `SIGMAOS_REPO_TOKEN` is configured; otherwise
+the run emits a notice and leaves the compile step skipped. This avoids turning
+missing credentials into a misleading source failure. The workflows grant
+read-only repository permissions and add or run no tests. The missing-workflow
+inventory is now 20 of 298; compile status remains conditional on each
+repository's secret configuration.
+
 ### Standalone Rust CI batch 4 — 2026-10-31
 
 Added and pushed compile-only workflows for five more standalone crates:
