@@ -783,3 +783,26 @@ and 50 have no GitHub Actions workflow directory. Two local account checkouts,
 five account worktrees contain existing local changes and remain untouched.
 No license files were generated because the SPDX terms need maintainer
 confirmation. The README and CI gaps are the next fleet-wide work queue.
+
+### README batch — 2026-10-31
+
+Added project-specific root guides to five clean repositories that lacked one:
+
+- [`SigmaOS-ai`](https://github.com/AaryanSinghChauhan09/SigmaOS-ai/commit/24515e6)
+- [`SigmaOS-allocators`](https://github.com/AaryanSinghChauhan09/SigmaOS-allocators/commit/aab2395)
+- [`SigmaOS-arch`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch/commit/d1b995c)
+- [`SigmaOS-arch-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-kernel/commit/d241ac3)
+- [`SigmaOS-access-control`](https://github.com/AaryanSinghChauhan09/SigmaOS-access-control/commit/3607cb6)
+
+The guides summarize each crate's actual modules and build path. They explicitly
+identify the access-control crate as a scaffold, describe unsafe allocator
+preconditions, label the architecture and AI code as evolving, and correct the
+arch-kernel source's inaccurate `no_std` comment. All five commits were pushed
+to `main`; `git diff --check` passed before commit. No tests were run for this
+documentation-only batch.
+
+After this batch, 38 of the 298 account repositories remain without a README.
+The overall follow-up count remains 156 because the outstanding license and CI
+gaps continue to affect many of the same repositories. The next pass is the
+remaining README inventory, followed by workflow coverage and repository
+synchronization gaps.
