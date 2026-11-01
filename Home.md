@@ -1,83 +1,134 @@
-# SigmaOS Wiki
+# SigmaOS — Sovereign AI-Native Operating System
 
-**SigmaOS** — Sovereign, AI-Native Operating System.
-
-> Built on the principles of Linux Mint's reliability, Omarchy's elegance, and the UNIX philosophy.  
-> Pure Rust kernel and userland. Memory-safe by construction. Atomic updates with instant rollback.
+> **Current Status:** v0.1 Alpha — Active Development
+> **Maintainer:** [AaryanSinghChauhan09](https://github.com/AaryanSinghChauhan09)
+> **Architecture:** Multi-repo, 149 components
+> **Primary Language:** Rust (kernel, system, desktop), C (firmware/drivers), Python (tooling), Shell (scripts)
 
 ---
 
-## Quick Navigation
+## What is SigmaOS?
+
+SigmaOS is a **sovereign, AI-native operating system** built from the ground up to give users complete ownership of their computing environment. It is not a respin, not a fork, and not a wrapper — it is a clean-slate, principle-driven Linux distribution inspired by the composability of **Linux Mint**, the philosophy of **Omarchy**, and the sovereignty ethos of modern open-source distros.
+
+SigmaOS answers a single question: *What would a modern operating system look like if it were designed today, for users who value freedom, transparency, and AI-augmented workflows?*
+
+### Core Goals
+
+| Goal | Description |
+|------|-------------|
+| **Sovereign** | No telemetry, no forced cloud, no locked-in vendor. The user owns the OS. |
+| **AI-Native** | AI is a first-class citizen — not bolted on, but integrated into the desktop, shell, and app layer. |
+| **Modular** | 149 independent component repositories. Swap, patch, or replace any layer without rebuilding the whole system. |
+| **Secure by Default** | Least-privilege processes, signed updates, verified boot, memory-safe kernel modules in Rust. |
+| **User Freedom** | FOSS-only stack (practical licensing where necessary). No binary blobs without user consent. |
+
+---
+
+## Architecture Overview
+
+```
+┌─────────────────────────────────────────────────────┐
+│                    APP LAYER                        │
+│   sigma-browser · sigma-files · sigma-terminal      │
+│   sigma-ai-assistant · sigma-settings · sigma-store │
+├─────────────────────────────────────────────────────┤
+│                  DESKTOP LAYER                      │
+│   sigma-shell · sigma-wm · sigma-panel · sigma-dm   │
+│   sigma-theme · sigma-notifications · sigma-search  │
+├─────────────────────────────────────────────────────┤
+│                  SYSTEM LAYER                       │
+│   sigma-init · sigma-pkg · sigma-update · sigma-net │
+│   sigma-audio · sigma-input · sigma-display         │
+├─────────────────────────────────────────────────────┤
+│                  KERNEL LAYER                       │
+│   sigma-kernel · sigma-drivers · sigma-fs           │
+│   sigma-mm · sigma-sched · sigma-ipc · sigma-sec    │
+├─────────────────────────────────────────────────────┤
+│                 FIRMWARE / BOOT                     │
+│   sigma-bootloader · sigma-uefi · sigma-initrd      │
+└─────────────────────────────────────────────────────┘
+```
+
+---
+
+## Quick Links
 
 | Section | Description |
 |---------|-------------|
-| [Architecture](Architecture) | System design, layers, and components |
-| [Development Stages](Development-Stages) | 6-stage bootable vertical slices toward a full OS |
-| [Component Registry](Component-Registry) | All 164 SigmaOS sub-repositories |
-| [Principles](Principles) | Engineering and design principles |
-| [Contributing](Contributing) | How to contribute to SigmaOS |
-| [Roadmap](Roadmap) | Short-, medium-, and long-term plans |
-| [Omarchy-Inspired Improvement Program](SigmaOS-Omarchy-Inspired-Improvement-Program) | Evidence-gated desktop and repository improvements |
-| [Installation](Installation) | QEMU development setup and future hardware install |
-| [Signal-Handler](Signal-Handler) | Signal subsystem architecture and ABI |
-| [Dispatcher](Dispatcher) | Syscall dispatcher design |
+| [Architecture](Architecture.md) | Full system architecture, ABI contracts, IPC model |
+| [Principles](Principles.md) | All 90+ design principles, definitions, and SigmaOS application |
+| [Component Map](Component-Map.md) | All 149 component repositories with metadata |
+| [Roadmap](Roadmap.md) | 10-phase implementation plan with status |
+| [Contributing](Contributing.md) | How to contribute, branch model, PR process |
+| [Distro Comparison](Distro-Comparison.md) | SigmaOS vs Linux Mint, Omarchy, Arch, Ubuntu, Fedora |
+| [Gap Analysis](Gap-Analysis.md) | Current gaps vs targets across all domains |
+| [Branch Policy](Branch-Policy.md) | Branch naming, merge rules, cleanup policy |
+| [Release Process](Release-Process.md) | Versioning, RC process, ISO signing, announcements |
+| [Security Policy](Security-Policy.md) | Threat model, CVE process, responsible disclosure |
+| [Hardware Support](Hardware-Support.md) | Supported hardware matrix, GPU/Wi-Fi/audio |
 
 ---
 
-## What Is SigmaOS?
+## Current State — v0.1 Alpha
 
-SigmaOS is a **general-purpose, pure Rust operating system** built around four strategic pillars:
+SigmaOS v0.1 Alpha represents the **product definition and architectural foundation** phase. At this stage:
 
-1. **Memory-Safe Foundation** — Rust kernel and userland eliminating entire vulnerability classes.
-2. **Atomic & Rollbackable Updates** — Generation-based, crash-consistent image and package updates with instant rollback.
-3. **Capability-Based Security by Default** — `pledge`/`unveil`, Capsicum, Landlock, W^X, and KARL execution models.
-4. **AI-Agent-Safe Operating Model** — Machine-readable interfaces (`FEATURE_STATUS.toml`, `CAPABILITY_MATRIX.toml`), strict test gates, and least-privilege scoping.
+- All 149 component repositories have been defined and structured
+- Core principles are codified and govern all design decisions
+- Architecture documents, ABI contracts, and IPC models are drafted
+- The bootloader integration path (GRUB2/systemd-boot) is chosen
+- Rust kernel module scaffolding is in place
+- No stable ISO is available yet — this is a pre-release engineering phase
+
+### What Works
+- Repository structure and naming convention
+- Build system scaffolding (Cargo workspace + Makefile)
+- Kernel configuration baseline (Linux 6.x with Rust modules enabled)
+- Principle documentation and governance model
+
+### What Doesn't Work Yet
+- No installable ISO
+- No working desktop environment
+- No package manager integration
+- AI assistant is specification-only
 
 ---
 
-## Current Status
+## Phase Roadmap (Summary)
 
-| Stage | Name | Status |
+| Phase | Name | Status |
 |-------|------|--------|
-| Stage 1 | Boot to serial shell (QEMU x86_64) | 🔄 In Progress |
-| Stage 2 | User-mode static ELF execution | 📋 Planned |
-| Stage 3 | virtio block + filesystem | 📋 Planned |
-| Stage 4 | virtio networking | 📋 Planned |
-| Stage 5 | Package format + installer | 📋 Planned |
-| Stage 6 | A/B update + rollback | 📋 Planned |
+| 1 | Product Definition | ✅ In Progress |
+| 2 | Bootable Base | 🔲 Planned |
+| 3 | Installer | 🔲 Planned |
+| 4 | Desktop | 🔲 Planned |
+| 5 | Default App Bundle | 🔲 Planned |
+| 6 | Secure Updates | 🔲 Planned |
+| 7 | Recovery / Rollback | 🔲 Planned |
+| 8 | Hardware Validation | 🔲 Planned |
+| 9 | QA and RC | 🔲 Planned |
+| 10 | Stable Release | 🔲 Planned |
 
-> See [Development Stages](Development-Stages) for full details on each stage.
-
----
-
-## Repository Structure
-
-SigmaOS is a **multi-repository ecosystem** with 164 specialized component repositories orbiting a central umbrella:
-
-- **Central repo:** [AaryanSinghChauhan09/SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
-- **Kernel:** [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
-- **All components:** [Component Registry](Component-Registry) (1,467 unique names across 1,578 registry declarations; audit baseline)
+See [Roadmap](Roadmap.md) for full phase details, tasks, and deliverables.
 
 ---
 
-## Inspirations
+## Design Philosophy
 
-| Inspiration | Contribution to SigmaOS |
-|-------------|------------------------|
-| **Linux Mint** | Desktop polish, update philosophy, installer UX |
-| **Omarchy Linux** | Elegance, compositing, application defaults |
-| **NixOS / Silverblue** | Atomic updates, rollback, reproducible builds |
-| **OpenBSD** | Security-first defaults, pledge/unveil |
-| **FreeBSD** | Capsicum capabilities, ZFS, jails |
-| **Redox OS** | Pure Rust OS design patterns |
+SigmaOS is built on **over 90 named principles** — from classic software engineering (SOLID, DRY, KISS) to OS-specific disciplines (Memory Discipline, Interrupt Handling, Direct Device Control) to community values (Meritocracy, Respect, User Freedom). Every design decision traces back to at least one principle.
 
-## Current improvement focus
-
-The project is now prioritizing a small number of demonstrable vertical slices over
-large parity claims. The [Omarchy-Inspired Improvement Program](SigmaOS-Omarchy-Inspired-Improvement-Program)
-defines the first slices, their evidence requirements, and the repository-wide
-operating model for the SigmaOS component ecosystem.
+See [Principles](Principles.md) for the full catalog.
 
 ---
 
-_This wiki is synchronized with [`SigmaOS/docs/`](https://github.com/AaryanSinghChauhan09/SigmaOS/tree/main/docs). Do not edit generated pages by hand — edit the source docs and regenerate._
+## Get Involved
+
+- **Discussions:** GitHub Discussions on the main repository
+- **Issues:** File bugs and feature requests on the relevant component repository
+- **Contributing:** Read [Contributing.md](Contributing.md) before opening a PR
+- **Governance:** SigmaOS uses a meritocratic maintainer model — see [Contributing.md](Contributing.md)
+
+---
+
+*SigmaOS is free and open-source software. See each component repository for its specific license.*
