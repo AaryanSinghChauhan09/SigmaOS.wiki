@@ -1,973 +1,496 @@
-# SigmaOS Design Principles
+# Principles
 
-> SigmaOS is a **principle-driven** operating system. Every architectural decision, API choice, and implementation detail traces back to at least one named principle. This document catalogs all principles, their definitions, their application in SigmaOS, and concrete examples.
+SigmaOS is shaped by a deliberately broad catalog of engineering principles. This page
+documents each one: what it means in a sentence or two, and how it is applied in the
+SigmaOS architecture. Principles are grouped by theme for navigation; the full set
+governs design and review decisions across every tier.
 
-Principles are grouped thematically but each applies across all layers.
-
----
-
-## Table of Contents
-
-- [Software Engineering Fundamentals](#software-engineering-fundamentals)
-- [Object-Oriented and Structural Design](#object-oriented-and-structural-design)
-- [Systems Programming and OS Design](#systems-programming-and-os-design)
-- [Memory and Concurrency](#memory-and-concurrency)
-- [Testing and Quality](#testing-and-quality)
-- [Modularity and Architecture](#modularity-and-architecture)
-- [Community and Governance](#community-and-governance)
-- [Distribution Engineering](#distribution-engineering)
-
----
-
-## Software Engineering Fundamentals
-
----
-
-### ABSTRACTION
-**Definition:** Hide implementation details behind a stable interface so callers don't need to know how something works, only what it does.
-
-**In SigmaOS:** Every layer boundary is an abstraction — the display layer exposes a `DisplayServer` trait; callers don't care if it's Wayland or X11 underneath.
-
-**Example:** `sigma-display` exposes a unified `DisplayBackend` trait implemented by both `WaylandBackend` and `X11Backend`. Apps call `display.get_outputs()` without knowing which protocol is active.
-
----
-
-### ARRANGE-ACT-ASSERT
-**Definition:** Structure every test as three phases: set up state, perform the action under test, and verify the outcome.
-
-**In SigmaOS:** All unit tests in Rust follow the AAA pattern with `// Arrange`, `// Act`, `// Assert` comments to make intent clear.
-
-**Example:** In `sigma-pkg`, a test for dependency resolution arranges a mock package database, acts by calling `resolve_deps("sigma-shell")`, and asserts that the returned list contains all transitive deps in correct order.
-
----
-
-### AVOID FRAGMENTATION
-**Definition:** Prevent the proliferation of incompatible variants that dilute ecosystem cohesion and split maintenance effort.
-
-**In SigmaOS:** A single official desktop flavor is maintained. Spin-offs are allowed as community projects but the official release is not fragmented into sub-editions.
-
-**Example:** SigmaOS does not ship a KDE edition, GNOME edition, and Xfce edition simultaneously — it ships one curated desktop (`sigma-shell`) and documents how to swap it.
-
----
-
-### BLACKBOX
-**Definition:** Treat a component as a black box by interacting only through its defined interface, never reaching into internals.
-
-**In SigmaOS:** Cross-component access is always through published APIs. Direct struct field access across crate boundaries is forbidden; only methods on public types are called.
-
-**Example:** `sigma-net` never directly reads NetworkManager's internal connection objects — it uses the NetworkManager D-Bus API exclusively.
-
----
-
-### BOY SCOUT RULE
-**Definition:** Always leave the code cleaner than you found it — fix small issues opportunistically while working nearby.
-
-**In SigmaOS:** Contributors are expected to fix obvious lint warnings, update outdated comments, and improve error messages in files they touch, even when not part of the primary change.
-
-**Example:** A PR that adds IPv6 support to `sigma-net` also removes two dead code paths and updates three outdated doc comments found during the review.
-
----
-
-### CLEAR ABSTRACTION
-**Definition:** An abstraction must have a single, obvious purpose — if you can't explain it in one sentence, split it.
-
-**In SigmaOS:** Trait definitions are reviewed for clarity. A trait that mixes "display management" with "input handling" is rejected and split into two.
-
-**Example:** `sigma-wm` defines separate traits: `WindowPolicy` (where windows go) and `WindowDecorator` (how windows look). Mixing them into one `WindowManager` trait was explicitly rejected.
-
----
-
-### CODE REUSABILITY
-**Definition:** Write code once and use it in multiple contexts rather than duplicating logic.
-
-**In SigmaOS:** Shared logic lives in the `sigma-common` crate, imported by all components that need it. No copy-pasted utilities.
-
-**Example:** `sigma-common` contains `XdgPaths`, `DbusProxy`, `ConfigParser`, and `Logger` — all reused across `sigma-panel`, `sigma-notifications`, `sigma-search`, and a dozen other components.
-
----
-
-### COMMAND-QUERY SEPARATION
-**Definition:** A function either changes state (command) or returns data (query) — never both.
-
-**In SigmaOS:** All service methods and trait functions are categorized as commands or queries. Mixed-purpose functions are split during code review.
-
-**Example:** In `sigma-pkg`, `list_installed()` is a pure query. `install_package()` is a command. There is no `install_and_list()` function.
-
----
-
-### CONTINUOUS IMPROVEMENT
-**Definition:** Regularly revisit and improve the codebase, processes, and documentation — not just when something breaks.
-
-**In SigmaOS:** Each release cycle includes a dedicated "cleanup sprint" before the RC phase, focused solely on refactoring, documentation, and technical debt reduction.
-
-**Example:** After each milestone, a retrospective issue is filed listing three things to improve in the next phase. These become first-class tickets.
-
----
-
-### DEFENSIVE PROGRAMMING
-**Definition:** Assume inputs can be invalid, state can be inconsistent, and external systems can fail — handle all cases explicitly.
-
-**In SigmaOS:** All external inputs (files, D-Bus calls, network responses) are validated before use. `unwrap()` is banned except in tests.
-
-**Example:** `sigma-update` validates GPG signature, checks package hash, verifies version ordering, and confirms sufficient disk space before applying any update — each step can fail independently and does so gracefully.
-
----
-
-### DEMETER LAW (Law of Demeter)
-**Definition:** A module should only talk to its immediate collaborators — don't reach through an object to talk to another object's internals ("don't talk to strangers").
-
-**In SigmaOS:** Components call methods on objects they directly hold, not on objects returned by those objects. Long method chains like `a.get_b().get_c().do_thing()` are rejected in code review.
-
-**Example:** `sigma-panel`'s battery applet calls `power_manager.get_battery_level()` — it does not call `power_manager.get_acpi_device().get_battery().get_charge_percentage()`. The PowerManager is responsible for reading from ACPI; the applet only talks to the PowerManager.
-
----
-
-### DESIGN PATTERN
-**Definition:** Apply proven, named solutions to recurring design problems to improve communication and consistency.
-
-**In SigmaOS:** Patterns are named in code comments. Common patterns used: Builder (for complex config structs), Observer (for event systems), Strategy (for pluggable backends), and Command (for undo-able operations).
-
-**Example:** `sigma-shell` uses the **Observer** pattern for workspace events — components subscribe to `WorkspaceEvent` and react to window focus, close, and move events.
-
----
-
-### DISCOVERABILITY
-**Definition:** A system should make its capabilities easy to find without reading documentation.
-
-**In SigmaOS:** `sigma-search` supports fuzzy search over all installed apps, settings, and commands. Tab completion is available everywhere. All CLI tools support `--help`.
-
-**Example:** Running `sigma-ctl help` lists all available subcommands with one-line descriptions. Running `sigma-ctl help <subcommand>` shows full usage.
-
----
-
-### DRY (Don't Repeat Yourself)
-**Definition:** Every piece of knowledge should have a single, authoritative representation in the system.
-
-**In SigmaOS:** Version numbers, package names, and configuration schema definitions are declared once and referenced everywhere. Build scripts read from `Cargo.toml`, not separate version files.
-
-**Example:** The SigmaOS version string is defined in one place (`sigma-common/version.rs`) and auto-injected into the kernel cmdline, update manifests, and package metadata at build time.
-
----
-
-### ENCAPSULATION
-**Definition:** Bundle data and the functions that operate on it, and restrict direct access to internal state.
-
-**In SigmaOS:** All Rust structs expose behavior through methods; fields are private by default. Pub fields require explicit justification in code review.
-
-**Example:** `PackageDatabase` in `sigma-pkg` has no public fields. All operations go through `add()`, `remove()`, `query()`, `transaction()` methods that maintain invariants.
-
----
-
-### FAIL-FAST
-**Definition:** Detect and report errors as early as possible, close to where they originate.
-
-**In SigmaOS:** Validation happens at input boundaries, not deep in call stacks. Configuration is validated at startup, not at first use.
-
-**Example:** `sigma-init` validates all systemd unit files and sigma config files during boot before starting any services. Invalid config causes an immediate, informative boot failure rather than a silent runtime error.
-
----
-
-### GALL'S LAW
-**Definition:** A complex system that works evolved from a simple system that worked. Start simple.
-
-**In SigmaOS:** The Phase 1 bootable base is intentionally minimal — a kernel, init, and shell. Desktop and AI features are added incrementally only after the base is stable.
-
-**Example:** The Phase 2 target is a bootable ISO with only kernel + systemd + bash. No GUI. This validates the foundation before building complexity on top.
-
----
-
-### IF IT AIN'T BROKE DON'T FIX IT
-**Definition:** Avoid refactoring or replacing working components without a clear, justified reason.
-
-**In SigmaOS:** Mature, battle-tested upstream components (btrfs, PipeWire, NetworkManager) are not replaced with custom alternatives without a demonstrated need.
-
-**Example:** SigmaOS uses upstream NetworkManager rather than writing a custom network daemon, because NetworkManager works well and has 15 years of bug fixes.
-
----
-
-### INFORMATION HIDING
-**Definition:** Only expose what callers need; keep everything else private.
-
-**In SigmaOS:** All crates default to `pub(crate)` visibility. Items are promoted to `pub` only when they cross crate boundaries.
-
-**Example:** `sigma-audio`'s PipeWire session state is fully internal. External callers only see `AudioSession::list_sinks()`, `AudioSession::set_volume()`, etc.
-
----
-
-### INSTRUMENTATION
-**Definition:** Build observability into the system so that internal behavior can be measured and understood.
-
-**In SigmaOS:** All system daemons emit structured logs via `sigma-journal`. Performance-critical paths emit tracing spans. Metrics are exposed via a Prometheus-compatible endpoint.
-
-**Example:** `sigma-update` emits timing metrics for each update phase (download, verify, apply), so performance regressions can be detected across releases.
-
----
-
-### INVERSION OF CONTROL
-**Definition:** Depend on abstractions, not concrete implementations. Let a framework or container inject dependencies.
-
-**In SigmaOS:** Service dependencies are passed as trait objects at construction time, not looked up globally. This makes testing trivial.
-
-**Example:** `sigma-net`'s `DnsResolver` receives a `DnsBackend` trait object (DoH, systemd-resolved, or a mock) at construction, not a hardcoded implementation.
-
----
-
-### KISS (Keep It Simple, Stupid)
-**Definition:** Prefer the simplest solution that correctly solves the problem.
-
-**In SigmaOS:** New dependencies are challenged. Complex algorithms are replaced with simpler ones when performance allows. Features that add complexity without proportional value are deferred.
-
-**Example:** `sigma-panel`'s configuration format is TOML, not a custom DSL. The applet API is a simple Rust trait, not a plugin framework with dynamic loading.
-
----
-
-### LEAST ASTONISHMENT
-**Definition:** The system should behave the way a reasonable user or developer would expect.
-
-**In SigmaOS:** Default behaviors follow established conventions (XDG paths, freedesktop standards, Wayland protocol norms). Deviations from convention are explicitly documented.
-
-**Example:** `sigma-files` uses the same keyboard shortcuts as Nautilus (F2 to rename, Ctrl+H to show hidden files) because users coming from other Linux desktops already know them.
-
----
-
-### LEAST PRIVILEGE
-**Definition:** Every component, process, and user should operate with the minimum set of privileges necessary to perform its function — and nothing more.
-
-**In SigmaOS:** All system daemons drop capabilities at startup to the minimal set required. No SUID binaries. Flatpak apps are granted only the permissions they explicitly declare and the user approves.
-
-**Example:** `sigma-net` runs as a dedicated `sigma-net` system user with only `CAP_NET_ADMIN` and `CAP_NET_RAW`. It cannot read user files, cannot execute code, and cannot modify the system outside its D-Bus interface. A compromised `sigma-net` cannot escalate to root.
-
----
-
-### NORMALISATION
-**Definition:** Eliminate redundancy in data structures and configurations — each piece of information has one authoritative source, just as database normalization avoids repeating data across tables.
-
-**In SigmaOS:** Configuration schemas are normalized — no setting is duplicated across multiple config files. Package metadata is stored once in the package database, not repeated in multiple index files.
-
-**Example:** A package's version number is stored once in `sigma-pkg`'s database. The update manifest, the installed-packages list, and the rollback metadata all reference the database entry — they don't each store their own copy of the version string.
-
----
-
-### NINETY-NINETY RULE
-**Definition:** The first 90% of a feature takes 90% of the time; the last 10% takes the other 90% of the time. Budget accordingly.
-
-**In SigmaOS:** Phase milestones are scheduled with explicit polish time built in. Features are not marked "done" until edge cases, error paths, and documentation are complete.
-
-**Example:** `sigma-installer` entering "feature complete" state is not the same as "release ready." A 4-week hardening phase follows every feature-complete milestone.
-
----
-
-### OFFENSIVE PROGRAMMING
-**Definition:** Where an invariant must hold, assert it loudly rather than silently recovering — invalid state should crash, not corrupt.
-
-**In SigmaOS:** `debug_assert!()` macros guard internal invariants in kernel-adjacent code. In debug builds, violated invariants cause an explicit panic with context.
-
-**Example:** In `sigma-mm`, page allocations assert that the requested size is page-aligned. In release builds this is still checked via `Result<>`, but in debug builds an `assert!()` fires immediately.
-
----
-
-### OPEN-CLOSED
-**Definition:** Software entities should be open for extension but closed for modification.
-
-**In SigmaOS:** Plugin interfaces (audio backends, display backends, AI backends) are designed so new implementations can be added without modifying existing code.
-
-**Example:** Adding a new AI backend to `sigma-ai-assistant` requires only implementing the `AiBackend` trait and registering it — no existing code is modified.
-
----
-
-### OPEN STANDARD
-**Definition:** Prefer open, documented, community-governed standards over proprietary protocols.
-
-**In SigmaOS:** Wayland over Mir, D-Bus over custom IPC, PipeWire over proprietary audio, OCI containers over proprietary formats.
-
-**Example:** `sigma-store` uses the Flatpak runtime format and OCI image specification for all packaged apps, not a custom SigmaOS-specific container format.
-
----
-
-### OPTIMISE FOR DELETION
-**Definition:** Write code that is easy to remove — avoid tight coupling, prefer small modules, minimize the blast radius of deletion.
-
-**In SigmaOS:** Each of the 149 component repositories can be removed from a build without affecting others (beyond their declared dependents). No component has hidden side effects on removal.
-
-**Example:** Removing `sigma-calendar` from a build removes only the calendar app and its D-Bus service registration. No other component breaks.
-
----
-
-### REFACTORING
-**Definition:** Continuously improve code structure without changing external behavior.
-
-**In SigmaOS:** Refactoring PRs are welcome and treated as first-class contributions. They must be accompanied by tests proving behavior is preserved.
-
-**Example:** The `sigma-pkg` transaction engine was refactored from a mutable state machine to an immutable operation log in v0.2, improving testability without changing the public API.
-
----
-
-### RULE OF THREE
-**Definition:** When you've written the same code three times, extract it into a reusable abstraction.
-
-**In SigmaOS:** Code review enforces this rule. Three occurrences of the same pattern trigger an extraction into `sigma-common` or a shared crate.
-
-**Example:** When `sigma-panel`, `sigma-notifications`, and `sigma-search` all had hand-rolled D-Bus connection setup code, it was extracted into `sigma-common::dbus::ServiceConnection`.
-
----
-
-### SECURE DEFAULTS
-**Definition:** Every system should ship with security-conscious settings enabled out of the box — users should have to opt out of security, not opt in to it.
-
-**In SigmaOS:** The firewall is on by default. SSH is off by default. Full-disk encryption is recommended prominently in the installer. DNS-over-HTTPS is enabled by default. No telemetry is collected. None of these require user configuration to be secure.
-
-**Example:** When SigmaOS is installed, the nftables firewall blocks all inbound connections immediately. There is no "activate firewall" step. A user who never touches the firewall settings is still protected. Opening ports requires explicit action.
-
----
-
-### SEPARATION OF CONCERNS
-**Definition:** Each module, component, or layer has one area of responsibility and does not bleed into others.
-
-**In SigmaOS:** The display server knows nothing about audio. The package manager knows nothing about the desktop theme. Boundaries are strict.
-
-**Example:** `sigma-wm` handles only window placement and focus. It does not handle notifications (that's `sigma-notifications`) or app launching (that's `sigma-search`).
-
----
-
-### SINGLE RESPONSIBILITY
-**Definition:** A class or module should have only one reason to change.
-
-**In SigmaOS:** All Rust modules are reviewed for single responsibility. A module that handles both parsing and networking is split.
-
-**Example:** `sigma-update` is split into `update-fetcher` (download), `update-verifier` (signature check), `update-applier` (installation), and `update-daemon` (orchestration). Each changes independently.
-
----
-
-### SOLID
-**Definition:** The five principles — Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion — applied together as a system.
-
-**In SigmaOS:** SOLID is the baseline for all public API and trait design. PRs that violate SOLID principles are flagged in review.
-
-**Example:** The `sigma-display` crate was redesigned to explicitly follow SOLID: each display protocol is a separate impl (SRP), new protocols extend rather than modify (OCP), all impls honor the `DisplayBackend` contract (LSP), fat interfaces were split (ISP), and all callers depend on traits not impls (DIP).
-
----
-
-### SPEC-DRIVEN
-**Definition:** Write the specification (interface, API, behavior contract) before the implementation.
-
-**In SigmaOS:** All new components begin with a spec document in the `docs/` folder defining the API, behavior, error conditions, and test cases. Implementation follows.
-
-**Example:** `sigma-ai-assistant` has a `spec/ai-backend-protocol.md` document defining the request/response format, error codes, and streaming behavior before a single line of implementation was written.
-
----
-
-### TALK IS CHEAP SHOW ME THE CODE
-**Definition:** Proposals must be backed by implementation or proof-of-concept — design discussions without code are time-bounded.
-
-**In SigmaOS:** RFC issues are marked as needing a prototype within 30 days or they are closed. Abstract debates without code stall projects; SigmaOS defaults to implementation.
-
-**Example:** The debate over custom init vs. systemd was resolved by writing a prototype custom init and benchmarking it. The results (no measurable benefit, high maintenance cost) ended the discussion.
-
 ---
 
-### TRANSPARENCY
-**Definition:** The system's behavior, configuration, and decision-making should be visible and understandable to the user.
+## Operating Philosophy
 
-**In SigmaOS:** All daemon activity is logged to `sigma-journal` and accessible to the user. Updates show exactly what will change. The AI assistant can explain any system action it takes.
+### Worse Is Better
+Simple, correct, consistent systems ship and survive better than feature-complete but
+over-complex ones. SigmaOS picks a small, working, layered core over an all-encompassing
+monolith, and lets the long tail of features live in replaceable Tier 3 components.
 
-**Example:** Before applying an update, `sigma-update` presents a human-readable changelog, lists all packages being changed, and requires user acknowledgment (unless running in automated mode).
+### Gall's Law
+A complex system that works evolved from a simpler system that worked; complex systems
+built from scratch rarely work. SigmaOS started from a minimal bootable kernel and grew
+tiers incrementally, each proven before the next was added.
 
----
-
-### UNIFORM ACCESS
-**Definition:** Access to an attribute should look the same whether it is stored or computed.
-
-**In SigmaOS:** System information endpoints (battery level, CPU usage, network status) are accessed through the same D-Bus interface regardless of whether values are cached or computed live.
-
-**Example:** `sigma-panel`'s battery widget calls `PowerManager.GetBatteryLevel()` — it doesn't know or care if this reads directly from the kernel or returns a cached value from 100ms ago.
-
----
-
-### UNIFORM INFORMATION
-**Definition:** Information about the system should be presented consistently regardless of source.
-
-**In SigmaOS:** All system diagnostics, logs, and status information use the same structured format (JSON-LD) and are queryable through `sigma-ctl info`.
-
-**Example:** CPU usage, disk I/O, network throughput, and GPU utilization are all accessible through `sigma-ctl info --format json` with the same schema.
-
----
-
-### YAGNI (You Aren't Gonna Need It)
-**Definition:** Don't add functionality until it is actually needed.
-
-**In SigmaOS:** Features requested without a concrete use case are deferred. The AI assistant does not have a "schedule meeting" feature until there is a calendar app to schedule meetings in.
-
-**Example:** `sigma-pkg` does not implement a dependency solver for optional weak dependencies. It was proposed but deferred until a real use case emerged.
-
----
-
-### ZEN OF PYTHON
-**Definition:** The guiding philosophy of Python's design — explicit is better than implicit, simple is better than complex, readability counts.
-
-**In SigmaOS:** Applied to all Python tooling scripts. Python code in SigmaOS follows PEP 8, avoids clever one-liners, and prefers explicit error handling over magic.
-
-**Example:** `sigma-build` scripts use explicit `subprocess.run()` with checked return codes rather than `os.system()`. Configuration is explicit TOML, not Python files executed for their side effects.
-
----
-
-### ZERO-ONE-INFINITY
-**Definition:** Allow none, one, or unlimited instances of a thing — arbitrary fixed limits (like "max 5 plugins") are a design smell.
-
-**In SigmaOS:** Plugin counts, workspace counts, monitor counts, and notification counts are either zero, exactly one, or unlimited. Hardcoded limits like "max 4 workspaces" are rejected.
-
-**Example:** `sigma-wm` supports an unlimited number of workspaces. There is no config key for "max workspaces" — you create as many as you need.
-
----
-
-## Object-Oriented and Structural Design
-
----
-
-### BOOCH METHOD
-**Definition:** Grady Booch's approach to OO design — identify objects, define their responsibilities, and specify their collaborations.
-
-**In SigmaOS:** Used during the design phase of each component. Component design docs list objects, their responsibilities (what they know, what they do), and their collaborators.
-
-**Example:** `sigma-wm` was designed using the Booch method: Window objects know their geometry, own their surface buffers, and collaborate with WorkspaceManager and FocusTracker.
-
----
-
-### COMPOSITION OVER INHERITANCE
-**Definition:** Prefer composing objects from smaller pieces over inheriting from a base class.
-
-**In SigmaOS:** Rust traits + struct composition are used everywhere. Deep inheritance hierarchies do not exist. Shared behavior is provided by composition.
-
-**Example:** `sigma-panel` applets all implement the `Applet` trait. A `ClockApplet` wraps a `Timer` and a `TextRenderer` — it does not inherit from a base `TimedApplet` class.
-
----
-
-### GRASP (General Responsibility Assignment Software Patterns)
-**Definition:** A set of patterns for assigning responsibilities to classes/modules — including Creator, Controller, Low Coupling, High Cohesion, and Pure Fabrication.
-
-**In SigmaOS:** GRASP patterns are used in code review to evaluate whether a new class or function has the right responsibility assignment.
-
-**Example:** When `sigma-pkg` needed a component to coordinate a multi-step install, the Controller pattern from GRASP was applied to create `InstallCoordinator` — a Pure Fabrication that handles orchestration without domain logic.
-
----
-
-### INHERITANCE
-**Definition:** A type relationship where a subtype inherits behavior from a parent type.
-
-**In SigmaOS:** Used sparingly and only where a true "is-a" relationship exists. Rust trait inheritance is used for type hierarchies (e.g., `AsyncBackend: Backend`).
-
-**Example:** In `sigma-display`, `WaylandBackend` implements both `DisplayBackend` and `WaylandExtensions`, where `WaylandExtensions: DisplayBackend` — a valid trait inheritance expressing the "is-a Wayland backend" relationship.
-
----
-
-### INTERFACE SEGREGATION
-**Definition:** Clients should not be forced to depend on interfaces they don't use. Split fat interfaces into focused ones.
-
-**In SigmaOS:** All traits are reviewed for segregation. A trait with 15 methods is likely a smell. Traits are split by usage pattern.
-
-**Example:** The original `WindowManager` trait with 20 methods was split into `WindowLayoutPolicy`, `WindowFocusPolicy`, `WindowDecorationPolicy`, and `WindowEventSource` — each implemented independently.
-
----
-
-### LISKOV SUBSTITUTION
-**Definition:** Any implementation of a trait should be substitutable for any other implementation of that same trait without breaking the program.
-
-**In SigmaOS:** All trait implementations are tested against the trait's behavioral contract via shared test suites. Implementors that violate postconditions are rejected.
-
-**Example:** `sigma-display` has a `backend_conformance_tests!()` macro that every `DisplayBackend` implementation must pass, ensuring Wayland and X11 backends are truly substitutable.
-
----
-
-### OOP (Object-Oriented Programming)
-**Definition:** Organize software around objects that encapsulate data and behavior, communicate via messages.
-
-**In SigmaOS:** Rust's struct + trait system provides OOP-style encapsulation and polymorphism. SigmaOS uses OOP patterns where they clarify design.
-
-**Example:** `sigma-audio`'s audio graph is modeled as objects — `AudioNode`, `AudioSink`, `AudioSource`, `AudioMixer` — each encapsulating its state and processing logic.
-
----
-
-### POLYMORPHISM
-**Definition:** The same interface can have multiple implementations, and the correct one is selected at runtime or compile time.
-
-**In SigmaOS:** Display backends, audio backends, AI backends, and package format backends are all polymorphic via Rust traits.
-
-**Example:** `sigma-ai-assistant` dispatches to either `OllamaBackend`, `OpenAIBackend`, or `LocalLlamaBackend` through the `AiBackend` trait — the rest of the system doesn't know which is active.
-
----
-
-## Systems Programming and OS Design
-
----
-
-### ARCHITECTURE
-**Definition:** The set of high-level structures and design decisions that govern a system — the "big picture."
-
-**In SigmaOS:** The layered architecture (boot → kernel → system → desktop → app) is the primary architectural constraint. All components must fit within a layer and communicate only through defined interfaces.
-
-**Example:** When `sigma-wm` needed access to GPU performance counters, it was explicitly routed through `sigma-display` (the display layer component) rather than accessing the DRM/KMS kernel API directly.
-
----
-
-### BOOTLOADER INTEGRATION
-**Definition:** The OS must cooperate correctly with the bootloader — passing correct kernel parameters, supporting dual-boot, and maintaining chainloading correctness.
-
-**In SigmaOS:** `sigma-bootloader` manages GRUB2 and systemd-boot entries, ensuring that updates never leave the system unbootable and that fallback entries always exist.
-
-**Example:** Every time a new kernel is installed, `sigma-bootloader` creates a signed boot entry AND preserves the previous kernel entry as a fallback. A failed boot automatically selects the fallback.
-
----
-
-### CACHE CONSCIOUS DESIGN
-**Definition:** Design data structures and access patterns to maximize CPU cache utilization.
-
-**In SigmaOS:** Hot data paths (scheduler queues, window layout state, input event queues) use cache-line-aligned structs and access patterns that minimize cache misses.
-
-**Example:** `sigma-sched`'s task queue is a cache-line-padded array-of-structs, not a linked list, to ensure sequential cache-line reads when iterating runnable tasks.
-
----
-
-### CROSS COMPILATION
-**Definition:** Build code on one architecture for execution on another.
-
-**In SigmaOS:** The entire SigmaOS build system supports cross-compilation from x86_64 hosts to ARM64 targets. All components are cross-compile clean.
-
-**Example:** A CI job builds the entire SigmaOS for `aarch64-unknown-linux-gnu` on `x86_64-unknown-linux-gnu` hosts to validate ARM64 support.
-
----
-
-### DEADLOCK AVOIDANCE
-**Definition:** Design concurrent systems so that circular resource dependencies (deadlocks) cannot occur.
-
-**In SigmaOS:** Mutex acquisition order is globally documented. Lock hierarchies are enforced by convention and checked by CI tooling. Async-first design minimizes lock usage.
-
-**Example:** `sigma-audio`'s PipeWire graph lock and the session lock are always acquired in a fixed order (graph first, session second). Violating this order fails CI.
-
----
-
-### DEUTSCH LIMIT
-**Definition:** (From L. Peter Deutsch) — the difficulty of a problem is proportional to its description length. Keep problem descriptions (specs, APIs) short.
-
-**In SigmaOS:** Any API or protocol that cannot be described on one page is too complex and must be simplified. Spec documents have page limits.
+### Keep It Simple Stupid (KISS)
+Simplicity is a design goal, not a side effect. SigmaOS avoids clever-but-fragile
+constructs: a round-robin/priority scheduler, a buddy allocator, a narrow syscall surface.
 
-**Example:** The `sigma-update` update manifest format was redesigned when the spec exceeded 5 pages. The redesign reduced it to a 1.5-page TOML schema.
+### You Aren't Gonna Need It (YAGNI)
+Do not build for speculative needs. Every component scaffold ships with zero external
+dependencies — features and deps are added only when a concrete need exists.
 
----
-
-### DIRECT DEVICE CONTROL
-**Definition:** Performance-critical paths should control hardware directly rather than through abstraction layers.
-
-**In SigmaOS:** GPU rendering in `sigma-shell` uses DRM/KMS directly (via `libdrm` bindings), bypassing X11 overhead. Audio latency-critical paths use ALSA directly where PipeWire latency is insufficient.
-
-**Example:** `sigma-shell`'s page-flip path goes directly from the compositor to the DRM CRTC, with zero copies and no intermediate rendering server.
-
----
-
-### EFFICIENT SCHEDULING
-**Definition:** The scheduler should maximize system responsiveness for interactive workloads while ensuring fairness.
-
-**In SigmaOS:** The kernel is configured with the EEVDF scheduler tuned for desktop workloads. `sigma-init` uses cgroup-based CPU allocation to give desktop processes priority over background tasks.
-
-**Example:** `sigma-shell` and all GUI processes are placed in a high-priority cgroup slice. Background processes like `sigma-update`'s download phase run in a `background.slice` with CPU weight 50 (vs. 1000 for desktop).
-
----
-
-### INTERRUPT HANDLING DISCIPLINE
-**Definition:** Interrupt handlers must be minimal and fast — do only what must be done in interrupt context and defer the rest.
-
-**In SigmaOS:** All custom kernel modules follow the top-half/bottom-half pattern: interrupt handlers acknowledge the hardware and enqueue work; a workqueue or tasklet does the actual processing.
-
-**Example:** The `sigma-input` kernel module's interrupt handler reads the scancode and enqueues it to a lock-free ring buffer. The workqueue thread reads from the buffer and translates to input events.
-
----
-
-### LAYERED DESIGN
-**Definition:** Organize the system into layers where each layer provides services to the layer above and consumes services from the layer below.
-
-**In SigmaOS:** The five-layer model (firmware, kernel, system, desktop, app) is the primary architectural constraint.
-
-**Example:** See [Architecture.md](Architecture.md) for the full layer model. No component skips a layer.
-
----
-
-### LOCALITY OF REFERENCE
-**Definition:** Keep frequently accessed data close together in memory and time to improve cache performance.
-
-**In SigmaOS:** Window state, input event queues, and rendering data are laid out to maximize spatial and temporal locality.
-
-**Example:** `sigma-wm`'s window list is a `Vec<Window>` (not `Vec<Box<Window>>`) to keep window state contiguous in memory and avoid pointer chasing during layout calculations.
-
----
-
-### LOW LEVEL CONTROL
-**Definition:** The OS should provide mechanisms for direct hardware control when user/application needs require it.
-
-**In SigmaOS:** `sigma-ctl` provides direct access to hardware controls — CPU governor, display brightness, fan curves, GPU power limits — without requiring custom kernel modules.
-
-**Example:** `sigma-ctl power set-cpu-governor performance` directly writes to `/sys/devices/system/cpu/cpu*/cpufreq/scaling_governor` with proper permission checking.
-
----
-
-### LOW LEVEL LANGUAGES
-**Definition:** Use low-level languages (Rust, C) for performance-critical and safety-critical components.
-
-**In SigmaOS:** Kernel, drivers, system daemons, and the compositor are written in Rust or C. Python is used only for build tooling, not runtime components.
-
-**Example:** `sigma-shell` (compositor) is written in Rust. Its Python prototype was benchmarked at 12ms frame times; the Rust implementation achieves 0.8ms frame times.
-
----
-
-### MANUAL MEMORY CONTROL
-**Definition:** In performance-critical paths, allocate and free memory explicitly rather than relying on GC.
-
-**In SigmaOS:** Rust's ownership model provides manual memory control without garbage collection. Custom allocators are used for latency-sensitive subsystems.
-
-**Example:** `sigma-shell`'s render pipeline uses a pool allocator for frame resources to avoid heap allocation per frame. All allocations happen at compositor startup, not per-frame.
-
----
-
-### MEMORY DISCIPLINE
-**Definition:** Be rigorous about memory usage — minimize footprint, avoid leaks, use appropriate data structures.
-
-**In SigmaOS:** Component memory usage is profiled at each release. Regression tests fail if a component exceeds its memory budget.
-
-**Example:** `sigma-panel` has a 50MB RSS memory budget. If a new applet pushes it over, the CI fails until the memory usage is optimized.
-
----
-
-### MEMORY SAFETY
-**Definition:** The language and runtime should prevent use-after-free, buffer overflows, and data races.
-
-**In SigmaOS:** Rust is the primary language precisely for its memory safety guarantees. Unsafe Rust blocks require explicit justification and security review.
-
-**Example:** All `unsafe` blocks in SigmaOS components have a `// SAFETY:` comment explaining why the block is sound. Unsafe blocks without this comment fail CI.
+### If It Ain't Broke Don't Fix It
+Stable, working subsystems are not rewritten for novelty. The validated DAG and existing
+28 CI workflows were audited for backward compatibility rather than rewritten.
 
----
-
-### MINIMAL KERNEL PHILOSOPHY
-**Definition:** The kernel should contain only what must be in the kernel — move everything possible to userspace.
-
-**In SigmaOS:** The kernel config is explicitly minimized. Each enabled feature has a documented justification. The `sigma-kernel` kconfig review process is part of every release.
-
-**Example:** `CONFIG_MODULES=n` is the default for the hardened build profile. Modular features that users don't need are compiled out entirely.
-
----
+### Optimise For Deletion
+Code should be easy to remove. Because each component is an independent repo, any Tier 3
+component can be deleted without touching the kernel or its siblings.
 
-### MODULAR KERNEL DESIGN
-**Definition:** The kernel should be composable from independent modules that can be loaded/unloaded.
+### Talk Is Cheap Show Me The Code
+Design discussion ends in shipped code and tests, not just documents. Phase gates
+require passing `cargo check` and test runs, not only written plans.
 
-**In SigmaOS:** All hardware-specific drivers are kernel modules (not built-in) to allow the same kernel image to run on diverse hardware.
+### Zen Of Python
+Clarity, simplicity, and explicitness over implicit magic. SigmaOS code favors explicit
+allocations, explicit capability grants, and readable trait surfaces.
 
-**Example:** GPU drivers (`nouveau`, `amdgpu`, `i915`) are all loadable modules. The base kernel image is hardware-agnostic; the correct driver is loaded at boot by `udev`.
+### Ninety-Ninety Rule
+The first 90% of the code takes 90% of the time; the remaining 10% takes the other 90%.
+SigmaOS acknowledges this by treating "scaffold passes check" and "fully wired and
+integrated" as distinct milestones across phases.
 
 ---
 
-### PLUG-IN DRIVER MODEL
-**Definition:** Hardware drivers should be pluggable — the kernel core should not know about specific hardware.
+## Architecture & Structure
 
-**In SigmaOS:** All drivers follow the Linux kernel's driver model. No hardware-specific code exists in the core kernel components of SigmaOS.
+### Architecture
+The system has a deliberate, documented structure rather than an accidental one. SigmaOS
+defines a four-tier model with a strict dependency direction, recorded in
+[Architecture](Architecture.md).
 
-**Example:** `sigma-drivers` provides out-of-tree Rust drivers that follow the kernel's platform device model, registering themselves via the `Driver` trait without modifying core kernel code.
+### Layered Design
+Tiers depend only on the tier directly beneath them. The dependency graph is a validated
+DAG enforced by a nightly cycle detector, so layering is structural, not aspirational.
 
----
+### Separation Of Concerns
+Each module owns exactly one concern. The desktop layer is split into 11 focused repos
+rather than one monolith, each with a single responsibility.
 
-### PORTABILITY
-**Definition:** The system should run on multiple hardware platforms without platform-specific hacks in the core.
+### Single Responsibility
+Every struct and type has one job. `SettingsPanel` exposes only `id/title/apply`; the
+buddy allocator only allocates frames; the scheduler only schedules.
 
-**In SigmaOS:** Platform-specific code is isolated in well-defined HAL (Hardware Abstraction Layer) modules. The core system is portable across x86_64 and ARM64.
+### Modularity
+The system is composed of independently compilable, replaceable modules. 162 repos, each
+its own crate, each its own CI.
 
-**Example:** `sigma-power`'s ACPI backend is compiled only on x86_64. ARM64 uses a Device Tree backend. The rest of `sigma-power` is identical on both platforms.
-
----
+### Modular Kernel Design
+What is not in the kernel is a userland module. Drivers, filesystems, and services run as
+components, not in-tree kernel code.
 
-### POWER OF TEN
-**Definition:** NASA's 10 rules for safety-critical code: simple control flow, bounded loops, no dynamic memory after init, minimum functions, etc.
+### Minimal Kernel Philosophy
+The kernel does as little as possible, very well: scheduling, memory, syscalls,
+interrupts. Everything else is promoted to a higher tier.
 
-**In SigmaOS:** Applied to kernel-level Rust modules and interrupt handlers. Not applied to userspace apps where flexibility is needed.
+### Separation Of Mechanism & Policy
+Lower tiers provide mechanism; higher tiers decide policy. The scheduler enforces
+preemption hooks; a policy module decides fairness goals.
 
-**Example:** `sigma-mm`'s physical page allocator follows Power of Ten: no recursion, no dynamic allocation after init, all loops have explicit bounds, all return values checked.
+### Plug-In Driver Model
+Drivers are pluggable modules, not compiled into the kernel. Hardware drivers
+(`SigmaOS-drivers`, `SigmaOS-NVIDIA`) are Tier 3 components over stable interfaces.
 
----
+### Component Isolation
+Components run in isolation and communicate through defined boundaries. Each process has
+its own address space; components reach each other only through stable APIs.
 
-### PROCESS ISOLATION
-**Definition:** Processes should be isolated from each other — a crash or compromise in one process should not affect others.
+### Process Isolation
+Each process has its own address space and capability set; syscalls are the only kernel
+boundary. A misbehaving component cannot corrupt kernel memory or another process.
 
-**In SigmaOS:** All sandboxed apps run in isolated namespaces (PID, mount, network, IPC). System daemons use separate user accounts.
+### Zero-One-Infinity
+Permit zero, one, or many of a thing; avoid arbitrary fixed limits. The component
+registry, plugin marketplace, and theme registry are open-ended, not capped.
 
-**Example:** `sigma-browser` runs in a separate PID namespace with its own mount namespace. A browser crash cannot access `sigma-keyring`'s memory or filesystem.
+### Avoid Fragmentation
+Keep related concerns together to prevent duplicated, divergent efforts. Shared
+libraries (`SigmaOS-common`) and a central theme registry prevent parallel re-implementations.
 
 ---
 
-### RACE-FREE DESIGN
-**Definition:** Concurrent components must be designed so that race conditions are structurally impossible, not just unlikely.
+## Object-Oriented & SOLID
 
-**In SigmaOS:** Shared state is protected by ownership (Rust's `Arc<Mutex<>>` or `Arc<RwLock<>>` ) or by message passing. No shared mutable global state without synchronization.
+### SOLID (O/L/I/D)
+The four OOD principles taken together: open-closed, Liskov substitution, interface
+segregation, dependency inversion (single responsibility is listed separately). They keep
+SigmaOS trait surfaces extensible and substitutable.
 
-**Example:** `sigma-sched`'s run queue uses lock-free atomics for the fast path (task insertion) and a mutex only for the slow path (queue rebalancing).
+### Open-Closed
+Modules are open for extension, closed for modification. `theme-engine` adds new renderer
+types instead of editing existing ones; `settings` registers new panels rather than
+hardcoding them.
 
----
+### Liskov Substitution
+Subtypes must be substitutable for their base types without breaking behavior. Trait
+objects (`Box<dyn Widget>`, `Box<dyn SettingsPanel>`) are used wherever a concrete impl
+must stand in for the trait.
 
-### SAFE CONCURRENCY
-**Definition:** Use concurrency primitives and patterns that prevent data races and make concurrent code auditable.
+### Interface Segregation
+No client is forced to depend on methods it does not use. `SettingsPanel` exposes only
+`id/title/apply`; consumers depend on the narrow trait, not a fat interface.
 
-**In SigmaOS:** Rust's `Send` and `Sync` bounds are the primary enforcement mechanism. `async/await` with Tokio is used for I/O-bound concurrency; `rayon` for CPU-bound parallelism.
+### Inversion Of Control
+Dependencies flow into a module rather than being fetched. Policy objects are passed into
+the scheduler; panel implementations are registered, not constructed by the framework.
 
-**Example:** All D-Bus service handlers in SigmaOS use `async` functions. No blocking I/O is performed on the async executor thread. Blocking operations are offloaded to `spawn_blocking()`.
+### Composition Over Inheritance
+Build behavior by composing small pieces, not deep class trees. `app-framework`'s
+`Container` holds `Vec<Box<dyn Widget>>` rather than a widget inheritance hierarchy.
 
----
+### Inheritance
+Where inheritance is used, it models true "is-a" relationships only. SigmaOS favors
+composition, so inheritance is rare and shallow.
 
-### SEPARATION OF MECHANISM AND POLICY
-**Definition:** The kernel/low-level provides mechanisms; userspace decides the policy.
+### Polymorphism
+Different implementations satisfy a common interface. Pluggable scheduler policies,
+renderer backends, and package-manager backends all polymorphically implement a trait.
 
-**In SigmaOS:** `sigma-sched` provides scheduling mechanisms (preemption, priority levels, CPU affinity). `sigma-init` decides policy (desktop processes get high priority, background processes get low priority).
+### Encapsulation
+Internal state is hidden behind a public interface. Allocators, schedulers, and VFS
+objects expose methods, not raw fields.
 
-**Example:** The kernel's Landlock LSM is a mechanism (filesystem access control rules). `sigma-sec` provides the policy daemon that generates per-app Landlock rule sets.
+### Information Hiding
+Modules expose what clients need and hide how it is implemented. The VFS trait hides
+whether a path is on disk, network, or memory.
 
----
+### Abstraction
+Hide detail behind a concept. "Process", "file", "socket", and "capability" are
+abstractions that let higher tiers ignore implementation detail.
 
-### VIRTUAL MEMORY ABSTRACTION
-**Definition:** Provide a uniform virtual address space abstraction to userspace, hiding physical memory management.
+### Clear Abstraction
+Abstractions should be obvious and minimal, not clever. Each SigmaOS trait surface is
+small and named for what it does.
 
-**In SigmaOS:** All userspace processes see a flat 64-bit virtual address space. Physical memory management is entirely kernel-internal.
+### Demeter Law
+A method talks to immediate friends, not strangers. Components operate on their own
+data and direct dependencies, avoiding long chains of dotted access.
 
-**Example:** `sigma-mm` configures the kernel's virtual memory layout with explicit ASLR entropy values and guards the kernel/userspace boundary via SMEP/SMAP.
+### General Responsibility Assignment Software Patterns (GRASP)
+Assign responsibilities to the class that has the information to fulfill them. The
+allocator owns frame accounting; the scheduler owns run queues.
 
----
+### Booch Method
+Object-oriented design via classification, aggregation, and behavior. SigmaOS classifies
+components into categories and aggregates them into tiers and subsystems.
 
-### ZERO-COPY
-**Definition:** Transfer data between components without copying — use shared memory, DMA, or reference passing.
+### Object-Oriented Programming
+Organize a system around objects and their interactions. SigmaOS uses Rust traits and
+structs to model objects with behavior and state.
 
-**In SigmaOS:** The rendering pipeline from apps to the display uses DMA-BUF zero-copy buffer sharing. Audio from PipeWire to ALSA uses shared memory.
+### Command-Query Separation
+Methods either perform an action or return data, not both. Settings `apply` mutates;
+panel accessors query; they are not conflated.
 
-**Example:** When `sigma-browser` renders a frame, the GPU buffer is shared with `sigma-shell` via a DMA-BUF file descriptor. No pixel data is copied between the browser and the compositor.
+### Uniform Access
+Properties are accessed the same way whether computed or stored. Trait accessors hide
+whether a value is stored or derived.
 
----
+### Uniform Information
+All relevant information is presented in a consistent form. Component metadata uses one
+`COMPONENTS-entry.toml` schema across all 146 repos.
 
-## Testing and Quality
+### Design Pattern
+Apply proven recurring solutions. SigmaOS uses registry, strategy (scheduler policy),
+plugin, and façade patterns where they fit.
 
 ---
-
-### DETERMINISTIC TESTING
-**Definition:** Tests must produce the same result every time, regardless of execution order, timing, or environment.
-
-**In SigmaOS:** All tests use fixed seeds for any randomness, mock clocks for time-dependent behavior, and dependency injection for external services.
-
-**Example:** `sigma-sched`'s scheduler simulation tests use a deterministic mock clock that advances one tick per event, making test outcomes independent of real-world timing.
 
----
+## Coupling, Cohesion & Reuse
 
-### FIRST (Fast, Isolated, Repeatable, Self-validating, Timely)
-**Definition:** Unit test properties: Fast (< 1ms), Isolated (no external deps), Repeatable (same result always), Self-validating (no manual inspection), Timely (written before or with the code).
+### Maximise Cohesion
+Keep related things together within a module. Each repo owns exactly one concern, so
+its contents are tightly related.
 
-**In SigmaOS:** All unit tests are measured for run time. Tests exceeding 100ms are refactored to use mocks. Integration tests are in a separate test suite.
+### Minimise Coupling
+Reduce dependencies between modules. Tiers depend only downward; components depend on
+stable APIs, not internals.
 
-**Example:** `sigma-pkg`'s dependency resolution tests run in under 5ms total. They use in-memory mock package databases and do not touch the filesystem.
+### Loose Coupling
+Components interact through narrow, stable interfaces. The network stack exposes a thin
+trait surface; transport implementations are pluggable and independent.
 
----
+### Don't Repeat Yourself (DRY)
+Each piece of knowledge has a single, authoritative representation. Shared logic lives in
+`SigmaOS-common`; CI is a reusable template, not copied per repo.
 
-## Modularity and Architecture
+### Code Reusability
+Write code once, use it many places. The reusable `component-ci.yml` template serves all
+component repos; shared libraries serve many components.
 
----
+### Rule Of Three
+Refactor on the third duplication, not the first. SigmaOS abstracts shared CI and common
+libraries only after a pattern repeats.
 
-### COMPONENT ISOLATION
-**Definition:** Components should not share state, resources, or runtime environment without explicit contracts.
+### Normalisation
+Eliminate redundancy and dependency anomalies. Component metadata is normalized into one
+schema and one registry rather than duplicated across docs.
 
-**In SigmaOS:** Each of the 149 components is a separate repository with its own Cargo.toml, build system, test suite, and release cycle.
+### Refactoring
+Continuously improve structure without changing behavior. Phase boundaries are natural
+refactor points; stubs are replaced with real cross-crate imports during workspace
+unification.
 
-**Example:** `sigma-notifications` has no direct code dependency on `sigma-panel`. They communicate only through the D-Bus notification spec (org.freedesktop.Notifications).
+### Boy Scout Rule
+Leave the code better than you found it. Each phase cleans up what the previous left
+behind (main cleanup, gitmodule normalization, dependency stubs).
 
 ---
 
-### LOOSE COUPLING
-**Definition:** Components should depend on each other as little as possible, and only through stable interfaces.
+## Memory & Performance
 
-**In SigmaOS:** Dependency graph is explicitly managed. A change to `sigma-common` is the only cross-cutting change that can affect all components.
+### Memory Safety
+Prevent undefined behavior from memory errors. SigmaOS is written in Rust for ownership
+and borrowing guarantees; no buffer overflows or use-after-free by construction.
 
-**Example:** `sigma-audio` does not import `sigma-input`'s crate. Volume key events are delivered to `sigma-audio` via D-Bus signals from `sigma-input`, not via direct function calls.
+### Manual Memory Control
+Memory is allocated and freed explicitly and deliberately where bounds matter. The
+kernel uses a buddy allocator with explicit frame accounting, no garbage collector.
 
----
-
-### MAXIMISE COHESION
-**Definition:** Everything in a module should be closely related to a single purpose.
+### Memory Discipline
+Be deliberate about every allocation. Bounded allocations in kernel space; the dev
+profile tunes codegen-units to avoid OOM under swap pressure.
 
-**In SigmaOS:** Modules that grow to handle multiple concerns are split. PR review includes a "cohesion check" — if you can't describe the module in one sentence, it needs splitting.
+### Virtual Memory Abstraction
+Each process sees a contiguous virtual address space via paging. `SimpleVMM` provides the
+abstraction; physical frames are managed separately.
 
-**Example:** `sigma-update` was originally a monolithic daemon. It was split into four cohesive modules: fetcher, verifier, applier, and coordinator, each with a single clear purpose.
+### Zero-Copy
+Avoid copying data when a handle will do. VFS and network paths pass buffer handles
+rather than copying bytes whenever the backing store allows.
 
----
+### Cache Conscious Design
+Lay out data for locality of cache lines. Bounded, contiguous structures are preferred
+where hot paths matter; scheduler and allocator data are kept compact.
 
-### MINIMISE COUPLING
-**Definition:** Minimize the number and strength of dependencies between components.
+### Locality Of Reference
+Access nearby memory and reuse hot data. Process state and run queues are kept compact
+to exploit temporal and spatial locality.
 
-**In SigmaOS:** The dependency graph is a DAG with no cycles. New dependencies require justification. The number of direct dependencies per component is tracked.
+### Efficient Scheduling
+Schedule to minimize latency and maximize throughput. The kernel scheduler supports
+pluggable EEVDF and BORE policies behind a stable interface.
 
-**Example:** `sigma-panel` has 6 direct dependencies (sigma-common, sigma-dbus, sigma-theme, libcairo, pango, glib). Adding a 7th requires a documented justification in the PR.
+### Deadlock Avoidance
+Design so locks cannot form cycles. The validated dependency DAG and disciplined lock
+ordering prevent circular waits across subsystems.
 
----
+### Race-Free Design
+State transitions are atomic, with no time-of-check/time-of-use windows. Privilege and
+connection state transitions are guarded against concurrent mutation.
 
-### MODULARITY
-**Definition:** The system is composed of independent, interchangeable modules with well-defined interfaces.
+### Safe Concurrency
+Concurrency that cannot introduce data races. Rust's ownership model and atomic
+operations back SigmaOS's concurrent structures.
 
-**In SigmaOS:** 149 component repositories, each independently buildable and testable, are the embodiment of this principle.
+### Instrumentation
+Measure to understand. Build profiles (dev, release, release-fast, bench) and CI matrix
+runs give visibility into compile time and correctness.
 
-**Example:** Replacing `sigma-wm` (the tiling window manager) with a different WM requires only implementing the `sigma-wm` D-Bus interface. All other components continue working.
+### Power Of Ten
+Use multiple independent checks; redundancy catches what one check misses. The
+dependency graph is validated by three algorithms (DFS, Tarjan, Kahn).
 
 ---
 
-### MULTIPLE REPOSITORY
-**Definition:** Each independent component lives in its own repository for independent versioning, ownership, and release management.
+## Low-Level & Hardware
 
-**In SigmaOS:** All 149 components have separate repositories under the `AaryanSinghChauhan09` GitHub organization.
+### Low Level Control
+Direct control over hardware where needed. The kernel's `start_kernel` performs CPU
+bootstrap (cli, GDT, IDT, paging) directly.
 
-**Example:** `sigma-kernel` is on its own 6-week release cycle (tracking LTS kernels). `sigma-theme` has a separate release cycle driven by design work. They don't block each other.
+### Low Level Languages
+Use languages close to the metal for system code. SigmaOS uses Rust with `no_std` kernel
+targets and direct hardware access where required.
 
----
+### Direct Device Control
+Talk to devices directly through well-defined interfaces. The kernel handles interrupts
+and MMIO; drivers are components that use those interfaces.
 
-### SINGLE REPOSITORY
-**Definition:** When components are tightly coupled and must be developed together, they should share a repository.
+### Bootloader Integration
+Boot the kernel reliably and hand off cleanly. `SigmaOS-bootloader` handles early bring-up
+before `start_kernel` takes over.
 
-**In SigmaOS:** `sigma-common` (shared utilities) and `sigma-types` (shared types) are co-located in `sigma-core` because they must always be in sync.
+### Interrupt Handling Discipline
+Keep interrupt handlers short and correct: mask, acknowledge, dispatch, return. Handlers
+defer real work to userland where possible.
 
-**Example:** `sigma-core` contains `sigma-common`, `sigma-types`, and `sigma-error` in a single Cargo workspace because they form a single logical unit that is always versioned together.
-
----
+### Cross Compilation
+Build for targets other than the host. CI matrices target x86_64 and aarch64; the
+microkernel builds for `target_os = "none"` bare-metal targets.
 
-## Community and Governance
+### Portability
+Run across architectures. The kernel supports x86_64 and aarch64; features are gated so
+architecture-specific code stays isolated.
 
 ---
 
-### COLLABORATION & SHARED RESPONSIBILITY
-**Definition:** All maintainers share responsibility for the project's health — there are no silos.
+## Testing & Quality
 
-**In SigmaOS:** Any maintainer can review and approve PRs in any component. Domain expertise is acknowledged but not gatekept.
-
-**Example:** A kernel maintainer can review a `sigma-theme` PR for process/governance issues, even if they defer to the theme maintainer on design decisions.
-
----
+### Deterministic Testing
+Tests produce the same result every run, with no dependence on real hardware or timing.
+`terminal` tests inject input via `PtyMaster::inject`; `file-manager` tests inject
+directory entries.
 
-### COMMUNITY-ORIENTED DEVELOPMENT
-**Definition:** The project exists to serve its community — decisions are made with community benefit, not individual preference, as the primary criterion.
+### Arrange-Act-Assert
+Structure tests in three clear phases. SigmaOS test files set up state, perform the
+action under test, then assert the outcome.
 
-**In SigmaOS:** Major decisions (default desktop, default browser, licensing) are made through public RFC processes with community comment periods.
+### Fast-Isolated-Repeatable-Self Validating-Timely (FIRST)
+Tests are fast, isolated, repeatable, self-validating, and timely. Each component repo's
+tests run in its own CI job with no shared mutable state.
 
-**Example:** The choice of GRUB2 vs. systemd-boot was an RFC with a 14-day comment period. Community feedback influenced the final decision.
+### Defensive Programming
+Assume inputs may be wrong and validate them. `settings` checks brightness before
+writing; package tools verify signatures before installing.
 
----
+### Offensive Programming
+Fail loudly on programmer error rather than silently recovering. Invalid state is
+rejected at the boundary so bugs surface immediately.
 
-### FOSS (Free and Open Source Software)
-**Definition:** All software is freely available, modifiable, and distributable. Licenses are reviewed for compatibility.
+### Fail-Fast System
+Surface errors as early as possible. Components validate input early and abort with a
+typed error instead of proceeding in a bad state.
 
-**In SigmaOS:** All first-party components are Apache-2.0 or MIT dual-licensed. Third-party components must be FOSS-compatible. Non-FOSS components are explicitly opt-in only.
+### Blackbox
+Test through the public interface, not internals. SigmaOS tests exercise public APIs,
+not private fields, keeping tests robust to internal refactor.
 
-**Example:** The Wi-Fi firmware blobs (necessary for some Broadcom chipsets) are available in a separate `sigma-nonfree` package that is not installed by default and requires explicit user opt-in.
+### Spec-Driven Development
+Implementation follows a written spec, and the spec gates completion. Phase reports and
+ADRs define what each subsystem must do before code is accepted.
 
 ---
-
-### GOVERNANCE
-**Definition:** The rules and processes by which the project makes decisions, accepts contributions, and resolves disputes.
-
-**In SigmaOS:** The GOVERNANCE.md document (in the main repository) defines the maintainer tier system, RFC process, voting rules, and code of conduct enforcement.
 
-**Example:** Adding a new component to SigmaOS requires a Tier 3 RFC: a spec document, a prototype, and a 14-day community review. A simple majority of maintainer votes approves it.
+## Security & Privilege
 
----
+### Least Privilege
+Grant the minimum access needed. The capability framework issues narrow, revocable
+permissions; components get only what they require.
 
-### MERITOCRACY AND INCLUSIVITY
-**Definition:** Contributions are judged on their technical merit; contributors are welcomed regardless of background.
+### Secure Defaults
+Safe out of the box. New components start with no capabilities; security is opt-in,
+denied-by-default rather than granted-by-default.
 
-**In SigmaOS:** All contributors are evaluated on the quality of their contributions. First-time contributors receive mentorship. The Code of Conduct enforces respectful collaboration.
+### Race-Free Design
+Eliminate time-of-check/time-of-use gaps. Privilege transitions are atomic, closing the
+window where a check and use could diverge.
 
-**Example:** The top three contributors to `sigma-pkg` in v0.2 were first-time open source contributors. They received Contributor status after their third accepted PR.
-
 ---
 
-### RESPECT
-**Definition:** All community interactions are conducted with respect for fellow contributors, users, and the work itself.
+## APIs & Evolution
 
-**In SigmaOS:** The Code of Conduct (based on Contributor Covenant) is enforced. Maintainers lead by example. Disrespectful comments are removed and repeated violations result in bans.
+### Stable APIs
+Interfaces change slowly and compatibly. Each tier exposes a narrow, independently
+versioned trait surface so lower tiers evolve without forcing higher-tier rewrites.
 
-**Example:** Code review comments are phrased as questions or suggestions ("Could this be simplified by...?") not commands ("Change this to..."). The style guide includes comment writing guidelines.
+### Pristine Sources
+Keep source history clean and authoritative. Phase 1 cleaned the main branch of
+non-code assets; documentation lives in the wiki, not the source tree.
 
----
+### Software Updating Program
+The system can update itself safely. `SigmaOS-update` and `SigmaOS-upgrade` provide
+update and version-upgrade paths with signature verification.
 
-## Distribution Engineering
+### Software Support Program
+The system is maintainable over time. Phased migration, ADRs, and nightly cycle detection
+keep the codebase supportable long term.
 
 ---
 
-### PRACTICAL LICENSING
-**Definition:** Choose licenses that achieve freedom goals while being practical for adoption and contribution.
+## Licensing & Openness
 
-**In SigmaOS:** Apache-2.0 for libraries (patent grants), MIT as secondary, GPL-2.0-only for kernel components that require GPL. No LGPL mixing issues.
+### Free And Open Source Software (FOSS)
+SigmaOS is free and open source, developed in the open. All repos are MIT-licensed and
+publicly developed on GitHub.
 
-**Example:** `sigma-common` is Apache-2.0 to allow both GPL and non-GPL projects to use it. `sigma-kernel` patches are GPL-2.0-only to match the Linux kernel.
+### Open Standard And Interoperability
+Follow open standards for interoperability. Desktop components implement freedesktop.org
+menu and notification specifications; XDG desktop portals are supported.
 
----
-
-### PRISTINE SOURCES
-**Definition:** Keep upstream source code unmodified where possible; apply changes as documented patches.
-
-**In SigmaOS:** All upstream dependencies are used at their released versions. Patches are stored in `patches/` directories as numbered `.patch` files with explanatory headers.
+### User Freedom And Control
+Users control their system. Sovereign by design — components are replaceable, themes are
+user-installable, and configuration is reproducible via `SigmaOS-dots-configuration`.
 
-**Example:** SigmaOS's Firefox-based browser uses Firefox ESR as an unmodified base, with branding and config patches in `sigma-browser/patches/`. Upstream updates are applied cleanly.
+### Practical Licensing Awareness
+Choose licenses deliberately and keep them consistent. Every SigmaOS repo is MIT; the
+workspace declares `license = "MIT OR GPL-2.0"` with awareness of the implications.
 
 ---
-
-### SOFTWARE SUPPORT LIKE DISTROS
-**Definition:** Provide timely security updates and bug fixes for the lifetime of each release, as a distro would.
-
-**In SigmaOS:** Each stable release has a 2-year support window. Security updates are delivered within 72 hours of a CVE fix becoming available.
-
-**Example:** When a critical glibc CVE is fixed upstream, `sigma-update`'s security channel delivers the fix to all SigmaOS stable users within 72 hours.
 
----
+## Process & Collaboration
 
-### SOFTWARE UPDATE LIKE DISTROS
-**Definition:** Deliver updates atomically, safely, and with rollback capability.
+### Multiple Repository
+The project is split across many repos. SigmaOS is 162 repos so each component has its
+own lifecycle, CI, and version.
 
-**In SigmaOS:** Updates use btrfs snapshots — the current system is snapshotted before an update, and the update is applied to a new subvolume. A failed update rolls back to the snapshot.
+### Single Repository
+The monorepo holds the workspace root, kernel source, and component registry
+(`COMPONENTS.toml`), while individual components live as repos/submodules — a hybrid that
+keeps a single source of truth for the whole while distributing components.
 
-**Example:** `sigma-update apply` creates a new btrfs snapshot, applies all pending updates to it, and sets it as the default boot subvolume. If the user doesn't confirm on next boot, the old snapshot is restored.
+### Version Control Practices
+Everything is in git; changes are committed per work stream with clear messages. Branch
+protection, PR reviews, and status checks are standard across repos.
 
----
+### Transparency & Open Exchange
+Development happens in the open. Plans, reports, ADRs, and CI are all visible in the
+public repos and this wiki.
 
-### STABLE APIs
-**Definition:** Published APIs must not break backward compatibility without a deprecation process.
+### Community-Oriented Development
+Build for and with a community. Issue templates, contribution guides, and a
+`we-can-fix-everything` coordination repo invite participation.
 
-**In SigmaOS:** All D-Bus interfaces, IPC protocols, and library APIs are semver-versioned. Breaking changes require a major version bump and a 6-month deprecation period.
+### Collaboration & Shared Responsibility
+No single owner for the whole; responsibility is shared and documented. CI, ownership
+files, and ADRs distribute knowledge across contributors.
 
-**Example:** When `sigma-update`'s D-Bus interface gained a new method in v1.2, the old interface was preserved as deprecated with a 2-release window before removal.
+### Governance And Do-ocracy
+Those who do the work decide how it is done. See [Governance](Governance.md) for the
+do-ocracy model.
 
----
+### Meritocracy And Inclusivity
+Influence is earned through contribution, while keeping participation open to all. The
+code of conduct and contribution guides enforce respectful, inclusive participation.
 
-### USER FREEDOM
-**Definition:** Users should be able to run, study, modify, and distribute their software without artificial restrictions.
+### Respect & Ethical Participation
+Treat everyone with respect; act ethically. The code of conduct is binding on all
+contributors and reviews.
 
-**In SigmaOS:** No telemetry, no forced cloud accounts, no locked bootloader. Users can modify their system without losing support. Binary formats are documented and open.
+### Continuous Improvement & Long Term Sustainability
+Improve steadily and keep the project viable long term. Phased migration, nightly checks,
+and sustainable CI profiles reflect a long-horizon mindset.
 
-**Example:** SigmaOS ships without a Secure Boot requirement after initial setup. Users can disable Secure Boot and install unsigned kernels — the installer warns but does not prevent this.
+### Discoverability
+Make things findable. The component registry, theme registry, plugin marketplace, and
+this wiki ensure nothing is hidden.
 
 ---
 
-### VERSION CONTROL
-**Definition:** All source code, configuration, documentation, and scripts must be under version control.
-
-**In SigmaOS:** All 149 component repositories use Git. Build scripts, kernel configs, and packaging specs are all version-controlled alongside source code.
-
-**Example:** The kernel `.config` file for each supported platform is stored in `sigma-kernel/configs/` and versioned. Config changes are reviewed as carefully as code changes.
-
----
+## Deutsch Limit & Neighbors
 
-### THEIRS / XTHEIRS
-**Definition:** When merging, prefer the upstream/external version of a file when there is a conflict, to minimize divergence from upstream.
+### Deutsch Limit
+There is a limit to how much expressiveness a language can usefully offer before it hurts
+more than helps. SigmaOS favors a small, expressive-but-bounded Rust subset over
+metaprogramming heavy features.
 
-**In SigmaOS:** When rebasing SigmaOS patches onto a new upstream version, `git merge -X theirs` is used for non-critical files to minimize the patch set.
+### Least Astonishment
+A system should behave the way users and developers expect; surprises are bugs. Stable
+narrow APIs, secure-by-default denial, and consistent naming mean SigmaOS behaves as
+predictably as possible.
 
-**Example:** When rebasing `sigma-browser` Firefox patches onto a new ESR release, the build system files use `theirs` merge strategy to take Firefox's updated build system unchanged.
+### Blackbox
+Treat modules as black boxes interacting through defined interfaces. Higher tiers use
+lower tiers through stable APIs without depending on their internals.
 
 ---
 
-### WORSE IS BETTER
-**Definition:** (From Richard Gabriel) — A slightly worse but simpler solution that ships is better than a perfect solution that doesn't.
+## Conflict Resolution
 
-**In SigmaOS:** When faced with the choice between a theoretically perfect but complex solution and a simpler good-enough solution, SigmaOS defaults to the simpler one.
+### Theirs
+When resolving a merge conflict, take the incoming ("their") side of the change. SigmaOS
+uses clear, per-file conflict resolution rather than ad hoc hand-merging, so component
+repos converge cleanly when upstreams diverge.
 
-**Example:** `sigma-dm` (display manager) uses `greetd` + a simple Rust greeter rather than building a custom display manager. greetd is not perfect for all use cases, but it works and ships.
+### XTheirs
+Take the entire incoming tree wholesale when a full replacement is warranted. For a
+component repo being re-imported or reset, `xt`-style full-tree resolution keeps the
+authoritative remote copy without partial hand-merges.

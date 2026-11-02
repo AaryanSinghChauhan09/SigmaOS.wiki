@@ -1,134 +1,135 @@
-# SigmaOS — Sovereign AI-Native Operating System
+# SigmaOS
 
-> **Current Status:** v0.1 Alpha — Active Development
-> **Maintainer:** [AaryanSinghChauhan09](https://github.com/AaryanSinghChauhan09)
-> **Architecture:** Multi-repo, 149 components
-> **Primary Language:** Rust (kernel, system, desktop), C (firmware/drivers), Python (tooling), Shell (scripts)
+> Sovereign, AI-native operating system built in Rust on a minimal, modular, layered
+> microkernel architecture. Free and open source software, developed in the open.
+
+Welcome to the SigmaOS Wiki. This is the central reference for the SigmaOS multi-repo
+operating system: its architecture, its component registry, the engineering principles
+that shape it, and how to build and contribute to it.
 
 ---
 
 ## What is SigmaOS?
 
-SigmaOS is a **sovereign, AI-native operating system** built from the ground up to give users complete ownership of their computing environment. It is not a respin, not a fork, and not a wrapper — it is a clean-slate, principle-driven Linux distribution inspired by the composability of **Linux Mint**, the philosophy of **Omarchy**, and the sovereignty ethos of modern open-source distros.
+SigmaOS is a sovereign operating system designed around a small, trustworthy kernel and a
+broad ecosystem of independently compilable components. The project follows a strict
+**layered design**: each tier depends only on the tier beneath it, never sideways or
+upward. Mechanism lives in the lower tiers; policy lives in the higher tiers. This keeps
+the kernel minimal, the system modular, and each component replaceable without rippling
+breakage across the stack.
 
-SigmaOS answers a single question: *What would a modern operating system look like if it were designed today, for users who value freedom, transparency, and AI-augmented workflows?*
-
-### Core Goals
-
-| Goal | Description |
-|------|-------------|
-| **Sovereign** | No telemetry, no forced cloud, no locked-in vendor. The user owns the OS. |
-| **AI-Native** | AI is a first-class citizen — not bolted on, but integrated into the desktop, shell, and app layer. |
-| **Modular** | 149 independent component repositories. Swap, patch, or replace any layer without rebuilding the whole system. |
-| **Secure by Default** | Least-privilege processes, signed updates, verified boot, memory-safe kernel modules in Rust. |
-| **User Freedom** | FOSS-only stack (practical licensing where necessary). No binary blobs without user consent. |
+SigmaOS is written primarily in Rust for memory safety and zero-cost abstractions, with
+no runtime garbage collector in kernel space and manual memory control where it matters.
+It is developed as **free and open source software** under permissive licensing (MIT), in
+the open, by a do-ocratic community.
 
 ---
 
-## Architecture Overview
+## Architecture at a Glance
+
+The system is organised into four tiers. Tier 0 is the foundation every other tier boots
+on; Tier 3 is everything a user touches. Dependencies flow strictly downward.
 
 ```
-┌─────────────────────────────────────────────────────┐
-│                    APP LAYER                        │
-│   sigma-browser · sigma-files · sigma-terminal      │
-│   sigma-ai-assistant · sigma-settings · sigma-store │
-├─────────────────────────────────────────────────────┤
-│                  DESKTOP LAYER                      │
-│   sigma-shell · sigma-wm · sigma-panel · sigma-dm   │
-│   sigma-theme · sigma-notifications · sigma-search  │
-├─────────────────────────────────────────────────────┤
-│                  SYSTEM LAYER                       │
-│   sigma-init · sigma-pkg · sigma-update · sigma-net │
-│   sigma-audio · sigma-input · sigma-display         │
-├─────────────────────────────────────────────────────┤
-│                  KERNEL LAYER                       │
-│   sigma-kernel · sigma-drivers · sigma-fs           │
-│   sigma-mm · sigma-sched · sigma-ipc · sigma-sec    │
-├─────────────────────────────────────────────────────┤
-│                 FIRMWARE / BOOT                     │
-│   sigma-bootloader · sigma-uefi · sigma-initrd      │
-└─────────────────────────────────────────────────────┘
+                          ┌──────────────────────────────────────────────┐
+                          │               TIER 3 — USERLAND              │
+                          │   146+ component repos + 8 desktop apps      │
+                          │   (calculator, file-manager, terminal, media, │
+                          │    themes, settings, accessibility, docs ...) │
+                          └───────────────────────┬──────────────────────┘
+                                                  │ depends on
+                          ┌───────────────────────▼──────────────────────┐
+                          │            TIER 2 — SYSTEM / DESKTOP            │
+                          │   system · desktop · packages · compositor ·  │
+                          │   window-manager · terminal · file-manager · │
+                          │   text-editor · theme-engine · settings ·     │
+                          │   app-framework                               │
+                          └───────────────────────┬──────────────────────┘
+                                                  │ depends on
+                          ┌───────────────────────▼──────────────────────┐
+                          │        TIER 1 — FILESYSTEM / NETWORK /        │
+                          │                   SECURITY                   │
+                          │   VFS · networking stack · privilege sep ·  │
+                          │   capability framework · LSM hooks           │
+                          └───────────────────────┬──────────────────────┘
+                                                  │ depends on
+                          ┌───────────────────────▼──────────────────────┐
+                          │              TIER 0 — KERNEL                  │
+                          │   microkernel: scheduler, memory mgmt (buddy  │
+                          │   + paging), syscalls, interrupts, capsicum,  │
+                          │   cgroups, boot-to-userspace                  │
+                          └──────────────────────────────────────────────┘
+                                          │
+                                  ┌───────▼───────┐
+                                  │   HARDWARE     │
+                                  │  x86_64 / aarch64
+                                  └───────────────┘
 ```
 
----
+Boot chain: **hardware → Tier 0 (kernel) → Tier 1 (filesystem/network/security) →
+Tier 2 (system init / desktop / packages) → Tier 3 (userland apps)**.
 
-## Quick Links
-
-| Section | Description |
-|---------|-------------|
-| [Architecture](Architecture.md) | Full system architecture, ABI contracts, IPC model |
-| [Principles](Principles.md) | All 90+ design principles, definitions, and SigmaOS application |
-| [Component Map](Component-Map.md) | All 149 component repositories with metadata |
-| [Roadmap](Roadmap.md) | 10-phase implementation plan with status |
-| [Contributing](Contributing.md) | How to contribute, branch model, PR process |
-| [Distro Comparison](Distro-Comparison.md) | SigmaOS vs Linux Mint, Omarchy, Arch, Ubuntu, Fedora |
-| [Gap Analysis](Gap-Analysis.md) | Current gaps vs targets across all domains |
-| [Branch Policy](Branch-Policy.md) | Branch naming, merge rules, cleanup policy |
-| [Release Process](Release-Process.md) | Versioning, RC process, ISO signing, announcements |
-| [Security Policy](Security-Policy.md) | Threat model, CVE process, responsible disclosure |
-| [Hardware Support](Hardware-Support.md) | Supported hardware matrix, GPU/Wi-Fi/audio |
+See [Architecture](Architecture.md) for the full design document.
 
 ---
 
-## Current State — v0.1 Alpha
+## Quick Links by Tier
 
-SigmaOS v0.1 Alpha represents the **product definition and architectural foundation** phase. At this stage:
+All SigmaOS repos live under the `AaryanSinghChauhan09` GitHub org. Each entry below is
+an independent, separately versioned repository with its own CI.
 
-- All 149 component repositories have been defined and structured
-- Core principles are codified and govern all design decisions
-- Architecture documents, ABI contracts, and IPC models are drafted
-- The bootloader integration path (GRUB2/systemd-boot) is chosen
-- Rust kernel module scaffolding is in place
-- No stable ISO is available yet — this is a pre-release engineering phase
+### Tier 0 — Kernel
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — microkernel core (scheduler, memory, syscalls, interrupts)
+- [SigmaOS-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader) — boot integration and early bring-up
 
-### What Works
-- Repository structure and naming convention
-- Build system scaffolding (Cargo workspace + Makefile)
-- Kernel configuration baseline (Linux 6.x with Rust modules enabled)
-- Principle documentation and governance model
+### Tier 1 — Filesystem / Network / Security
+- [SigmaOS-filesystem](https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem) — virtual filesystem layer
+- [SigmaOS-network](https://github.com/AaryanSinghChauhan09/SigmaOS-network) — networking stack
+- [SigmaOS-security](https://github.com/AaryanSinghChauhan09/SigmaOS-security) — privilege separation & security framework
 
-### What Doesn't Work Yet
-- No installable ISO
-- No working desktop environment
-- No package manager integration
-- AI assistant is specification-only
+### Tier 2 — System / Desktop / Packages
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — init system & orchestration
+- [SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop) — Wayland compositor & desktop
+- [SigmaOS-packages](https://github.com/AaryanSinghChauhan09/SigmaOS-packages) — package manager core
+- [SigmaOS-compositor](https://github.com/AaryanSinghChauhan09/SigmaOS-compositor) — compositor surface lifecycle
+- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager) — tiling & workspace management
+- [SigmaOS-terminal](https://github.com/AaryanSinghChauhan09/SigmaOS-terminal) — terminal emulator & PTY
+- [SigmaOS-file-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager) — file manager
+- [SigmaOS-text-editor](https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor) — text editor & syntax highlight
+- [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine) — theme engine
+- [SigmaOS-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-settings) — settings panels
+- [SigmaOS-app-framework](https://github.com/AaryanSinghChauhan09/SigmaOS-app-framework) — app widget framework
 
----
-
-## Phase Roadmap (Summary)
-
-| Phase | Name | Status |
-|-------|------|--------|
-| 1 | Product Definition | ✅ In Progress |
-| 2 | Bootable Base | 🔲 Planned |
-| 3 | Installer | 🔲 Planned |
-| 4 | Desktop | 🔲 Planned |
-| 5 | Default App Bundle | 🔲 Planned |
-| 6 | Secure Updates | 🔲 Planned |
-| 7 | Recovery / Rollback | 🔲 Planned |
-| 8 | Hardware Validation | 🔲 Planned |
-| 9 | QA and RC | 🔲 Planned |
-| 10 | Stable Release | 🔲 Planned |
-
-See [Roadmap](Roadmap.md) for full phase details, tasks, and deliverables.
+### Tier 3 — Userland (146 component repos)
+The full Tier 3 registry — calculators, media players, themes, package tools, networking
+utilities, documentation guides, and more — is enumerated in the
+[Components](Components.md) page.
 
 ---
 
-## Design Philosophy
+## Current Status
 
-SigmaOS is built on **over 90 named principles** — from classic software engineering (SOLID, DRY, KISS) to OS-specific disciplines (Memory Discipline, Interrupt Handling, Direct Device Control) to community values (Meritocracy, Respect, User Freedom). Every design decision traces back to at least one principle.
+| Item | Status |
+|------|--------|
+| Version target | **v0.9.0-alpha** (in development) |
+| Phase 1 — Consolidate & classify | ✅ Complete |
+| Phase 2 — 7 core subsystem scaffolds | ✅ Complete |
+| Phase 3 — 8 desktop repos | ✅ Complete |
+| Phase 4 — 146 component repos | ✅ Complete |
+| Phase 5 — Finalize (docs, wiki, release prep) | 🚧 In progress |
+| Components classified | 1,635 (0 unknowns) |
+| Dependency cycles | 0 (DAG validated, 3 algorithms) |
+| Subsystem tests | 3,773 across 7 core subsystems |
 
-See [Principles](Principles.md) for the full catalog.
+See the [Roadmap](Roadmap.md) for phase detail and the [Changelog](Changelog.md) for what
+each phase delivered.
 
 ---
 
-## Get Involved
+## Where to Go Next
 
-- **Discussions:** GitHub Discussions on the main repository
-- **Issues:** File bugs and feature requests on the relevant component repository
-- **Contributing:** Read [Contributing.md](Contributing.md) before opening a PR
-- **Governance:** SigmaOS uses a meritocratic maintainer model — see [Contributing.md](Contributing.md)
-
----
-
-*SigmaOS is free and open-source software. See each component repository for its specific license.*
+- New to the codebase? Read [Architecture](Architecture.md), then [Getting-Started](Getting-Started.md).
+- Want the full component inventory? See [Components](Components.md).
+- Want to understand the engineering philosophy? See [Principles](Principles.md).
+- Want to contribute? Read [Contributing](Contributing.md) and [Governance](Governance.md).
+- Reporting or reviewing security? See [Security](Security.md).

@@ -1,374 +1,203 @@
-# SigmaOS Architecture
+# Architecture
 
-> This document describes the full system architecture of SigmaOS, including layer responsibilities, component interaction, ABI contracts, IPC model, and security boundaries.
-
----
-
-## Table of Contents
-
-1. [Design Philosophy](#design-philosophy)
-2. [Layer Model](#layer-model)
-3. [Kernel Layer](#kernel-layer)
-4. [System Layer](#system-layer)
-5. [Desktop Layer](#desktop-layer)
-6. [App Layer](#app-layer)
-7. [Component Interaction Diagram](#component-interaction-diagram)
-8. [ABI Contracts](#abi-contracts)
-9. [IPC Model](#ipc-model)
-10. [Security Layers](#security-layers)
-11. [Boot Sequence](#boot-sequence)
-12. [AI Integration Points](#ai-integration-points)
+This document describes the system design of SigmaOS: how the tiers are organised, the
+principles that govern the design, and the guarantees each layer provides to the one
+above it.
 
 ---
 
 ## Design Philosophy
 
-SigmaOS architecture follows a strict **layered design** where each layer:
+SigmaOS is a layered, modular, microkernel-based operating system. Four design tenets
+shape every decision:
 
-- Depends only on layers below it, never above (no circular dependencies)
-- Exposes a stable, versioned API to the layer above
-- Can be replaced independently without breaking other layers
-- Enforces least-privilege — a component gets only the capabilities it needs
+1. **Minimal kernel philosophy.** The kernel (Tier 0) does as little as possible, and does
+   that little thing very well. Scheduling, memory, syscalls, and interrupt dispatch live
+   in the kernel; everything else is a userland component.
+2. **Modular kernel design.** What is not in the kernel is a separately compilable module.
+   Drivers, filesystems, and services run as replaceable components, not monolithic
+   in-tree code.
+3. **Separation of mechanism and policy.** Lower tiers provide mechanism (how something is
+   done); higher tiers decide policy (what is done and when). The scheduler does not
+   decide fairness goals; a policy module does.
+4. **Layered design.** A tier may depend only on the tier directly beneath it. No tier
+   reaches sideways or upward. This keeps the dependency graph a clean DAG and makes every
+   layer independently testable.
 
-The architecture is inspired by:
-- **Linux Mint**: Proven desktop-layer composability on top of a stable base
-- **Omarchy**: Philosophy-first design, opinionated defaults, user sovereignty
-- **Plan 9**: Everything is a file / uniform resource access
-- **seL4**: Formally verified separation between mechanism and policy
+These tenets are reinforced by a wider set of principles — memory safety, stable APIs,
+zero-copy where applicable, least privilege, secure defaults, process isolation, DRY,
+YAGNI, KISS, composition over inheritance, loose coupling, and high cohesion. The full
+catalog is in [Principles](Principles.md).
 
 ---
 
-## Layer Model
+## Tier Model
 
 ```
-╔═══════════════════════════════════════════════════════════════╗
-║                        APP LAYER (Ring 3)                     ║
-║  sigma-browser  sigma-files  sigma-terminal  sigma-ai         ║
-║  sigma-settings  sigma-store  sigma-media  sigma-code-editor  ║
-╠═══════════════════════════════════════════════════════════════╣
-║                     DESKTOP LAYER (Ring 3)                    ║
-║  sigma-shell  sigma-wm  sigma-panel  sigma-dm  sigma-theme    ║
-║  sigma-notifications  sigma-search  sigma-session  sigma-polkit║
-╠═══════════════════════════════════════════════════════════════╣
-║                     SYSTEM LAYER (Ring 0/3)                   ║
-║  sigma-init  sigma-pkg  sigma-update  sigma-net  sigma-audio  ║
-║  sigma-input  sigma-display  sigma-power  sigma-udev           ║
-╠═══════════════════════════════════════════════════════════════╣
-║                     KERNEL LAYER (Ring 0)                     ║
-║  sigma-kernel  sigma-mm  sigma-sched  sigma-ipc  sigma-sec    ║
-║  sigma-drivers  sigma-fs  sigma-net-core  sigma-crypto        ║
-╠═══════════════════════════════════════════════════════════════╣
-║                   FIRMWARE / BOOT LAYER                       ║
-║  sigma-bootloader  sigma-uefi  sigma-initrd  sigma-acpi       ║
-╚═══════════════════════════════════════════════════════════════╝
+Tier 0  Kernel          — mechanism only, runs in kernel space
+Tier 1  FS/Net/Sec      — core subsystems, kernel-facing mechanism
+Tier 2  System/Desktop  — orchestration, desktop, packaging, policy
+Tier 3  Userland        — applications and end-user components
 ```
 
----
-
-## Kernel Layer
-
-The kernel layer is the foundation. SigmaOS uses the **Linux kernel** (6.x LTS) as its base, extended with:
-
-- **Rust kernel modules** for new drivers and security-critical subsystems
-- A curated Kconfig that strips unnecessary features (minimal kernel philosophy)
-- Custom scheduler tweaks for desktop responsiveness (EEVDF-based)
-- Mandatory Access Control via Landlock + seccomp + namespaces
-
-### Kernel Components
-
-| Component | Description | Language |
-|-----------|-------------|----------|
-| `sigma-kernel` | Kernel config, patches, and build system | C, Rust |
-| `sigma-mm` | Memory management policies and overrides | C, Rust |
-| `sigma-sched` | Scheduler configuration and RT tuning | C |
-| `sigma-ipc-core` | Core IPC primitives (pipes, sockets, shared mem) | C |
-| `sigma-sec` | LSM hooks, seccomp profiles, Landlock policies | C, Rust |
-| `sigma-drivers` | In-tree driver selection and OOT Rust drivers | C, Rust |
-| `sigma-fs` | Filesystem layer (btrfs primary, ext4 secondary) | C |
-| `sigma-net-core` | Network stack config and eBPF programs | C |
-| `sigma-crypto` | Crypto API selection, kernel keyring | C |
-
-### Kernel Design Principles
-
-- **Minimal Kernel Philosophy**: Only what is needed is compiled in
-- **Memory Safety**: All new subsystems written in Rust where kernel Rust API allows
-- **Modular Kernel Design**: Modules are loadable/unloadable at runtime
-- **Separation of Mechanism and Policy**: Kernel provides mechanisms; userspace decides policy
+Dependencies point downward and only downward. A bug or change in Tier 3 can never break
+Tier 0; a change in Tier 0 can ripple upward, which is why Tier 0's API surface is kept
+small and stable.
 
 ---
 
-## System Layer
+## Tier 0 — Kernel
 
-The system layer runs in userspace but provides OS-level services. It bridges kernel primitives and the desktop.
+The kernel is the only code that runs with full hardware privilege. It is intentionally
+small and provides mechanism, not policy.
 
-### System Components
+**Responsibilities:**
+- **Scheduling.** A round-robin / priority scheduler with pluggable policy objects
+  (EEVDF and BORE policies are feature-flagged). The kernel enforces preemption and
+  fairness hooks; the fairness *goals* are supplied by a policy module, keeping the
+  scheduler mechanism/policy separated.
+- **Memory management.** A buddy allocator for physical frames and a paging layer
+  (`SimpleVMM`) for virtual memory abstraction. Memory discipline is explicit: no garbage
+  collector in kernel space; allocations are deliberate and bounded.
+- **System calls.** A narrow, stable syscall surface. Syscalls are the only sanctioned
+  boundary between kernel and userland, enforcing process isolation.
+- **Interrupt handling.** A disciplined interrupt path: mask, acknowledge, dispatch to a
+  registered handler, return. Handlers are short and defer work to userland where possible.
+- **Process isolation.** Each process has its own address space and capability set. The
+  kernel does not trust userland; userland cannot reach kernel memory except through
+  syscalls.
+- **Boot-to-userspace.** `start_kernel` performs CPU bootstrap (cli, GDT, IDT, paging),
+  initialises the allocator and scheduler, then hands control to the init system in
+  Tier 2.
 
-| Component | Description | Language |
-|-----------|-------------|----------|
-| `sigma-init` | PID 1 init system (systemd-based with custom units) | Rust |
-| `sigma-pkg` | Package manager (APT/pacman backend with Rust frontend) | Rust |
-| `sigma-update` | Secure, atomic, signed update daemon | Rust |
-| `sigma-net` | NetworkManager integration + DNS-over-HTTPS | Rust |
-| `sigma-audio` | PipeWire session manager | Rust |
-| `sigma-input` | libinput config daemon | Rust |
-| `sigma-display` | Display server abstraction (Wayland/X11) | Rust |
-| `sigma-power` | Power management, suspend/resume hooks | Rust |
-| `sigma-udev` | udev rules and device event routing | Shell, Rust |
-| `sigma-dbus` | D-Bus policy and session management | Rust |
-| `sigma-keyring` | Secret service / credential store | Rust |
-| `sigma-journal` | Structured logging aggregator | Rust |
-
-### System Layer Contracts
-
-The system layer exposes services via:
-
-1. **D-Bus** (session and system bus) — for desktop and app integration
-2. **Unix domain sockets** — for low-latency daemon communication
-3. **Environment variables** — for process configuration at startup
-4. **`/etc/sigma/`** — machine-level configuration directory
-
----
-
-## Desktop Layer
-
-The desktop layer is responsible for the user-visible graphical environment. SigmaOS targets **Wayland-first** with X11 compatibility via XWayland.
-
-### Desktop Components
-
-| Component | Description | Language |
-|-----------|-------------|----------|
-| `sigma-shell` | Wayland compositor shell (wlroots-based) | Rust |
-| `sigma-wm` | Window management policies and tiling logic | Rust |
-| `sigma-panel` | Top/bottom panel with applets | Rust |
-| `sigma-dm` | Display manager / greeter (greetd-based) | Rust |
-| `sigma-theme` | GTK4 + Qt6 theme, icon pack, cursor | Rust, CSS |
-| `sigma-notifications` | Notification daemon (freedesktop spec) | Rust |
-| `sigma-search` | Global search / app launcher | Rust |
-| `sigma-session` | Session manager, autostart, XDG compliance | Rust |
-| `sigma-polkit` | Privilege escalation agent | Rust |
-| `sigma-portal` | XDG desktop portals (sandboxed app access) | Rust |
-| `sigma-clipboard` | Clipboard manager with history | Rust |
-| `sigma-screen` | Screenshot / screen recording | Rust |
-| `sigma-wallpaper` | Wallpaper engine with dynamic/AI backgrounds | Rust |
-
-### Desktop Layer Protocol
-
-The desktop layer communicates via:
-- **Wayland protocols** (wl_compositor, xdg_shell, wlr_* extensions)
-- **D-Bus session bus** for applet and notification communication
-- **XDG Base Directory Specification** for config/data/cache paths
+**Kernel principles applied:** minimal kernel philosophy, modular kernel design,
+separation of mechanism & policy, memory safety, manual memory control, memory
+discipline, interrupt handling discipline, least privilege, process isolation,
+zero-copy where applicable, stable APIs, defensive programming, fail-fast.
 
 ---
 
-## App Layer
+## Tier 1 — Filesystem / Network / Security
 
-Applications are first-class citizens in SigmaOS. They run sandboxed via:
-- **Flatpak** for GUI apps (XDG portals as the permission boundary)
-- **Bubblewrap** for system tools
-- **Landlock** for filesystem access restriction
+Tier 1 holds the three core subsystems that sit on the kernel and expose mechanism to the
+rest of the system. Each is an independent repo and crate.
 
-### Core App Components
+### Filesystem (`SigmaOS-filesystem`)
+A virtual filesystem (VFS) layer. It abstracts concrete filesystem implementations behind
+a uniform interface so the rest of the system never knows whether a path lives on a disk,
+a network mount, or an in-memory fs. The VFS defines the mechanism (open, read, write,
+stat, walk); mount policy and permission checks are layered above.
 
-| Component | Description | Language |
-|-----------|-------------|----------|
-| `sigma-browser` | Privacy-first web browser (Firefox-based) | Rust, C++ |
-| `sigma-files` | File manager (Nautilus-inspired) | Rust |
-| `sigma-terminal` | GPU-accelerated terminal emulator | Rust |
-| `sigma-ai-assistant` | AI assistant with local and cloud backends | Rust, Python |
-| `sigma-settings` | System settings UI | Rust |
-| `sigma-store` | App store (Flatpak + native packages) | Rust |
-| `sigma-media` | Media player | Rust |
-| `sigma-text-editor` | Text editor | Rust |
-| `sigma-code-editor` | Developer IDE | Rust |
-| `sigma-image-viewer` | Image viewer | Rust |
-| `sigma-archive-manager` | Archive tool | Rust |
-| `sigma-calendar` | Calendar app | Rust |
-| `sigma-contacts` | Contacts manager | Rust |
+- **Zero-copy where applicable:** large reads/writes pass buffer handles, not copies,
+  whenever the backing store allows it.
+- **Stable APIs:** the VFS trait surface is versioned independently of any single
+  filesystem implementation.
 
----
+### Network (`SigmaOS-network`)
+The networking stack. It provides socket mechanism, packet routing, and a TLS context. It
+does not decide *who* may open a socket — that is a security policy decision owned by
+Tier 1 security.
 
-## Component Interaction Diagram
+- **Race-free design:** connection state transitions are guarded against concurrent
+  mutation.
+- **Loose coupling:** the stack exposes a narrow trait surface; transport implementations
+  are pluggable.
 
-```
-                    USER
-                      │
-          ┌───────────▼───────────┐
-          │       APP LAYER        │
-          │  sigma-browser         │
-          │  sigma-files           │
-          │  sigma-ai-assistant    │
-          └──────────┬────────────┘
-                     │ XDG Portals / D-Bus
-          ┌──────────▼────────────┐
-          │     DESKTOP LAYER      │
-          │  sigma-shell (Wayland) │◄──── sigma-dm (greeter)
-          │  sigma-wm              │
-          │  sigma-panel           │◄──── sigma-notifications
-          │  sigma-search          │
-          └──────────┬────────────┘
-                     │ D-Bus / Unix sockets
-          ┌──────────▼────────────┐
-          │     SYSTEM LAYER       │
-          │  sigma-init (PID 1)   │◄──── sigma-journal
-          │  sigma-pkg            │◄──── sigma-update
-          │  sigma-net            │◄──── sigma-keyring
-          │  sigma-audio          │◄──── sigma-power
-          │  sigma-display        │
-          └──────────┬────────────┘
-                     │ syscalls / ioctl
-          ┌──────────▼────────────┐
-          │     KERNEL LAYER       │
-          │  Linux 6.x + Rust      │
-          │  sigma-mm              │
-          │  sigma-sched           │
-          │  sigma-sec (LSM)       │
-          │  sigma-drivers         │
-          └──────────┬────────────┘
-                     │
-          ┌──────────▼────────────┐
-          │   FIRMWARE / BOOT      │
-          │  sigma-bootloader      │
-          │  sigma-uefi            │
-          │  sigma-initrd          │
-          └───────────────────────┘
-```
+### Security (`SigmaOS-security`)
+Privilege separation and the capability framework. This is where least privilege is
+enforced: components receive only the capabilities they need, no more. The security layer
+provides mechanism (capability tokens, LSM hooks, sandbox infrastructure) and lets
+Tier 2 decide policy (which component gets which capability).
+
+- **Secure defaults:** everything is denied unless explicitly granted.
+- **Least privilege:** capabilities are scoped narrowly and revocable.
+- **Race-free design:** privilege transitions are atomic, preventing TOCTOU windows.
+
+**Tier 1 principles applied:** information hiding, interface segregation, separation of
+mechanism & policy, encapsulation, least privilege, secure defaults, race-free design,
+zero-copy, loose coupling.
 
 ---
 
-## ABI Contracts
+## Tier 2 — System / Desktop / Packages
 
-SigmaOS defines strict ABI contracts at each layer boundary to ensure independent upgradability.
+Tier 2 is where policy lives. It orchestrates the mechanisms from Tier 1 into a coherent,
+bootable, usable system. It also holds the desktop stack and the package manager.
 
-### Kernel ↔ System Layer ABI
+### System (`SigmaOS-system`)
+The init system and service orchestrator. It defines the boot chain: kernel boots, system
+brings up filesystem/network/security, then launches the desktop and package daemons. The
+`InitSystem` references Tier 1 filesystem types through documented integration points;
+those stubs are replaced by real cross-crate imports during workspace unification.
 
-- **Syscall stability**: Only stable Linux syscalls used (no private kernel APIs)
-- **Netlink contracts**: All kernel netlink interfaces versioned
-- **ioctl versioning**: Custom ioctl commands carry version fields
-- **Module ABI**: Kernel modules declare their minimum kernel version
+- **Boot chain validation:** the boot order (kernel → filesystem → system init → desktop)
+  is enforced by CI (`boot-chain-validation` job).
 
-### System ↔ Desktop Layer ABI
+### Desktop (`SigmaOS-desktop` + 8 desktop repos)
+The desktop layer is split into focused repos rather than one monolith:
+`SigmaOS-compositor`, `SigmaOS-window-manager`, `SigmaOS-terminal`, `SigmaOS-file-manager`,
+`SigmaOS-text-editor`, `SigmaOS-theme-engine`, `SigmaOS-settings`, and
+`SigmaOS-app-framework`. Each owns exactly one concern.
 
-- **D-Bus interfaces**: All D-Bus interfaces carry a `Version` property; breaking changes increment major version
-- **Unix socket protocols**: Length-prefixed msgpack frames; schema versioned
-- **Environment contracts**: `WAYLAND_DISPLAY`, `XDG_*`, `SIGMA_*` variables are stable
+- **Composition over inheritance:** e.g. `app-framework` `Container` holds a
+  `Vec<Box<dyn Widget>>` rather than a widget class hierarchy.
+- **Open-closed:** new renderers in `theme-engine` add types instead of editing existing
+  ones; new settings panels are registered, not hardcoded.
+- **Interface segregation:** `settings` exposes a `SettingsPanel` trait with only
+  `id/title/apply`.
+- **Accessibility first:** `AccessibilityNode` is first-class on every widget.
+- **Deterministic testing:** `terminal` tests inject input via `PtyMaster::inject` with no
+  real PTY; `file-manager` tests inject directory entries.
 
-### Desktop ↔ App Layer ABI
+### Packages (`SigmaOS-packages`)
+The package manager core. It owns dependency resolution, signature verification, and the
+high-level DBus API used by Tier 3 software centers. It is a component the rest of the
+system depends on, but it is itself a replaceable module, not kernel code.
 
-- **Wayland protocol stability**: Only stable/xdg protocol extensions used in production
-- **XDG Portal API versioning**: Portal interfaces specify minimum portal version required
-- **Flatpak metadata**: Manifests pin runtime versions for reproducibility
-
-### ABI Breakage Policy
-
-- **Major version bump** required for any breaking change at any layer boundary
-- **6-month deprecation window** for removed APIs
-- **`sigma-compat`** shim layer for temporary backward compatibility during transitions
-
----
-
-## IPC Model
-
-SigmaOS uses a **multi-mechanism IPC model** — the right tool for the right job:
-
-| Mechanism | Use Case | Latency | Complexity |
-|-----------|----------|---------|------------|
-| **D-Bus** | Service discovery, desktop integration | ~100µs | Low |
-| **Unix domain sockets** | Daemon-to-daemon, high-frequency | ~10µs | Medium |
-| **Shared memory + futex** | Multimedia, zero-copy data transfer | ~1µs | High |
-| **Netlink** | Kernel ↔ userspace events | ~50µs | Medium |
-| **Pipes / FIFOs** | Shell pipelines, simple data streams | ~5µs | Low |
-| **io_uring** | Async I/O for server-class components | <1µs | High |
-
-### IPC Principles
-
-- **No polling**: All IPC mechanisms are event-driven
-- **Zero-copy paths**: Multimedia and display buffers use DMA-BUF / shared memory
-- **Capability passing**: File descriptors are passed via SCM_RIGHTS for capability transfer
-- **Rate limiting**: All D-Bus interfaces enforce rate limits to prevent DoS
+**Tier 2 principles applied:** separation of concerns, single responsibility, composition
+over inheritance, open-closed, interface segregation, deterministic testing, fail-fast,
+defensive programming, loose coupling, high cohesion.
 
 ---
 
-## Security Layers
+## Tier 3 — Userland
 
-SigmaOS implements defense-in-depth with multiple independent security layers:
+Tier 3 is everything the user actually runs: 146 component repos plus the desktop apps.
+These are independently compilable Rust crates with zero external dependencies in their
+scaffolds (YAGNI applied to dependencies). They communicate with lower tiers through stable
+trait surfaces and syscalls, never by reaching into kernel memory.
 
-```
-Layer 5: APPLICATION SANDBOX
-  └─ Flatpak portals, Bubblewrap namespaces, Landlock filesystem rules
+Because each Tier 3 component depends only on the stable APIs of the tiers below, any
+component can be replaced, upgraded, or removed without touching the kernel. This is the
+payoff of the layered, modular design.
 
-Layer 4: PRIVILEGE SEPARATION
-  └─ No SUID binaries (polkit for privilege escalation)
-  └─ Capabilities model (drop all, add-back only needed caps)
-  └─ Separate system/session D-Bus with access policies
-
-Layer 3: PROCESS ISOLATION
-  └─ PID namespaces per sandboxed app
-  └─ Network namespaces for untrusted processes
-  └─ Mount namespaces with read-only system paths
-
-Layer 2: KERNEL HARDENING
-  └─ seccomp-bpf syscall filtering (allowlist per process class)
-  └─ Landlock LSM for filesystem access control
-  └─ KASLR, SMEP, SMAP, CET enabled
-  └─ Kernel lockdown mode
-
-Layer 1: BOOT INTEGRITY
-  └─ UEFI Secure Boot with SigmaOS-signed shim
-  └─ GRUB2 signed bootloader
-  └─ initrd integrity verification (dm-verity)
-  └─ TPM2-backed measured boot
-```
-
-### Threat Model Summary
-
-| Threat | Mitigation |
-|--------|-----------|
-| Malicious app | Flatpak sandbox + portal gating |
-| Kernel exploit | Seccomp + Landlock + KASLR |
-| Supply chain attack | Signed packages + reproducible builds |
-| Privilege escalation | No SUID + polkit + capability drops |
-| Boot tampering | Secure Boot + dm-verity |
-| Network attack | AppArmor network profiles + firewalld |
+See [Components](Components.md) for the full registry.
 
 ---
 
-## Boot Sequence
+## Cross-Cutting Guarantees
 
-```
-1. UEFI firmware
-   └─ Verifies shim signature
-2. sigma-shim (signed)
-   └─ Loads GRUB2 (signed)
-3. GRUB2
-   └─ Loads sigma-kernel + initrd
-   └─ Passes kernel command line
-4. sigma-initrd
-   └─ Mounts root fs (btrfs, dm-verity verified)
-   └─ Unlocks LUKS if encrypted
-   └─ Pivots to real root
-5. sigma-init (PID 1 / systemd)
-   └─ Starts system services in dependency order
-   └─ Mounts /proc, /sys, /dev, /run
-6. sigma-dm (greetd)
-   └─ Presents login greeter
-7. User session
-   └─ sigma-shell (Wayland compositor)
-   └─ sigma-panel, sigma-notifications, autostart apps
-```
+| Guarantee | How it is enforced |
+|-----------|-------------------|
+| Layered design | Dependency graph is a validated DAG; CI runs a nightly cycle detector. |
+| Process isolation | Per-process address spaces and capability sets; syscalls are the only kernel boundary. |
+| Least privilege | Capability framework grants narrow, revocable permissions; defaults deny. |
+| Secure defaults | New components start with no capabilities; security is opt-in, not opt-out. |
+| Race-free design | Privilege and connection state transitions are atomic; no TOCTOU windows. |
+| Zero-copy where applicable | Buffer handles pass through VFS and network paths without copying when the backing store permits. |
+| Stable APIs | Each tier exposes a narrow, independently versioned trait surface. |
+| Memory safety | Rust ownership in kernel and userland; manual memory control where allocation is bounded. |
+| Fail-fast | Components validate input early (e.g. `settings` checks brightness before writing). |
+| Defensive programming | Each struct/type has one job; invalid state is rejected at the boundary. |
 
 ---
 
-## AI Integration Points
+## Dependency Integrity
 
-SigmaOS treats AI as a first-class citizen, integrated at multiple layers:
+The entire component graph (1,635 components, 1,672 edges) was validated by three
+independent algorithms — DFS cycle detection, Tarjan's SCC, and Kahn's topological sort —
+with **zero cycles** found. A nightly CI job (`cycle-detector.yml`) re-checks this so the
+DAG property is never silently broken by a new dependency.
 
-| Layer | Integration | Description |
-|-------|-------------|-------------|
-| App | `sigma-ai-assistant` | Full AI assistant with local (Ollama) and cloud backends |
-| Desktop | `sigma-search` | AI-powered search with natural language queries |
-| Desktop | `sigma-shell` | AI-suggested window layouts and workspace management |
-| System | `sigma-pkg` | AI-assisted package recommendations and conflict resolution |
-| System | `sigma-journal` | AI log analysis for anomaly detection |
-| Kernel | `sigma-sched` | ML-informed scheduling hints (future) |
-
-All AI features are **opt-in** and **local-first**. Cloud AI backends require explicit user consent and use end-to-end encrypted connections.
+This is what makes the layering enforceable rather than aspirational: a cycle would mean
+two tiers depend on each other, which the build and the cycle detector would both reject.
