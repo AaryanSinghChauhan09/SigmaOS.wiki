@@ -251,3 +251,47 @@ Both `SigmaOS-file-manager` (Phase 3) and `SigmaOS-file-manager-system` (Phase 4
 - Zero external dependencies.
 
 `FileSearch::fuzzy_search(root, query)` returns results sorted by descending score; ties broken by recency (mtime).
+
+---
+
+## Architecture Overhaul — 8-Layer Multi-Kernel Platform Model
+
+SigmaOS now defines a canonical **8-layer architecture** with a **backend adapter pattern** supporting both Linux and BSD kernels under one shared user experience.
+
+### The 8 Layers
+
+1. **Kernel Abstraction** — trait-based `KernelBackend`; Linux and BSD backends implement it
+2. **Boot and Init** — boot, boot-manager, bootloader, initramfs, init
+3. **Base System** — system, service-manager, session-manager, display-manager
+4. **Package Layer** — package-manager, repo-manager, mirror, update, upgrade
+5. **Desktop Shell** — desktop, panel, launcher, menu, window-manager, compositor, notification
+6. **Config and Theming** — config, defaults, theme, wallpaper, fonts, icons
+7. **Security and Trust** — security, auth, policy, keyring, signing, audit, logging
+8. **App and Support** — browser, office, file-manager, terminal, media, notes
+
+### Backend Adapter Pattern
+
+Shared subsystems depend only on traits (e.g., `KernelBackend`); backends provide concrete implementations:
+- **Linux backend:** systemd, NetworkManager, pacman/apt/dnf, SELinux/AppArmor, sysfs, udev
+- **BSD backend:** rc.d, ifconfig/wpa_supplicant, pkg/pkg_add, pledge/unveil/Capsicum, devinfo
+
+Selected at boot via `SIGMA_KERNEL_BACKEND=linux|bsd`. See [Architecture Overview](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/ARCHITECTURE-OVERVIEW.md) for the full reference.
+
+### Canonical Repo Families
+
+30 canonical active repos replace the previous 162-repo sprawl. Key merges:
+- **SigmaOS-system** absorbs systemd + rc + service-manager + session-manager
+- **SigmaOS-package-manager** absorbs packages + packages-kit + packages-tools
+- **SigmaOS-control-center** absorbs settings + daemon-settings
+- **SigmaOS-theme** absorbs theme-registry + theme-marketplace
+- **SigmaOS-GTK** absorbs GTK-plus
+
+See [REPO-TRIAGE.md](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/REPO-TRIAGE.md) for the full 1,591-repo classification.
+
+### Performance Layer (CachyOS-inspired)
+
+12 new performance scaffolds define the tuning subsystem:
+- Performance profile manager (balanced/performance/gaming/battery/workstation)
+- Kernel tuning, zram, scheduler selection, CPU governor, I/O scheduler
+- Filesystem mount tuning, gaming profile, GPU detection, Vulkan config
+- Swap/zswap policy, power profile switcher

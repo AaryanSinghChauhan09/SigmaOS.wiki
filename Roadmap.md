@@ -165,3 +165,18 @@ Tracked in `KissSimplificationChecklist`:
 - [ ] Consolidate the 4 duplicated file-manager modules in `src/desktop/`.
 - [ ] Enforce zero-dependency scaffolds as a CI gate (all new component repos must ship with empty `[dependencies]` until a concrete need exists).
 - [ ] Quarterly YAGNI audit: remove components with zero downstream dependents and no active development.
+
+---
+
+## Architecture Overhaul Milestones
+
+### Milestone 1 — SigmaOS Core Linux Desktop (Alpha) — Planned
+ISO boots, installer works, package manager works, desktop loads, tuning profiles exist, GPU/audio works, update flow works. Smoke tests: boot → install → package install → update → login → desktop → audio → network → security.
+
+### Milestone 2 — Linux + BSD Dual-Target Platform — Planned
+Shared SigmaOS APIs with Linux and BSD backend adapters. Common desktop, config, package model. Backend adapters for systemd/rc.d, pacman/pkg, SELinux/pledge.
+
+### Milestone 3 — SigmaOS Stable Release — Planned
+Release channels (testing/stable), full QA suite, rollback validated, hardware support matrix, governance complete, docs parity verified, app ecosystem functional.
+
+See [MILESTONES.md](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/MILESTONES.md) for full success criteria.

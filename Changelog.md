@@ -164,3 +164,30 @@ Applied concrete Arch Linux and Omarchy inspiration across the umbrella repo and
 
 ### Wiki updated
 Pages updated: Principles, Architecture, Roadmap, Changelog, Home, Getting-Started.
+
+---
+
+## Architecture Overhaul — 2026-11-02
+
+Transformed SigmaOS from a 162-repo sprawl into a focused, 30-canonical-repo multi-kernel platform with a backend adapter pattern and CachyOS-inspired performance layer.
+
+### Phase 0 — Governance Template
+- `GOVERNANCE-TEMPLATE.md`: 17-section template every repo must populate (245 lines).
+
+### Phase 1 — Repo Triage
+- `REPO-TRIAGE.md`: classified all 1,591 repos (Keep/Merge/Prototype/Archive). Applied 6 mandatory merge rules (system+systemd+rc+service-manager, packages+packages-kit+packages-tools, control-center+settings+daemon-settings, theme-registry+theme-marketplace, GTK+GTK-plus, file-manager variants).
+
+### Phase 2 — Governance Docs
+- 19 `GOVERNANCE.md` files for priority canonical repos (kernel, boot, core, initramfs, installer, package-manager, repo-manager, update, security, desktop, panel, launcher, control-center, theme, network, drivers, hardware, docs, release).
+
+### Phase 3 — Platform Contracts
+- 10 shared, kernel-agnostic interface docs in `platform-contracts/`: installation-flow, package-lifecycle, service-management, config-system, desktop-session, app-discovery, security-trust, update-flow, hardware-abstraction, kernel-backend.
+
+### Phase 4 — CachyOS Performance Layer
+- 12 new scaffolds: performance, kernel-tuning, zram, scheduler, cpu-profile, io-scheduler, fs-tuning, gaming-profile, gpu, vulkan, swap, power-policy. All `cargo check`/`bash -n` exit 0.
+
+### Phase 5 — Milestones
+- `MILESTONES.md`: 3 milestones (Core Linux Desktop Alpha → Linux+BSD Dual-Target → Stable Release).
+
+### Phase 6 — Architecture Overview + Wiki
+- `ARCHITECTURE-OVERVIEW.md`: canonical 8-layer model, backend adapter pattern, 30 canonical repo families, build order. Wiki updated: Architecture, Roadmap, Governance, Components, Changelog.

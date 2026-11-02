@@ -109,3 +109,40 @@ operates. Ethical participation is not optional:
 
 These standards are binding on everyone, including maintainers, and are the foundation
 that makes do-ocracy and meritocracy sustainable.
+
+---
+
+## Repo Governance Standard (17 sections)
+
+Every SigmaOS repository must define a `GOVERNANCE.md` covering all 17 sections:
+
+1. Scope and Responsibility
+2. Public API / Contract
+3. Dependencies and Upstream Interface
+4. Ownership and Maintainer
+5. Test Status and CI Status
+6. Support Matrix
+7. Release Maturity (planned/prototype/alpha/beta/stable/archived)
+8. What This Repo Does NOT Do
+9. Config Schema and Runtime Contract
+10. Failure Modes and Recovery Path
+11. Update / Rollback Behavior
+12. Security Boundary
+13. Compatibility Matrix
+14. Documentation Parity
+15. Public Issue Labels and Roadmap
+16. Versioning Policy
+17. Interaction with SigmaOS Core Repo
+
+Governance docs are written for the 19 priority canonical repos under `.agents/tasks/governance/`. The template is at [GOVERNANCE-TEMPLATE.md](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/governance/GOVERNANCE-TEMPLATE.md).
+
+### Repo Triage Classification
+
+All 1,591 repos are classified as:
+- **Keep active and production** — 30 canonical active repos
+- **Keep active but optional** — extension/plugin/app repos
+- **Prototype / optional** — experimental
+- **Merge into canonical repo** — duplicates merged per the 6 merge rules
+- **Archive** — orphan or redundant
+
+See [REPO-TRIAGE.md](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/REPO-TRIAGE.md) for the full table.
