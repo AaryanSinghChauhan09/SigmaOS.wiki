@@ -191,3 +191,34 @@ Transformed SigmaOS from a 162-repo sprawl into a focused, 30-canonical-repo mul
 
 ### Phase 6 — Architecture Overview + Wiki
 - `ARCHITECTURE-OVERVIEW.md`: canonical 8-layer model, backend adapter pattern, 30 canonical repo families, build order. Wiki updated: Architecture, Roadmap, Governance, Components, Changelog.
+
+---
+
+## Boot-Stack Milestone 1 Start — 2026-11-02
+
+First Milestone 1 implementation work: installer, live-session, and bootloader scaffolds elevated from stubs to real implementations.
+
+### SigmaOS-installer (Python)
+- 10-step guided install CLI matching `platform-contracts/installation-flow.md`
+- Subcommands: `install`, `info`, `partition`, `bootstrap`, `configure`, `validate`
+- Supports `--disk`, `--profile` (default/balanced/gaming/minimal), `--backend` (linux/bsd), `--dry-run`, `--username`
+- Desktop profile selection mirrors `pkgbuild/sigmaos.PKGBUILD` curated defaults
+- Upstream: archinstall, calamares, omarchy-iso
+- Verified: `py_compile` exit 0
+
+### SigmaOS-live-session (Shell)
+- `start`/`stop`/`status`/`shell` subcommand CLI
+- Live user creation, skeleton deployment, session marker, NetworkManager start
+- Upstream: archiso live-session, omarchy-iso
+- Verified: `bash -n` exit 0
+
+### SigmaOS-bootloader (Rust)
+- `SystemdBootBackend` and `BsdLoaderBackend`, both implementing `BootloaderConfig` trait
+- `add_entry` / `remove_entry` / `set_default` / `update` / `loader_conf` / `dirty` flag
+- `as_systemd_boot_conf()` renders BLS `.conf` snippets
+- 12 inline tests (add/duplicate/set-default/remove/dirty/conf-format)
+- Upstream: systemd-boot BLS, GRUB, BSD `loader.conf`
+- Verified: `cargo check` + tests exit 0
+
+### Governance
+- 19 `GOVERNANCE.md` files upgraded to full detailed content (1,300–1,685 words each, all 17 sections populated with repo-specific content, not boilerplate).

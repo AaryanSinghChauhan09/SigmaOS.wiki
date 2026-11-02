@@ -170,7 +170,7 @@ Tracked in `KissSimplificationChecklist`:
 
 ## Architecture Overhaul Milestones
 
-### Milestone 1 — SigmaOS Core Linux Desktop (Alpha) — Planned
+### Milestone 1 — SigmaOS Core Linux Desktop (Alpha) — 🟡 In Progress
 ISO boots, installer works, package manager works, desktop loads, tuning profiles exist, GPU/audio works, update flow works. Smoke tests: boot → install → package install → update → login → desktop → audio → network → security.
 
 ### Milestone 2 — Linux + BSD Dual-Target Platform — Planned
