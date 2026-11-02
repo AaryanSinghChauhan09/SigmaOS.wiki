@@ -222,3 +222,24 @@ First Milestone 1 implementation work: installer, live-session, and bootloader s
 
 ### Governance
 - 19 `GOVERNANCE.md` files upgraded to full detailed content (1,300–1,685 words each, all 17 sections populated with repo-specific content, not boilerplate).
+
+---
+
+## Milestone 1 Core Scaffolds — 2026-11-02
+
+Elevated 9 more Milestone 1 scaffolds from stubs to full implementations.
+
+### Rust (all cargo check + tests passing)
+- **SigmaOS-panel**: AppletInfo, AppletZone (Start/Center/End), Panel state machine, add/remove applets, zone rendering, 5 tests.
+- **SigmaOS-power-manager**: BatteryStatus, PowerProfile, PowerManager with auto-profile switching on battery level, suspend threshold, 4 tests.
+- **SigmaOS-setup**: SetupWizard 10-step state machine (Welcome→Language→Timezone→User→DesktopProfile→HardwareProfile→NetworkSetup→ApplyDefaults→Validation→Done), progress tracking, 3 tests.
+- **SigmaOS-session-manager**: SessionState machine (login/lock/unlock/suspend/resume/logout/shutdown), matches `platform-contracts/desktop-session.md`, 4 tests.
+- **SigmaOS-security**: TrustLevel, PrivilegeCheck, AuditLog (with filtering by severity/type), HardeningConfig (4 profiles: Default/Workstation/Server/Hardened), matches `platform-contracts/security-trust.md`, 4 tests.
+
+### Python (all py_compile exit 0)
+- **SigmaOS-domain-blocker**: hosts-based blocker (block/unblock/allow/status/update) with 3 blocklist sources (hagezi-pro ~400k, oisd-basic ~150k, stevenblack ~100k) and manual overrides/allowlist.
+- **SigmaOS-repo-manager**: repo registry (list/add/remove/enable/disable/sync/health), multi-backend (pacman/apt/dnf/pkg), matches `platform-contracts/package-lifecycle.md`.
+- **SigmaOS-network-discovery**: mDNS/UPnP device scanner (scan/info/trust) with protocol filtering.
+- **SigmaOS-drivers**: hardware detection + driver recommendations (detect/recommend/install/rollback), mintdrivers + ubuntu-drivers-common inspired.
+
+### Milestone 1 status: 17/21 scaffolds implemented ✅
