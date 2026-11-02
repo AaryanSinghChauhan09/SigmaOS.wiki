@@ -154,3 +154,48 @@ make clippy      # lint
 Good first issues are labeled in the component repos. If you are unsure where to start,
 the desktop repos (`SigmaOS-terminal`, `SigmaOS-file-manager`, `SigmaOS-text-editor`)
 have well-defined, testable public APIs.
+
+---
+
+## Build personas — Arch & Omarchy
+
+SigmaOS ships launch scripts for two curated build personas. These set up the Arch/Omarchy-inspired default configuration for local development:
+
+```bash
+# Arch Linux persona: KISS-minimal base, pacman-compatible package tooling
+bash scripts/launch_arch_persona.sh
+
+# Omarchy persona: curated Wayland desktop defaults (Hyprland + foot + wofi + waybar)
+bash scripts/launch_omarchy_persona.sh
+```
+
+The personas configure the `CuratedDefaultsManifest` target set for your session. You can inspect the full curated-defaults list in `src/arch_omarchy_design.rs` → `CuratedDefaultsManifest::canonical()`.
+
+---
+
+## Component-level development
+
+Each component scaffold lives under `.agents/tasks/phase3-desktop/` or `.agents/tasks/phase4-components/`. Every Rust scaffold can be checked in isolation:
+
+```bash
+# Phase 3 example: Hyprland-inspired window manager
+cd .agents/tasks/phase3-desktop/SigmaOS-window-manager
+cargo check    # validates DwindleLayout + MasterStackLayout + Layout enum
+
+# Phase 3 example: compositor with per-output layout binding
+cd .agents/tasks/phase3-desktop/SigmaOS-compositor
+cargo check
+
+# Phase 4 example: pacman-style package kit
+cd .agents/tasks/phase4-components/SigmaOS-packages-kit
+python3 -m py_compile src/main.py
+python3 src/main.py resolve sigmaos-core   # topological dep resolution
+
+# Phase 4 example: AUR-style plugin marketplace
+cd .agents/tasks/phase4-components/SigmaOS-plugin-marketplace
+python3 src/main.py search "theme"
+
+# Phase 4 example: omafind-inspired fuzzy file finder
+cd .agents/tasks/phase4-components/SigmaOS-file-manager-system
+cargo check
+```

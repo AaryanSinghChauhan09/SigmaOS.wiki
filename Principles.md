@@ -494,3 +494,44 @@ repos converge cleanly when upstreams diverge.
 Take the entire incoming tree wholesale when a full replacement is warranted. For a
 component repo being re-imported or reset, `xt`-style full-tree resolution keeps the
 authoritative remote copy without partial hand-merges.
+
+---
+
+## Arch Linux & Omarchy Inspiration
+
+SigmaOS draws concrete design philosophy from two lineages: **The Arch Way** and **Omarchy's curated-defaults model**. These are not just aspirational — they are encoded in `src/arch_omarchy_design.rs` as the in-code source of truth this section documents.
+
+### The Arch Way (6 principles)
+
+| Principle | Applied in SigmaOS |
+|---|---|
+| **KISS** — Keep It Simple, Stupid | Single responsibility per component; four duplicated file-manager modules (`file_manager.rs`, `filemanager.rs`, `desktop_file_manager.rs`, `file_manager_extensions.rs`) are tracked as simplification targets in `KissSimplificationChecklist`. |
+| **User-centricity** | System serves the user; dotfile management (`SigmaOS-dots-configuration`) keeps config in the user's hands, not vendor-defined defaults. |
+| **Code-correctness over features** | Every Phase gate requires `cargo check` (0 errors) before proceeding. Features are added only when independently verifiable. |
+| **Rolling release** | No reinstall generations; version coordination follows a rolling `COMPONENTS.toml` single source of truth + nightly matrix CI. |
+| **Minimal base system** | Tier 0 kernel has zero userland dependencies. Each scaffold ships with `[dependencies]` empty. |
+| **User choice / no forced defaults** | `CuratedDefaultsManifest` is a starting point, not a prescription. Every tool in the curated set can be replaced without breaking other tiers. |
+
+### Omarchy Curated-Defaults Model (2 principles)
+
+| Principle | Applied in SigmaOS |
+|---|---|
+| **Curated opinionated defaults** | `CuratedDefaultsManifest` (mirrored from `pkgbuild/sigmaos.PKGBUILD`) defines a coherent, immediately-usable desktop: Hyprland + foot/ghostty + wofi + waybar + mako + pipewire + nautilus + btop + fastfetch + networkmanager + bluez. |
+| **Batteries-included but simple** | A fresh SigmaOS install provides a complete, working Wayland desktop. Each battery is an independent repo so it can be removed cleanly — complexity scales with user choice, not system requirement. |
+
+### Inspiration → Component Mapping
+
+The full `InspirationMap` (10 upstreams → 16 SigmaOS components) is in `src/arch_omarchy_design.rs`. Summary:
+
+| Upstream | SigmaOS component(s) |
+|---|---|
+| pacman | `SigmaOS-packages-kit`, `SigmaOS-packages-tools` |
+| AUR | `SigmaOS-plugin-marketplace`, `SigmaOS-plugin-registry` |
+| PKGBUILD/makepkg | `SigmaOS-ISO` |
+| archiso | `SigmaOS-ISO` |
+| Hyprland | `SigmaOS-compositor`, `SigmaOS-window-manager`, `SigmaOS-quickshell` |
+| omadots | `SigmaOS-dots-configuration` |
+| omafind | `SigmaOS-file-manager`, `SigmaOS-file-manager-system` |
+| omareel | `SigmaOS-reel`, `SigmaOS-screen-recorder` |
+| omarchy-mac | `SigmaOS-mac-run` |
+| Arch Wiki | `SigmaOS-docs`, `SigmaOS-wiki` |

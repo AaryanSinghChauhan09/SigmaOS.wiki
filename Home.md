@@ -7,6 +7,11 @@ Welcome to the SigmaOS Wiki. This is the central reference for the SigmaOS multi
 operating system: its architecture, its component registry, the engineering principles
 that shape it, and how to build and contribute to it.
 
+> **Design philosophy:** SigmaOS draws from two lineages — **The Arch Way** (KISS,
+> user-centricity, code-correctness, rolling release, minimal base, user choice) and
+> **Omarchy's curated-defaults model** (batteries-included but simple; pre-selected
+> coherent desktop). See [Principles](Principles.md) for the full breakdown.
+
 ---
 
 ## What is SigmaOS?

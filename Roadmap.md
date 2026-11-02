@@ -137,3 +137,31 @@ The trajectory after v0.9.0-alpha:
 
 The layered, modular, minimal-kernel design is what makes this trajectory possible: each
 step replaces or wires one layer without forcing a rewrite of the rest.
+
+---
+
+## Arch & Omarchy-Aligned Vision
+
+### Rolling-Release Package Coordination (Arch-inspired)
+
+Long-term, SigmaOS package management follows the Arch rolling-release model:
+- `SigmaOS-packages-kit` models pacman's `Transaction` lifecycle (resolve → verify → install/remove/sync).
+- `SigmaOS-packages-tools` adds signature verification (`verify-sig`) matching pacman's PGP model.
+- `SigmaOS-plugin-marketplace` + `SigmaOS-plugin-registry` implement the AUR community-contribution model with `trust_score` + `votes` gating.
+- `SigmaOS-ISO` implements archiso-style declarative profiles + makepkg PKGBUILD validation for reproducible builds.
+
+Target: v1.0 ships a rolling-release pipeline where component updates propagate through the matrix CI nightly with no reinstall required.
+
+### Curated Desktop Defaults (Omarchy-inspired)
+
+Target: a SigmaOS desktop install delivers the curated defaults out of the box (Hyprland, foot, wofi, waybar, mako, pipewire, nautilus) and defers to user dotfiles for customisation:
+- `SigmaOS-dots-configuration` (omadots model) manages declarative dotfile manifests with install/apply/backup/diff.
+- `SigmaOS-mac-run` (omarchy-mac model) provides macOS app compatibility shims for users migrating from macOS.
+- `SigmaOS-quickshell` (omarchy shell model) provides a keyboard-first fuzzy launcher over the curated .desktop catalogue.
+
+### KISS Cleanup (Arch Way)
+
+Tracked in `KissSimplificationChecklist`:
+- [ ] Consolidate the 4 duplicated file-manager modules in `src/desktop/`.
+- [ ] Enforce zero-dependency scaffolds as a CI gate (all new component repos must ship with empty `[dependencies]` until a concrete need exists).
+- [ ] Quarterly YAGNI audit: remove components with zero downstream dependents and no active development.

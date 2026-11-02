@@ -201,3 +201,53 @@ DAG property is never silently broken by a new dependency.
 
 This is what makes the layering enforceable rather than aspirational: a cycle would mean
 two tiers depend on each other, which the build and the cycle detector would both reject.
+
+---
+
+## Arch & Omarchy-Inspired Design Decisions
+
+### Curated Desktop Defaults (Omarchy model)
+
+SigmaOS ships a pre-selected, coherent Wayland desktop so a fresh install is immediately usable. The curated set is declared in `pkgbuild/sigmaos.PKGBUILD` and mirrored as `CuratedDefaultsManifest` in `src/arch_omarchy_design.rs`:
+
+| Role | Package | Category |
+|---|---|---|
+| Compositor | hyprland | wayland |
+| Terminal | foot / ghostty | terminal |
+| Launcher | wofi | launcher |
+| Status bar | waybar | shell |
+| Notifications | mako | shell |
+| Audio server | pipewire + wireplumber | audio |
+| Screenshot | grim + slurp | capture |
+| File manager | nautilus | files |
+| System info | fastfetch + btop | telemetry |
+| Network | networkmanager | network |
+| Bluetooth | bluez + blueman | bluetooth |
+
+Every entry is a separate, replaceable component repo — the manifest is a default, not a lock-in.
+
+### Hyprland-Inspired Layout Architecture
+
+`SigmaOS-compositor` implements **per-output layout binding** (`OutputLayoutBinding`), mirroring Hyprland's `monitor = <name>, ..., <layout>` configuration. Each output (HDMI-A-1, eDP-1, …) can be independently bound to `Dwindle`, `MasterStack`, or `Stacking` at runtime via `WaylandServer::switch_layout()`.
+
+`SigmaOS-window-manager` implements the two Hyprland-native tiling algorithms:
+- **DwindleLayout** — recursive binary-space-partition spiral: each new window splits the last-focused leaf, alternating horizontal/vertical.
+- **MasterStackLayout** — master on the left, stack of subordinates on the right; newest window promotes to master.
+
+Both are exposed through a unified `Layout` enum selected by `layout_of(LayoutKind)`.
+
+### KISS Simplification Targets
+
+The `KissSimplificationChecklist` in `src/arch_omarchy_design.rs` tracks over-engineering patterns to clean up. Currently open:
+
+1. **Duplicated file-manager modules** — `src/desktop/{file_manager, filemanager, desktop_file_manager, file_manager_extensions}.rs` should be consolidated into one.
+2. **Scattered Arch/Omarchy inspiration code** — multiple parallel files now consolidated through `src/arch_omarchy_design.rs` as the single entry point.
+
+### omafind-Inspired Search
+
+Both `SigmaOS-file-manager` (Phase 3) and `SigmaOS-file-manager-system` (Phase 4) implement the same fuzzy search algorithm inspired by omafind:
+- Greedy subsequence match: all query characters must appear in order.
+- Consecutive-run bonus: compact matches ("vsc" → "VSCode") score higher than scattered ones.
+- Zero external dependencies.
+
+`FileSearch::fuzzy_search(root, query)` returns results sorted by descending score; ties broken by recency (mtime).
