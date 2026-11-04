@@ -7,6 +7,8 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 
 ## 2026-11-04 — Sync & Wiki Cleanup
 
+- **PR #4352 merged and archived**: Merged PR #4352 ("Implement periodic PR-only component-rule system") on `SigmaOS`. Deleted remote head branch. Extracted and archived all 23 associated documentation files into `SigmaOS.wiki/docs/imported/sigmaos_umbrella/pr4352/`. Removed all `.md` and `.txt` files from `SigmaOS` repository `main` branch to maintain absolute zero-documentation discipline on code branches.
+- **31 canonical subsystem repos validated**: Ran `cargo test` across all canonical repos — **all 31 pass with 1,600+ tests** (including 1,250 tests in `SigmaOS-desktop`, 124 in `SigmaOS-boot`, 111 in `SigmaOS-installer`).
 - **34/34 canonical repos confirmed SYNCED** with `origin/main` (or `origin/master` for wiki).
 - **Wiki de-cluttered**: removed 3,500+ non-documentation files (Rust source, shell scripts, TOML configs, Zig/Nim code) that had accumulated in the wiki repo. Wiki now tracks only `.md` documents and images.
 - **GitHub org repo count**: 477 total repos, 473 `SigmaOS-*` repositories.
