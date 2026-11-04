@@ -7,6 +7,14 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 
 ## 2026-11-04 — Sync & Wiki Cleanup
 
+- **PRs #4353, #4354, #4355 merged & archived**:
+  - Merged PR #4353: "Add Debian Linux missing components V86 in PR format"
+  - Merged PR #4354: "feat(creative): add lightcraft missing components v71 in PR proposal format"
+  - Merged PR #4355: "feat: add Arch Linux missing components in PR format (v85)"
+  - Deleted all 3 remote branches + cleaned stale branch references.
+  - Extracted 4 new Rust implementations (`arch_linux_missing_components_v85_pr.rs`, `debian_github_repo_missing_components_v86_pr.rs`, `open_source_os_and_arch_missing_components_v85_pr.rs`, `open_source_os_debian_unimplemented_ideas_v86_pr.rs`) and test suites into `SigmaOS`.
+  - Archived all documentation files into `SigmaOS.wiki/docs/imported/sigmaos_umbrella/pr4353_4355/`.
+  - Maintained zero `.md`/`.txt` policy on `SigmaOS` main branch (0 markdown/text files remain).
 - **PR #4352 merged and archived**: Merged PR #4352 ("Implement periodic PR-only component-rule system") on `SigmaOS`. Deleted remote head branch. Extracted and archived all 23 associated documentation files into `SigmaOS.wiki/docs/imported/sigmaos_umbrella/pr4352/`. Removed all `.md` and `.txt` files from `SigmaOS` repository `main` branch to maintain absolute zero-documentation discipline on code branches.
 - **31 canonical subsystem repos validated**: Ran `cargo test` across all canonical repos — **all 31 pass with 1,600+ tests** (including 1,250 tests in `SigmaOS-desktop`, 124 in `SigmaOS-boot`, 111 in `SigmaOS-installer`).
 - **34/34 canonical repos confirmed SYNCED** with `origin/main` (or `origin/master` for wiki).
