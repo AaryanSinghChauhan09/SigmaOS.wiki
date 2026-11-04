@@ -2,166 +2,115 @@
 
 SigmaOS is developed through phased, staged maturity gates. Rather than expanding repository count or unverified wrappers, development is strictly architecture-driven: **building fewer, stronger components with strict contracts**.
 
-This document specifies the authoritative **7-Phase Development Plan (0–18 Months)** guiding SigmaOS from an architectural Alpha to a production-grade Linux distribution platform.
+This document specifies the authoritative **Quarterly Component Plan (Q1–Q4)**, the **7-Phase Strategic Roadmap (0–18 Months)**, the **90-Day Execution Sprints**, and the **Distro Readiness Reference Matrix** guiding SigmaOS from an architectural Alpha to a production-grade Linux distribution platform.
 
 ---
 
-## 7-Phase Strategic Roadmap Overview
+## 1. 17-Track Component-Based Quarterly Roadmap (Q1 – Q4)
+
+**Core Assumptions**:
+- **First Supported Architecture**: `x86_64` desktop and laptop workstations.
+- **First Release Milestone**: Installable, bootable, updateable ISO with verifiable root filesystem.
+- **Second Milestone**: Usable Wayland desktop session with core apps and package ecosystem.
+- **Third Milestone**: Stable release workflow, reproducible builds, and community maintenance.
+
+| Component / Subsystem | Q1 (Foundation) | Q2 (Boot + Install) | Q3 (Usability) | Q4 (Stability + Release) |
+|:---|:---|:---|:---|:---|
+| **1. Product Architecture & Repo Consolidation** | Freeze repo sprawl; choose `SigmaOS` as canonical consolidation umbrella; archive non-essential repos | Consolidate modules into core/boot/installer/packages/desktop/drivers/docs | Split packages into real subsystems with typed `COMPONENT.toml` and owners | Formalize governance, maintainers, milestones, and contribution policies |
+| **2. Boot Chain & ISO** | Define boot target, supported CPU architecture, bootloader strategy | Build bootable ISO with GRUB/Limine/systemd-boot path; test live session | Add recovery entry, rollback boot path, safe boot fallback | Add signed ISO verification, update image generation, release artifacts |
+| **3. Kernel & Init** | Define kernel baseline and hardware target | Stabilize kernel config, boot process, init system selection | Make init service startup reliable; add system startup health checks | Harden kernel config for laptops/desktops; add security defaults and boot diagnostics |
+| **4. Filesystem & Storage** | Choose root FS and boot FS layout; define partitioning scheme | Implement install partitioning; support ext4/XFS/Btrfs options | Add snapshots, rollback, recovery partition, mount checks | Add fs checks, backups, snapshots, and repair workflow |
+| **5. Installer** | Define install flow and default disk layout | Build graphical and CLI installer for x86_64 desktop | Add encrypted install, swap, LUKS support, recovery mode | Add support for upgrades, reinstall, and post-install validation |
+| **6. Package Manager & Repo** | Define package format, metadata, repo layout, dependency rules | Implement repo index generation, package install/remove/update flow | Add package signing, mirror support, package groups, offline metadata | Add rolling/stable/test channels, repo health checks, caching |
+| **7. Update System & Rollback** | Design update schema and transaction model | Implement upgrade path, package verification, rollback plan | Add system snapshots, update history, safe rollback from failed upgrades | Add release channel policies and upgrade notes |
+| **8. Hardware Support** | Choose target hardware class and test matrix | Build GPU/CPU/audio/network drivers baseline | Integrate Wi-Fi, Bluetooth, touchpad, suspend/resume, storage support | Expand support to multiple laptop/desktop profiles and maintain compatibility list |
+| **9. Graphics / Compositor / DE** | Pick default desktop environment or minimal DE | Build working compositor and login manager | Add basic theming, wallpaper, tray, notifications, launcher, file manager | Polish default experience and support multiple display layouts |
+| **10. Networking & Audio** | Define default services and base stack | Get wired/wireless networking, audio output, volume controls working | Add printer/scanner, notifications, sound profiles, bluetooth pairing | Add VPN/Wi-Fi management, power profiles, better device detection |
+| **11. Security Model** | Define user model, sudo, permissions, service defaults | Enable base hardening, secure defaults, user/group config | Add firewall defaults, secure boot readiness, AppArmor/SELinux options | Add CVE tracking, patch policy, signed updates, release security advisories |
+| **12. Authentication & Sessions** | Choose login manager, PAM setup, user creation flow | Implement local user creation, session login, lock screen | Add multi-user basics, power actions, session restoration | Add login security policy, screen lock behavior, remote auth support |
+| **13. Default Apps & Usability** | Pick minimal default app set: browser, terminal, file manager, settings | Integrate app launchers, file associations, search, settings panel | Add text editor, calculator, archive manager, media viewer, docs viewer | Add app store or curated package groups and installer presets |
+| **14. Accessibility & Localization**| Define locale + keyboard layout strategy | Add basic keyboard layout, locale config, accessibility baseline | Add screen-reader support, high-contrast theme, focus navigation | Fully support multiple languages and accessibility workflows |
+| **15. Recovery, Backup & Maintenance** | Define backup paths and recovery strategies | Add live recovery shell and repair tools | Add restore workflow, user backups, snapshots, rollback tools | Provide maintenance playbooks and disaster recovery docs |
+| **16. CI, QA & Release Pipeline** | Set up build CI, smoke tests, static checks | Add ISO build job and VM smoke tests | Add installer tests, package tests, hardware regression testing | Define stable/test/nightly channels and release gates |
+| **17. Documentation & Support** | Write install guide and project roadmap | Add architecture docs, troubleshooting guide, default app docs | Add release notes, upgrade guide, supported hardware list | Launch user support/issue workflows and maintenance documentation |
+
+---
+
+## 2. 90-Day Execution Sprints
 
 ```
-Phase 1: Architecture Freeze & Core Selection (Months 0–2)  [✅ COMPLETED]
-  └── Stop repo sprawl, prune branches, clear .md/.txt, establish COMPONENT.toml
-
-Phase 2: Bootable Core OS (Months 2–5)                      [🚧 ACTIVE MILESTONE]
-  └── UEFI/BIOS bootloader handover, kernel + initramfs, PID 1, QEMU boot test
-
-Phase 3: Installable System & Package Foundation (Months 5–8)
-  └── Calamares-style disk installer, APT/dpkg transactions, A/B atomic rollback
-
-Phase 4: Desktop Shell & System Usability (Months 8–11)
-  └── Wayland greeter, session manager, tiling WM, panel, launcher, settings GUI
-
-Phase 5: Hardware, Network & OS Compatibility (Months 10–14)
-  └── GPU acceleration, Wi-Fi/Bluetooth, PipeWire audio, Debian/Mint/Arch interop
-
-Phase 6: App Ecosystem & Curated Productivity (Months 12–16)
-  └── Browser, BetterOffice document suite, media player, app center catalog
-
-Phase 7: Security, Trust & Release Maturity (Months 15–18)
-  └── Ed25519 package signing, secure boot, Landlock sandboxing, production LTS
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                       90-DAY FOCUSED EXECUTION PLAN                         │
+├──────────────────────────┬──────────────────────────┬───────────────────────┤
+│ PHASE 1: DAYS 1–30       │ PHASE 2: DAYS 31–60      │ PHASE 3: DAYS 61–90   │
+│ Stabilize the Product    │ Working ISO & Installer  │ Real Distro Functions │
+│  - Freeze repo sprawl    │  - Bootable ISO build    │  - Package manager    │
+│  - Single canonical repo │  - Test in QEMU VM       │  - Signed metadata    │
+│  - x86_64 target spec    │  - Guided disk installer │  - System rollback    │
+│  - Clean build guide     │  - Base package group    │  - Wayland desktop    │
+│  - Prune non-core repos  │  - First-boot pipeline   │  - Core app bundle    │
+└──────────────────────────┴──────────────────────────┴───────────────────────┘
 ```
 
----
+### Phase 1 (Days 1–30): Stabilize the Product Foundation
+- **Goals**: Halt component sprawl, establish `SigmaOS` as the single canonical consolidation umbrella, enforce zero `.md`/`.txt` discipline on code branches, and define standard build instructions.
+- **Actions**:
+  - Reconcile status records; eliminate duplicate TOML keys.
+  - Require every active component to pass `cargo check --lib` and deterministic AAA unit tests.
+  - Define primary target: `x86_64` desktop and laptop hardware.
+- **Deliverables**: Clean consolidated repository tree, automated build check script, single source-of-truth status matrix.
 
-## Detailed Phase Execution Plans
+### Phase 2 (Days 31–60): Working ISO & Install Flow
+- **Goals**: Generate a reproducible bootable ISO image, boot inside QEMU, and execute an automated installation to virtual disk.
+- **Actions**:
+  - Implement Limine/GRUB boot configuration with kernel and initramfs handover.
+  - Implement partition discovery and filesystem formatting in `SigmaOS-installer`.
+  - Assemble squashfs live rootfs in `SigmaOS-live-iso`.
+- **Deliverables**: Bootable ISO artifact, working installer wizard, verified post-install boot path.
 
-### Phase 1: Architecture Freeze & Core Selection (Months 0–2) — ✅ COMPLETED
-- **Goal**: Halt repository sprawl, eliminate duplicate abstractions, establish strict component boundaries, and synchronize documentation into the wiki.
-- **Completed Actions**:
-  - Defined the **6-Tier Canonical Architecture** and identified the **31 Canonical Active Repositories** plus umbrella repositories (`SigmaOS`, `Sigma`).
-  - Merged all pending pull requests (#4349, #4350, #4351) on `SigmaOS`.
-  - Deleted 136 redundant remote development branches; ensured only `main` exists.
-  - Cleared all `.md` and `.txt` files from repository `main` branches and centralized them in `SigmaOS.wiki/docs/imported/`.
-  - Deployed `COMPONENT.toml` contracts and verified deterministic unit test pass rates across all crates.
-- **Principles Applied**: Architecture before features, Gall's Law, KISS, YAGNI, Boy Scout Rule, Optimise for deletion.
-
----
-
-### Phase 2: Bootable Core OS (Months 2–5) — 🚧 ACTIVE MILESTONE
-- **Goal**: Bring the system from firmware handover to a functional, supervised user-space shell in virtual machine (QEMU) and minimal hardware environments.
-- **Required Repositories**:
-  - `SigmaOS-kernel`, `SigmaOS-core`, `SigmaOS-boot`, `SigmaOS-init`, `SigmaOS-service-manager`, `SigmaOS-system`, `Sigma`.
-- **Key Tasks**:
-  - Implement Multiboot2 and UEFI PE/COFF handover protocols in `SigmaOS-boot`.
-  - Wire kernel physical memory (buddy allocator) and virtual memory (4-level paging) initialization paths.
-  - Setup early initramfs archive unpacking and mount orchestration (`/proc`, `/sys`, `/dev`).
-  - Execute `SigmaOS-init` as PID 1 to spawn the service supervisor and allocate tty consoles.
-  - Establish early kernel logging (`klog`) and emergency diagnostic shell.
-- **Exit Criteria**:
-  - SigmaOS builds a bootable ISO that boots cleanly in QEMU without panics.
-  - PID 1 reaps zombie processes and starts supervised background services.
-  - System logs diagnostic boot errors actionably.
-- **Principles Applied**: Bootloader integration, Defensive programming, Fail-fast system, Layered design, Instrumentation, Least astonishment.
+### Phase 3 (Days 61–90): Real Distro Functionality
+- **Goals**: Implement package management transactions, safe update rollbacks, and a functioning Wayland desktop session.
+- **Actions**:
+  - Implement package indexing, dependency resolution, and atomic install/remove in `SigmaOS-package-manager`.
+  - Implement Wayland compositor configuration and session management in `SigmaOS-window-manager` and `SigmaOS-desktop`.
+  - Bundle minimal core applications: terminal, browser, file manager, text editor, settings center.
+- **Deliverables**: First usable distribution release candidate, package update/rollback pipeline, responsive desktop environment.
 
 ---
 
-### Phase 3: Installable System & Package Foundation (Months 5–8)
-- **Goal**: Make SigmaOS installable from live media to disk and manageable via an ACID package manager.
-- **Required Repositories**:
-  - `SigmaOS-installer`, `SigmaOS-live-iso`, `SigmaOS-first-boot`, `SigmaOS-packages`, `SigmaOS-package-manager`, `SigmaOS-apt`, `SigmaOS-dpkg`, `SigmaOS-update`, `SigmaOS-keyring`.
-- **Key Tasks**:
-  - Implement GPT disk partitioning, EFI System Partition (ESP) formatting, and Btrfs/Ext4 filesystem creation in `SigmaOS-installer`.
-  - Build live hybrid ISO media using SquashFS compression and OverlayFS in `SigmaOS-live-iso`.
-  - Create the post-install first-boot setup wizard (user accounts, sudo, timezone, keyboard).
-  - Implement Debian `.deb` archive unpacking and dependency graph solving in `SigmaOS-dpkg` and `SigmaOS-packages`.
-  - Implement atomic A/B root filesystem updates and Btrfs snapshot rollbacks in `SigmaOS-update`.
-- **Exit Criteria**:
-  - Live ISO boots, executes the installer, partitions disk, and writes bootloader.
-  - Installed system boots independently from disk.
-  - Package manager successfully installs, updates, and removes packages with transaction rollback on error.
-- **Principles Applied**: Secure defaults, Software updating program, Stable APIs, Deterministic testing, Inventory integrity.
+## 3. Subsystem Readiness & Open-Source Reference Matrix
+
+To ensure SigmaOS adheres to industry best practices, each subsystem is mapped to proven open-source reference implementations and tracked against objective readiness standards:
+
+| Component Subsystem | Purpose & Scope | Current SigmaOS Status | Proven Upstream Reference | Notes & Requirements |
+|:---|:---|:---:|:---|:---|
+| **Kernel Core** | CPU scheduling, virtual memory, interrupt handling, syscall dispatch | Unit-Tested (`SigmaOS-kernel`) | Linux, Redox, FreeBSD | Preemptive scheduler, buddy allocator, 4-level paging; needs QEMU boot validation |
+| **Bootloader** | Loads kernel and boot configuration from EFI/BIOS | Unit-Tested (`SigmaOS-boot`) | GRUB, Limine, systemd-boot | Standardized multiboot2 and EFI stub loader; requires live ISO integration |
+| **Init & Supervisor** | PID 1 execution, service dependencies, cgroups | Unit-Tested (`SigmaOS-init`, `service-manager`) | systemd, OpenRC, runit | Dependency-ordered service startup, socket activation, watchdog heartbeats |
+| **Filesystem & Storage**| On-disk block layouts, caching, VFS mount trees | Unit-Tested (`SigmaOS-core`, `system`) | ext4, Btrfs, ZFS, OpenZFS | Strict boundary checking, snapshot metadata, atomic write journals |
+| **Installer** | Disk partitioning, bootloader install, user setup | Unit-Tested (`SigmaOS-installer`) | Calamares, Anaconda, Ubiquity | Guided CLI/GUI partition wizard, EFI partition setup, locale config |
+| **Live Media / ISO** | Bootable live demonstration and installation environment | Scaffold (`SigmaOS-live-iso`) | Arch ISO, Fedora Live, Ubuntu Live | ISO 9660 mastering, squashfs live rootfs, RAM overlayfs mount |
+| **Package Manager** | Package installation, dependency SAT solver, rollback | Unit-Tested (`SigmaOS-packages`, `apt`, `dpkg`) | APT, Pacman, DNF, APK | SAT-solver dependency resolution, transactional rollback, keyring validation |
+| **Package Keyring** | Cryptographic package signing and trust verification | Unit-Tested (`SigmaOS-keyring`) | GnuPG, Sequoia PGP, signify | Ed25519 signature checks, key revocation lists, repo trust anchors |
+| **Update Engine** | Automatic updates, delta downloads, rollback | Unit-Tested (`SigmaOS-update`) | OSTree, Snapper, dnf-system-upgrade | Atomic A/B root filesystem updates, health check rollbacks |
+| **Hardware & Drivers** | Device enumeration, GPU/Wi-Fi/audio drivers | Unit-Tested (`SigmaOS-hardware`, `drivers`) | Linux Drivers, Mesa, PipeWire | PCI enumeration, USB-HID, DRM/KMS acceleration, ALSA/PipeWire routing |
+| **Display & Session** | Wayland display manager, PAM authentication, seats | Unit-Tested (`SigmaOS-display-manager`, `session`) | SDDM, LightDM, GDM, greetd | PAM integration, session environment injection, seat assignment |
+| **Desktop Shell** | Compositor, tiling/floating window manager, panel | Unit-Tested (`SigmaOS-desktop`, `wm`, `panel`) | Cinnamon, Hyprland, XFCE, wlroots | Wayland compositor, panel taskbar, applets, keyboard shortcuts |
+| **Application Center** | Curated catalog, AppStream metadata, store GUI | Unit-Tested (`SigmaOS-app-center`, `launcher`) | GNOME Software, Discover, mintinstall | Fuzzy application search, AppStream metadata parser, category filters |
+| **Security & Policy** | Capabilities, sandboxing, packet filtering firewall | Unit-Tested (`SigmaOS-security`, `policy`, `firewall`)| SELinux, AppArmor, nftables | nftables-based zone firewall, Landlock sandboxing, capability tokens |
 
 ---
 
-### Phase 4: Desktop Shell & System Usability (Months 8–11)
-- **Goal**: Deliver a fluid, cohesive, elementary/Omarchy-inspired Wayland desktop environment suitable for daily productivity.
-- **Required Repositories**:
-  - `SigmaOS-display-manager`, `SigmaOS-session-manager`, `SigmaOS-desktop`, `SigmaOS-window-manager`, `SigmaOS-panel`, `SigmaOS-launcher`, `SigmaOS-settings`, `SigmaOS-theme`, `SigmaOS-notification`.
-- **Key Tasks**:
-  - Implement Wayland login greeter with PAM authentication in `SigmaOS-display-manager`.
-  - Coordinate XDG session lifecycle and autostart entries in `SigmaOS-session-manager`.
-  - Implement fluid Wayland tiling and floating window layout management in `SigmaOS-window-manager`.
-  - Deliver desktop top panel with application launcher, window switcher, system tray, and status indicators.
-  - Build keyboard-driven application launcher (`Super + Space`) indexing desktop files.
-  - Implement unified system settings control center (Display, Audio, Wi-Fi, Users).
-  - Enforce light/dark elementary-style styling tokens and typography in `SigmaOS-theme`.
-- **Exit Criteria**:
-  - User can log in graphically, launch applications, switch workspaces, adjust system settings, and receive desktop notifications without touching the command line.
-- **Principles Applied**: Usability, Discoverability, Separation of concerns, Encapsulation, Least astonishment, Safe concurrency.
+## 4. Minimum Viable Distro (MVD) Milestone Checklist
 
----
+SigmaOS is recognized as a complete operating system distribution when the following end-to-end criteria are satisfied on a clean test machine:
 
-### Phase 5: Hardware, Network & OS Compatibility (Months 10–14)
-- **Goal**: Ensure reliable operation on real consumer hardware and provide compatibility bridges for mainstream Linux ecosystems.
-- **Required Repositories**:
-  - `SigmaOS-hardware`, `SigmaOS-drivers`, `SigmaOS-firewall`, `SigmaOS-security`.
-- **Key Tasks**:
-  - Automated hardware discovery via udev and sysfs in `SigmaOS-hardware`.
-  - GPU hardware acceleration drivers (AMD, Intel, Nvidia Prime) and display scaling.
-  - NetworkManager integration, Wi-Fi configuration, and Bluetooth pairing.
-  - Low-latency PipeWire / WirePlumber audio stack configuration.
-  - Laptop power profiles, battery conservation, and ACPI suspend-to-RAM support.
-  - Compatibility adapters for Debian/Ubuntu, Arch, and Linux Mint package flows.
-- **Exit Criteria**:
-  - Tested and operational on standard x86_64 and AArch64 hardware platforms.
-  - Audio playback, network connectivity, and external displays work out of the box.
-- **Principles Applied**: Portability, Direct device control, Modularity, Low-level control, Open standards and interoperability.
-
----
-
-### Phase 6: App Ecosystem & Curated Productivity (Months 12–16)
-- **Goal**: Provide a complete, cohesive suite of native applications for general users and developers.
-- **Required Repositories**:
-  - `SigmaOS-app-center`, `SigmaOS-apps`.
-- **Key Tasks**:
-  - Curated Software Center with one-click package and Flatpak installations.
-  - High-performance GPU-accelerated terminal emulator (`foot`, `ghostty`, `alacritty`).
-  - Native distraction-free text editor with syntax highlighting.
-  - Fast, responsive desktop file manager with directory search and bookmarks.
-  - BetterOffice / GenOffice document suite integration (Markdown, PDF, Documents, Spreadsheets).
-  - Media player with hardware-accelerated video playback and PipeWire audio.
-- **Exit Criteria**:
-  - Out of the box, users can browse the web, edit documents, manage files, play media, and install new software.
-- **Principles Applied**: User freedom and control, Software support program, Composition over inheritance, Stable public interfaces.
-
----
-
-### Phase 7: Security, Trust & Release Maturity (Months 15–18)
-- **Goal**: Harden the entire platform into a trustworthy, verified, reproducible operating system ready for enterprise and LTS release.
-- **Required Repositories**:
-  - `SigmaOS-security`, `SigmaOS-policy`, `SigmaOS-keyring`.
-- **Key Tasks**:
-  - Cryptographic package signing and repository verification using Ed25519 and GPG.
-  - UEFI Secure Boot chain validation from shim to kernel.
-  - Fine-grained capability tokens and Landlock/seccomp sandboxing for all userland daemons.
-  - Default-deny firewall policies with zone-based connection tracking.
-  - Reproducible build pipelines and automated cross-repo integration smoke testing.
-  - Long Term Support (LTS) release branch freeze and maintenance guidelines.
-- **Exit Criteria**:
-  - Zero unverified software can be executed by default.
-  - Automated CI verifies reproducible release artifacts.
-  - Public security disclosure policy and vulnerability response SLAs active.
-- **Principles Applied**: Secure defaults, Fail-fast, Memory safety, Process isolation, Security by design, Deterministic testing.
-
----
-
-## Release Milestones Summary
-
-| Milestone | Target Horizon | Primary Deliverable | Validation Gate |
-|:---|:---:|:---|:---|
-| **Alpha (v0.1)** | Month 2 | Scaffolded 6-tier architecture, contracts, unit tests passing. | `cargo check` and `cargo test` 100% pass across all 31 repos. [✅ COMPLETED] |
-| **Alpha (v0.2)** | Month 5 | Bootable ISO image running in QEMU with PID 1 and service manager. | QEMU boot smoke test succeeds without kernel panic. |
-| **Beta (v0.5)** | Month 8 | Installable OS with working disk partitioning and package manager. | Clean install from ISO to virtual disk; post-install boot succeeds. |
-| **Beta (v0.8)** | Month 11 | Wayland desktop shell, panel, launcher, theme, and settings GUI. | Graphical login and multi-workspace desktop session stable. |
-| **Release Candidate (RC)** | Month 14 | Hardware drivers, audio, Wi-Fi, and package compatibility layer. | Hardware validation across mainstream laptops and desktops. |
-| **General Availability (v1.0 LTS)** | Month 18 | Production-hardened desktop distro with curated app ecosystem. | Full security audit, signed releases, reproducible builds. |
+- [ ] **Clean Boot**: Boots from live ISO on `x86_64` hardware (UEFI and BIOS) into a functional live environment.
+- [ ] **Clean Install**: Unattended or guided installer formats disk, installs system packages, configures bootloader, and reboots.
+- [ ] **First Boot**: Boots from target storage into a login greeter or interactive shell without installation media.
+- [ ] **Service Orchestration**: PID 1 starts core system daemons, mounts filesystems, and configures networking.
+- [ ] **Network Connectivity**: Obtains IP address via DHCP over wired/wireless interfaces and completes outbound requests.
+- [ ] **Package Management**: Installs, queries, updates, and removes packages from a signed repository with dependency validation.
+- [ ] **Desktop Usability**: Launches Wayland display session; renders panel, application launcher, and runs core applications.
+- [ ] **Atomic Rollback**: Recovers cleanly from a simulated package failure or aborted kernel update.
+- [ ] **Self-Documented**: Clean installation and troubleshooting guides available in wiki without requiring code inspection.
