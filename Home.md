@@ -1,7 +1,9 @@
 # SigmaOS
 
-> **A Principled, Sovereign, Modular Operating System & Elementary Linux Distribution Platform in Rust.**  
+> **A Principled, Sovereign, Modular Operating System & Linux Distribution Platform in Rust.**  
 > Built on a layered microkernel design, strict component contracts, deterministic testing, and curated desktop ergonomics. Free and Open Source Software (FOSS), developed in the open.
+>
+> **Status (2026-11-04)**: 34/34 canonical repos synced ✅ · 477 total repos on GitHub · Wiki cleaned & updated
 
 Welcome to the **SigmaOS Wiki**, the central architectural and operational documentation repository for SigmaOS. This wiki defines the canonical architecture, engineering principles, component registry, and ecosystem roadmap governing all repositories.
 
@@ -12,7 +14,7 @@ Welcome to the **SigmaOS Wiki**, the central architectural and operational docum
 SigmaOS is designed as a production-grade, maintainable Linux distribution platform and sovereign operating system stack. Rather than expanding an unmaintainable sprawl of disconnected repositories, SigmaOS is structured around:
 
 1. **One Canonical Architecture**: A strictly enforced 6-tier architecture where dependencies flow strictly downward.
-2. **Strict Component Boundaries**: A focused set of **30 canonical active repositories**, each with explicit `COMPONENT.toml` contracts, zero unmanaged cross-dependencies, and independent verification suites.
+2. **Strict Component Boundaries**: A focused set of **34 canonical active repositories** (Tier 0–5), each with explicit `COMPONENT.toml` contracts, zero unmanaged cross-dependencies, and independent verification suites — plus 439 ecosystem repositories covering the full Linux Mint & Omarchy-inspired component landscape.
 3. **Principled Engineering**: Rigorous adherence to systems design patterns — separation of mechanism and policy, memory safety, minimal kernel philosophy, fail-fast validation, and Arrange-Act-Assert deterministic testing.
 4. **Elementary & Omarchy Inspired Ergonomics**: Combining the reliability of Debian/Ubuntu package workflows, the simplicity of Arch, the polished out-of-the-box user experience of ElementaryOS and Linux Mint, and the modern keyboard-centric fluidity of Omarchy.
 
