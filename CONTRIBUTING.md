@@ -1,50 +1,58 @@
-# Contributing to SigmaOS
+# SigmaOS Contributing Guidelines & Cadence-Based Engineering Program
 
-Thank you for contributing to SigmaOS. To ensure code quality, deterministic safety, and auditable progress from component prototypes to a fully verified operating system, all contributions must adhere to the engineering cadence, component rules, and verification standards below.
+SigmaOS is an experimental Rust operating system with kernel, userspace, desktop,
+packaging, and tooling components. Our primary engineering philosophy requires
+**proof of behavior**, not aspirational feature claims. Code presence and unit
+tests alone do not establish a bootable, installable OS.
 
----
+All contributions follow a structured periodic engineering cadence and strict
+repository rules designed to turn isolated components—especially the thread
+manager and scheduler—into verified, reviewable pull requests.
 
 ## Engineering Cadence
 
-SigmaOS follows a structured engineering cadence to convert broad roadmap goals into narrow, reviewable pull requests with honest capability status updates.
-
-| Cadence Period | Subsystem Task Focus | OS-Wide Maintenance Task | Required PR Output |
+| Period | Thread manager / scheduler work | OS-wide maintenance | Required PR output |
 |---|---|---|---|
-| **Daily** | Triage subsystem bugs, race conditions, lock-order warnings, and test regressions. | Triage CI failures, build breakages, toolchain updates, and documentation drift. | Bug reports or small bug-fix PRs. |
-| **Weekly** | Implement one focused subsystem behavior (e.g., run queue ordering, preemption, signal mask, wait channel wake). | Toolchain updates, lint/clippy cleanup, test-suite maintenance and repair. | One tightly-scoped PR per change. |
-| **Biweekly** | Cross-subsystem integration testing (threads with signals, FDs, IPC, timers, exit coordination). | Component status audit: update `FEATURE_STATUS.toml` and documentation with verified test evidence. | Status update + integration test evidence PR. |
-| **Monthly** | Subsystem benchmarks, lock contention analysis, starvation audit, deadlock and fuzz testing. | Release-candidate build, ISO smoke testing, installer and recovery path verification. | Release-readiness & bench audit PR. |
-| **Quarterly** | Architecture review against Linux/BSD OS paradigms; remove dead code and duplicate plans. | Roadmap consolidation, security review, API stability audit, contributor survey. | Architecture RFC + cleanup PRs. |
+| Daily | Triage scheduler bugs, flaky tests, lock-order warnings, and regression reports | Triage CI failures, build breakage, security advisories, and documentation drift | Bug reports or small fix PRs |
+| Weekly | Implement one scheduler behavior: run queue, preemption, priority, affinity, or wait queue | Dependency/toolchain updates, lint cleanup, test-suite repair | One scoped PR per change |
+| Biweekly | Integration test: threads with signals, FDs, IPC, timers, and process exit | Component status audit: update `FEATURE_STATUS.toml` and docs with evidence | Status + test-evidence PR |
+| Monthly | Scheduler benchmark, contention test, starvation audit, deadlock/fuzz review | Release-candidate build, ISO smoke test, installer/update recovery test | Release-readiness PR |
+| Quarterly | Scheduler architecture review against Linux/BSD patterns; remove dead code and duplicated plans | Roadmap consolidation, security review, API stability review, contributor survey | Architecture RFC + cleanup PRs |
 
----
-
-## Repository Component Rules
+## Component Rules
 
 ### Code Rules
 
-1. **Scope**: One logical subsystem change per pull request.
-2. **Documentation**: No new public API without complete rustdoc comments, usage examples, and a capability status entry.
-3. **Unsafe Rust**: No `unsafe` block or function without a formal safety comment explaining memory layout, invariants, aliasing guarantees, lifetime bounds, and panic safety.
-4. **Lock Ordering**: Every lock acquisition must have a documented lock hierarchy order to prevent deadlocks.
-5. **Bounded Execution**: No unbounded dynamic heap allocations, recursion, or infinite loops in kernel context.
-6. **Timeouts**: Every blocking operation (wait queues, channels, syscalls) must support an explicit timeout or cancel/wakeup path.
-7. **Error Handling**: Every error must be explicitly handled or documented as a fatal panic condition.
-8. **Runtime Evidence**: No feature may be claimed as "Complete" or "Integrated" until connected to the runtime boot/execution path and verified by test evidence.
+- **Single subsystem scope**: Exactly one logical subsystem change per PR.
+- **Documentation & tests for public API**: No new public API without full
+  documentation, tests, and a capability-status update.
+- **`unsafe` Rust justification**: No `unsafe` Rust without an explicit safety
+  comment detailing invariants, aliasing, lifetime guarantees, and panic behavior.
+- **Documented lock ordering**: Every lock acquisition must document the global
+  lock hierarchy to prevent deadlocks.
+- **Bounded execution**: No unbounded allocation, recursion, or infinite loops
+  in kernel context.
+- **Explicit wakeups**: Every blocking operation must have an explicit timeout or
+  lost-wakeup-safe wake path.
+- **Explicit error handling**: Every error must be explicitly handled or documented
+  as fatal with justification.
+- **Proof of behavior**: No feature is considered "complete" until it is connected
+  to the runtime execution path and validated.
 
 ### Testing Rules
 
-- **Unit Tests**: Pure logic, data structure transitions, and algorithm state machines must be covered by unit tests.
-- **Integration Tests**: Cross-subsystem interactions (e.g., process exit reaping threads and closing FDs) require integration tests.
-- **Stress & Concurrency Tests**: Multi-threaded, lock-contention, and wait-channel race conditions require stress tests.
-- **Fuzzing**: Parsers, syscall dispatch, filesystem paths, and network packet handlers must have fuzz tests.
-- **Boot Smoke Tests**: Kernel-facing changes must pass QEMU or bare-metal boot smoke verification.
-- **Regression Tests**: Every bug fix PR must attach a regression test proving the bug cannot recur.
+- **Unit tests**: Pure logic, data structures, state transitions, and arithmetic.
+- **Integration tests**: Cross-subsystem interactions (e.g., threads with IPC,
+  signals, timers, and file descriptors).
+- **Stress tests**: Multi-threaded concurrency, contention, and race conditions.
+- **Fuzz tests**: Parsers, system call arguments, filesystem paths, and network packets.
+- **Boot smoke tests**: Mandatory for kernel, memory, dispatcher, interrupt, and
+  scheduler changes.
+- **Regression tests**: Mandatory test attached to every bug fix.
 
----
+### Verification Gate
 
-## Verification Standards
-
-Before submitting any Pull Request, every contributor must execute and include the output of the standard verification suite:
+Every pull request must pass the standard verification block:
 
 ```bash
 cargo fmt --check
@@ -54,12 +62,36 @@ cargo test --lib
 ./run_sigma_tests.sh
 ```
 
----
+### Documentation Rules
 
-## Security & Governance Rules
+- Update `FEATURE_STATUS.toml` whenever implementation status changes.
+- Distinguish explicit statuses: `modeled`, `unit-tested`, `integrated`,
+  `hardware-tested`, and `release-ready`.
+- Subsystem documentation must list: purpose, public API, dependencies, limitations,
+  tests, and known gaps.
+- No roadmap claim may state "complete" without a linked PR and verification evidence.
 
-- **Threat Modeling**: Perform threat modeling on all syscall boundaries, IPC channels, driver interfaces, and user input parsers.
-- **Input Validation**: Enforce strict length, boundary, pointer, path, and flag checks at all user-kernel boundaries.
-- **Least Privilege**: Default to least privilege across all processes, capabilities, and file permissions.
-- **Fail Closed**: Security and capability checks must fail closed upon error or ambiguous input.
-- **Review Requirement**: High-impact subsystems (scheduler, memory management, syscalls, security, IPC, drivers) require review from two maintainers.
+### Security Rules
+
+- Threat-model every new system call, IPC channel, driver interface, and parser.
+- Validate all user-supplied lengths, pointers, paths, and flags at the subsystem boundary.
+- Apply least privilege by default across all capability checks.
+- Fail closed on ambiguous permission or capability evaluations.
+- Require a second reviewer (`needs-second-reviewer`) for security-sensitive subsystems:
+  scheduler, memory, drivers, cryptography, IPC, and syscall dispatch.
+
+## Repository Governance & Labels
+
+### PR Labels
+- Area: `area:thread-manager`, `area:scheduler`, `area:kernel`, `area:security`
+- Kind: `kind:feature`, `kind:bug`, `kind:test`, `kind:docs`
+- Status: `status:modeled`, `status:unit-tested`, `status:integrated`, `status:hardware-tested`
+- Review: `needs-second-reviewer`
+
+### Merge Policy
+- One maintainer approval required for general changes.
+- Two approvals mandatory for scheduler, memory, syscall, driver, security, or
+  boot-path modifications.
+- Continuous Integration must be completely green.
+- No direct commits to `main`; all changes arrive through verified pull requests.
+- Every merged PR must update tests, documentation, or `FEATURE_STATUS.toml`.

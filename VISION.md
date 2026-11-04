@@ -1,27 +1,19 @@
-# SigmaOS Strategic Vision & System Target
+# SigmaOS Strategic Vision: The Memory-Safe Agent-Native Operating System
 
-## Executive Overview
-SigmaOS is a general-purpose, pure Rust operating system built around a clear strategic wedge: delivering a memory-safe kernel and userland with atomic, rollbackable updates, capability-based security by default, and continuous AI-agent maintainability under strict human governance.
+## Mission Statement
+SigmaOS provides a memory-safe, capability-hardened, and atomically updateable operating system architected for modern computing environments and maintained through disciplined human-supervised AI engineering loops.
 
----
+## Reality Check
+Rather than chasing superficial 100% parity claims against legacy operating systems with decades of developer-hours, SigmaOS wins by relentlessly optimizing and hardening a focused strategic wedge.
 
-## 1. System Target & Target Profile
-SigmaOS explicitly avoids attempting unachievable universal parity with legacy operating systems like Linux or FreeBSD. Instead, SigmaOS targets:
+## Wedge Strategy: The 4 Strategic Wedge Pillars
+1. **End-to-End Memory Safety:** Microkernel and essential userland built in Rust, eliminating entire classes of memory vulnerabilities.
+2. **Atomic Generational Updates & Rollback:** Bulletproof atomic rootfs updates and instant rollbacks by default.
+3. **Capability-Based Sandboxing:** Least privilege by default utilizing capability concepts from OpenBSD (`pledge`/`unveil`), FreeBSD Capsicum, and Linux Landlock.
+4. **Agent-Native Maintenance Architecture:** Fully machine-readable status, standardized runbooks, strict verification gates, and continuous fuzzing.
 
-1. **Memory-Safe Foundation:** Pure Rust kernel and userland primitives eliminating memory-safety vulnerability classes.
-2. **Atomic & Rollbackable System Updates:** Generation-based, crash-consistent image and package updates (inspired by NixOS and Silverblue) with single-command instant rollback.
-3. **Capability-Based Security by Default:** Granular principle of least privilege utilizing `pledge`/`unveil`, Capsicum, Landlock, W^X, and KARL execution models.
-4. **AI-Agent Safe Operating Model:** Machine-readable system interfaces (`FEATURE_STATUS.toml`, `CAPABILITY_MATRIX.toml`), least-privilege scoping, and strict test gates.
-
----
-
-## 2. Licensing Policy & Borrowing Rules
-- **Permissive Core:** SigmaOS core kernel, system libraries, and userland are licensed under dual MIT/Apache-2.0 or BSD-3-Clause licenses.
-- **Cleanroom Implementation:** Architectural patterns learned from GPL-licensed systems (Linux, GNOME) are analyzed for design principles and re-implemented in cleanroom Rust without copying GPL source code.
-- **Permissive Reuse:** BSD, MIT, and Apache-licensed source code may be reused directly with required copyright attributions.
-
----
-
-## 3. Core Wedge Strategy
-- Finish the core wedge end-to-end (QEMU boot → bare-metal boot → atomic update → capability sandbox) before expanding surface area.
-- All feature completion claims are strictly evidence-based, backed by verifiable CI execution logs.
+## Phased Milestones
+- **Phase 0 (Ground Truth):** QEMU multi-architecture serial boot verification, evidence-linked status files, and documentation consolidation.
+- **Phase 1 (Hardware Boot):** Low-level CPU/MMIO transitions, VirtIO networking, ACPI AML parser, dynamic ELF loading, and real hardware validation.
+- **Phase 2 (Daily Usability):** DRM/KMS graphics pipeline, crash-consistent filesystems, signed package repositories, and daily dogfooding.
+- **Phase 3 (Wedge Supremacy):** Public comparative benchmark scoreboards, continuous syzkaller-style kernel fuzzing, and reproducible builds.

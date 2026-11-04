@@ -1,18 +1,45 @@
-# AGENTS.md - Instructions for Autonomous Agents Working on SigmaOS
+# SigmaOS AI Agent & Contributor Instructions
 
-Welcome to SigmaOS. As an automated engineering agent, you are responsible for maintaining high code quality, deterministic safety, and auditable status tracking across the repository.
+## Repository Philosophy
 
----
+SigmaOS is an experimental Rust operating system. Unit-tested subsystems are not
+proof of a bootable, installable OS. AI agents and contributors must prioritize
+**proof of behavior**, runtime integration, and reviewable pull requests rather
+than speculative or unverified feature claims.
 
-## Operating Directives for Agents
+## Engineering Cadence
 
-### 1. Scope & Plan Execution
-- Keep PRs focused on a single subsystem boundary or task.
-- Before making changes, formulate a plan and request plan review.
-- Always verify changes after modifying files using read-only tools or test runs.
+| Period | Thread manager / scheduler work | OS-wide maintenance | Required PR output |
+|---|---|---|---|
+| Daily | Triage scheduler bugs, flaky tests, lock-order warnings, and regression reports | Triage CI failures, build breakage, security advisories, and documentation drift | Bug reports or small fix PRs |
+| Weekly | Implement one scheduler behavior: run queue, preemption, priority, affinity, or wait queue | Dependency/toolchain updates, lint cleanup, test-suite repair | One scoped PR per change |
+| Biweekly | Integration test: threads with signals, FDs, IPC, timers, and process exit | Component status audit: update `FEATURE_STATUS.toml` and docs with evidence | Status + test-evidence PR |
+| Monthly | Scheduler benchmark, contention test, starvation audit, deadlock/fuzz review | Release-candidate build, ISO smoke test, installer/update recovery test | Release-readiness PR |
+| Quarterly | Scheduler architecture review against Linux/BSD patterns; remove dead code and duplicated plans | Roadmap consolidation, security review, API stability review, contributor survey | Architecture RFC + cleanup PRs |
 
-### 2. Mandatory Verification Suite
-Every change must pass the standard verification suite. Always run:
+## Enforceable Repository Rules
+
+### Code Rules
+- One logical subsystem change per pull request.
+- No new public API without documentation, tests, and a capability-status update.
+- No `unsafe` Rust without an explicit safety comment explaining invariants, aliasing,
+  lifetime, and panic behavior.
+- Every lock acquisition must have a documented lock order.
+- No unbounded allocation, recursion, or loops in kernel context.
+- Every blocking operation must have a timeout or explicit wakeup path.
+- Every error must be handled or explicitly documented as fatal.
+- No feature is complete until it is connected to the runtime path and verified.
+
+### Testing Rules
+- Unit tests for pure logic.
+- Integration tests for cross-subsystem behavior.
+- Stress tests for concurrency and synchronization.
+- Fuzz tests for parsers, syscall inputs, filesystem paths, and network packets.
+- Boot smoke tests for kernel-facing changes.
+- Regression test attached to every fixed bug.
+
+### Verification Gate
+Before opening or proposing a PR, run and verify:
 
 ```bash
 cargo fmt --check
@@ -22,17 +49,22 @@ cargo test --lib
 ./run_sigma_tests.sh
 ```
 
-For subsystem-specific unit tests (e.g. Thread Manager):
-```bash
-rustc --test src/kernel/thread.rs --edition=2021 -o /tmp/test_thread && /tmp/test_thread
-```
+### Documentation Rules
+- Update `FEATURE_STATUS.toml` whenever implementation status changes.
+- Distinguish `modeled`, `unit-tested`, `integrated`, `hardware-tested`, and `release-ready`.
+- Every subsystem page must list: purpose, public API, dependencies, limitations, tests, and known gaps.
+- No roadmap claim may say "complete" without a linked PR and verification evidence.
 
-### 3. Documentation & Status Honesty
-- Do not claim a subsystem or feature is "bootable" or "release-ready" if it is only unit-tested or modeled.
-- Always update `FEATURE_STATUS.toml` when subsystem status or test evidence changes.
-- Ensure documentation files in `docs/` or `wiki/` are force-added with `git add -f` if required by repository `.gitignore` patterns.
+### Security Rules
+- Threat-model every new syscall, IPC channel, driver interface, and parser.
+- Validate all user-supplied lengths, pointers, paths, and flags at the boundary.
+- Apply least privilege by default.
+- Fail closed on ambiguous permission or capability checks.
+- Require a second reviewer for security-sensitive changes: scheduler, memory,
+  drivers, crypto, IPC, and syscall dispatch.
 
-### 4. Safety & Coding Constraints
-- Document all `unsafe` Rust code blocks with explicit safety invariant comments.
-- Track lock ordering to prevent deadlocks.
-- Ensure all allocation and loop bounds in kernel context are bounded.
+## Pull Request Guidelines
+- Always use the `.github/PULL_REQUEST_TEMPLATE.md` format.
+- Use explicit labels: `area:thread-manager`, `area:scheduler`, `area:kernel`,
+  `area:security`, `status:modeled`, `status:unit-tested`, `status:integrated`,
+  `status:hardware-tested`, `needs-second-reviewer`.
