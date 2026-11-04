@@ -1,0 +1,136 @@
+================================================================================
+SigmaOS PoC Component Repositories - File Paths Reference
+================================================================================
+
+SCAFFOLD ROOT DIRECTORY:
+/tmp/sigmaos-scaffold/
+
+MANIFEST & DOCUMENTATION:
+/home/aaryansinghchauhan/SigmaOS/.agents/tasks/poc-repos-created.json
+/home/aaryansinghchauhan/SigmaOS/.agents/tasks/SCAFFOLD_REVIEW.md
+/tmp/sigmaos-scaffold/INDEX.md
+/tmp/sigmaos-scaffold/SCAFFOLD_SUMMARY.md
+/tmp/sigmaos-scaffold/SCAFFOLD_PATHS.txt (this file)
+
+================================================================================
+INDIVIDUAL REPOSITORY PATHS
+================================================================================
+
+1. SigmaOS-kernel (Rust, Foundational)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-kernel
+   README: /tmp/sigmaos-scaffold/SigmaOS-kernel/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-kernel/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-kernel/CONTRIBUTE.md
+   
+2. SigmaOS-filesystem (Rust, depends on kernel)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-filesystem
+   README: /tmp/sigmaos-scaffold/SigmaOS-filesystem/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-filesystem/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-filesystem/CONTRIBUTE.md
+
+3. SigmaOS-network (Rust, depends on kernel)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-network
+   README: /tmp/sigmaos-scaffold/SigmaOS-network/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-network/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-network/CONTRIBUTE.md
+
+4. SigmaOS-security (Rust, depends on kernel, SECURITY-CRITICAL)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-security
+   README: /tmp/sigmaos-scaffold/SigmaOS-security/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-security/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-security/CONTRIBUTE.md
+
+5. SigmaOS-system (Rust, depends on kernel + security)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-system
+   README: /tmp/sigmaos-scaffold/SigmaOS-system/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-system/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-system/CONTRIBUTE.md
+   Binaries: /tmp/sigmaos-scaffold/SigmaOS-system/src/bin/
+
+6. SigmaOS-desktop-library (Rust, Foundational for desktop)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-desktop-library
+   README: /tmp/sigmaos-scaffold/SigmaOS-desktop-library/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-desktop-library/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-desktop-library/CONTRIBUTE.md
+
+7. SigmaOS-desktop-environment (Rust, depends on lib + system)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-desktop-environment
+   README: /tmp/sigmaos-scaffold/SigmaOS-desktop-environment/README.md
+   Build: /tmp/sigmaos-scaffold/SigmaOS-desktop-environment/Cargo.toml
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-desktop-environment/CONTRIBUTE.md
+
+8. SigmaOS-common (Shell, depends on security)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-common
+   README: /tmp/sigmaos-scaffold/SigmaOS-common/README.md
+   Scripts: /tmp/sigmaos-scaffold/SigmaOS-common/scripts/
+   PolicyKit: /tmp/sigmaos-scaffold/SigmaOS-common/policykit/
+   Config: /tmp/sigmaos-scaffold/SigmaOS-common/config/
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-common/CONTRIBUTE.md
+
+9. SigmaOS-theme-y (CSS/SVG, depends on desktop-env)
+   Path: /tmp/sigmaos-scaffold/SigmaOS-theme-y
+   README: /tmp/sigmaos-scaffold/SigmaOS-theme-y/README.md
+   Colors: /tmp/sigmaos-scaffold/SigmaOS-theme-y/colors/
+   Icons: /tmp/sigmaos-scaffold/SigmaOS-theme-y/icons/
+   Fonts: /tmp/sigmaos-scaffold/SigmaOS-theme-y/fonts/
+   Decorations: /tmp/sigmaos-scaffold/SigmaOS-theme-y/decorations/
+   Contrib: /tmp/sigmaos-scaffold/SigmaOS-theme-y/CONTRIBUTE.md
+
+10. SigmaOS-software-manager (Python, depends on lib + system)
+    Path: /tmp/sigmaos-scaffold/SigmaOS-software-manager
+    README: /tmp/sigmaos-scaffold/SigmaOS-software-manager/README.md
+    Store: /tmp/sigmaos-scaffold/SigmaOS-software-manager/store/
+    Install: /tmp/sigmaos-scaffold/SigmaOS-software-manager/install/
+    Update: /tmp/sigmaos-scaffold/SigmaOS-software-manager/update/
+    Config: /tmp/sigmaos-scaffold/SigmaOS-software-manager/config/
+    Scripts: /tmp/sigmaos-scaffold/SigmaOS-software-manager/scripts/
+    Contrib: /tmp/sigmaos-scaffold/SigmaOS-software-manager/CONTRIBUTE.md
+
+================================================================================
+COMMON FILES IN EACH REPO
+================================================================================
+
+Every repository contains:
+- README.md                  (Component description, API, boundaries)
+- CONTRIBUTE.md             (Contribution guidelines)
+- LICENSE                   (GPL-2.0)
+- .gitignore               (Language-specific)
+- .github/workflows/ci.yml (GitHub Actions CI/CD)
+- Cargo.toml/package.json/setup.py (Dependency mgmt)
+- src/                     (Source skeleton)
+
+================================================================================
+QUICK COMMANDS
+================================================================================
+
+View all scaffolded repos:
+ls -1 /tmp/sigmaos-scaffold/
+
+Read manifest:
+cat /home/aaryansinghchauhan/SigmaOS/.agents/tasks/poc-repos-created.json
+
+View dependency graph:
+cat /home/aaryansinghchauhan/SigmaOS/.agents/tasks/SCAFFOLD_REVIEW.md
+
+Quick validation:
+find /tmp/sigmaos-scaffold -name "README.md" | wc -l   # Should be 10
+find /tmp/sigmaos-scaffold -name "Cargo.toml" | wc -l  # Should be 7 (Rust)
+find /tmp/sigmaos-scaffold -name "LICENSE" | wc -l     # Should be 10
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Review the manifests and indexes above
+2. Examine individual READMEs for accuracy
+3. Verify API contracts in each README
+4. Check dependency declarations
+5. Confirm CI/CD workflows are appropriate
+6. Once approved, proceed to GitHub publication phase
+
+Status: ✅ READY FOR REVIEW
+
+All 10 repositories are scaffolded with complete documentation and ready
+for local review before GitHub publication.
+
+================================================================================

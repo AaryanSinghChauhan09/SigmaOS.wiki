@@ -1,6 +1,6 @@
 # Components Registry
 
-This document serves as the canonical registry for the **31 Canonical Active Repositories** in the SigmaOS operating system platform.
+This document serves as the canonical registry for the **Canonical Repositories** in the SigmaOS operating system platform.
 
 The system is structured in a strict **6-Tier Architecture** (see [Architecture](Architecture.md)). Every active repository belongs to exactly one tier, adheres to a declarative `COMPONENT.toml` contract, and depends strictly on lower tiers.
 
@@ -8,6 +8,15 @@ The system is structured in a strict **6-Tier Architecture** (see [Architecture]
 > - **Alpha**: Repository fully scaffolded, typed `COMPONENT.toml` contract validated, zero compiler warnings/errors under `cargo check`, comprehensive unit test suites passing deterministically.
 > - **Beta**: Integrated across tiers, IPC/socket activation operational, automated end-to-end integration tests active.
 > - **Stable**: Shipped on production live ISO releases, ABI freeze, long-term support (LTS).
+
+---
+
+## Umbrella & Foundation Repositories
+
+| Repository | Description | Maturity | License | Key Crates / Modules | Tests |
+|:---|:---|:---:|:---:|:---|:---:|
+| [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) | Main canonical umbrella repository linking the complete 6-tier architecture, system synthesis, and 1,600+ classified components. | Alpha | MIT | `sigmaos` (core, distro, media, runtime, system, virt) | Verified (`cargo check --lib`) |
+| [Sigma](https://github.com/AaryanSinghChauhan09/SigmaOS-main) | System foundation & adjustments inspired by Linux Mint `mintsystem` and Omarchy Linux (CPU governors, sysctl memory tuning, desktop personas). | Alpha | GPL-3.0-or-later | `sigma_system`, `sigma_adjustments`, `sigma_bootloader`, `sigma_display`, `sigma_drivers`, `sigma_kernel`, `sigma_persona`, `sigma_power` | Passing (2/2) |
 
 ---
 
