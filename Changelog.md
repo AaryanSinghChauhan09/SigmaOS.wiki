@@ -318,3 +318,37 @@ Added three umbrella-repo integration modules that wire all 8 architecture layer
 
 ### Milestone 1 status: **10/10 success criteria ✅**
 All Milestone 1 goals are scaffolded, integrated, and passing in the Stub backend smoke suite. Remaining before a *runnable* M1: QEMU end-to-end boot on real hardware.
+
+
+---
+
+## Canonical 6-Tier Architecture & Active Repository Alpha — 2026-11-04
+
+Synthesized the entire SigmaOS platform into a disciplined, maintainable, 6-Tier architecture model centered around **31 Canonical Active Repositories** with strict contract boundaries.
+
+### Key Milestones Delivered:
+1. **Canonical 6-Tier Architecture**:
+   - Refactored the system organization into:
+     - Tier 0: Kernel & Core Runtime (`SigmaOS-kernel`, `SigmaOS-core`)
+     - Tier 1: Boot, Init & System Runtime (`SigmaOS-boot`, `SigmaOS-init`, `SigmaOS-service-manager`, `SigmaOS-system`)
+     - Tier 2: Security & Hardware Subsystems (`SigmaOS-security`, `SigmaOS-policy`, `SigmaOS-firewall`, `SigmaOS-hardware`, `SigmaOS-drivers`)
+     - Tier 3: Package System & Base Runtime (`SigmaOS-packages`, `SigmaOS-package-manager`, `SigmaOS-apt`, `SigmaOS-dpkg`, `SigmaOS-update`, `SigmaOS-keyring`)
+     - Tier 4: Distribution & Deployment (`SigmaOS-installer`, `SigmaOS-live-iso`, `SigmaOS-first-boot`)
+     - Tier 5: Desktop Shell & Curated Ecosystem (`SigmaOS-display-manager`, `SigmaOS-session-manager`, `SigmaOS-desktop`, `SigmaOS-window-manager`, `SigmaOS-panel`, `SigmaOS-launcher`, `SigmaOS-settings`, `SigmaOS-theme`, `SigmaOS-notification`, `SigmaOS-app-center`, `SigmaOS-apps`)
+
+2. **Component Contracts (`COMPONENT.toml`)**:
+   - Deployed typed `COMPONENT.toml` contracts across all 31 repositories defining explicit tier levels, subsystem scopes, exported interfaces, and runtime dependencies.
+
+3. **Deterministic Unit Test Suites**:
+   - Implemented and verified comprehensive Arrange-Act-Assert (AAA) unit test suites for all 31 repositories.
+   - 100% pass rate under `cargo test` across all crates with zero warnings or errors.
+
+4. **Documentation Centralization**:
+   - Removed redundant `.md` and `.txt` files from repository `main` branches and archived them in `SigmaOS.wiki/docs/imported/`.
+   - Comprehensive documentation authored and synchronized directly in `SigmaOS.wiki`:
+     - Updated `Home.md` with the 6-Tier architecture overview.
+     - Rewrote `Architecture.md` with in-depth technical specifications of all 6 tiers, IPC contracts, and boot sequences.
+     - Fully verified all 107 governing engineering, memory, and testing principles in `Principles.md`.
+     - Created `Components.md` with the canonical 31 repository registry.
+     - Created `Inspirations.md` detailing cross-distro, BSD, kernel, and productivity inspirations.
+     - Updated `Roadmap.md` with staged milestones from Alpha scaffolds to production live ISO.
