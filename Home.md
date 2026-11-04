@@ -78,6 +78,9 @@ SigmaOS synthesizes decades of operating system insights across Unix, Linux, BSD
 | **[Principles](Principles.md)** | Comprehensive catalog of engineering, software design, memory, and testing principles. |
 | **[Components](Components.md)** | Complete registry of the canonical repositories with status, licenses, and scopes. |
 | **[Inspirations & Ecosystem](Inspirations.md)** | Matrix mapping across Linux distros, BSDs, DOS/Kernels, Office suites, Databases, and Tools. |
+| **[Distro Parity: Omarchy](Distro-Parity-Omarchy.md)** | Rigorous gap analysis between Omarchy desktop product vs. SigmaOS sovereign platform. |
+| **[Office & Productivity](Ecosystem-Office.md)** | Modular document architecture modeled on LibreOffice, OnlyOffice, Calligra, and AbiWord. |
+| **[Media & Workstation](Ecosystem-Media-and-Workstation.md)** | Multimedia pipeline (VLC, FFmpeg, PipeWire) & Linux Mint / Fedora operational blueprints. |
 | **[Roadmap](Roadmap.md)** | Authoritative 7-Phase development roadmap (0–18 months) from Alpha to production LTS. |
 | **[Getting Started](Getting-Started.md)** | Developer environment setup, cargo workspaces, building, and running test suites. |
 | **[Security](Security.md)** | Capability-based security model, sandboxing, firewalling, and cryptographic verification. |

@@ -12,6 +12,13 @@
 
 ---
 
+### Ecosystem & Parity
+- [Distro Parity: Omarchy](Distro-Parity-Omarchy.md)
+- [Office & Productivity](Ecosystem-Office.md)
+- [Media & Workstation](Ecosystem-Media-and-Workstation.md)
+
+---
+
 ### Engineering & Governance
 - [Getting Started](Getting-Started.md)
 - [Contributing](Contributing.md)
