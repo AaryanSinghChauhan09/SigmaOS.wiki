@@ -88,3 +88,7 @@ SigmaOS synthesizes decades of operating system insights across Unix, Linux, BSD
 | **[Getting Started](Getting-Started.md)** | Developer environment setup, cargo workspaces, building, and running test suites. |
 | **[Security](Security.md)** | Capability-based security model, sandboxing, firewalling, and cryptographic verification. |
 | **[Governance](Governance.md)** | Do-ocracy, RFC contribution flow, Boy Scout rule, and component ownership. |
+| **[Backlog & Runtime Evidence](Backlog-and-Runtime-Evidence.md)** | P0–P3 prioritized backlog, evidence-based maturity vocabulary, and distro ops loop. |
+| **[Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)** | Daily/weekly/monthly/quarterly cadences, patch policy, update channels, and gap-closing table. |
+| **[Application Compatibility Strategy](Application-Compatibility-and-Ecosystem-Strategy.md)** | 8-step native app roadmap, language runtime order, packaging pipeline, and compatibility dashboard. |
+| **[AI & Developer Agent Architecture](AI-and-Developer-Agent-Architecture.md)** | 12-point AI foundation gaps, comparative platform matrix, 7-repo agent layout, and phase plan. |

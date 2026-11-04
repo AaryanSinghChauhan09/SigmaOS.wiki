@@ -6,6 +6,8 @@
 - [Engineering Charter](Engineering-Charter.md)
 - [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
 - [Backlog & Runtime Evidence](Backlog-and-Runtime-Evidence.md)
+- [Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)
+- [AI & Developer Agent Architecture](AI-and-Developer-Agent-Architecture.md)
 - [Architecture](Architecture.md)
 - [Principles](Principles.md)
 - [Components](Components.md)
@@ -15,6 +17,7 @@
 ---
 
 ### Ecosystem & Parity
+- [Application Compatibility Strategy](Application-Compatibility-and-Ecosystem-Strategy.md)
 - [Distro Parity: Omarchy](Distro-Parity-Omarchy.md)
 - [Office & Productivity](Ecosystem-Office.md)
 - [Media & Workstation](Ecosystem-Media-and-Workstation.md)
