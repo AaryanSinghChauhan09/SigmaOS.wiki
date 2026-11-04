@@ -68,24 +68,24 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | Name | Description | Tier | License | Status | Upstream |
 |------|-------------|------|---------|--------|----------|
 | Sigma | Core meta-package and system integration for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-backup-tool | System backup and restore utility for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-bluetooth | Bluetooth system integration and applet for SigmaOS desktop | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-backup-tool | System backup and restore utility for SigmaOS | Tier 3 | MIT | verified (65 tests passing) | SigmaOS component |
+| SigmaOS-bluetooth | Bluetooth system integration and applet for SigmaOS desktop | Tier 3 | MIT | verified (2 tests passing) | SigmaOS component |
 | SigmaOS-bootloader | System bootloader integration and configuration for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-configurator | System configurator and first-run setup wizard for SigmaOS, guiding users through initial system configuration. | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-configurator | System configurator and first-run setup wizard for SigmaOS, guiding users through initial system configuration. | Tier 3 | MIT | verified (2 tests passing) | SigmaOS component |
 | SigmaOS-control-center | Unified system control center for SigmaOS, aggregating all system settings panels in a single interface. | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
-| SigmaOS-daemon-settings | Settings daemon for desktop services and preferences | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-drivers | Hardware driver management tool for SigmaOS, detecting, installing, and updating proprietary and third-party drivers. | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-daemon-settings | Settings daemon for desktop services and preferences | Tier 3 | MIT | verified (2 tests passing) | SigmaOS component |
+| SigmaOS-drivers | Hardware driver management tool for SigmaOS, detecting, installing, and updating proprietary and third-party drivers. | Tier 3 | MIT | verified (4 tests passing) | SigmaOS component |
 | SigmaOS-installer | Graphical system installer application for SigmaOS | Tier 3 | MIT | verified (87 tests passing) | SigmaOS component |
-| SigmaOS-live-session | Live session management for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-mirror | Repository mirror management tool for automating package repository synchronisation | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-plymouth | Boot splash screen for SigmaOS with animated startup graphics and theme management | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-power-manager | Power management and battery tool for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-session-manager | Desktop session management for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-setup | Initial system setup wizard for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-live-session | Live session management for SigmaOS | Tier 3 | MIT | verified (4 tests passing) | SigmaOS component |
+| SigmaOS-mirror | Repository mirror management tool for automating package repository synchronisation | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
+| SigmaOS-plymouth | Boot splash screen for SigmaOS with animated startup graphics and theme management | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
+| SigmaOS-power-manager | Power management and battery tool for SigmaOS | Tier 3 | MIT | verified (13 tests passing) | SigmaOS component |
+| SigmaOS-session-manager | Desktop session management for SigmaOS | Tier 3 | MIT | verified (12 tests passing) | SigmaOS component |
+| SigmaOS-setup | Initial system setup wizard for SigmaOS | Tier 3 | MIT | verified (active) | SigmaOS component |
 | SigmaOS-system | Core system utilities and configuration for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-system-locale | System locale and language settings for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-systemd | Systemd integration and management tools for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-xorg-server | Xorg display server integration for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-system-locale | System locale and language settings for SigmaOS | Tier 3 | MIT | verified (7 tests passing) | SigmaOS component |
+| SigmaOS-systemd | Systemd integration and management tools for SigmaOS | Tier 3 | MIT | verified (9 tests passing) | SigmaOS component |
+| SigmaOS-xorg-server | Xorg display server integration for SigmaOS | Tier 3 | MIT | verified (1 test passing) | SigmaOS component |
 
 ### Desktop/UI (31)
 
@@ -94,7 +94,7 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | SigmaOS-audio-tuner | System audio tuning and equalizer tool for SigmaOS desktop | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-calculator | Desktop calculator application for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-chromium | Chromium browser integration and patches for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-desktop-configuration | Desktop environment configuration tool for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-desktop-configuration | Desktop environment configuration tool for SigmaOS | Tier 3 | MIT | verified (3 tests passing) | SigmaOS component |
 | SigmaOS-desktop-environment | Full desktop environment stack for SigmaOS | Tier 3 | MIT | verified (1,392 tests passing) | SigmaOS component |
 | SigmaOS-desktop-library | Shared library for SigmaOS desktop environment components | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
 | SigmaOS-desktop-portal | XDG desktop portal implementation for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
@@ -358,6 +358,8 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | [SigmaOS-apm-server](https://github.com/AaryanSinghChauhan09/SigmaOS-apm-server) | Centralized trace aggregator and APM metrics receiver | Tier 3 | MIT | active | SigmaOS component |
 | [SigmaOS-apollo](https://github.com/AaryanSinghChauhan09/SigmaOS-apollo) | Apollo GraphQL federation and query cache service | Tier 3 | MIT | active | SigmaOS component |
 | [SigmaOS-app-launcher](https://github.com/AaryanSinghChauhan09/SigmaOS-app-launcher) | Desktop application indexer and quick launcher daemon | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-appimage](https://github.com/AaryanSinghChauhan09/SigmaOS-appimage) | AppImage portable application runtime and packaging sandbox | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-approval](https://github.com/AaryanSinghChauhan09/SigmaOS-approval) | Privilege elevation and user consent workflow daemon | Tier 3 | MIT | active | SigmaOS component |
 
 ---
 
