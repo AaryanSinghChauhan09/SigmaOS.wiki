@@ -73,11 +73,12 @@ SigmaOS synthesizes decades of operating system insights across Unix, Linux, BSD
 
 | Document | Description |
 |:---|:---|
+| **[Engineering Charter](Engineering-Charter.md)** | Core doctrine, hybrid repo model, strict repo taxonomy, readiness gates, and growth rules. |
 | **[Architecture](Architecture.md)** | Deep architectural specification of all 6 tiers, IPC contracts, and execution paths. |
 | **[Principles](Principles.md)** | Comprehensive catalog of engineering, software design, memory, and testing principles. |
-| **[Components](Components.md)** | Complete registry of the 30 canonical active repositories with status, licenses, and scopes. |
+| **[Components](Components.md)** | Complete registry of the canonical repositories with status, licenses, and scopes. |
 | **[Inspirations & Ecosystem](Inspirations.md)** | Matrix mapping across Linux distros, BSDs, DOS/Kernels, Office suites, Databases, and Tools. |
-| **[Roadmap](Roadmap.md)** | Staged development phases from Alpha scaffolds to production live ISO distribution. |
+| **[Roadmap](Roadmap.md)** | Authoritative 7-Phase development roadmap (0–18 months) from Alpha to production LTS. |
 | **[Getting Started](Getting-Started.md)** | Developer environment setup, cargo workspaces, building, and running test suites. |
 | **[Security](Security.md)** | Capability-based security model, sandboxing, firewalling, and cryptographic verification. |
 | **[Governance](Governance.md)** | Do-ocracy, RFC contribution flow, Boy Scout rule, and component ownership. |

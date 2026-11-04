@@ -3,6 +3,7 @@
 ---
 
 ### Architecture & Design
+- [Engineering Charter](Engineering-Charter.md)
 - [Architecture](Architecture.md)
 - [Principles](Principles.md)
 - [Components](Components.md)
