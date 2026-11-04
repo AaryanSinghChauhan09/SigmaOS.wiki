@@ -4,6 +4,7 @@
 
 ### Architecture & Design
 - [Engineering Charter](Engineering-Charter.md)
+- [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
 - [Architecture](Architecture.md)
 - [Principles](Principles.md)
 - [Components](Components.md)
