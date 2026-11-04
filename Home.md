@@ -17,6 +17,7 @@ SigmaOS is designed as a production-grade, maintainable Linux distribution platf
 2. **Strict Component Boundaries**: A focused set of **34 canonical active repositories** (Tier 0–5), each with explicit `COMPONENT.toml` contracts, zero unmanaged cross-dependencies, and independent verification suites — plus 439 ecosystem repositories covering the full Linux Mint & Omarchy-inspired component landscape.
 3. **Principled Engineering**: Rigorous adherence to systems design patterns — separation of mechanism and policy, memory safety, minimal kernel philosophy, fail-fast validation, and Arrange-Act-Assert deterministic testing.
 4. **Elementary & Omarchy Inspired Ergonomics**: Combining the reliability of Debian/Ubuntu package workflows, the simplicity of Arch, the polished out-of-the-box user experience of ElementaryOS and Linux Mint, and the modern keyboard-centric fluidity of Omarchy.
+5. **Evidence-Based Runtime Verification**: Strict adherence to the [P0–P3 Development Backlog](Backlog-and-Runtime-Evidence.md) — distinguishing *Planned*, *Scaffold*, *Unit-Tested*, *QEMU-Tested*, and *Hardware-Tested* to prevent claims from outpacing runtime execution proof.
 
 ---
 
