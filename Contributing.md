@@ -1,326 +1,142 @@
-# SigmaOS Contributing Guide
+# Contributing
 
-This guide helps you contribute to SigmaOS, a modular Linux distribution inspired by Linux Mint and Omarchy.
-
-## 🤝 How to Contribute
-
-We welcome contributions from everyone! Here's how you can help:
-
-### Reporting Bugs
-
-1. Check existing issues first
-2. Create a new issue with:
-   - Clear title and description
-   - Steps to reproduce
-   - Expected vs actual behavior
-   - System information
-   - Logs if applicable
-
-### Suggesting Features
-
-1. Check existing feature requests
-2. Create a new issue with:
-   - Clear feature description
-   - Use case and motivation
-   - Proposed implementation (if known)
-   - Potential impact
-
-### Submitting Code
-
-1. Fork the repository you want to contribute to
-2. Create a feature branch: `git checkout -b feature/my-feature`
-3. Make your changes following the [Principles](Principles.md)
-4. Write tests for your changes
-5. Run the verification commands
-6. Commit with clear messages
-7. Push to your fork
-8. Submit a pull request
-
-## 📋 Development Workflow
-
-### Setting Up Development Environment
-
-```bash
-# Clone the repository
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-kernel.git
-cd SigmaOS-kernel
-
-# Install Rust (if not already installed)
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-
-# Install build dependencies (Debian/Ubuntu)
-sudo apt install build-essential git clang libssl-dev pkg-config
-
-# Build the project
-cargo build
-
-# Run tests
-cargo test
-
-# Run clippy
-cargo clippy --all-targets -- -D warnings
-
-# Format code
-cargo fmt
-```
-
-### Verification Commands
-
-Before submitting any code changes, run:
-
-```bash
-cargo fmt --check
-cargo clippy --all-targets -- -D warnings
-cargo check --lib
-cargo test --lib
-```
-
-### Commit Message Format
-
-Follow conventional commits:
-
-```
-<type>(<scope>): <subject>
-
-<body>
-
-<footer>
-```
-
-Types:
-- `feat`: New feature
-- `fix`: Bug fix
-- `docs`: Documentation changes
-- `style`: Code style changes (formatting, etc.)
-- `refactor`: Code refactoring
-- `test`: Adding or updating tests
-- `chore`: Maintenance tasks
-
-Example:
-```
-feat(kernel): Add scheduler support
-
-Implement basic round-robin scheduler for process
-management. This enables multi-tasking capabilities.
-
-Closes #123
-```
-
-## 🏗️ Architecture Guidelines
-
-### Component Boundaries
-
-- Each repository has one clear responsibility
-- Respect subsystem boundaries
-- Don't create circular dependencies
-- Use well-defined interfaces
-
-### Code Organization
-
-- Follow Rust best practices
-- Use modules to organize code
-- Keep functions small and focused
-- Write clear documentation
-
-### Safety
-
-- Every `unsafe` block must have a `// SAFETY:` comment
-- Explain pointer validity, bounds checks, aliasing invariants
-- Document panic safety
-- Prefer safe alternatives when possible
-
-## 🧪 Testing
-
-### Writing Tests
-
-- Write unit tests for all functions
-- Write integration tests for components
-- Test edge cases and error conditions
-- Keep tests fast and independent
-
-### Test Coverage
-
-- Aim for high test coverage
-- Test critical paths thoroughly
-- Add tests for bug fixes
-- Review test coverage regularly
-
-## 📚 Documentation
-
-### Code Documentation
-
-- Document all public APIs
-- Explain complex algorithms
-- Provide usage examples
-- Keep documentation up to date
-
-### Wiki Documentation
-
-- Update relevant wiki pages
-- Add new pages for new features
-- Keep information consistent
-- Follow the UNIFORM INFORMATION principle
-
-## 🎯 Principles to Follow
-
-All contributions must follow the [Principles](Principles.md):
-
-- **ABSTRACTION**: Clear module boundaries
-- **MODULARITY**: Single responsibility per component
-- **INTERFACE SEGREGATION**: Minimal, focused public APIs
-- **DEPENDENCY INVERSION**: Depend on abstractions
-- **SEPARATION OF CONCERNS**: Clear subsystem boundaries
-- **MEMORY SAFETY**: Safe Rust with controlled unsafe
-- **DEFENSIVE PROGRAMMING**: Handle all error cases
-- **FAIL-FAST**: Early error detection
-- **KISS**: Simple, focused implementations
-- **DRY**: No code duplication
-- **TALK IS CHEAP, SHOW ME THE CODE**: Code over claims
-- **OPTIMISE FOR DELETION**: Remove unnecessary code
-- **CONTINUOUS IMPROVEMENT**: Long-term sustainability
-
-## 📝 Pull Request Process
-
-### Before Submitting
-
-1. Run all verification commands
-2. Ensure tests pass
-3. Update documentation
-4. Check for merge conflicts
-5. Review your own changes
-
-### Submitting PR
-
-1. Create descriptive title
-2. Link related issues
-3. Describe changes clearly
-4. Add screenshots if applicable
-5. Request review from maintainers
-
-### After Submission
-
-- Respond to review feedback
-- Make requested changes
-- Keep PR updated
-- Be patient with review process
-
-## 🎨 Coding Style
-
-### Rust Style
-
-- Follow Rust standard style (rustfmt)
-- Use meaningful names
-- Keep lines under 100 characters
-- Avoid deep nesting
-- Use idiomatic Rust
-
-### Comments
-
-- Comment why, not what
-- Keep comments concise
-- Update comments with code
-- Remove obsolete comments
-
-## 🔒 Security
-
-### Security Best Practices
-
-- Follow security guidelines
-- Report vulnerabilities privately
-- Don't commit secrets
-- Review dependencies regularly
-- Use secure coding practices
-
-### Reporting Security Issues
-
-- Email security contact
-- Describe the vulnerability
-- Provide reproduction steps
-- Wait for disclosure coordination
-
-## 🌐 Community Guidelines
-
-### Code of Conduct
-
-- Be respectful and inclusive
-- Welcome new contributors
-- Provide constructive feedback
-- Focus on what is best for the community
-- Show empathy towards other community members
-
-### Communication
-
-- Be clear and concise
-- Use appropriate channels
-- Respond to messages promptly
-- Be patient with others
-- Assume good intentions
-
-## 📦 Release Process
-
-### Versioning
-
-- Follow semantic versioning
-- Update version numbers
-- Document breaking changes
-- Update changelog
-
-### Release Checklist
-
-- All tests pass
-- Documentation updated
-- Changelog updated
-- Version bumped
-- Tagged release
-- Announced to community
-
-## 🎓 Learning Resources
-
-### For New Contributors
-
-- Read [Getting-Started](Getting-Started.md)
-- Read [Architecture](Architecture.md)
-- Read [Principles](Principles.md)
-- Explore [Component-Catalog](Component-Catalog.md)
-- Review existing code
-
-### For Experienced Contributors
-
-- Review [Roadmap](Roadmap.md)
-- Check [Repository-Status](Repository-Status.md)
-- Read [GOVERNANCE.md](GOVERNANCE.md)
-- Join discussions
-- Help new contributors
-
-## 🏆 Recognition
-
-Contributors are recognized for their contributions:
-- Listed in contributors section
-- Mentioned in release notes
-- Acknowledged in community
-- Invited to maintainer discussions
-
-## 📞 Getting Help
-
-### Channels
-
-- GitHub Issues: For bugs and features
-- GitHub Discussions: For questions and ideas
-- Wiki: For documentation
-- Email: For private matters
-
-### Asking Questions
-
-- Search existing issues first
-- Provide context and details
-- Show what you've tried
-- Be patient with responses
-
-## 🎉 Thank You
-
-Thank you for contributing to SigmaOS! Your contributions help make SigmaOS better for everyone.
+How to contribute to any `SigmaOS-*` repository. SigmaOS is a constellation of
+independently compilable repos, so contributing is local to the repo you care about.
 
 ---
 
-**Last Updated:** 2026-10-26
-**Generated with [Devin](https://devin.ai)**
+## Before you start
+
+- Read [Architecture](Architecture.md) to understand the tier model and where your change
+  fits. A change must respect the layered dependency direction.
+- Read [Principles](Principles.md) for the design guardrails: one concern per repo, stable
+  APIs, deterministic tests, composition over inheritance, YAGNI on dependencies.
+- Pick a repo from the [Components](Components.md) registry. Good first repos are the
+  Tier 3 components and the desktop repos with well-defined public APIs.
+
+---
+
+## Fork and branch
+
+```bash
+# Fork the target repo on GitHub, then:
+git clone https://github.com/<your-fork>/SigmaOS-<component>.git
+cd SigmaOS-<component>
+git remote add upstream https://github.com/AaryanSinghChauhan09/SigmaOS-<component>.git
+git checkout -b feat/<short-description>
+```
+
+Always branch off `main`. Never commit directly to `main`.
+
+---
+
+## Build and test in isolation
+
+Every component repo is self-contained:
+
+```bash
+cargo check --lib
+cargo test
+cargo fmt -- --check
+cargo clippy -- -D warnings
+```
+
+A passing `cargo check --lib` and `cargo test` are mandatory before a PR. The reusable
+CI template (`component-ci.yml`) runs the same gates, so a clean local run means a clean
+CI run.
+
+---
+
+## Coding conventions
+
+- **One concern per repo.** Do not fold a second concern into a component; spin up a new
+  repo instead.
+- **Zero external deps in scaffolds.** Add a dependency only when a concrete need exists
+  (YAGNI). Prefer well-known, actively maintained, pinned-version crates.
+- **Public-API-only tests.** Tests exercise the public surface, not private fields, so
+  they survive internal refactors (blackbox testing).
+- **Deterministic tests.** Inject inputs and state; do not depend on real hardware, real
+  PTYs, or wall-clock timing.
+- **Memory safety and fail-fast.** Validate inputs at the boundary; return typed errors
+  early rather than proceeding in a bad state.
+- **Composition over inheritance.** Favor `Vec<Box<dyn Trait>>` over deep class trees.
+
+Match the existing style, naming, and error handling of the repo you are editing. Do not
+refactor unrelated code.
+
+---
+
+## Commit and PR
+
+Stage only the files relevant to your change (avoid `git add .`):
+
+```bash
+git add src/lib.rs tests/<your_test>.rs
+git commit -m "feat: <what changed>"
+```
+
+Use [Conventional Commits](https://www.conventionalcommits.org/) prefixes: `feat:`,
+`fix:`, `docs:`, `refactor:`, `chore:`, `test:`.
+
+Push and open a PR against `main`:
+
+```bash
+git push -u origin feat/<short-description>
+gh pr create --base main --title "<short title>" --body "$(cat .github/PULL_REQUEST_TEMPLATE.md)"
+```
+
+---
+
+## PR template
+
+Each PR should describe:
+
+- **Summary** — what changed and why.
+- **What was tested** — which commands you ran and their results.
+- **Architecture impact** — does this touch a tier boundary or a stable API? If so, how?
+- **Blocked / out of scope** — anything deferred and why.
+
+A PR that changes cross-repo behavior or a stable API should reference an RFC or ADR (see
+[Governance](Governance.md)).
+
+---
+
+## Review process
+
+1. A maintainer with context on the affected area is assigned.
+2. Review checks the change against the architecture and principles, not just that it
+   compiles.
+3. CI must be green: `check`, `test`, `fmt`, `clippy`. Security-sensitive changes may
+   also run `cargo-audit` and SAST scans.
+4. For cross-repo changes, the `cross-repo-integration.yml` workflow validates the boot
+   chain and dependency health.
+5. Reviewers request changes or approve. Once approved and CI is green, a maintainer
+   merges to `main` with branch protection enforced.
+
+Reviews are about the work, not the person. Reviewers are expected to be specific,
+constructive, and grounded in the principles. Authors are expected to respond to feedback
+with evidence.
+
+---
+
+## Testing requirements
+
+| Change type | Required |
+|-------------|----------|
+| New public API | Unit test + integration test exercising the API |
+| Bug fix | Regression test that fails before the fix and passes after |
+| Refactor | Existing tests stay green; no behavior change |
+| Cross-repo | `cross-repo-integration.yml` stays green; cycle detector stays clean |
+| Security | No capability expansion without justification; secure defaults preserved |
+
+If a repo has no test framework set up yet, follow the existing pattern in the desktop
+repos (two test files per repo, Arrange-Act-Assert, deterministic input injection).
+
+---
+
+## Reporting issues and security
+
+- Feature requests and bugs: open an issue in the relevant `SigmaOS-*` repo using its
+  issue templates.
+- Security vulnerabilities: follow the coordinated disclosure process in
+  [Security](Security.md). Do not open a public issue for security-sensitive bugs.

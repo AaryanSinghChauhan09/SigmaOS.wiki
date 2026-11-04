@@ -1,295 +1,297 @@
-# SigmaOS Architecture
+# Architecture
 
-This document describes the architecture of SigmaOS, a modular Linux distribution inspired by Linux Mint and Omarchy.
-
-## 🏗️ Architectural Principles
-
-SigmaOS follows these core architectural principles:
-
-### 1. Multi-Repository Architecture
-- Each component is a separate repository
-- Clear separation of concerns
-- Minimal coupling between components
-- Explicit dependency contracts
-
-### 2. Modular Kernel Design
-- Minimal kernel with pluggable modules
-- Kernel provides core abstractions only
-- User-space services handle policy
-- Microkernel-inspired design
-
-### 3. Interface Segregation
-- Minimal, focused public APIs
-- No implementation leakage
-- Clear contracts between components
-- Versioned interfaces
-
-### 4. Dependency Inversion
-- High-level components depend on abstractions
-- Low-level components implement abstractions
-- Dependency injection where appropriate
-- Loose coupling
-
-### 5. Separation of Concerns
-- Each repository has one clear responsibility
-- No overlap in functionality
-- Clear boundaries between subsystems
-- Independent development
-
-## 📁 Repository Hierarchy
-
-SigmaOS repositories are organized in a hierarchical structure:
-
-```
-SigmaOS (Main Integration Repository)
-├── Core Foundation
-│   ├── SigmaOS-kernel
-│   ├── SigmaOS-klib
-│   ├── SigmaOS-ISO
-│   └── SigmaOS-boot
-├── Core Services
-│   ├── SigmaOS-package
-│   ├── SigmaOS-drivers
-│   ├── SigmaOS-security
-│   ├── SigmaOS-network
-│   ├── SigmaOS-filesystem
-│   ├── SigmaOS-storage
-│   ├── SigmaOS-bootloader
-│   ├── SigmaOS-init
-│   ├── SigmaOS-hardware
-│   └── SigmaOS-installer
-├── Desktop Platform
-│   ├── SigmaOS-desktop-environment
-│   ├── SigmaOS-panel
-│   ├── SigmaOS-launcher
-│   ├── SigmaOS-compositor
-│   └── SigmaOS-brand-logo
-├── Graphics & UI
-│   ├── SigmaOS-gpu
-│   ├── SigmaOS-display-manager
-│   └── SigmaOS-remote-desktop
-├── Subsystems
-│   ├── SigmaOS-audio
-│   ├── SigmaOS-bluetooth
-│   ├── SigmaOS-accessibility
-│   ├── SigmaOS-power-manager
-│   ├── SigmaOS-input
-│   ├── SigmaOS-crypto
-│   ├── SigmaOS-auth
-│   └── SigmaOS-printing
-├── User Applications
-│   ├── SigmaOS-screen-recorder
-│   ├── SigmaOS-screen-shot
-│   ├── SigmaOS-software-manager
-│   └── SigmaOS-notification
-├── System Utilities
-│   ├── SigmaOS-update
-│   ├── SigmaOS-backup-tool
-│   ├── SigmaOS-timeshift
-│   ├── SigmaOS-stick
-│   └── SigmaOS-system
-└── 299+ Additional Components
-```
-
-## 🔌 Component Communication
-
-### Kernel to Userspace
-- System calls provide controlled access
-- seccomp filters restrict capabilities
-- pledge/unveil for privilege reduction
-- Capsicum-style capabilities
-
-### Inter-Process Communication
-- D-Bus for desktop services
-- Unix domain sockets for system services
-- Shared memory for high-performance data
-- Message passing for async communication
-
-### Desktop Integration
-- XDG standards for desktop integration
-- Portal APIs for sandboxed applications
-- Desktop notifications
-- System tray integration
-
-## 🛡️ Security Architecture
-
-### Defense in Depth
-- Kernel-level security policies
-- User-space privilege separation
-- Sandbox frameworks (pledge, unveil, Capsicum)
-- Mandatory access control (SELinux/AppArmor)
-
-### Process Isolation
-- Linux namespaces for isolation
-- cgroups for resource management
-- seccomp for syscall filtering
-- Capability-based security
-
-### Secure Boot
-- UEFI Secure Boot support
-- Kernel signature verification
-- Module signature verification
-- Trusted boot chain
-
-## 💾 Storage Architecture
-
-### Filesystem Hierarchy
-- VFS abstraction layer
-- Multiple filesystem support (ext4, btrfs, zfs)
-- Unified namespace
-- Consistent semantics
-
-### Storage Management
-- LVM for volume management
-- Btrfs for snapshots and subvolumes
-- ZFS for advanced features
-- Encrypted storage (LUKS)
-
-### Backup and Recovery
-- Timeshift for system snapshots
-- Btrfs snapshots for incremental backups
-- Backup-tool for user data
-- Disaster recovery procedures
-
-## 🌐 Network Architecture
-
-### Network Stack
-- Standard Linux networking
-- NetworkManager for configuration
-- Firewall integration (nftables)
-- Network isolation support
-
-### Network Services
-- DHCP client
-- DNS resolution
-- Network discovery
-- VPN support
-
-### Security
-- TLS/SSL support
-- Certificate management
-- Network namespaces
-- Packet filtering
-
-## 🖥️ Desktop Architecture
-
-### Display Server
-- X11 or Wayland support
-- Compositor for compositing
-- Display manager for login
-- Multi-monitor support
-
-### Desktop Environment
-- Panel for taskbar
-- Launcher for application launching
-- Window management
-- Desktop theming
-
-### User Experience
-- Consistent design language
-- Accessibility features
-- Internationalization support
-- Customization options
-
-## 🔧 Package Management
-
-### Package System
-- Package manager for software installation
-- Dependency resolution
-- Repository management
-- Update management
-
-### Package Formats
-- Native package format
-- Compatibility with Debian/Ubuntu packages
-- Flatpak support
-- Snap support
-
-### Software Center
-- Graphical software manager
-- Application catalog
-- Rating and reviews
-- Automatic updates
-
-## 📊 Monitoring and Observability
-
-### System Monitoring
-- Resource monitoring (CPU, memory, disk, network)
-- Performance metrics
-- Event logging
-- Alerting
-
-### Debugging
-- Kernel debugging support
-- Systemd journal
-- Core dumps
-- Tracing support
-
-## 🚀 Boot Process
-
-### Boot Sequence
-1. Firmware (UEFI/BIOS)
-2. Bootloader (GRUB/systemd-boot)
-3. Kernel initialization
-4. Init system (systemd)
-5. Service startup
-6. Display manager
-7. Desktop environment
-
-### Boot Configuration
-- Kernel command line
-- Boot parameters
-- Initramfs configuration
-- Service configuration
-
-## 🔄 Update Mechanism
-
-### System Updates
-- Incremental updates
-- Delta updates
-- Automatic updates
-- Rollback support
-
-### Update Management
-- Update manager GUI
-- Update notifications
-- Update scheduling
-- Update history
-
-## 📚 Documentation Architecture
-
-### Documentation Structure
-- Wiki for user documentation
-- Inline code documentation
-- API documentation
-- Architecture documentation
-
-### Documentation Principles
-- Single source of truth
-- Uniform information
-- Clear and concise
-- Up-to-date
-
-## 🎯 Design Goals
-
-1. **Modularity**: Everything is a separate component
-2. **Security**: Defense in depth, least privilege
-3. **Performance**: Efficient resource usage
-4. **Usability**: User-friendly interface
-5. **Maintainability**: Clean code, clear architecture
-6. **Extensibility**: Easy to add new features
-7. **Compatibility**: Works with existing Linux software
-8. **Freedom**: Free and open source
-
-## 🔗 References
-
-- [Home](Home.md) - Project overview
-- [Principles](Principles.md) - Design principles
-- [Component-Catalog](Component-Catalog.md) - Component catalog
-- [Getting-Started](Getting-Started.md) - Getting started guide
-- [Roadmap](Roadmap.md) - Development roadmap
+This document describes the system design of SigmaOS: how the tiers are organised, the
+principles that govern the design, and the guarantees each layer provides to the one
+above it.
 
 ---
 
-**Last Updated:** 2026-10-26
-**Generated with [Devin](https://devin.ai)**
+## Design Philosophy
+
+SigmaOS is a layered, modular, microkernel-based operating system. Four design tenets
+shape every decision:
+
+1. **Minimal kernel philosophy.** The kernel (Tier 0) does as little as possible, and does
+   that little thing very well. Scheduling, memory, syscalls, and interrupt dispatch live
+   in the kernel; everything else is a userland component.
+2. **Modular kernel design.** What is not in the kernel is a separately compilable module.
+   Drivers, filesystems, and services run as replaceable components, not monolithic
+   in-tree code.
+3. **Separation of mechanism and policy.** Lower tiers provide mechanism (how something is
+   done); higher tiers decide policy (what is done and when). The scheduler does not
+   decide fairness goals; a policy module does.
+4. **Layered design.** A tier may depend only on the tier directly beneath it. No tier
+   reaches sideways or upward. This keeps the dependency graph a clean DAG and makes every
+   layer independently testable.
+
+These tenets are reinforced by a wider set of principles — memory safety, stable APIs,
+zero-copy where applicable, least privilege, secure defaults, process isolation, DRY,
+YAGNI, KISS, composition over inheritance, loose coupling, and high cohesion. The full
+catalog is in [Principles](Principles.md).
+
+---
+
+## Tier Model
+
+```
+Tier 0  Kernel          — mechanism only, runs in kernel space
+Tier 1  FS/Net/Sec      — core subsystems, kernel-facing mechanism
+Tier 2  System/Desktop  — orchestration, desktop, packaging, policy
+Tier 3  Userland        — applications and end-user components
+```
+
+Dependencies point downward and only downward. A bug or change in Tier 3 can never break
+Tier 0; a change in Tier 0 can ripple upward, which is why Tier 0's API surface is kept
+small and stable.
+
+---
+
+## Tier 0 — Kernel
+
+The kernel is the only code that runs with full hardware privilege. It is intentionally
+small and provides mechanism, not policy.
+
+**Responsibilities:**
+- **Scheduling.** A round-robin / priority scheduler with pluggable policy objects
+  (EEVDF and BORE policies are feature-flagged). The kernel enforces preemption and
+  fairness hooks; the fairness *goals* are supplied by a policy module, keeping the
+  scheduler mechanism/policy separated.
+- **Memory management.** A buddy allocator for physical frames and a paging layer
+  (`SimpleVMM`) for virtual memory abstraction. Memory discipline is explicit: no garbage
+  collector in kernel space; allocations are deliberate and bounded.
+- **System calls.** A narrow, stable syscall surface. Syscalls are the only sanctioned
+  boundary between kernel and userland, enforcing process isolation.
+- **Interrupt handling.** A disciplined interrupt path: mask, acknowledge, dispatch to a
+  registered handler, return. Handlers are short and defer work to userland where possible.
+- **Process isolation.** Each process has its own address space and capability set. The
+  kernel does not trust userland; userland cannot reach kernel memory except through
+  syscalls.
+- **Boot-to-userspace.** `start_kernel` performs CPU bootstrap (cli, GDT, IDT, paging),
+  initialises the allocator and scheduler, then hands control to the init system in
+  Tier 2.
+
+**Kernel principles applied:** minimal kernel philosophy, modular kernel design,
+separation of mechanism & policy, memory safety, manual memory control, memory
+discipline, interrupt handling discipline, least privilege, process isolation,
+zero-copy where applicable, stable APIs, defensive programming, fail-fast.
+
+---
+
+## Tier 1 — Filesystem / Network / Security
+
+Tier 1 holds the three core subsystems that sit on the kernel and expose mechanism to the
+rest of the system. Each is an independent repo and crate.
+
+### Filesystem (`SigmaOS-filesystem`)
+A virtual filesystem (VFS) layer. It abstracts concrete filesystem implementations behind
+a uniform interface so the rest of the system never knows whether a path lives on a disk,
+a network mount, or an in-memory fs. The VFS defines the mechanism (open, read, write,
+stat, walk); mount policy and permission checks are layered above.
+
+- **Zero-copy where applicable:** large reads/writes pass buffer handles, not copies,
+  whenever the backing store allows it.
+- **Stable APIs:** the VFS trait surface is versioned independently of any single
+  filesystem implementation.
+
+### Network (`SigmaOS-network`)
+The networking stack. It provides socket mechanism, packet routing, and a TLS context. It
+does not decide *who* may open a socket — that is a security policy decision owned by
+Tier 1 security.
+
+- **Race-free design:** connection state transitions are guarded against concurrent
+  mutation.
+- **Loose coupling:** the stack exposes a narrow trait surface; transport implementations
+  are pluggable.
+
+### Security (`SigmaOS-security`)
+Privilege separation and the capability framework. This is where least privilege is
+enforced: components receive only the capabilities they need, no more. The security layer
+provides mechanism (capability tokens, LSM hooks, sandbox infrastructure) and lets
+Tier 2 decide policy (which component gets which capability).
+
+- **Secure defaults:** everything is denied unless explicitly granted.
+- **Least privilege:** capabilities are scoped narrowly and revocable.
+- **Race-free design:** privilege transitions are atomic, preventing TOCTOU windows.
+
+**Tier 1 principles applied:** information hiding, interface segregation, separation of
+mechanism & policy, encapsulation, least privilege, secure defaults, race-free design,
+zero-copy, loose coupling.
+
+---
+
+## Tier 2 — System / Desktop / Packages
+
+Tier 2 is where policy lives. It orchestrates the mechanisms from Tier 1 into a coherent,
+bootable, usable system. It also holds the desktop stack and the package manager.
+
+### System (`SigmaOS-system`)
+The init system and service orchestrator. It defines the boot chain: kernel boots, system
+brings up filesystem/network/security, then launches the desktop and package daemons. The
+`InitSystem` references Tier 1 filesystem types through documented integration points;
+those stubs are replaced by real cross-crate imports during workspace unification.
+
+- **Boot chain validation:** the boot order (kernel → filesystem → system init → desktop)
+  is enforced by CI (`boot-chain-validation` job).
+
+### Desktop (`SigmaOS-desktop` + 8 desktop repos)
+The desktop layer is split into focused repos rather than one monolith:
+`SigmaOS-compositor`, `SigmaOS-window-manager`, `SigmaOS-terminal`, `SigmaOS-file-manager`,
+`SigmaOS-text-editor`, `SigmaOS-theme-engine`, `SigmaOS-settings`, and
+`SigmaOS-app-framework`. Each owns exactly one concern.
+
+- **Composition over inheritance:** e.g. `app-framework` `Container` holds a
+  `Vec<Box<dyn Widget>>` rather than a widget class hierarchy.
+- **Open-closed:** new renderers in `theme-engine` add types instead of editing existing
+  ones; new settings panels are registered, not hardcoded.
+- **Interface segregation:** `settings` exposes a `SettingsPanel` trait with only
+  `id/title/apply`.
+- **Accessibility first:** `AccessibilityNode` is first-class on every widget.
+- **Deterministic testing:** `terminal` tests inject input via `PtyMaster::inject` with no
+  real PTY; `file-manager` tests inject directory entries.
+
+### Packages (`SigmaOS-packages`)
+The package manager core. It owns dependency resolution, signature verification, and the
+high-level DBus API used by Tier 3 software centers. It is a component the rest of the
+system depends on, but it is itself a replaceable module, not kernel code.
+
+**Tier 2 principles applied:** separation of concerns, single responsibility, composition
+over inheritance, open-closed, interface segregation, deterministic testing, fail-fast,
+defensive programming, loose coupling, high cohesion.
+
+---
+
+## Tier 3 — Userland
+
+Tier 3 is everything the user actually runs: 146 component repos plus the desktop apps.
+These are independently compilable Rust crates with zero external dependencies in their
+scaffolds (YAGNI applied to dependencies). They communicate with lower tiers through stable
+trait surfaces and syscalls, never by reaching into kernel memory.
+
+Because each Tier 3 component depends only on the stable APIs of the tiers below, any
+component can be replaced, upgraded, or removed without touching the kernel. This is the
+payoff of the layered, modular design.
+
+See [Components](Components.md) for the full registry.
+
+---
+
+## Cross-Cutting Guarantees
+
+| Guarantee | How it is enforced |
+|-----------|-------------------|
+| Layered design | Dependency graph is a validated DAG; CI runs a nightly cycle detector. |
+| Process isolation | Per-process address spaces and capability sets; syscalls are the only kernel boundary. |
+| Least privilege | Capability framework grants narrow, revocable permissions; defaults deny. |
+| Secure defaults | New components start with no capabilities; security is opt-in, not opt-out. |
+| Race-free design | Privilege and connection state transitions are atomic; no TOCTOU windows. |
+| Zero-copy where applicable | Buffer handles pass through VFS and network paths without copying when the backing store permits. |
+| Stable APIs | Each tier exposes a narrow, independently versioned trait surface. |
+| Memory safety | Rust ownership in kernel and userland; manual memory control where allocation is bounded. |
+| Fail-fast | Components validate input early (e.g. `settings` checks brightness before writing). |
+| Defensive programming | Each struct/type has one job; invalid state is rejected at the boundary. |
+
+---
+
+## Dependency Integrity
+
+The entire component graph (1,635 components, 1,672 edges) was validated by three
+independent algorithms — DFS cycle detection, Tarjan's SCC, and Kahn's topological sort —
+with **zero cycles** found. A nightly CI job (`cycle-detector.yml`) re-checks this so the
+DAG property is never silently broken by a new dependency.
+
+This is what makes the layering enforceable rather than aspirational: a cycle would mean
+two tiers depend on each other, which the build and the cycle detector would both reject.
+
+---
+
+## Arch & Omarchy-Inspired Design Decisions
+
+### Curated Desktop Defaults (Omarchy model)
+
+SigmaOS ships a pre-selected, coherent Wayland desktop so a fresh install is immediately usable. The curated set is declared in `pkgbuild/sigmaos.PKGBUILD` and mirrored as `CuratedDefaultsManifest` in `src/arch_omarchy_design.rs`:
+
+| Role | Package | Category |
+|---|---|---|
+| Compositor | hyprland | wayland |
+| Terminal | foot / ghostty | terminal |
+| Launcher | wofi | launcher |
+| Status bar | waybar | shell |
+| Notifications | mako | shell |
+| Audio server | pipewire + wireplumber | audio |
+| Screenshot | grim + slurp | capture |
+| File manager | nautilus | files |
+| System info | fastfetch + btop | telemetry |
+| Network | networkmanager | network |
+| Bluetooth | bluez + blueman | bluetooth |
+
+Every entry is a separate, replaceable component repo — the manifest is a default, not a lock-in.
+
+### Hyprland-Inspired Layout Architecture
+
+`SigmaOS-compositor` implements **per-output layout binding** (`OutputLayoutBinding`), mirroring Hyprland's `monitor = <name>, ..., <layout>` configuration. Each output (HDMI-A-1, eDP-1, …) can be independently bound to `Dwindle`, `MasterStack`, or `Stacking` at runtime via `WaylandServer::switch_layout()`.
+
+`SigmaOS-window-manager` implements the two Hyprland-native tiling algorithms:
+- **DwindleLayout** — recursive binary-space-partition spiral: each new window splits the last-focused leaf, alternating horizontal/vertical.
+- **MasterStackLayout** — master on the left, stack of subordinates on the right; newest window promotes to master.
+
+Both are exposed through a unified `Layout` enum selected by `layout_of(LayoutKind)`.
+
+### KISS Simplification Targets
+
+The `KissSimplificationChecklist` in `src/arch_omarchy_design.rs` tracks over-engineering patterns to clean up. Currently open:
+
+1. **Duplicated file-manager modules** — `src/desktop/{file_manager, filemanager, desktop_file_manager, file_manager_extensions}.rs` should be consolidated into one.
+2. **Scattered Arch/Omarchy inspiration code** — multiple parallel files now consolidated through `src/arch_omarchy_design.rs` as the single entry point.
+
+### omafind-Inspired Search
+
+Both `SigmaOS-file-manager` (Phase 3) and `SigmaOS-file-manager-system` (Phase 4) implement the same fuzzy search algorithm inspired by omafind:
+- Greedy subsequence match: all query characters must appear in order.
+- Consecutive-run bonus: compact matches ("vsc" → "VSCode") score higher than scattered ones.
+- Zero external dependencies.
+
+`FileSearch::fuzzy_search(root, query)` returns results sorted by descending score; ties broken by recency (mtime).
+
+---
+
+## Architecture Overhaul — 8-Layer Multi-Kernel Platform Model
+
+SigmaOS now defines a canonical **8-layer architecture** with a **backend adapter pattern** supporting both Linux and BSD kernels under one shared user experience.
+
+### The 8 Layers
+
+1. **Kernel Abstraction** — trait-based `KernelBackend`; Linux and BSD backends implement it
+2. **Boot and Init** — boot, boot-manager, bootloader, initramfs, init
+3. **Base System** — system, service-manager, session-manager, display-manager
+4. **Package Layer** — package-manager, repo-manager, mirror, update, upgrade
+5. **Desktop Shell** — desktop, panel, launcher, menu, window-manager, compositor, notification
+6. **Config and Theming** — config, defaults, theme, wallpaper, fonts, icons
+7. **Security and Trust** — security, auth, policy, keyring, signing, audit, logging
+8. **App and Support** — browser, office, file-manager, terminal, media, notes
+
+### Backend Adapter Pattern
+
+Shared subsystems depend only on traits (e.g., `KernelBackend`); backends provide concrete implementations:
+- **Linux backend:** systemd, NetworkManager, pacman/apt/dnf, SELinux/AppArmor, sysfs, udev
+- **BSD backend:** rc.d, ifconfig/wpa_supplicant, pkg/pkg_add, pledge/unveil/Capsicum, devinfo
+
+Selected at boot via `SIGMA_KERNEL_BACKEND=linux|bsd`. See [Architecture Overview](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/ARCHITECTURE-OVERVIEW.md) for the full reference.
+
+### Canonical Repo Families
+
+30 canonical active repos replace the previous 162-repo sprawl. Key merges:
+- **SigmaOS-system** absorbs systemd + rc + service-manager + session-manager
+- **SigmaOS-package-manager** absorbs packages + packages-kit + packages-tools
+- **SigmaOS-control-center** absorbs settings + daemon-settings
+- **SigmaOS-theme** absorbs theme-registry + theme-marketplace
+- **SigmaOS-GTK** absorbs GTK-plus
+
+See [REPO-TRIAGE.md](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/.agents/tasks/REPO-TRIAGE.md) for the full 1,591-repo classification.
+
+### Performance Layer (CachyOS-inspired)
+
+12 new performance scaffolds define the tuning subsystem:
+- Performance profile manager (balanced/performance/gaming/battery/workstation)
+- Kernel tuning, zram, scheduler selection, CPU governor, I/O scheduler
+- Filesystem mount tuning, gaming profile, GPU detection, Vulkan config
+- Swap/zswap policy, power profile switcher

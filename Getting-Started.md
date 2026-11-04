@@ -1,170 +1,201 @@
-# Getting Started with SigmaOS
+# Getting Started
 
-This guide helps you get started with SigmaOS, a modular Linux distribution inspired by Linux Mint and Omarchy.
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Linux, BSD, or Unix-like operating system
-- Rust toolchain (for building components)
-- Git (for cloning repositories)
-- Basic familiarity with command line
-
-### Installation
-
-#### Option 1: Build from Source
-
-```bash
-# Clone the main SigmaOS repository
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS.git
-cd SigmaOS
-
-# Build the kernel
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-kernel.git
-cd SigmaOS-kernel
-cargo build --release
-
-# Build the desktop environment
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment.git
-cd SigmaOS-desktop-environment
-cargo build --release
-
-# Build core services
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-package.git
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-network.git
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem.git
-```
-
-#### Option 2: Use ISO Image
-
-```bash
-# Download the latest SigmaOS ISO
-wget https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/latest/download/sigmaos.iso
-
-# Create bootable USB
-sudo dd if=sigmaos.iso of=/dev/sdX bs=4M status=progress
-sync
-```
-
-### Building Individual Components
-
-Each SigmaOS component is a separate repository. Build them as needed:
-
-```bash
-# Build audio subsystem
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-audio.git
-cd SigmaOS-audio
-cargo build --release
-
-# Build Bluetooth support
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth.git
-cd SigmaOS-bluetooth
-cargo build --release
-
-# Build package manager
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-package.git
-cd SigmaOS-package
-cargo build --release
-```
-
-## 📁 Repository Structure
-
-SigmaOS follows a multi-repository architecture inspired by Linux Mint and Omarchy:
-
-- **SigmaOS** - Main integration repository
-- **SigmaOS-kernel** - Core kernel implementation
-- **SigmaOS-desktop-environment** - Desktop environment
-- **SigmaOS-package** - Package management
-- **SigmaOS-network** - Network stack
-- **SigmaOS-filesystem** - VFS abstraction
-- **SigmaOS-audio** - Audio subsystem
-- **SigmaOS-bluetooth** - Bluetooth support
-- **And 330+ more component repositories**
-
-See [Repository-Status.md](Repository-Status.md) for the complete list.
-
-## 🔧 Development Setup
-
-### Setting Up Development Environment
-
-```bash
-# Install Rust
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-
-# Install build dependencies (Debian/Ubuntu)
-sudo apt install build-essential git clang libssl-dev pkg-config
-
-# Clone a component repository
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-package.git
-cd SigmaOS-package
-
-# Run tests
-cargo test
-
-# Run development build
-cargo build
-
-# Run release build
-cargo build --release
-```
-
-### Contributing to SigmaOS
-
-1. Fork the repository you want to contribute to
-2. Create a feature branch
-3. Make your changes following the [Principles](Principles.md)
-4. Run tests: `cargo test`
-5. Submit a pull request
-
-## 📚 Documentation
-
-- [Home](Home.md) - Project overview and architecture
-- [Principles](Principles.md) - Design and development principles
-- [Repository-Status](Repository-Status.md) - Repository tracking
-- [GOVERNANCE.md](GOVERNANCE.md) - Governance and do-cracy
-
-## 🏗️ Architecture Overview
-
-SigmaOS follows these architectural principles:
-
-- **Modular Kernel Design** - Minimal kernel with pluggable modules
-- **Multiple Repository** - Each component in its own repository
-- **Interface Segregation** - Minimal, focused public APIs
-- **Dependency Inversion** - High-level repos depend on abstractions
-- **Separation of Concerns** - Clear subsystem boundaries
-- **Single Responsibility** - Each repo has one clear purpose
-
-See [Principles.md](Principles.md) for complete documentation.
-
-## 🎯 Next Steps
-
-1. Explore the [Home](Home.md) page for architecture overview
-2. Read the [Principles](Principles.md) for development guidelines
-3. Check [Repository-Status](Repository-Status.md) for available components
-4. Build individual components as needed
-5. Join the community and contribute
-
-## 💡 Inspiration
-
-SigmaOS takes inspiration from:
-
-- **Linux Mint** - User-friendly desktop distribution
-- **Omarchy Linux** - Modular architecture and design
-- **Arch Linux** - Rolling release and minimalism
-- **Debian** - Stability and package management
-- **Fedora** - Latest technologies
-- **FreeBSD/OpenBSD** - Security and correctness
-- **Redox OS** - Rust-based operating system
-- **NixOS** - Declarative configuration
-- **Qubes OS** - Security through isolation
-
-## 🤝 Community
-
-- GitHub: https://github.com/AaryanSinghChauhan09/SigmaOS
-- Wiki: https://github.com/AaryanSinghChauhan09/SigmaOS.wiki
-- Issues: https://github.com/AaryanSinghChauhan09/SigmaOS/issues
+This guide gets you from a fresh clone to a building SigmaOS tree and into your first
+contribution. SigmaOS is a Rust workspace plus a constellation of independent component
+repos.
 
 ---
 
-**Generated with [Devin](https://devin.ai)**
+## Prerequisites
+
+| Tool | Minimum | Notes |
+|------|---------|-------|
+| Rust toolchain | stable | pinned via `rust-toolchain.toml` |
+| `cargo` | bundled with Rust | build and test runner |
+| `git` | 2.30+ | for submodules and the wiki |
+| `make` | any | the `Makefile` drives common tasks |
+| `gh` (GitHub CLI) | 2.0+ | optional, for PRs and repo actions |
+
+The workspace ships a `rust-toolchain.toml`, so `rustup` will auto-select the right
+toolchain when you enter the directory.
+
+---
+
+## Clone the repository
+
+```bash
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS.git
+cd SigmaOS
+```
+
+To also fetch the core subsystem repos as submodules:
+
+```bash
+git submodule update --init --recursive
+```
+
+The seven core subsystems (`SigmaOS-kernel`, `SigmaOS-filesystem`, `SigmaOS-network`,
+`SigmaOS-security`, `SigmaOS-system`, `SigmaOS-desktop`, `SigmaOS-packages`) live under
+`src_modules/` as submodules.
+
+---
+
+## Build from source
+
+SigmaOS is a single large crate with opt-in feature flags. A minimal build:
+
+```bash
+cargo build
+```
+
+A release build (maximum optimization, fat LTO):
+
+```bash
+cargo build --release
+```
+
+A fast-iteration release for benchmarking without the full LTO cost:
+
+```bash
+cargo build --profile release-fast
+```
+
+### Feature flags
+
+The kernel and subsystems are gated behind Cargo features. Notable flags:
+
+```bash
+cargo build --features microkernel        # kernel core build (VFS, process, network)
+cargo build --features core-shards         # core shards build
+cargo build --features full-build          # full build with all modules
+cargo build --features realtime            # RTOS variant
+cargo build --features drivers             # driver layer
+cargo build --features desktop             # desktop layer
+cargo build --features wayland             # Wayland backend
+```
+
+Security-hardening and performance matrices are also feature-gated
+(`landlock-v4`, `pledge`, `capsicum`, `seccomp-strict`, `smack`,
+`scheduler-eevdf`, `scheduler-bore`, `cache-lfu`, `cache-arc`, `jemalloc`,
+`mimalloc`, `lock-free`, `io-mmap`).
+
+---
+
+## Run the tests
+
+```bash
+cargo test
+```
+
+For a faster test cycle, the `test` profile uses `codegen-units = 1` with line-tables-only
+debug info to avoid OOM on the large codebase. Targeted component tests:
+
+```bash
+cargo test --package sigmaos --lib
+```
+
+The 7 core subsystem scaffolds together carry 3,773 tests. Each Tier 3 component repo
+also builds and tests in isolation with its own CI.
+
+---
+
+## Install
+
+SigmaOS is pre-release (`v0.9.0-alpha` in development). There is no packaged install path
+yet, but you can build the kernel binary:
+
+```bash
+cargo build --features microkernel --bin sigma_kernel
+```
+
+Build artifacts land in `target/`. The ISO builder tooling
+(`SigmaOS-ISO`, `SigmaOS-installer`) is part of Tier 3 and is scaffolded but not yet
+wired for end-to-end installation.
+
+---
+
+## Dev environment setup
+
+The repo includes a Dev Container (`.devcontainer/`) and a `.cargo/config.toml`. To use
+the Dev Container, open the repo in a supporting editor and accept the rebuild prompt.
+
+Common make targets:
+
+```bash
+make help        # list available targets
+make check       # cargo check
+make test        # cargo test
+make fmt         # format check
+make clippy      # lint
+```
+
+(See the `Makefile` for the exact target names available in your checkout.)
+
+---
+
+## First contribution
+
+1. **Pick a repo.** Browse the [Components](Components.md) registry and choose a component
+   whose description interests you. Tier 3 repos are the easiest entry points.
+2. **Fork and branch.** Fork the target `SigmaOS-*` repo, create a feature branch off
+   `main`.
+3. **Build and test in isolation.** Every component repo is self-contained:
+   ```bash
+   cd SigmaOS-<component>
+   cargo check --lib
+   cargo test
+   ```
+4. **Follow the conventions.** Zero external deps in scaffolds (YAGNI), one concern per
+   repo, deterministic tests, public-API-only test access. See
+   [Contributing](Contributing.md) and [Principles](Principles.md).
+5. **Open a PR.** Use the repo's PR template; CI runs check, test, fmt, and clippy. See
+   [Governance](Governance.md) for how decisions are made.
+
+Good first issues are labeled in the component repos. If you are unsure where to start,
+the desktop repos (`SigmaOS-terminal`, `SigmaOS-file-manager`, `SigmaOS-text-editor`)
+have well-defined, testable public APIs.
+
+---
+
+## Build personas — Arch & Omarchy
+
+SigmaOS ships launch scripts for two curated build personas. These set up the Arch/Omarchy-inspired default configuration for local development:
+
+```bash
+# Arch Linux persona: KISS-minimal base, pacman-compatible package tooling
+bash scripts/launch_arch_persona.sh
+
+# Omarchy persona: curated Wayland desktop defaults (Hyprland + foot + wofi + waybar)
+bash scripts/launch_omarchy_persona.sh
+```
+
+The personas configure the `CuratedDefaultsManifest` target set for your session. You can inspect the full curated-defaults list in `src/arch_omarchy_design.rs` → `CuratedDefaultsManifest::canonical()`.
+
+---
+
+## Component-level development
+
+Each component scaffold lives under `.agents/tasks/phase3-desktop/` or `.agents/tasks/phase4-components/`. Every Rust scaffold can be checked in isolation:
+
+```bash
+# Phase 3 example: Hyprland-inspired window manager
+cd .agents/tasks/phase3-desktop/SigmaOS-window-manager
+cargo check    # validates DwindleLayout + MasterStackLayout + Layout enum
+
+# Phase 3 example: compositor with per-output layout binding
+cd .agents/tasks/phase3-desktop/SigmaOS-compositor
+cargo check
+
+# Phase 4 example: pacman-style package kit
+cd .agents/tasks/phase4-components/SigmaOS-packages-kit
+python3 -m py_compile src/main.py
+python3 src/main.py resolve sigmaos-core   # topological dep resolution
+
+# Phase 4 example: AUR-style plugin marketplace
+cd .agents/tasks/phase4-components/SigmaOS-plugin-marketplace
+python3 src/main.py search "theme"
+
+# Phase 4 example: omafind-inspired fuzzy file finder
+cd .agents/tasks/phase4-components/SigmaOS-file-manager-system
+cargo check
+```
