@@ -20,7 +20,7 @@ The foundation. Mechanism only; runs in kernel space.
 
 | Name | Description | Tier | License | Status | Upstream reference |
 |------|-------------|------|---------|--------|--------------------|
-| [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) | Microkernel core: scheduler, memory management (buddy + paging), syscalls, interrupts, capsicum, cgroups, boot-to-userspace | Tier 0 | MIT | scaffold | SigmaOS kernel |
+| [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) | Microkernel core: scheduler, memory management (buddy + paging), syscalls, interrupts, capsicum, cgroups, boot-to-userspace | Tier 0 | MIT | verified (tests passing) | SigmaOS kernel |
 | [SigmaOS-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader) | Boot integration and early bring-up configuration | Tier 0 | MIT | scaffold | SigmaOS kernel |
 
 ---
@@ -72,10 +72,10 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | SigmaOS-bluetooth | Bluetooth system integration and applet for SigmaOS desktop | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-bootloader | System bootloader integration and configuration for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-configurator | System configurator and first-run setup wizard for SigmaOS, guiding users through initial system configuration. | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-control-center | Unified system control center for SigmaOS, aggregating all system settings panels in a single interface. | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-control-center | Unified system control center for SigmaOS, aggregating all system settings panels in a single interface. | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
 | SigmaOS-daemon-settings | Settings daemon for desktop services and preferences | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-drivers | Hardware driver management tool for SigmaOS, detecting, installing, and updating proprietary and third-party drivers. | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-installer | Graphical system installer application for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-installer | Graphical system installer application for SigmaOS | Tier 3 | MIT | verified (87 tests passing) | SigmaOS component |
 | SigmaOS-live-session | Live session management for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-mirror | Repository mirror management tool for automating package repository synchronisation | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-plymouth | Boot splash screen for SigmaOS with animated startup graphics and theme management | Tier 3 | MIT | scaffold | SigmaOS component |
@@ -95,10 +95,10 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | SigmaOS-calculator | Desktop calculator application for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-chromium | Chromium browser integration and patches for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-desktop-configuration | Desktop environment configuration tool for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-desktop-environment | Full desktop environment stack for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-desktop-library | Shared library for SigmaOS desktop environment components | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-desktop-environment | Full desktop environment stack for SigmaOS | Tier 3 | MIT | verified (1,392 tests passing) | SigmaOS component |
+| SigmaOS-desktop-library | Shared library for SigmaOS desktop environment components | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
 | SigmaOS-desktop-portal | XDG desktop portal implementation for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
-| SigmaOS-display-manager | Graphical login and display manager for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
+| SigmaOS-display-manager | Graphical login and display manager for SigmaOS | Tier 3 | MIT | verified (tests passing) | SigmaOS component |
 | SigmaOS-file-writer | Text file editor and writer application for SigmaOS | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-folder-color-switcher | Folder icon color customizer for SigmaOS file manager | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-greeter | Graphical login greeter for SigmaOS display manager | Tier 3 | MIT | scaffold | SigmaOS component |
@@ -318,6 +318,46 @@ its own CI, and a documented `COMPONENTS-entry.toml`. They are grouped below by 
 | SigmaOS-state-of-components | Component health dashboard for SigmaOS. | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-stream | IPTV and media streaming client for SigmaOS. | Tier 3 | MIT | scaffold | SigmaOS component |
 | SigmaOS-wiki-extra | Extended wiki content and additional documentation for SigmaOS. Provides supplementary articles, tutorials, and reference material for the SigmaOS wiki. | Tier 3 | MIT | scaffold | SigmaOS component |
+
+### Enterprise, AI & Infrastructure Ecosystem (35 Published)
+
+| Name | Description | Tier | License | Status | Upstream |
+|------|-------------|------|---------|--------|----------|
+| [SigmaOS-2fa](https://github.com/AaryanSinghChauhan09/SigmaOS-2fa) | Two-factor authentication service and PAM integration | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-3d-modeler](https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler) | 3D modeling and CAD rendering toolchain | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-access-management-security](https://github.com/AaryanSinghChauhan09/SigmaOS-access-management-security) | RBAC and zero-trust identity management framework | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-action-center](https://github.com/AaryanSinghChauhan09/SigmaOS-action-center) | Notification and quick action management center | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-active-directory](https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory) | Active Directory and LDAP enterprise integration | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-active-monitoring](https://github.com/AaryanSinghChauhan09/SigmaOS-active-monitoring) | Real-time system metrics and daemon monitoring | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-adaptive-authentication](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-authentication) | Risk-adaptive context authentication framework | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-adaptive-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-ui) | Screen and device adaptive responsive UI layout engine | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-adversarial-machine-learning](https://github.com/AaryanSinghChauhan09/SigmaOS-adversarial-machine-learning) | Model robustness defense and adversarial sample detector | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-ai-assistant](https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant) | System-level sovereign AI assistant engine | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-ai-governance](https://github.com/AaryanSinghChauhan09/SigmaOS-ai-governance) | AI inference auditing, telemetry, and policy governor | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-ai-models](https://github.com/AaryanSinghChauhan09/SigmaOS-ai-models) | Local small language model runner and weights manager | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-aiops](https://github.com/AaryanSinghChauhan09/SigmaOS-aiops) | Self-healing autonomous OS operations engine | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-alerting-distributed](https://github.com/AaryanSinghChauhan09/SigmaOS-alerting-distributed) | Distributed high-availability alerting pipeline | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-anomaly-detection](https://github.com/AaryanSinghChauhan09/SigmaOS-anomaly-detection) | Unsupervised system anomaly detector daemon | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-ant](https://github.com/AaryanSinghChauhan09/SigmaOS-ant) | Apache Ant build tool integration and runtime wrappers | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-anti-pattern](https://github.com/AaryanSinghChauhan09/SigmaOS-anti-pattern) | Static analysis rulebook for preventing software anti-patterns | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-antivirus](https://github.com/AaryanSinghChauhan09/SigmaOS-antivirus) | Real-time file integrity and signature malware scanner | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-anydesk](https://github.com/AaryanSinghChauhan09/SigmaOS-anydesk) | Remote desktop protocol integration and bridge | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-anything-as-a-service](https://github.com/AaryanSinghChauhan09/SigmaOS-anything-as-a-service) | Generic microservice daemon abstraction substrate | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apache](https://github.com/AaryanSinghChauhan09/SigmaOS-apache) | Apache HTTP server containerization and config parity | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apache-beam](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-beam) | Distributed batch and streaming data pipeline engine | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apache-exporter](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-exporter) | Prometheus metrics exporter for Apache services | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-api](https://github.com/AaryanSinghChauhan09/SigmaOS-api) | Unified SigmaOS REST/IPC public API gateway | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-Node-js-Binary](https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary) | Packaged Node.js LTS toolchain and runtime bindings | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-GTK-plus](https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus) | GTK+ multimedia and bluetooth stack extensions | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-api-client](https://github.com/AaryanSinghChauhan09/SigmaOS-api-client) | Rust/C asynchronous API client library | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-api-gateway](https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway) | High-performance reverse proxy and API routing daemon | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-api-testing](https://github.com/AaryanSinghChauhan09/SigmaOS-api-testing) | Automated contract testing and end-to-end API validator | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apiary](https://github.com/AaryanSinghChauhan09/SigmaOS-apiary) | API blueprint designer and documentation mock server | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apm](https://github.com/AaryanSinghChauhan09/SigmaOS-apm) | Application performance monitoring engine | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apm-agent](https://github.com/AaryanSinghChauhan09/SigmaOS-apm-agent) | In-process distributed tracing probe agent | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apm-server](https://github.com/AaryanSinghChauhan09/SigmaOS-apm-server) | Centralized trace aggregator and APM metrics receiver | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-apollo](https://github.com/AaryanSinghChauhan09/SigmaOS-apollo) | Apollo GraphQL federation and query cache service | Tier 3 | MIT | active | SigmaOS component |
+| [SigmaOS-app-launcher](https://github.com/AaryanSinghChauhan09/SigmaOS-app-launcher) | Desktop application indexer and quick launcher daemon | Tier 3 | MIT | active | SigmaOS component |
 
 ---
 
