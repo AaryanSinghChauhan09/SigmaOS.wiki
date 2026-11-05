@@ -1891,3 +1891,21 @@
 | `SigmaOS-appsec` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-appsec/blob/main/COMPONENT.toml) | Managed |
 | *... and 4607 additional specialized sub-components* | | |
 
+| `SigmaOS-betteroffice-diagrams` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-diagrams/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-base` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-calc` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-draw` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-impress` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-impress/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-math` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-openoffice-writer` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-craft-ani` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-ani/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-craft-craftlibs` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-craftlibs/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-linux-arch` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-linux-cachy` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-linux-debian` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-debian/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-linux-linux-from-scratch` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-linux-from-scratch/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-rdbms-dbearer` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-tools-command-code` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-command-code/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-tools-deepseek-coder` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-tools-hermes-agent` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-tools-notepadpp` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-notepadpp/blob/main/COMPONENT.toml) | Managed |
