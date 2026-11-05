@@ -124,39 +124,53 @@ test proving the failure/rejection path.
 
 ---
 
-## 5. Priority Gaps (Next Work)
+## 5. Boot, Installation & First-Boot User Experience
+
+| Feature | Status | Notes |
+|---|---|---|
+| ISO Layer Architecture | ✅ | `SigmaIsoProfile` with BIOS, UEFI, and Hybrid targets (`src/iso/sovereign_iso_architecture.rs`) |
+| GRUB2 / Limine Config Generation | ✅ | Dynamic bootloader config generation with kernel parameters |
+| Squashfs OverlayFS Live Boot | ✅ | Verified compression options (zstd, xz, gzip) and tmpfs sizing |
+| Storage Partition Strategies | ✅ | WholeDisk, BtrfsSubvolumes, LvmEncrypted, Manual (`src/installer/system_installer.rs`) |
+| First-Boot Setup Wizard | ✅ | 9-step state machine: Welcome, Profile, Locale, Keyboard, Network, Privacy, Apps, Review, Complete (`src/installer/first_boot_wizard.rs`) |
+| XDG User Profile & Environment | ✅ | Generates directory hierarchy, MIME bindings, 24-app V1 bundle defaults, shell RC (`src/installer/user_profile_generator.rs`) |
+| Universal Package Format (`sigpkg`) | ✅ | SLSA provenance, Signify verification, atomic transactions, deterministic solver (`src/sigpkg/sovereign_sigpkg.rs`) |
+
+---
+
+## 6. Priority Gaps (Next Work)
 
 The following are the highest-impact missing implementations in priority order:
 
-### 5a. Persistent Storage (Boot-critical)
+### 6a. Persistent Storage (Boot-critical)
 - Btrfs on-disk format: superblock, chunk tree, extent tree serialization
 - Read/write through a real block device abstraction (`/dev/vda` or loopback)
 - Journal/log-tree replay on mount after simulated crash
 
-### 5b. Kernel-enforced Security Boundaries
+### 6b. Kernel-enforced Security Boundaries
 - Wire `check_pledge()` / `check_unveil_access()` into the kernel syscall entry point (not just user-space process model)
 - Implement seccomp-BPF or Landlock-style LSM hook equivalents
 - Add negative integration tests at the syscall boundary (not just unit tests)
 
-### 5c. Network Stack Completion
+### 6c. Network Stack Completion
 - TCP over IPv6 (`next_header = 6` dispatch in `handle_ipv6()`)
 - UDP over IPv6 (`next_header = 17`)
 - NDP neighbor cache (store NA/RA advertisements)
 - SLAAC (process Router Advertisements, derive global address)
 - IPv6 fragmentation (extension header chain)
 
-### 5d. Package Transaction & Signing Hardening
+### 6d. Package Transaction & Signing Hardening
 - GPG/minisign signature verification for package archives
 - Full topological dependency solver integration
 
-### 5e. Service Manager
+### 6e. Service Manager
 - Native service model: dependency ordering, supervision, restart policies
 - readiness probes, structured log output
 - Boot integration (init hand-off → service manager → target reached)
 
 ---
 
-## 6. Test Coverage Summary
+## 7. Test Coverage Summary
 
 | Subsystem | Tests | Pass | Fail | Warnings |
 |---|---|---|---|---|
@@ -169,6 +183,11 @@ The following are the highest-impact missing implementations in priority order:
 | Arch gap closure PR suite (`src/distro/arch_linux_gap_closure_pr_suite.rs`) | 6 | 6 | 0 | 0 |
 | Arch gap closure v38 (`src/distro/arch_linux_gap_closure_v38_pr.rs`) | 3 | 3 | 0 | 0 |
 | Expanded wiki innovations (`src/expanded_wiki_innovations.rs`) | 19 | 19 | 0 | 0 |
-| **Total** | **81** | **81** | **0** | **0** |
+| ISO Architecture (`src/iso/sovereign_iso_architecture.rs`) | 10 | 10 | 0 | 0 |
+| System Installer Engine (`src/installer/system_installer.rs`) | 3 | 3 | 0 | 0 |
+| First-Boot Wizard (`src/installer/first_boot_wizard.rs`) | 7 | 7 | 0 | 0 |
+| User Profile Generator (`src/installer/user_profile_generator.rs`) | 8 | 8 | 0 | 0 |
+| Universal Package Engine (`src/sigpkg/sovereign_sigpkg.rs`) | 26 | 26 | 0 | 0 |
+| **Total** | **135** | **135** | **0** | **0** |
 
 > All tests verified with `rustc --test <file> --edition=2021` (no_std compatible, OOM-safe).
