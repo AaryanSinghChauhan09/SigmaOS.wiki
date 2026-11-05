@@ -11,6 +11,7 @@
 - [Productivity & Developer Ecosystem Plan](Productivity-and-Developer-Ecosystem-Plan.md)
 - [Kernel Architecture Comparative Analysis](Kernel-Architecture-Comparative-Analysis.md)
 - [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
+- [Consolidation & Component Federation](Consolidation-and-Component-Federation.md)
 - [Components Catalog](Components-Catalog.md)
 - [Backlog & Runtime Evidence](Backlog-and-Runtime-Evidence.md)
 - [Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)
