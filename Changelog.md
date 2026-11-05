@@ -18,6 +18,13 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 - **BetterOffice & RDBMS Integration**:
   - Published [`BetterOffice-and-RDBMS-Strategy.md`](BetterOffice-and-RDBMS-Strategy.md) defining collaborative office layer (diagrams, documents, spreadsheets, slides) and upstream RDBMS packaging (PostgreSQL, DuckDB, Metabase, Superset, DBeaver, Apache).
   - Codified core workstation tools reference matrix (Blender, Chromium, Cline, CodexCLI, CrewAI, DeepSeek Coder, Docker, Hermes Agent, LangChain, Notepad++, OpenClaw, VLC, Warp).
+- **Kernel Architecture Comparative Synthesis (XNU, MINIX 3, GNU Hurd, Linux)**:
+  - Published [`Kernel-Architecture-Comparative-Analysis.md`](Kernel-Architecture-Comparative-Analysis.md) synthesizing four major kernel paradigms into the SigmaOS sovereign roadmap.
+  - Formulated 12-area XNU hybrid kernel parity matrix and 10 critical gaps.
+  - Codified MINIX 3 microkernel fault resilience doctrine, user-space driver model, and Reincarnation Server supervisor design.
+  - Specified GNU Hurd multiserver translator model, Mach port capability semantics, and 15-repo microkernel/server layout.
+  - Detailed 18-subsystem Linux kernel gap analysis and 17-repo subsystem layout with strict mechanism vs policy separation.
+  - Defined 10-phase unified kernel implementation sequence from boot & bring-up to stable POSIX ABI and hardware validation.
 - **Wiki Navigation & Directory Structure**:
   - Updated `Home.md` Quick Navigation table and `_Sidebar.md` with new canonical strategy links.
 

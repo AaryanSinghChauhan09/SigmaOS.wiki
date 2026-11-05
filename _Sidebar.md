@@ -4,6 +4,7 @@
 
 ### Architecture & Design
 - [Engineering Charter](Engineering-Charter.md)
+- [Kernel Architecture Comparative Analysis](Kernel-Architecture-Comparative-Analysis.md)
 - [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
 - [Backlog & Runtime Evidence](Backlog-and-Runtime-Evidence.md)
 - [Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)
