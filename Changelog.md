@@ -5,6 +5,24 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 
 ---
 
+## 2026-11-05 — GenOffice, Craft Creative Tools, BetterOffice & RDBMS Strategy
+
+- **GenOffice Suite & Ecosystem Architecture**:
+  - Published [`GenOffice-Strategy.md`](GenOffice-Strategy.md) defining the complete suite roadmap (documents, spreadsheets, slides, PDF, Markdown, HTML), 11-dimension gap analysis, 10 key gaps to close, and 15-repo layout.
+  - Deployed 8 GenOffice repositories on GitHub (`SigmaOS-genoffice`, `-docs`, `-sheet`, `-slides`, `-pdf`, `-markdown`, `-html`, `-tests`) plus office integration repos (`SigmaOS-office-integration`, `-packaging`).
+  - Standardized all components with zero `.md`/`.txt` discipline on main branch, verified `COMPONENT.toml` contracts, and unit-tested compilable Rust scaffolds.
+- **Craft Creative Tools Strategy**:
+  - Published [`Craft-Creative-Tools-Strategy.md`](Craft-Creative-Tools-Strategy.md) covering 3D, animation, art, CAD, design, effects, figure, film, font, grid, light, PDF, photo, print, sound, vector, voice, and word.
+  - Specified 10 platform prerequisites (DRM/KMS graphics drivers, PipeWire audio, pen tablet input, color management) and 25-repo craft sub-layout.
+  - Local repository scaffolds created and verified in workspace with Arrange-Act-Assert deterministic unit tests.
+- **BetterOffice & RDBMS Integration**:
+  - Published [`BetterOffice-and-RDBMS-Strategy.md`](BetterOffice-and-RDBMS-Strategy.md) defining collaborative office layer (diagrams, documents, spreadsheets, slides) and upstream RDBMS packaging (PostgreSQL, DuckDB, Metabase, Superset, DBeaver, Apache).
+  - Codified core workstation tools reference matrix (Blender, Chromium, Cline, CodexCLI, CrewAI, DeepSeek Coder, Docker, Hermes Agent, LangChain, Notepad++, OpenClaw, VLC, Warp).
+- **Wiki Navigation & Directory Structure**:
+  - Updated `Home.md` Quick Navigation table and `_Sidebar.md` with new canonical strategy links.
+
+---
+
 ## 2026-11-04 — Strategy Documentation: Distro Operations, App Compatibility & AI Architecture
 
 - **Three new canonical strategy wiki pages published**:

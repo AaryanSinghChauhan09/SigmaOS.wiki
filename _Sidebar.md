@@ -18,6 +18,9 @@
 
 ### Ecosystem & Parity
 - [Application Compatibility Strategy](Application-Compatibility-and-Ecosystem-Strategy.md)
+- [GenOffice Strategy](GenOffice-Strategy.md)
+- [Craft Creative Tools Strategy](Craft-Creative-Tools-Strategy.md)
+- [BetterOffice & RDBMS Strategy](BetterOffice-and-RDBMS-Strategy.md)
 - [Distro Parity: Omarchy](Distro-Parity-Omarchy.md)
 - [Office & Productivity](Ecosystem-Office.md)
 - [Media & Workstation](Ecosystem-Media-and-Workstation.md)

@@ -92,3 +92,6 @@ SigmaOS synthesizes decades of operating system insights across Unix, Linux, BSD
 | **[Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)** | Daily/weekly/monthly/quarterly cadences, patch policy, update channels, and gap-closing table. |
 | **[Application Compatibility Strategy](Application-Compatibility-and-Ecosystem-Strategy.md)** | 8-step native app roadmap, language runtime order, packaging pipeline, and compatibility dashboard. |
 | **[AI & Developer Agent Architecture](AI-and-Developer-Agent-Architecture.md)** | 12-point AI foundation gaps, comparative platform matrix, 7-repo agent layout, and phase plan. |
+| **[GenOffice Strategy](GenOffice-Strategy.md)** | Gap analysis, 10 key implementation gaps, and 15-repo layout for document, spreadsheet, slides, PDF, Markdown, and HTML suite. |
+| **[Craft Creative Tools Strategy](Craft-Creative-Tools-Strategy.md)** | 10 platform gaps, 25-repo craft sub-layout, and packaging principles for 3D, art, CAD, film, sound, and vector tools. |
+| **[BetterOffice & RDBMS Strategy](BetterOffice-and-RDBMS-Strategy.md)** | Collaborative office layer, RDBMS integration repos (PostgreSQL, DuckDB, Metabase, Superset), and tools reference matrix. |
