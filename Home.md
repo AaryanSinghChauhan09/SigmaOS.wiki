@@ -96,3 +96,5 @@ SigmaOS synthesizes decades of operating system insights across Unix, Linux, BSD
 | **[Craft Creative Tools Strategy](Craft-Creative-Tools-Strategy.md)** | 10 platform gaps, 25-repo craft sub-layout, and packaging principles for 3D, art, CAD, film, sound, and vector tools. |
 | **[BetterOffice & RDBMS Strategy](BetterOffice-and-RDBMS-Strategy.md)** | Collaborative office layer, RDBMS integration repos (PostgreSQL, DuckDB, Metabase, Superset), and tools reference matrix. |
 | **[Kernel Architecture Comparative Analysis](Kernel-Architecture-Comparative-Analysis.md)** | In-depth parity analysis vs XNU, MINIX 3, GNU Hurd, and Linux; 10–12 key gaps per paradigm, multiserver layout, and 10-phase kernel roadmap. |
+| **[Distro Parity: The BSD Family](Distro-Parity-BSD-Family.md)** | Parity analysis across FreeBSD, OpenBSD, DragonFly BSD, and GhostBSD; base-system cohesion, proactive security, HAMMER2, and desktop OpenZFS. |
+| **[Distro Parity: Zorin OS](Distro-Parity-Zorin-OS.md)** | Beginner usability, Windows/macOS migration-first design, software store, desktop polish, and Lite profile. |

@@ -23,6 +23,8 @@
 - [Craft Creative Tools Strategy](Craft-Creative-Tools-Strategy.md)
 - [BetterOffice & RDBMS Strategy](BetterOffice-and-RDBMS-Strategy.md)
 - [Distro Parity: Omarchy](Distro-Parity-Omarchy.md)
+- [Distro Parity: The BSD Family](Distro-Parity-BSD-Family.md)
+- [Distro Parity: Zorin OS](Distro-Parity-Zorin-OS.md)
 - [Office & Productivity](Ecosystem-Office.md)
 - [Media & Workstation](Ecosystem-Media-and-Workstation.md)
 

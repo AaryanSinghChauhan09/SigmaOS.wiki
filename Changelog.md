@@ -7,6 +7,9 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 
 ## 2026-11-05 — GenOffice, Craft Creative Tools, BetterOffice & RDBMS Strategy
 
+- **BSD Family & Zorin OS Distro Parity Analysis**:
+  - Published [`Distro-Parity-BSD-Family.md`](Distro-Parity-BSD-Family.md): Systematic parity matrix across FreeBSD (OpenZFS, bhyve, jails, ports, bsdinstall), OpenBSD (pledge/unveil, W^X, ASLR, secure base, pf, signify), DragonFly BSD (SMP scale, HAMMER2, lockless kernel, vkernels), and GhostBSD (desktop-ready OpenZFS boot environments, Fish/mate desktop, update station). Codified 20 platform gaps and a 20-repo BSD-inspired subsystem layout.
+  - Published [`Distro-Parity-Zorin-OS.md`](Distro-Parity-Zorin-OS.md): Systematic analysis of beginner onboarding, Windows/macOS familiar desktop layouts, software store with universal packaging (Flatpak/Snap/deb), Wine/Windows app support integration, Zorin Connect, and Zorin OS Lite profile. Codified 10-point parity matrix and 7-repo transition layout.
 - **GenOffice Suite & Ecosystem Architecture**:
   - Published [`GenOffice-Strategy.md`](GenOffice-Strategy.md) defining the complete suite roadmap (documents, spreadsheets, slides, PDF, Markdown, HTML), 11-dimension gap analysis, 10 key gaps to close, and 15-repo layout.
   - Deployed 8 GenOffice repositories on GitHub (`SigmaOS-genoffice`, `-docs`, `-sheet`, `-slides`, `-pdf`, `-markdown`, `-html`, `-tests`) plus office integration repos (`SigmaOS-office-integration`, `-packaging`).
