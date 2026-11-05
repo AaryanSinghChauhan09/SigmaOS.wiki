@@ -13,6 +13,7 @@
 - [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
 - [Consolidation & Component Federation](Consolidation-and-Component-Federation.md)
 - [Components Catalog](Components-Catalog.md)
+- [Implementation Status Matrix](Implementation-Status-Matrix.md)
 - [Backlog & Runtime Evidence](Backlog-and-Runtime-Evidence.md)
 - [Distro Operations & Security Lifecycle](Distro-Operations-and-Security-Lifecycle.md)
 - [AI & Developer Agent Architecture](AI-and-Developer-Agent-Architecture.md)

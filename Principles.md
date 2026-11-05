@@ -370,9 +370,6 @@ permissions; components get only what they require.
 Safe out of the box. New components start with no capabilities; security is opt-in,
 denied-by-default rather than granted-by-default.
 
-### Race-Free Design
-Eliminate time-of-check/time-of-use gaps. Privilege transitions are atomic, closing the
-window where a check and use could diverge.
 
 ---
 
@@ -477,9 +474,6 @@ A system should behave the way users and developers expect; surprises are bugs. 
 narrow APIs, secure-by-default denial, and consistent naming mean SigmaOS behaves as
 predictably as possible.
 
-### Blackbox
-Treat modules as black boxes interacting through defined interfaces. Higher tiers use
-lower tiers through stable APIs without depending on their internals.
 
 ---
 
