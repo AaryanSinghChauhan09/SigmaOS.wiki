@@ -25,6 +25,11 @@
 - [Distro Parity: Omarchy](Distro-Parity-Omarchy.md)
 - [Distro Parity: The BSD Family](Distro-Parity-BSD-Family.md)
 - [Distro Parity: Zorin OS](Distro-Parity-Zorin-OS.md)
+- [Distro Parity: Whonix & Anonymity](Distro-Parity-Whonix-and-Privacy.md)
+- [Distro Parity: Ubuntu & Enterprise](Distro-Parity-Ubuntu-and-Enterprise.md)
+- [Distro Parity: Slackware & Simplicity](Distro-Parity-Slackware-and-Simplicity.md)
+- [Distro Parity: Rust for Linux & Kernel Safety](Distro-Parity-Linux-Rust-and-Kernel-Safety.md)
+- [Distro Parity: Parrot OS & Security](Distro-Parity-Parrot-OS-and-Security.md)
 - [Office & Productivity](Ecosystem-Office.md)
 - [Media & Workstation](Ecosystem-Media-and-Workstation.md)
 
