@@ -1,0 +1,21 @@
+# SigmaOS-desktop-folder-auth-dialog
+
+SigmaOS desktop-folder-auth-dialog component.
+
+## Features
+- Built with Rust for memory safety
+- Follows SigmaOS engineering principles
+- Modular and extensible design
+
+## Installation
+```bash
+cargo install --path .
+```
+
+## Usage
+```bash
+desktop-folder-auth-dialog --help
+```
+
+## License
+MIT License
