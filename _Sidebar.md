@@ -46,3 +46,5 @@
 - [Governance](Governance.md)
 - [Security](Security.md)
 - [Changelog](Changelog.md)
+- [Distro Parity: XNU & Apple Platforms](Distro-Parity-XNU-and-Apple-Platforms.md)
+- [Components Catalog](Components-Catalog.md)
