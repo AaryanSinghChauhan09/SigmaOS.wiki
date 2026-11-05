@@ -70,7 +70,8 @@ test proving the failure/rejection path.
 | **ICMPv6 Echo Request (128) → Reply (129)** | ✅ | With pseudo-header checksum (RFC 4443) |
 | **Neighbor Solicitation (135) → Advertisement (136)** | ✅ | With S+O flags + Target Link-Layer Address option |
 | **Router Solicitation (133) silently ignored** | ✅ | Host behaviour per RFC 4861 §6.3.7 |
-| **Unknown ICMPv6 type gracefully dropped** | ✅ | No `Err`/panic; drop counter incremented |
+| **Unknown ICMPv6 type gracefully dropped** | ✅ | No `Err`/panic; drop counter incremented in TCP/IP engine |
+| **ICMPv6 unknown type roundtrip parsing** | ✅ | `Icmpv6Type::Unknown(u8)` forward-compatible roundtrip in `src/net/ipv6.rs` |
 | `Ipv6Header` / `Icmpv6Packet` structs | ✅ | `src/net/ipv6.rs` |
 | ICMPv6 pseudo-header checksum | ✅ | `icmpv6_pseudo_checksum()` free function |
 | DHCPv6 client state machine | ✅ | Solicit → Advertise → Request → Bound |
@@ -109,15 +110,17 @@ test proving the failure/rejection path.
 | **No-downgrade guard** | ✅ | `simulate_upgrade()` only returns strictly-newer versions |
 | Signed package databases | ⚠️ | Struct present; actual GPG/minisign verification pending |
 | Dependency resolution (topological sort) | ⚠️ | DAG construction present; full resolver not wired |
-| AUR web-RPC JSON parsing | ⚠️ | Returns hardcoded sample; real field parser pending |
-| Atomic transaction rollback | ❌ | Phase/rollback structure planned |
+| AUR web-RPC JSON parsing | ✅ | Streaming JSON field parser for `Name`, `Version`, `NumVotes`, `Popularity` |
+| Atomic transaction rollback | ✅ | `PackageTransaction::commit()` / `rollback()` with staged file verification |
+| Security advisory CVE audit | ✅ | Version-aware comparison using full ALPM vercmp engine (RFC 4443 / pacman) |
 | Reproducible builds | ❌ | PKGBUILD-level; SOURCE_DATE_EPOCH not propagated |
 
-**Tests (src/distro/arch_inspirations.rs):** 9/9 pass, 0 warnings  
+**Tests (src/distro/arch_inspirations.rs):** 11/11 pass, 0 warnings  
 `test_pkgbuild_parse`, `test_rolling_upgrade`, `test_makepkg_build`, `test_sur_search`,  
 `test_alpm_vercmp_epoch_wins`, `test_alpm_vercmp_pkgrel_tiebreaker`,  
 `test_alpm_vercmp_numeric_segment`, `test_rolling_upgrade_uses_alpm_vercmp`,  
-`test_rolling_upgrade_no_downgrade`
+`test_rolling_upgrade_no_downgrade`, `test_makepkg_package_filename_generation`,  
+`test_package_transaction_commit_and_rollback`
 
 ---
 
@@ -142,10 +145,9 @@ The following are the highest-impact missing implementations in priority order:
 - SLAAC (process Router Advertisements, derive global address)
 - IPv6 fragmentation (extension header chain)
 
-### 5d. Package Transaction Safety
-- AUR RPC JSON field parser (replace hardcoded sample)
-- Atomic package transaction with rollback on failure
+### 5d. Package Transaction & Signing Hardening
 - GPG/minisign signature verification for package archives
+- Full topological dependency solver integration
 
 ### 5e. Service Manager
 - Native service model: dependency ordering, supervision, restart policies
@@ -158,10 +160,15 @@ The following are the highest-impact missing implementations in priority order:
 
 | Subsystem | Tests | Pass | Fail | Warnings |
 |---|---|---|---|---|
-| Btrfs storage | 5 | 5 | 0 | 0 |
-| Pledge/Unveil enforcement | 5 | 5 | 0 | 0 |
-| TCP/IP + IPv6 stack | 10 | 10 | 0 | 0 |
-| Arch / ALPM vercmp | 9 | 9 | 0 | 0 |
-| **Total** | **29** | **29** | **0** | **0** |
+| Btrfs storage (`src/filesystem/btrfs.rs`) | 5 | 5 | 0 | 0 |
+| Pledge/Unveil enforcement (`src/syscall/posix_linux_bsd_api.rs`) | 5 | 5 | 0 | 0 |
+| TCP/IP stack (`src/net/sovereign_tcpip_stack.rs`) | 10 | 10 | 0 | 0 |
+| IPv6 core protocol (`src/net/ipv6.rs`) | 13 | 13 | 0 | 0 |
+| Arch inspirations & Package Transactions (`src/distro/arch_inspirations.rs`) | 11 | 11 | 0 | 0 |
+| Arch missing components (`src/distro/arch_missing_components.rs`) | 9 | 9 | 0 | 0 |
+| Arch gap closure PR suite (`src/distro/arch_linux_gap_closure_pr_suite.rs`) | 6 | 6 | 0 | 0 |
+| Arch gap closure v38 (`src/distro/arch_linux_gap_closure_v38_pr.rs`) | 3 | 3 | 0 | 0 |
+| Expanded wiki innovations (`src/expanded_wiki_innovations.rs`) | 19 | 19 | 0 | 0 |
+| **Total** | **81** | **81** | **0** | **0** |
 
 > All tests verified with `rustc --test <file> --edition=2021` (no_std compatible, OOM-safe).
