@@ -4,6 +4,7 @@
 
 ### Architecture & Design
 - [Engineering Charter](Engineering-Charter.md)
+- [Upstream Integrations & Mint-Omarchy Architecture](Upstream-Integrations-and-Mint-Omarchy-Architecture.md)
 - [Platform Infrastructure & Integration Roadmap](Platform-Infrastructure-and-Integration-Roadmap.md)
 - [Productivity & Developer Ecosystem Plan](Productivity-and-Developer-Ecosystem-Plan.md)
 - [Kernel Architecture Comparative Analysis](Kernel-Architecture-Comparative-Analysis.md)

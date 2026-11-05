@@ -7,6 +7,9 @@ A record of what each SigmaOS migration phase delivered. Phases 1–5 are comple
 
 ## 2026-11-05 — CachyOS, BlackArch, Arch Linux, XNU Parity & Complete Components Catalog
 
+- **Mint + Omarchy Hybrid Architecture & Upstream Integrations Strategy**:
+  - Published [`Upstream-Integrations-and-Mint-Omarchy-Architecture.md`](Upstream-Integrations-and-Mint-Omarchy-Architecture.md): Strategic synthesis uniting Omarchy's keyboard-driven tiling productivity (Hyprland, Quickshell, UWSM) with Linux Mint's usability and polish (Nemo, Timeshift, Driver Manager, Update safety tiers). Mapped the 12 upstream integration domains and the 5-phase maturation roadmap (Core OS -> Desktop Session -> App Ecosystem -> Hardening & Rollback -> Advanced Workstation).
+  - Scaffolded 57 specialized integration repositories across BSD, DOS, Kernel architectures, Linux distributions, LibreOffice, and Developer Tools with passing AAA unit tests and `COMPONENT.toml` contracts.
 - **Platform Infrastructure & Developer Ecosystem Master Blueprints**:
   - Published [`Productivity-and-Developer-Ecosystem-Plan.md`](Productivity-and-Developer-Ecosystem-Plan.md): Unified strategy for integrating mature upstream tools (LibreOffice, OnlyOffice, PostgreSQL, DuckDB, Blender, Docker, VLC, LangChain). Defined the 4-phase rollout across Office, Craft, Data & Analytics, and Developer/AI Tooling subsystems with Landlock capability sandboxing.
   - Published [`Platform-Infrastructure-and-Integration-Roadmap.md`](Platform-Infrastructure-and-Integration-Roadmap.md): Codified the 24 essential platform infrastructure layers (Service Catalog, Firmware updates, Snapshots, User/PAM, Portals, Firewall, IME, Accessibility, Printing/Scanning, Camera, Diagnostics, Local AI, Recovery), the 40 practical principles for SigmaOS development, the Single Release Train (`SigmaOS-release`), and the unified configuration model (`/etc/sigmaos/config.toml`).

@@ -1,14 +1,14 @@
 # SigmaOS Components Catalog
 
 > Authoritative catalog of all SigmaOS repositories across the multi-repo platform architecture.
-> **Total registered local repositories**: 11603
+> **Total registered local repositories**: 11660
 > Follows all SigmaOS engineering principles: Pristine Sources, Minimal Kernel, Multiple Repositories, DRY, KISS, SOLID, AAA.
 > Updated: 2026-11-05
 
 ## Functional Domain Navigation
 
-- [Kernel & Boot](#kernel-boot) (1075 repos)
-- [Memory Management](#memory-management) (106 repos)
+- [Kernel & Boot](#kernel-boot) (1081 repos)
+- [Memory Management](#memory-management) (107 repos)
 - [Process & Scheduling](#process-scheduling) (78 repos)
 - [IPC & Capability](#ipc-capability) (115 repos)
 - [Drivers & Hardware](#drivers-hardware) (200 repos)
@@ -16,21 +16,21 @@
 - [Networking & Connectivity](#networking-connectivity) (2057 repos)
 - [Security & Sandboxing](#security-sandboxing) (649 repos)
 - [Package Management & Updates](#package-management-updates) (155 repos)
-- [Desktop & Window Management](#desktop-window-management) (767 repos)
-- [Office & Productivity](#office-productivity) (50 repos)
+- [Desktop & Window Management](#desktop-window-management) (768 repos)
+- [Office & Productivity](#office-productivity) (60 repos)
 - [Craft Creative Tools](#craft-creative-tools) (153 repos)
 - [Database & Analytics](#database-analytics) (347 repos)
-- [Developer & AI Tooling](#developer-ai-tooling) (156 repos)
+- [Developer & AI Tooling](#developer-ai-tooling) (168 repos)
 - [Documentation & Guides](#documentation-guides) (84 repos)
 - [Infrastructure & Release](#infrastructure-release) (203 repos)
-- [Distro & Ecosystem Integrations](#distro-ecosystem-integrations) (198 repos)
-- [Other](#other) (4712 repos)
+- [Distro & Ecosystem Integrations](#distro-ecosystem-integrations) (230 repos)
+- [Other](#other) (4707 repos)
 
 ---
 
 ## Kernel & Boot
 
-*1075 repositories*
+*1081 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -134,11 +134,11 @@
 | `SigmaOS-arch-haskell` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-haskell/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-arch-hlsl-kernel` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-hlsl-kernel/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-arch-hpc-kernel` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-hpc-kernel/blob/main/COMPONENT.toml) | Managed |
-| *... and 975 additional specialized sub-components* | | |
+| *... and 981 additional specialized sub-components* | | |
 
 ## Memory Management
 
-*106 repositories*
+*107 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -242,7 +242,7 @@
 | `SigmaOS-storage-identifier-summarizing` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-storage-identifier-summarizing/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-storage-summary-management` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-storage-summary-management/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-swap` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-swap/blob/main/COMPONENT.toml) | Managed |
-| *... and 6 additional specialized sub-components* | | |
+| *... and 7 additional specialized sub-components* | | |
 
 ## Process & Scheduling
 
@@ -979,7 +979,7 @@
 
 ## Desktop & Window Management
 
-*767 repositories*
+*768 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -1006,6 +1006,7 @@
 | `SigmaOS-batch-administration` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-batch-administration/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-batch-admitting` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-batch-admitting/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-batch-straying` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-batch-straying/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-bsd-desktop` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-cascading-menu` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-cascading-menu/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-cinnamon-desktop` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-cinnamon-menus` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-menus/blob/main/COMPONENT.toml) | Managed |
@@ -1082,12 +1083,11 @@
 | `SigmaOS-desktop-browser-crow` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-browser-crow/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-desktop-browser-decompress` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-browser-decompress/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-desktop-browser-deflate` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-browser-deflate/blob/main/COMPONENT.toml) | Managed |
-| `SigmaOS-desktop-browser-devtools` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-browser-devtools/blob/main/COMPONENT.toml) | Managed |
-| *... and 667 additional specialized sub-components* | | |
+| *... and 668 additional specialized sub-components* | | |
 
 ## Office & Productivity
 
-*50 repositories*
+*60 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -1119,7 +1119,15 @@
 | `SigmaOS-koffice` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-koffice/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-kword` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-kword/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-libreoffice` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-base` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-calc` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-calc/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-draw` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-draw/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-impress` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-impress/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-math` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-math/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-libreoffice-writer` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-writer/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-mate-calc` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-mate-calc/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-mathematica` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-mathematica/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-mathjax` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-mathjax/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-office` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-office-core` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office-core/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-office-diagrams` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office-diagrams/blob/main/COMPONENT.toml) | Managed |
@@ -1133,6 +1141,7 @@
 | `SigmaOS-office-spreadsheets` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office-spreadsheets/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-office-tests` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-office-web` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-office-web/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-onlyoffice` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-openoffice` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-password` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-password/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-pdf-reader` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-pdf-reader/blob/main/COMPONENT.toml) | Managed |
@@ -1140,6 +1149,7 @@
 | `SigmaOS-quantum-representation-hub` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-quantum-representation-hub/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-rmarkdown` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-rmarkdown/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-rst2pdf` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-rst2pdf/blob/main/COMPONENT.toml) | Managed |
+| `SigmaOS-sagemath` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-sagemath/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-spreadsheet` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet/blob/main/COMPONENT.toml) | Managed |
 
 ## Craft Creative Tools
@@ -1360,7 +1370,7 @@
 
 ## Developer & AI Tooling
 
-*156 repositories*
+*168 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -1464,7 +1474,7 @@
 | `SigmaOS-node-koa` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-node-koa/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-node-nestjs` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-node-nestjs/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-node-red` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-node-red/blob/main/COMPONENT.toml) | Managed |
-| *... and 56 additional specialized sub-components* | | |
+| *... and 68 additional specialized sub-components* | | |
 
 ## Documentation & Guides
 
@@ -1667,7 +1677,7 @@
 
 ## Distro & Ecosystem Integrations
 
-*198 repositories*
+*230 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -1771,11 +1781,11 @@
 | `SigmaOS-archlinux-packer` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-packer/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-archlinux-paclist` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-paclist/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-archlinux-pango` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pango/blob/main/COMPONENT.toml) | Managed |
-| *... and 98 additional specialized sub-components* | | |
+| *... and 130 additional specialized sub-components* | | |
 
 ## Other
 
-*4712 repositories*
+*4707 repositories*
 
 | Repository | Component Contract | Tier |
 |:---|:---|:---|
@@ -1879,5 +1889,5 @@
 | `SigmaOS-approval` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-approval/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-apps` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-apps/blob/main/COMPONENT.toml) | Managed |
 | `SigmaOS-appsec` | [COMPONENT.toml](https://github.com/AaryanSinghChauhan09/SigmaOS-appsec/blob/main/COMPONENT.toml) | Managed |
-| *... and 4612 additional specialized sub-components* | | |
+| *... and 4607 additional specialized sub-components* | | |
 
