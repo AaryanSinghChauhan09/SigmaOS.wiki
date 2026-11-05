@@ -1,0 +1,13 @@
+# SigmaOS-batch-normalization
+
+SigmaOS component following all engineering principles.
+
+## Installation
+
+```bash
+cargo install SigmaOS-batch-normalization
+```
+
+## License
+
+MIT OR Apache-2.0
