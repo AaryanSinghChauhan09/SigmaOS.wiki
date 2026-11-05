@@ -4,6 +4,8 @@
 
 ### Architecture & Design
 - [Engineering Charter](Engineering-Charter.md)
+- [Platform Infrastructure & Integration Roadmap](Platform-Infrastructure-and-Integration-Roadmap.md)
+- [Productivity & Developer Ecosystem Plan](Productivity-and-Developer-Ecosystem-Plan.md)
 - [Kernel Architecture Comparative Analysis](Kernel-Architecture-Comparative-Analysis.md)
 - [Modular Consolidation Blueprint](Modular-Consolidation-Architecture.md)
 - [Components Catalog](Components-Catalog.md)
