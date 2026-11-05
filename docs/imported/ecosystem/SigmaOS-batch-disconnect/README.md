@@ -1,0 +1,13 @@
+# SigmaOS-batch-disconnect
+
+SigmaOS component following all engineering principles.
+
+## Installation
+
+```bash
+cargo install SigmaOS-batch-disconnect
+```
+
+## License
+
+MIT OR Apache-2.0
