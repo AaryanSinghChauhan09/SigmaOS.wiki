@@ -1,72 +1,46 @@
 # SigmaOS-terminal
 
-SigmaOS critical system component inspired by Arch Linux and Debian architecture.
+GPU-accelerated terminal emulator for SigmaOS. Combines the best of Foot (GPU rendering), Ghostty (configuration model), Alacritty (raw speed), and Kitty (graphics protocol).
 
-## Overview
+## Upstream Inspiration
 
-This component provides essential functionality for the SigmaOS operating system,
-following the modular design principles of Arch Linux and the stability focus of Debian.
+- [foot](https://codeberg.org/dnkl/foot) — fast Wayland-native terminal
+- [ghostty](https://mitchellh.com/ghostty) — config-first terminal philosophy
+- [alacritty](https://alacritty.org/) — GPU-accelerated, no-frills speed
+- [kitty](https://sw.kovidgoyal.net/kitty/) — graphics protocol, advanced features
 
-## Features
+## Purpose
 
-- Asynchronous I/O with Tokio
-- Comprehensive error handling with anyhow
-- Structured logging
-- Configuration management
-- Status monitoring
-- CLI interface with clap
+- **PTY management**: fork/exec shell, read/write PTY, resize on window change
+- **GPU rendering**: wgpu-backed cell renderer with glyph atlas
+- **Configuration**: TOML config with hot-reload, color schemes, font selection
+- **Graphics protocols**: sixel and kitty image protocol
+- **Text features**: Unicode, hyperlinks, regex search, scrollback, selection
 
-## Installation
+## Build Instructions
 
 ```bash
+sudo apt install libfontconfig-dev
+
 cargo build --release
-cargo install --path .
-```
-
-## Usage
-
-```bash
-# Initialize the component
-terminal init
-
-# Start the component
-terminal start
-
-# Stop the component
-terminal stop
-
-# Check status
-terminal status
-
-# Run the component
-terminal run
-```
-
-## Configuration
-
-The component can be configured via environment variables or configuration files.
-
-## Building
-
-```bash
-cargo build --release
-```
-
-## Testing
-
-```bash
 cargo test
 ```
 
-## License
+## API Overview
 
-MIT License - See LICENSE file for details.
+### Core Types
 
-## Contributing
+- `Terminal` — top-level terminal state
+- `Pty` — PTY file descriptor pair with async read/write
+- `Renderer` — wgpu-backed cell/glyph renderer
+- `TermConfig` — parsed terminal configuration
 
-See CONTRIBUTING.md for guidelines.
+### Example
 
-## Links
+```rust
+use sigma_terminal::{Terminal, TermConfig};
 
-- Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-terminal
-- SigmaOS: https://github.com/AaryanSinghChauhan09
+let config = TermConfig::load_or_default()?;
+let term = Terminal::new(config)?;
+term.spawn_shell("/bin/bash")?;
+```
