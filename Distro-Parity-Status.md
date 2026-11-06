@@ -40,6 +40,12 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Graphics subsystem | `SigmaOS-graphics` | Real impl: DRM/KMS (connectors/CRTCs/encoders/modes/planes), compositor (windows/layers), framebuffer (pixel formats), surface/buffer, RGBA rendering, 5 tests |
 | Filesystem model | `SigmaOS-filesystem` | Real impl: VFS (virtual filesystem, FileSystem trait), inodes (kind/mode/size), dentry cache, mount table, file descriptors (flags/table), permissions (mode bits), 6 tests |
 
+| Bluetooth stack | `SigmaOS-bluetooth` | Real impl: Bluetooth adapters, device discovery, GATT services/characteristics, device manager (21 tests from existing implementation) |
+| Storage model | `SigmaOS-storage` | Real impl: block devices (name/size/block_size), volume manager, partition tables (GPT entries), snapshot manager, I/O scheduler, 5 tests |
+| WiFi stack | `SigmaOS-wifi` | Real impl: WiFi interfaces (state/channel/MAC), scan results (SSID/BSSID/signal), authentication (Open/WEP/WPA/WPA2/WPA3), WPA supplicant, connection manager, 5 tests |
+| Virtualization | `SigmaOS-virtualization` | Real impl: VM lifecycle (states: stopped/running/paused), VM config (RAM/vCPUs/arch), hypervisor manager, VM snapshots, virtual devices (disk/NIC/console/USB), 4 tests |
+| Container runtime | `SigmaOS-container` | Real impl: container lifecycle (states: created/running/paused/stopped), container config (image/command/env), runtime manager, image manager, namespaces (mount/UTS/IPC/network/PID/user/cgroup), cgroup limits (memory/cpu/pids), 5 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
