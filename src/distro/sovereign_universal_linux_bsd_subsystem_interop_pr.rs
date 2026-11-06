@@ -4,6 +4,7 @@
 use crate::distro::sovereign_linux_bsd_all_subsystems_harmony::{
     LinuxBsdDistroInspiration, SigmaOsSubsystem, SovereignSubsystemDistroHarmonyEngine,
 };
+use alloc::collections::BTreeMap;
 use alloc::format;
 use alloc::string::{String, ToString};
 use alloc::vec::Vec;
@@ -54,7 +55,11 @@ impl LinuxBsdVfsPathTranslationEngine {
     }
 
     /// Translates canonical native paths to distro-specific path schemes.
-    pub fn translate_path(&self, distro: LinuxBsdDistroInspiration, canonical_path: &str) -> String {
+    pub fn translate_path(
+        &self,
+        distro: LinuxBsdDistroInspiration,
+        canonical_path: &str,
+    ) -> String {
         match (distro, canonical_path) {
             (LinuxBsdDistroInspiration::NixOS, path) if path.starts_with("/usr/bin/") => {
                 format!("/nix/store/canonical-bin/{}", &path[9..])
@@ -71,7 +76,9 @@ impl LinuxBsdVfsPathTranslationEngine {
             (LinuxBsdDistroInspiration::VoidLinux, path) if path.starts_with("/var/run/") => {
                 format!("/run/{}", &path[9..])
             }
-            (LinuxBsdDistroInspiration::AlpineLinux, path) if path.starts_with("/usr/local/bin/") => {
+            (LinuxBsdDistroInspiration::AlpineLinux, path)
+                if path.starts_with("/usr/local/bin/") =>
+            {
                 format!("/bin/{}", &path[15..])
             }
             (LinuxBsdDistroInspiration::ClearLinux, path) if path.starts_with("/etc/") => {
@@ -137,7 +144,11 @@ impl LinuxBsdPackageFormatResolverEngine {
     }
 
     /// Maps package name to distro-native specifier extension.
-    pub fn resolve_package_spec(&self, distro: LinuxBsdDistroInspiration, package_name: &str) -> String {
+    pub fn resolve_package_spec(
+        &self,
+        distro: LinuxBsdDistroInspiration,
+        package_name: &str,
+    ) -> String {
         match distro {
             LinuxBsdDistroInspiration::ArchLinux
             | LinuxBsdDistroInspiration::GarudaLinux
@@ -182,7 +193,12 @@ impl LinuxBsdServiceSupervisorEngine {
     }
 
     /// Adapts service command string to native supervisor format.
-    pub fn adapt_service_cmd(&self, distro: LinuxBsdDistroInspiration, service: &str, action: &str) -> String {
+    pub fn adapt_service_cmd(
+        &self,
+        distro: LinuxBsdDistroInspiration,
+        service: &str,
+        action: &str,
+    ) -> String {
         match distro {
             LinuxBsdDistroInspiration::ArchLinux
             | LinuxBsdDistroInspiration::DebianGNU
@@ -191,7 +207,9 @@ impl LinuxBsdServiceSupervisorEngine {
             | LinuxBsdDistroInspiration::FedoraLinux
             | LinuxBsdDistroInspiration::OpenSUSE
             | LinuxBsdDistroInspiration::ClearLinux
-            | LinuxBsdDistroInspiration::PopOS => format!("systemctl {} {}.service", action, service),
+            | LinuxBsdDistroInspiration::PopOS => {
+                format!("systemctl {} {}.service", action, service)
+            }
             LinuxBsdDistroInspiration::VoidLinux => format!("sv {} {}", action, service),
             LinuxBsdDistroInspiration::AlpineLinux | LinuxBsdDistroInspiration::GentooLinux => {
                 format!("rc-service {} {}", service, action)
@@ -292,6 +310,23 @@ impl SovereignUniversalLinuxBsdSubsystemInteropGateway {
     pub fn get_proposals(&self) -> &[UniversalLinuxBsdInteropPrProposal] {
         &self.proposals
     }
+
+    /// Performs an audit across all 44 subsystems and 38 distro paradigms.
+    pub fn audit_all_subsystems_harmony(&self) -> (alloc::collections::BTreeMap<String, bool>, u32) {
+        self.harmony_engine.audit_all_subsystems_distro_compliance()
+    }
+
+    /// Executes a cross-distro subsystem interop workflow.
+    pub fn execute_interop_workflow(
+        &mut self,
+        source: SigmaOsSubsystem,
+        target: SigmaOsSubsystem,
+        action: &str,
+        payload: &str,
+    ) -> Result<u64, String> {
+        self.harmony_engine
+            .execute_cross_subsystem_workflow(source, target, action, payload)
+    }
 }
 
 #[cfg(test)]
@@ -314,8 +349,14 @@ mod tests {
     #[test]
     fn test_security_isolation_score() {
         let iso_engine = LinuxBsdSecurityIsolationLevelEngine::new();
-        assert_eq!(iso_engine.evaluate_isolation_score(LinuxBsdDistroInspiration::QubesOS), 99);
-        assert_eq!(iso_engine.evaluate_isolation_score(LinuxBsdDistroInspiration::OpenBSD), 96);
+        assert_eq!(
+            iso_engine.evaluate_isolation_score(LinuxBsdDistroInspiration::QubesOS),
+            99
+        );
+        assert_eq!(
+            iso_engine.evaluate_isolation_score(LinuxBsdDistroInspiration::OpenBSD),
+            96
+        );
     }
 
     #[test]
@@ -348,5 +389,23 @@ mod tests {
     fn test_interop_gateway_proposals() {
         let gateway = SovereignUniversalLinuxBsdSubsystemInteropGateway::new();
         assert_eq!(gateway.get_proposals().len(), 5);
+    }
+
+    #[test]
+    fn test_gateway_audit_and_interop_workflow() {
+        let mut gateway = SovereignUniversalLinuxBsdSubsystemInteropGateway::new();
+        let (audit_map, score) = gateway.audit_all_subsystems_harmony();
+        assert_eq!(audit_map.len(), 44);
+        assert_eq!(score, 100);
+
+        let workflow_id = gateway
+            .execute_interop_workflow(
+                SigmaOsSubsystem::KernelScheduling,
+                SigmaOsSubsystem::SecuritySandboxing,
+                "ENFORCE_SANDBOX_POLICY",
+                "target_pid=1001",
+            )
+            .expect("Workflow execution must succeed");
+        assert!(workflow_id > 0);
     }
 }

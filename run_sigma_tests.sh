@@ -18,6 +18,13 @@ if [ -f "tests/test_periodic_study_improve_prove.rs" ]; then
     ./build/test_periodic
 fi
 
+if [ -f "tests/test_sovereign_periodic_research_program.rs" ]; then
+    echo "Running Sovereign Periodic Research Governance Engine test suite..."
+    mkdir -p build
+    rustc --test tests/test_sovereign_periodic_research_program.rs --edition=2021 -o build/test_sovereign_periodic_research_program
+    ./build/test_sovereign_periodic_research_program
+fi
+
 if [ -f "tests/test_periodic_pr_component_rules.rs" ]; then
     echo "Running Periodic PR-Only Component-Rule Governance Engine test suite..."
     mkdir -p build
@@ -47,6 +54,12 @@ if [ -f "tests/io/interrupt.rs" ]; then
     rustc --test tests/filesystem/buffer.rs --edition=2021 -o build/test_fs_buffer && ./build/test_fs_buffer
     rustc --test tests/io/scheduler.rs --edition=2021 -o build/test_io_scheduler && ./build/test_io_scheduler
     rustc --test tests/io/callback.rs --edition=2021 -o build/test_io_callback && ./build/test_io_callback
+fi
+
+if [ -f "tests/interrupt/test_interrupt_handler_plan.rs" ]; then
+    echo "Running Interrupt Handler Master Architecture & Plan Verification test suite..."
+    mkdir -p build
+    rustc --test tests/interrupt/test_interrupt_handler_plan.rs --edition=2021 -o build/test_interrupt_plan && ./build/test_interrupt_plan
 fi
 
 if [ -f "tests/storage/block.rs" ]; then
@@ -157,6 +170,26 @@ if [ -f "src/system/sovereign_init_and_supervisor_advancements_v75_pr.rs" ]; the
 
     rustc --test tests/test_init_and_supervisor_v75_pr.rs --edition=2021 -o build/test_init_v75_integration
     ./build/test_init_v75_integration
+fi
+
+if [ -f "src/system/sovereign_init_and_supervisor_advancements_v77_pr.rs" ]; then
+    echo "Running Sovereign Init & Supervisor Advancements V77 test suite..."
+    mkdir -p build
+    rustc --test src/system/sovereign_init_and_supervisor_advancements_v77_pr.rs --edition=2021 -o build/test_init_advancements_v77
+    ./build/test_init_advancements_v77
+
+    rustc --test tests/test_init_and_supervisor_v77_pr.rs --edition=2021 -o build/test_init_v77_integration
+    ./build/test_init_v77_integration
+fi
+
+if [ -f "src/system/sovereign_init_and_supervisor_advancements_v82_pr.rs" ]; then
+    echo "Running Sovereign Init & Supervisor Advancements V82 test suite..."
+    mkdir -p build
+    rustc --test src/system/sovereign_init_and_supervisor_advancements_v82_pr.rs --edition=2021 -o build/test_init_advancements_v82
+    ./build/test_init_advancements_v82
+
+    rustc --test tests/test_init_and_supervisor_v82_pr.rs --edition=2021 -o build/test_init_v82_integration
+    ./build/test_init_v82_integration
 fi
 
 if [ -f "src/memory/huge_pages.rs" ]; then
@@ -355,6 +388,26 @@ if [ -f "src/creative/anicraft_advancements_v69_pr.rs" ]; then
     ./build/test_anicraft_v69
 fi
 
+if [ -f "src/creative/anicraft_advancements_v75_pr.rs" ]; then
+    echo "Running Sovereign AniCraft Advancements V75 PR Gateway test suite..."
+    mkdir -p build
+    rustc --test src/creative/anicraft_advancements_v75_pr.rs --edition=2021 -o build/test_anicraft_v75
+    ./build/test_anicraft_v75
+
+    rustc --test tests/test_anicraft_advancements_v75_pr.rs --edition=2021 -o build/test_anicraft_v75_integration
+    ./build/test_anicraft_v75_integration
+fi
+
+if [ -f "src/creative/anicraft_advancements_pr.rs" ]; then
+    echo "Running Sovereign AniCraft Advancements PR Gateway test suite..."
+    mkdir -p build
+    rustc --test src/creative/anicraft_advancements_pr.rs --edition=2021 -o build/test_anicraft_advancements
+    ./build/test_anicraft_advancements
+
+    rustc --test tests/test_anicraft_advancements_pr.rs --edition=2021 -o build/test_anicraft_advancements_integration
+    ./build/test_anicraft_advancements_integration
+fi
+
 if [ -f "src/creative/deckcraft.rs" ]; then
     echo "Running Sovereign DeckCraft Presentation Slide PR test suite..."
     mkdir -p build
@@ -397,6 +450,19 @@ if [ -f "src/creative/deckcraft_artcraft_missing_components_v68_pr.rs" ]; then
     ./build/test_deckcraft_v68
 fi
 
+if [ -f "src/creative/deckcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running Deckcraft & ArtCraft Missing Components Parity PR Gateway V69 test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test src/creative/deckcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_deckcraft_v69
+    ./build/test_deckcraft_v69
+fi
+
+if [ -f "src/creative/deckcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running Deckcraft & ArtCraft Missing Components Parity PR Gateway V70 Tests..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/deckcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_deckcraft_v70
+    ./build/test_deckcraft_v70
+fi
+
 if [ -f "src/creative/effectcraft.rs" ]; then
     echo "Running Sovereign EffectCraft Visual Effects PR test suite..."
     mkdir -p build
@@ -415,6 +481,24 @@ if [ -f "src/creative/effectcraft_artcraft_missing_components_v68_pr.rs" ]; then
     echo -e "\n${YELLOW}Running EffectCraft & ArtCraft Missing Components V68 PR Suite...${NC}"
     rustc --test src/creative/effectcraft_artcraft_missing_components_v68_pr.rs --edition=2021 -o build/test_effectcraft_v68
     ./build/test_effectcraft_v68
+fi
+
+if [ -f "src/creative/effectcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running EffectCraft & ArtCraft Missing Components V69 PR Suite..."
+    rustc --test src/creative/effectcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_effectcraft_v69
+    ./build/test_effectcraft_v69
+fi
+
+if [ -f "src/creative/effectcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running EffectCraft & ArtCraft Missing Components V70 PR Suite..."
+    rustc --test src/creative/effectcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_effectcraft_v70
+    ./build/test_effectcraft_v70
+fi
+
+if [ -f "src/creative/effectcraft_artcraft_missing_components_v71_pr.rs" ]; then
+    echo "Running EffectCraft & ArtCraft Missing Components V71 PR Suite..."
+    rustc --test src/creative/effectcraft_artcraft_missing_components_v71_pr.rs --edition=2021 -o build/test_effectcraft_v71
+    ./build/test_effectcraft_v71
 fi
 
 if [ -f "src/creative/soundcraft.rs" ]; then
@@ -449,6 +533,30 @@ if [ -f "src/creative/soundcraft_artcraft_missing_components_v67_pr.rs" ]; then
     echo "Running SoundCraft V67 PR Suite tests..."
     rustc --test src/creative/soundcraft_artcraft_missing_components_v67_pr.rs --edition=2021 -o build/test_soundcraft_v67
     ./build/test_soundcraft_v67
+fi
+
+if [ -f "src/creative/soundcraft_artcraft_missing_components_v68_pr.rs" ]; then
+    echo "Running SoundCraft V68 PR Suite tests..."
+    rustc --test src/creative/soundcraft_artcraft_missing_components_v68_pr.rs --edition=2021 -o build/test_soundcraft_v68
+    ./build/test_soundcraft_v68
+fi
+
+if [ -f "src/creative/soundcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running SoundCraft V69 PR Suite tests..."
+    rustc --test src/creative/soundcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_soundcraft_v69
+    ./build/test_soundcraft_v69
+fi
+
+if [ -f "src/creative/soundcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running SoundCraft V70 PR Suite tests..."
+    rustc --test src/creative/soundcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_soundcraft_v70
+    ./build/test_soundcraft_v70
+fi
+
+if [ -f "src/creative/soundcraft_artcraft_missing_components_v71_pr.rs" ]; then
+    echo "Testing Soundcraft Artcraft Missing Components V71..."
+    rustc --test src/creative/soundcraft_artcraft_missing_components_v71_pr.rs --edition=2021 -o build/test_soundcraft_v71
+    ./build/test_soundcraft_v71
 fi
 
 
@@ -508,6 +616,20 @@ if [ -f "src/creative/gridcraft_artcraft_missing_components_v68_pr.rs" ]; then
     ./build/test_gridcraft_v68
 fi
 
+if [ -f "src/creative/gridcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running Sovereign Gridcraft & ArtCraft Missing Components Parity PR Gateway V69 test suite..."
+    mkdir -p build
+    rustc --test src/creative/gridcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_gridcraft_v69
+    ./build/test_gridcraft_v69
+fi
+
+if [ -f "src/creative/gridcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running Sovereign Gridcraft & ArtCraft Missing Components Parity PR Gateway V70 test suite..."
+    mkdir -p build
+    rustc --test src/creative/gridcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_gridcraft_v70
+    ./build/test_gridcraft_v70
+fi
+
 if [ -f "src/creative/wordcraft.rs" ]; then
     echo "Running Sovereign Wordcraft Document Processing PR test suite..."
     mkdir -p build
@@ -549,6 +671,30 @@ if [ -f "src/creative/wordcraft_artcraft_missing_components_v67_pr.rs" ]; then
     ./build/test_wordcraft_v67
 fi
 
+if [ -f "src/creative/wordcraft_artcraft_missing_components_v68_pr.rs" ]; then
+    echo "Running Sovereign WordCraft & ArtCraft Missing Components Parity PR Gateway V68 test suite..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/wordcraft_artcraft_missing_components_v68_pr.rs --edition=2021 -o build/test_wordcraft_v68
+    ./build/test_wordcraft_v68
+fi
+
+if [ -f "src/creative/wordcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running Sovereign WordCraft & ArtCraft Missing Components Parity PR Gateway V69 test suite..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/wordcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_wordcraft_v69
+    ./build/test_wordcraft_v69
+fi
+
+if [ -f "src/creative/wordcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running Sovereign WordCraft & ArtCraft Missing Components Parity PR Gateway V70 test suite..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/wordcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_wordcraft_v70
+    ./build/test_wordcraft_v70
+fi
+
+if [ -f "src/creative/wordcraft_artcraft_missing_components_v71_pr.rs" ]; then
+    echo "Running Sovereign WordCraft & ArtCraft Missing Components Parity PR Gateway V71 test suite..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/wordcraft_artcraft_missing_components_v71_pr.rs --edition=2021 -o build/test_wordcraft_v71
+    ./build/test_wordcraft_v71
+fi
+
 if [ -f "src/creative/figcraft.rs" ]; then
     echo "Running Sovereign FigCraft UI/UX Vector Canvas PR test suite..."
     mkdir -p build
@@ -581,6 +727,24 @@ if [ -f "src/creative/figcraft_artcraft_missing_components_v66_pr.rs" ]; then
     echo "Testing Figcraft ArtCraft Missing Components V66 PR Gateway..."
     TMPDIR=$(pwd)/build rustc --test src/creative/figcraft_artcraft_missing_components_v66_pr.rs --edition=2021 -o build/test_figcraft_v66
     ./build/test_figcraft_v66
+fi
+
+if [ -f "src/creative/figcraft_artcraft_missing_components_v67_pr.rs" ]; then
+    echo "Testing Figcraft ArtCraft Missing Components V67 PR Gateway..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/figcraft_artcraft_missing_components_v67_pr.rs --edition=2021 -o build/test_figcraft_v67
+    ./build/test_figcraft_v67
+fi
+
+if [ -f "src/creative/figcraft_artcraft_missing_components_v68_pr.rs" ]; then
+    echo "Testing Figcraft ArtCraft Missing Components V68 PR Gateway..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/figcraft_artcraft_missing_components_v68_pr.rs --edition=2021 -o build/test_figcraft_v68
+    ./build/test_figcraft_v68
+fi
+
+if [ -f "src/creative/figcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Testing Figcraft ArtCraft Missing Components V69 PR Gateway..."
+    TMPDIR=$(pwd)/build rustc --test src/creative/figcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_figcraft_v69
+    ./build/test_figcraft_v69
 fi
 
 if [ -f "src/creative/cadcraft.rs" ]; then
@@ -625,6 +789,20 @@ if [ -f "src/creative/cadcraft_artcraft_missing_components_v68_pr.rs" ]; then
     ./build/test_cadcraft_v68
 fi
 
+if [ -f "src/creative/cadcraft_artcraft_missing_components_v69_pr.rs" ]; then
+    echo "Running Sovereign CadCraft & ArtCraft Missing Components Parity PR Gateway V69 test suite..."
+    mkdir -p build
+    rustc --test src/creative/cadcraft_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_cadcraft_v69
+    ./build/test_cadcraft_v69
+fi
+
+if [ -f "src/creative/cadcraft_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running Sovereign CadCraft & ArtCraft Missing Components Parity PR Gateway V70 test suite..."
+    mkdir -p build
+    rustc --test src/creative/cadcraft_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_cadcraft_v70
+    ./build/test_cadcraft_v70
+fi
+
 if [ -f "src/creative/fontcraft.rs" ]; then
     echo "Running Sovereign FontCraft Typography Engine test suite..."
     mkdir -p build
@@ -660,6 +838,43 @@ if [ -f "src/creative/fontcraft_advancements_v77_pr.rs" ]; then
     ./build/test_fontcraft_v77
 fi
 
+if [ -f "src/creative/fontcraft_advancements_v78_pr.rs" ]; then
+    echo "Running Sovereign FontCraft Advancements V78 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/fontcraft_advancements_v78_pr.rs --edition=2021 -o build/test_fontcraft_v78
+    ./build/test_fontcraft_v78
+fi
+
+if [ -f "src/creative/fontcraft_advancements_v80_pr.rs" ]; then
+    echo "Running Sovereign FontCraft Advancements V80 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/fontcraft_advancements_v80_pr.rs --edition=2021 -o build/test_fontcraft_v80
+    ./build/test_fontcraft_v80
+
+    rustc --test tests/test_fontcraft_advancements_v80_pr.rs --edition=2021 -o build/test_fontcraft_v80_integration
+    ./build/test_fontcraft_v80_integration
+fi
+
+if [ -f "src/creative/fontcraft_advancements_v81_pr.rs" ]; then
+    echo "Running Sovereign FontCraft Advancements V81 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/fontcraft_advancements_v81_pr.rs --edition=2021 -o build/test_fontcraft_v81
+    ./build/test_fontcraft_v81
+
+    rustc --test tests/test_fontcraft_advancements_v81_pr.rs --edition=2021 -o build/test_fontcraft_v81_integration
+    ./build/test_fontcraft_v81_integration
+fi
+
+if [ -f "src/creative/fontcraft_advancements_v82_pr.rs" ]; then
+    echo "Running Sovereign FontCraft Advancements V82 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/fontcraft_advancements_v82_pr.rs --edition=2021 -o build/test_fontcraft_v82
+    ./build/test_fontcraft_v82
+
+    rustc --test tests/test_fontcraft_advancements_v82_pr.rs --edition=2021 -o build/test_fontcraft_v82_integration
+    ./build/test_fontcraft_v82_integration
+fi
+
 if [ -f "src/creative/voicecraft.rs" ]; then
     echo "Running Sovereign VoiceCraft Engine test suite..."
     mkdir -p build
@@ -677,7 +892,7 @@ fi
 if [ -f "src/creative/voicecraft_artcraft_parity_pr.rs" ]; then
     echo "Running Sovereign VoiceCraft to ArtCraft Parity PR Gateway test suite..."
     mkdir -p build
-    rustc --test src/creative/mod.rs --edition=2021 -o build/test_voicecraft_artcraft_parity
+    rustc --test src/creative/voicecraft_artcraft_parity_pr.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/test_voicecraft_artcraft_parity
     ./build/test_voicecraft_artcraft_parity
 fi
 
@@ -693,6 +908,23 @@ if [ -f "src/creative/voicecraft_advancements_v76_pr.rs" ]; then
     mkdir -p build
     rustc --test src/creative/voicecraft_advancements_v76_pr.rs --edition=2021 -o build/test_voicecraft_v76
     ./build/test_voicecraft_v76
+fi
+
+if [ -f "src/creative/voicecraft_advancements_v78_pr.rs" ]; then
+    echo "Running Sovereign VoiceCraft Advancements V78 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/voicecraft_advancements_v78_pr.rs --edition=2021 -o build/test_voicecraft_v78
+    ./build/test_voicecraft_v78
+fi
+
+if [ -f "src/creative/voicecraft_advancements_v80_pr.rs" ]; then
+    echo "Running Sovereign VoiceCraft Advancements V80 PR test suite..."
+    mkdir -p build
+    rustc --test src/creative/voicecraft_advancements_v80_pr.rs --edition=2021 -o build/test_voicecraft_v80
+    ./build/test_voicecraft_v80
+
+    rustc --test tests/test_voicecraft_advancements_v80_pr.rs --edition=2021 -o build/test_voicecraft_v80_integration
+    ./build/test_voicecraft_v80_integration
 fi
 
 if [ -f "src/distro/linux_bsd_distro_breakthroughs.rs" ]; then
@@ -784,6 +1016,16 @@ if [ -f "src/kernel/sovereign_kernel_open_source_os_distro_advancements_v75_pr.r
     mkdir -p build
     rustc --test src/kernel/sovereign_kernel_open_source_os_distro_advancements_v75_pr.rs --edition=2021 -o build/test_kernel_distro_advancements_v75_pr
     ./build/test_kernel_distro_advancements_v75_pr
+fi
+
+if [ -f "src/kernel/sovereign_kernel_open_source_os_distro_advancements_v80_pr.rs" ]; then
+    echo "Running Sovereign Kernel Open Source OS & Distro Advancements V80 PR Engine test suite..."
+    mkdir -p build
+    rustc --test src/kernel/sovereign_kernel_open_source_os_distro_advancements_v80_pr.rs --edition=2021 -o build/test_kernel_distro_advancements_v80_pr
+    ./build/test_kernel_distro_advancements_v80_pr
+
+    rustc --test tests/test_kernel_open_source_os_distro_advancements_v80_pr.rs --edition=2021 -o build/test_kernel_v80_integration
+    ./build/test_kernel_v80_integration
 fi
 
 if [ -f "src/network/approximation_proxy_firewall.rs" ]; then
@@ -1299,6 +1541,84 @@ if [ -f "src/package/sovereign_distro_package_advancements_v70_pr.rs" ]; then
     ./build/sovereign_advancements_v70_pr_test
 fi
 
+if [ -f "src/package/sovereign_distro_package_advancements_v78.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V78 test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v78.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v78_test
+    ./build/sovereign_advancements_v78_test
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v78_pr.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V78 PR test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v78_pr.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v78_pr_test
+    ./build/sovereign_advancements_v78_pr_test
+fi
+
+
+if [ -f "src/package/sovereign_distro_package_advancements_v85.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V85 test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v85.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v85_test
+    ./build/sovereign_advancements_v85_test
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v85_pr.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V85 PR test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v85_pr.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v85_pr_test
+    ./build/sovereign_advancements_v85_pr_test
+fi
+
+if [ -f "tests/test_package_advancements_v85.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V85 Integration test suite..."
+    mkdir -p build
+    rustc --test tests/test_package_advancements_v85.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/test_package_advancements_v85
+    ./build/test_package_advancements_v85
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v86.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V86 test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v86.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v86_test
+    ./build/sovereign_advancements_v86_test
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v86_pr.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V86 PR test suite..."
+    mkdir -p build
+    rustc --test src/package/sovereign_distro_package_advancements_v86_pr.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v86_pr_test
+    ./build/sovereign_advancements_v86_pr_test
+fi
+
+if [ -f "tests/test_package_advancements_v86.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V86 Integration test suite..."
+    mkdir -p build
+    rustc --test tests/test_package_advancements_v86.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/test_package_advancements_v86
+    ./build/test_package_advancements_v86
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v87.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V87 test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test src/package/sovereign_distro_package_advancements_v87.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v87_test
+    ./build/sovereign_advancements_v87_test
+fi
+
+if [ -f "src/package/sovereign_distro_package_advancements_v87_pr.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V87 PR test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test src/package/sovereign_distro_package_advancements_v87_pr.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/sovereign_advancements_v87_pr_test
+    ./build/sovereign_advancements_v87_pr_test
+fi
+
+if [ -f "tests/test_package_advancements_v87.rs" ]; then
+    echo "Running Sovereign Universal Package Advancements Suite V87 Integration test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test tests/test_package_advancements_v87.rs --edition=2021 --cfg 'feature="standalone_test"' -o build/test_package_advancements_v87
+    ./build/test_package_advancements_v87
+fi
+
 if [ -f "src/package/sovereign_distro_package_advancements_v30.rs" ]; then
     echo "Running Sovereign Universal Package Advancements Suite V30 test suite..."
     mkdir -p build
@@ -1450,6 +1770,24 @@ if [ -f "src/distro/tech_media_component_advancements_v74_pr.rs" ]; then
     echo "Running Sovereign Tech Media Component Advancements V74 test suite..."
     rustc --test src/distro/tech_media_component_advancements_v74_pr.rs --edition=2021 -o build/tech_media_v74_test
     ./build/tech_media_v74_test
+fi
+
+if [ -f "src/distro/tech_media_component_advancements_v75_pr.rs" ]; then
+    echo "Running Sovereign Tech Media Component Advancements V75 test suite..."
+    rustc --test src/distro/tech_media_component_advancements_v75_pr.rs --edition=2021 -o build/tech_media_v75_test
+    ./build/tech_media_v75_test
+fi
+
+if [ -f "src/distro/tech_media_component_advancements_v76_pr.rs" ]; then
+    echo "Running Sovereign Tech Media Component Advancements V76 test suite..."
+    rustc --test src/distro/tech_media_component_advancements_v76_pr.rs --edition=2021 -o build/tech_media_v76_test
+    ./build/tech_media_v76_test
+fi
+
+if [ -f "tests/test_tech_media_component_advancements_v76_pr.rs" ]; then
+    echo "Running Sovereign Tech Media Component Advancements V76 Integration test suite..."
+    rustc --test tests/test_tech_media_component_advancements_v76_pr.rs --edition=2021 -o build/test_tech_media_v76_integration
+    ./build/test_tech_media_v76_integration
 fi
 
 if [ -f "src/open_source_os_gap_closure.rs" ]; then
@@ -1774,6 +2112,16 @@ if [ -f "src/distro/sovereign_linux_bsd_ecosystem_gap_closure_v67_pr.rs" ]; then
     ./build/test_gap_closure_v67_pr
 fi
 
+if [ -f "src/distro/sovereign_linux_bsd_ecosystem_gap_closure_v78_pr.rs" ]; then
+    echo "Running Sovereign Linux & BSD Ecosystem Gap Closure PR Suite V78 test suite..."
+    mkdir -p build
+    rustc --test src/distro/sovereign_linux_bsd_ecosystem_gap_closure_v78_pr.rs --edition=2021 -o build/test_gap_closure_v78_pr
+    ./build/test_gap_closure_v78_pr
+
+    rustc --test tests/test_linux_bsd_ecosystem_gap_closure_v78_pr.rs --edition=2021 -o build/test_gap_closure_v78_pr_integration
+    ./build/test_gap_closure_v78_pr_integration
+fi
+
 if [ -f "src/distro/omarchy_linux_gap_closure_pr_suite.rs" ]; then
     echo "Running Omarchy Linux Gap Closure & PR Gateway test suite..."
     mkdir -p build
@@ -1921,6 +2269,12 @@ if [ -f "src/distro/openbsd_missing_components_v66_pr.rs" ]; then
     ./build/test_openbsd_v66_pr
 fi
 
+if [ -f "src/distro/openbsd_missing_components_v68_pr.rs" ]; then
+    echo "Running OpenBSD Missing Components Parity PR Gateway V68 test suite..."
+    rustc --test src/distro/openbsd_missing_components_v68_pr.rs --edition=2021 -o build/test_openbsd_v68_pr
+    ./build/test_openbsd_v68_pr
+fi
+
 if [ -f "src/distro/freebsd_missing_components_v62_pr.rs" ]; then
     echo "Running FreeBSD Missing Components V62 PR Suite..."
     mkdir -p build
@@ -1947,6 +2301,20 @@ if [ -f "src/distro/freebsd_missing_components_v66_pr.rs" ]; then
     mkdir -p build
     rustc --test src/distro/freebsd_missing_components_v66_pr.rs --edition=2021 -o build/test_freebsd_v66_pr
     ./build/test_freebsd_v66_pr
+fi
+
+if [ -f "src/distro/freebsd_missing_components_v67_pr.rs" ]; then
+    echo "Running FreeBSD Missing Components V67 PR Suite..."
+    mkdir -p build
+    rustc --test src/distro/freebsd_missing_components_v67_pr.rs --edition=2021 -o build/test_freebsd_v67_pr
+    ./build/test_freebsd_v67_pr
+fi
+
+if [ -f "src/distro/freebsd_missing_components_v68_pr.rs" ]; then
+    echo "Running FreeBSD Missing Components V68 PR Suite..."
+    mkdir -p build
+    rustc --test src/distro/freebsd_missing_components_v68_pr.rs --edition=2021 -o build/test_freebsd_v68_pr
+    ./build/test_freebsd_v68_pr
 fi
 
 if [ -f "src/distro/open_source_os_missing_components_v62_pr.rs" ]; then
@@ -2001,6 +2369,20 @@ if [ -f "tests/test_open_source_os_debian_unimplemented_ideas_v75_pr.rs" ]; then
     mkdir -p build
     rustc --test tests/test_open_source_os_debian_unimplemented_ideas_v75_pr.rs --edition=2021 -o build/test_open_source_os_debian_v75_pr
     ./build/test_open_source_os_debian_v75_pr
+fi
+
+if [ -f "tests/test_open_source_os_debian_unimplemented_ideas_v78_pr.rs" ]; then
+    echo "Running Sovereign Open Source OS & Debian Unimplemented Ideas V78 PR test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test tests/test_open_source_os_debian_unimplemented_ideas_v78_pr.rs --edition=2021 -o build/test_open_source_os_debian_v78_pr
+    ./build/test_open_source_os_debian_v78_pr
+fi
+
+if [ -f "tests/test_open_source_os_debian_unimplemented_ideas_v81_pr.rs" ]; then
+    echo "Running Sovereign Open Source OS & Debian Unimplemented Ideas V81 PR test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test tests/test_open_source_os_debian_unimplemented_ideas_v81_pr.rs --edition=2021 -o build/test_open_source_os_debian_v81_pr
+    ./build/test_open_source_os_debian_v81_pr
 fi
 
 if [ -f "src/distro/open_source_os_missing_components_v65_pr.rs" ]; then
@@ -2076,6 +2458,53 @@ if [ -f "src/distro/open_source_os_missing_components_v76_pr.rs" ]; then
     ./build/test_open_source_v76_pr_integration
 fi
 
+if [ -f "src/distro/open_source_os_missing_components_v78_pr.rs" ]; then
+    echo "Running Open Source OS Missing Components V78 PR Suite tests..."
+    mkdir -p build
+    rustc --test src/distro/open_source_os_missing_components_v78_pr.rs --edition=2021 -o build/test_open_source_v78_pr
+    ./build/test_open_source_v78_pr
+
+    rustc --test tests/test_open_source_os_missing_components_v78_pr.rs --edition=2021 -o build/test_open_source_v78_pr_integration
+    ./build/test_open_source_v78_pr_integration
+
+    echo "Running Open Source OS Missing Components V79 PR Suite tests..."
+    rustc --test src/distro/open_source_os_missing_components_v79_pr.rs --edition=2021 -o build/test_open_source_v79_pr
+    ./build/test_open_source_v79_pr
+
+    rustc --test tests/test_open_source_os_missing_components_v79_pr.rs --edition=2021 -o build/test_open_source_v79_pr_integration
+    ./build/test_open_source_v79_pr_integration
+fi
+
+if [ -f "src/distro/open_source_os_missing_components_v80_pr.rs" ]; then
+    echo "Running Open Source OS Missing Components V80 PR Suite tests..."
+    mkdir -p build
+    rustc --test src/distro/open_source_os_missing_components_v80_pr.rs --edition=2021 -o build/test_open_source_v80_pr
+    ./build/test_open_source_v80_pr
+
+    rustc --test tests/test_open_source_os_missing_components_v80_pr.rs --edition=2021 -o build/test_open_source_v80_pr_integration
+    ./build/test_open_source_v80_pr_integration
+fi
+
+if [ -f "src/distro/open_source_os_missing_components_v81_pr.rs" ]; then
+    echo "Running Open Source OS Missing Components V81 PR Suite tests..."
+    mkdir -p build
+    rustc --test src/distro/open_source_os_missing_components_v81_pr.rs --edition=2021 -o build/test_open_source_v81_pr
+    ./build/test_open_source_v81_pr
+
+    rustc --test tests/test_open_source_os_missing_components_v81_pr.rs --edition=2021 -o build/test_open_source_v81_pr_integration
+    ./build/test_open_source_v81_pr_integration
+fi
+
+if [ -f "src/distro/open_source_os_missing_components_v82_pr.rs" ]; then
+    echo "Running Open Source OS Missing Components V82 PR Suite tests..."
+    mkdir -p build
+    rustc --test src/distro/open_source_os_missing_components_v82_pr.rs --edition=2021 -o build/test_open_source_v82_pr
+    ./build/test_open_source_v82_pr
+
+    rustc --test tests/test_open_source_os_missing_components_v82_pr.rs --edition=2021 -o build/test_open_source_v82_pr_integration
+    ./build/test_open_source_v82_pr_integration
+fi
+
 if [ -f "src/distro/cachy_linux_missing_components_engine.rs" ]; then
     echo "Running Cachy Linux Missing Components Engine test suite..."
     mkdir -p build
@@ -2105,6 +2534,39 @@ if [ -f "src/distro/cachy_linux_missing_components_v71_pr.rs" ]; then
 
     rustc --test tests/test_cachy_linux_missing_components_v71_pr.rs --edition=2021 -o build/test_cachy_v71_pr_integration
     ./build/test_cachy_v71_pr_integration
+fi
+
+if [ -f "src/distro/cachy_linux_missing_components_v76_pr.rs" ]; then
+    echo "Running Cachy Linux Missing Components V76 PR test suite..."
+    mkdir -p build
+    rustc --test src/distro/cachy_linux_missing_components_v76_pr.rs --edition=2021 -o build/test_cachy_v76_pr
+    ./build/test_cachy_v76_pr
+
+    rustc --test tests/test_cachy_linux_missing_components_v76_pr.rs --edition=2021 -o build/test_cachy_v76_pr_integration
+    ./build/test_cachy_v76_pr_integration
+fi
+
+if [ -f "src/distro/cachy_linux_missing_components_v78_pr.rs" ]; then
+    echo "Running Cachy Linux Missing Components V78 PR test suite..."
+    mkdir -p build
+    rustc --test src/distro/cachy_linux_missing_components_v78_pr.rs --edition=2021 -o build/test_cachy_v78_pr
+    ./build/test_cachy_v78_pr
+
+    rustc --test tests/test_cachy_linux_missing_components_v78_pr.rs --edition=2021 -o build/test_cachy_v78_pr_integration
+    ./build/test_cachy_v78_pr_integration
+fi
+
+if [ -f "src/distro/cachy_linux_missing_components_v83_pr.rs" ]; then
+    echo "Running Open Source OS & Cachy Linux V83 PR test suite..."
+    mkdir -p build
+    rustc --test src/distro/open_source_os_unimplemented_ideas_v83_pr.rs --edition=2021 -o build/test_os_ideas_v83_pr
+    ./build/test_os_ideas_v83_pr
+
+    rustc --test src/distro/cachy_linux_missing_components_v83_pr.rs --edition=2021 -o build/test_cachy_v83_pr
+    ./build/test_cachy_v83_pr
+
+    rustc --test tests/test_open_source_os_and_cachy_linux_v83_pr.rs --edition=2021 -o build/test_open_source_os_and_cachy_v83_integration
+    ./build/test_open_source_os_and_cachy_v83_integration
 fi
 
 if [ -f "src/distro/open_source_os_unimplemented_ideas_pr_gateway.rs" ]; then
@@ -2337,6 +2799,20 @@ if [ -f "tests/test_open_source_os_and_arch_missing_components_v71_pr.rs" ]; the
     ./build/test_v71_os_arch_prs
 fi
 
+if [ -f "tests/test_open_source_os_and_arch_missing_components_v80_pr.rs" ]; then
+    echo "Running Open Source OS Unimplemented Ideas & Arch Linux Missing Components V80 PR test suite..."
+    mkdir -p build
+    rustc --test tests/test_open_source_os_and_arch_missing_components_v80_pr.rs --edition=2021 -o build/test_v80_os_arch_prs
+    ./build/test_v80_os_arch_prs
+fi
+
+if [ -f "tests/test_open_source_os_and_arch_missing_components_v81_pr.rs" ]; then
+    echo "Running Open Source OS Unimplemented Ideas & Arch Linux Missing Components V81 PR test suite..."
+    mkdir -p build
+    rustc --test tests/test_open_source_os_and_arch_missing_components_v81_pr.rs --edition=2021 -o build/test_v81_os_arch_prs
+    ./build/test_v81_os_arch_prs
+fi
+
 
 if [ -f "src/distro/sovereign_open_source_os_fedora_github_pr_suite.rs" ]; then
     echo "Running Sovereign Open Source OS Fedora GitHub PR Suite test suite..."
@@ -2366,6 +2842,13 @@ if [ -f "src/signal/sovereign_signal_development_and_pr_suite.rs" ]; then
     ./build/test_signal_pr_suite
 fi
 
+if [ -f "tests/test_signal_development_plan.rs" ]; then
+    echo "Running Sovereign Signal Development Plan Integration Suite..."
+    mkdir -p build
+    rustc --test tests/test_signal_development_plan.rs --edition=2021 -o build/test_signal_development_plan
+    ./build/test_signal_development_plan
+fi
+
 if [ -f "src/kernel/sovereign_kernel_signal_interruption_suite.rs" ]; then
     echo "Running Sovereign Kernel Signal Interruption & Delivery Suite..."
     mkdir -p build
@@ -2380,10 +2863,17 @@ if [ -f "src/desktop/sovereign_gui_development_and_pr_suite.rs" ]; then
     ./build/test_gui_pr_suite
 fi
 
-if [ -f "src/drivers/sovereign_device_driver_development_and_pr_suite.rs" ]; then
+if [ -f "tests/test_gui_development_plan.rs" ]; then
+    echo "Running Sovereign GUI Development Plan Integration Suite..."
+    mkdir -p build
+    rustc --test tests/test_gui_development_plan.rs --edition=2021 -o build/test_gui_development_plan
+    ./build/test_gui_development_plan
+fi
+
+if [ -f "src/driver/sovereign_device_driver_development_and_pr_suite.rs" ]; then
     echo "Running Sovereign Device Driver Development and PR Gateway Suite..."
     mkdir -p build
-    rustc --test src/drivers/sovereign_device_driver_development_and_pr_suite.rs --edition=2021 -o build/test_device_driver_pr_suite
+    rustc --test src/driver/sovereign_device_driver_development_and_pr_suite.rs --edition=2021 -o build/test_device_driver_pr_suite
     ./build/test_device_driver_pr_suite
 fi
 
@@ -2406,6 +2896,13 @@ if [ -f "src/userland/system_utilities.rs" ]; then
     mkdir -p build
     rustc --test src/userland/system_utilities.rs --edition=2021 -o build/test_system_utilities
     ./build/test_system_utilities
+fi
+
+if [ -f "tests/test_system_utilities_plan_verification.rs" ]; then
+    echo "Running System Utilities Plan Verification test suite..."
+    mkdir -p build
+    rustc --test tests/test_system_utilities_plan_verification.rs --edition=2021 -o build/test_sys_utils_plan
+    ./build/test_sys_utils_plan
 fi
 
 if [ -f "src/productivity/sovereign_application_replacements_pr_suite.rs" ]; then
@@ -2451,11 +2948,25 @@ if [ -f "src/net/sovereign_network_development_and_pr_suite.rs" ]; then
     ./build/test_network_development_pr_suite
 fi
 
+if [ -f "tests/test_network_development_plan.rs" ]; then
+    echo "Running Sovereign Network Development Plan Integration Test..."
+    mkdir -p build
+    rustc --test tests/test_network_development_plan.rs --edition=2021 -o build/test_network_development_plan
+    ./build/test_network_development_plan
+fi
+
 if [ -f "src/syscall/sovereign_syscall_development_and_pr_suite.rs" ]; then
     echo "Running Sovereign Syscall Development and PR Suite..."
     mkdir -p build
     rustc --test src/syscall/sovereign_syscall_development_and_pr_suite.rs --edition=2021 -o build/test_syscall_pr_suite
     ./build/test_syscall_pr_suite
+fi
+
+if [ -f "tests/test_syscall_development_plan.rs" ]; then
+    echo "Running Sovereign Syscall Development Plan Integration Suite..."
+    mkdir -p build
+    rustc --test tests/test_syscall_development_plan.rs --edition=2021 -o build/test_syscall_development_plan
+    ./build/test_syscall_development_plan
 fi
 
 if [ -f "src/shell/sovereign_command_interpreter.rs" ]; then
@@ -2521,6 +3032,20 @@ if [ -f "tests/test_kernel_and_boot_v64.rs" ]; then
     ./build/test_kernel_boot_v64_integration
 fi
 
+if [ -f "src/boot/sovereign_kernel_and_boot_innovations_v86_pr.rs" ]; then
+    echo "Running Sovereign Kernel & Boot Innovations V86 Suite..."
+    mkdir -p build
+    rustc --test src/boot/sovereign_kernel_and_boot_innovations_v86_pr.rs --edition=2021 -o build/test_kernel_boot_v86_pr
+    ./build/test_kernel_boot_v86_pr
+fi
+
+if [ -f "tests/test_kernel_and_boot_v86.rs" ]; then
+    echo "Running Sovereign Kernel & Boot Innovations V86 Integration Suite..."
+    mkdir -p build
+    rustc --test tests/test_kernel_and_boot_v86.rs --edition=2021 -o build/test_kernel_boot_v86_integration
+    ./build/test_kernel_boot_v86_integration
+fi
+
 if [ -f "src/community/sovereign_documentation_consolidation_pr_engine.rs" ]; then
     echo "Running Sovereign Documentation & GitHub Wiki Consolidation Engine test suite..."
     mkdir -p build
@@ -2532,6 +3057,7 @@ if [ -f "tests/memory/physical.rs" ]; then
     echo "Running Main Memory Subsystem test suites..."
     mkdir -p build
     [ -f "tests/memory/physical.rs" ] && rustc --test tests/memory/physical.rs --edition=2021 -o build/test_mem_physical && ./build/test_mem_physical
+    [ -f "tests/memory/test_physical_memory_manager_plan.rs" ] && rustc --test tests/memory/test_physical_memory_manager_plan.rs --edition=2021 -o build/test_pmm_plan && ./build/test_pmm_plan
     [ -f "tests/mm/paging.rs" ] && rustc --test tests/mm/paging.rs --edition=2021 -o build/test_mm_paging && ./build/test_mm_paging
     [ -f "tests/mm/virtual.rs" ] && rustc --test tests/mm/virtual.rs --edition=2021 -o build/test_mm_virtual && ./build/test_mm_virtual
     [ -f "tests/swap/core.rs" ] && rustc --test tests/swap/core.rs --edition=2021 -o build/test_swap_core && ./build/test_swap_core
@@ -2546,6 +3072,12 @@ if [ -f "tests/fs/fd_table.rs" ]; then
     rustc --test tests/filesystem/lock.rs --edition=2021 -o build/test_vfs_lock && ./build/test_vfs_lock
 fi
 
+if [ -f "src/kernel/thread.rs" ]; then
+    echo "Running Canonical Thread Subsystem & Lifecycle Manager test suite..."
+    mkdir -p build
+    rustc --test src/kernel/thread.rs --edition=2021 -o build/test_thread && ./build/test_thread
+fi
+
 if [ -f "tests/scheduler/core.rs" ]; then
     echo "Running Process Scheduler Core & Lifecycle test suite..."
     mkdir -p build
@@ -2554,6 +3086,12 @@ if [ -f "tests/scheduler/core.rs" ]; then
     rustc --test tests/scheduler/preemption/preemption_test.rs --edition=2021 -o build/test_sched_preemption && ./build/test_sched_preemption
     rustc --test tests/scheduler/fairness/fairness_test.rs --edition=2021 -o build/test_sched_fairness && ./build/test_sched_fairness
     rustc --test tests/scheduler/affinity/affinity_test.rs --edition=2021 -o build/test_sched_affinity && ./build/test_sched_affinity
+fi
+
+if [ -f "tests/scheduler/test_scheduler_plan_verification.rs" ]; then
+    echo "Running Scheduler Plan Verification test suite..."
+    mkdir -p build
+    rustc --test tests/scheduler/test_scheduler_plan_verification.rs --edition=2021 -o build/test_scheduler_plan_verification && ./build/test_scheduler_plan_verification
 fi
 
 if [ -f "tests/process/pid_allocator.rs" ]; then
@@ -2571,6 +3109,30 @@ if [ -f "tests/process/test_process_synchronization_plan.rs" ]; then
     echo "Running Process Synchronization Subsystem test suite..."
     mkdir -p build
     rustc --test tests/process/test_process_synchronization_plan.rs --edition=2021 -o build/test_proc_sync && ./build/test_proc_sync
+fi
+
+if [ -f "tests/test_ipc_handler_plan.rs" ]; then
+    echo "Running IPC Handler Subsystem & Plan Verification test suite..."
+    mkdir -p build
+    rustc --test tests/test_ipc_handler_plan.rs --edition=2021 -o build/test_ipc_plan && ./build/test_ipc_plan
+fi
+
+if [ -f "src/ipc/ipc.rs" ]; then
+    echo "Running Canonical IPC Objects test suite..."
+    mkdir -p build
+    rustc --test src/ipc/ipc.rs --edition=2021 -o build/test_ipc && ./build/test_ipc
+fi
+
+if [ -f "tests/dispatch/test_dispatcher_plan.rs" ]; then
+    echo "Running Dispatcher Plan test suite..."
+    mkdir -p build
+    rustc --test tests/dispatch/test_dispatcher_plan.rs --edition=2021 -o build/test_dispatcher_plan && ./build/test_dispatcher_plan
+fi
+
+if [ -f "tests/interrupt/test_interrupt_handler_plan.rs" ]; then
+    echo "Running Interrupt Handler Plan test suite..."
+    mkdir -p build
+    rustc --test tests/interrupt/test_interrupt_handler_plan.rs --edition=2021 -o build/test_interrupt_handler_plan && ./build/test_interrupt_handler_plan
 fi
 
 if [ -f "tests/shell.rs" ]; then
@@ -2627,6 +3189,26 @@ if [ -f "src/creative/craftlibs_artcraft_missing_components_v69_pr.rs" ]; then
     mkdir -p build
     rustc --test src/creative/craftlibs_artcraft_missing_components_v69_pr.rs --edition=2021 -o build/test_craftlibs_v69
     ./build/test_craftlibs_v69
+fi
+
+if [ -f "src/creative/craftlibs_artcraft_missing_components_v70_pr.rs" ]; then
+    echo "Running Sovereign CraftLibs & ArtCraft Missing Components Parity PR Gateway V70 test suite..."
+    mkdir -p build
+    rustc --test src/creative/craftlibs_artcraft_missing_components_v70_pr.rs --edition=2021 -o build/test_craftlibs_v70
+    ./build/test_craftlibs_v70
+fi
+
+if [ -f "src/creative/craftlibs_artcraft_missing_components_v71_pr.rs" ]; then
+    echo "Running Sovereign CraftLibs & ArtCraft Missing Components Parity PR Gateway V71 test suite..."
+    mkdir -p build
+    rustc --test src/creative/craftlibs_artcraft_missing_components_v71_pr.rs --edition=2021 -o build/test_craftlibs_v71
+    ./build/test_craftlibs_v71
+fi
+
+if [ -f "src/creative/craftlibs_artcraft_missing_components_v72_pr.rs" ]; then
+    echo "Testing CraftLibs ArtCraft Missing Components V72 PR Gateway..."
+    rustc --test src/creative/craftlibs_artcraft_missing_components_v72_pr.rs --edition=2021 -o build/test_craftlibs_v72
+    ./build/test_craftlibs_v72
 fi
 
 if [ -f "src/creative/filmcraft_lightcraft_mediacraft_artcraft_parity_pr.rs" ]; then
@@ -2690,10 +3272,31 @@ if [ -f "src/creative/threedcraft_advancements_v74_pr.rs" ]; then
     ./build/threedcraft_v74_test
 fi
 
+if [ -f "src/creative/threedcraft_advancements_v78_pr.rs" ]; then
+    echo "Running Sovereign 3DCraft Advancements V78 PR test suite..."
+    rustc --test src/creative/threedcraft_advancements_v78_pr.rs --edition=2021 -o build/threedcraft_v78_test
+    ./build/threedcraft_v78_test
+fi
+
 if [ -f "src/creative/artcraft_advancements_v75_pr.rs" ]; then
     echo "Running Sovereign Artcraft Advancements V75 PR test suite..."
     rustc --test src/creative/artcraft_advancements_v75_pr.rs --edition=2021 -o build/test_artcraft_v75_pr
     ./build/test_artcraft_v75_pr
+fi
+
+if [ -f "src/creative/artcraft_advancements_v80_pr.rs" ]; then
+    echo "Running Sovereign Artcraft Advancements V80 PR test suite..."
+    rustc --test src/creative/artcraft_advancements_v80_pr.rs --edition=2021 -o build/test_artcraft_v80_pr
+    ./build/test_artcraft_v80_pr
+
+    rustc --test tests/test_artcraft_advancements_v80_pr.rs --edition=2021 -o build/test_artcraft_v80_integration
+    ./build/test_artcraft_v80_integration
+fi
+
+if [ -f "src/creative/artcraft_advancements_pr.rs" ]; then
+    echo "Running Sovereign Artcraft Advancements PR test suite..."
+    rustc --test src/creative/artcraft_advancements_pr.rs --edition=2021 -o build/test_artcraft_advancements_pr
+    ./build/test_artcraft_advancements_pr
 fi
 
 if [ -f "src/distro/omarchy_linux_missing_components_v60_pr.rs" ]; then
@@ -2800,4 +3403,32 @@ if [ -f "tests/test_open_source_os_unimplemented_ideas_v77_pr.rs" ]; then
     rustc --test tests/test_open_source_os_unimplemented_ideas_v77_pr.rs --edition=2021 -L build/ -o build/test_open_source_os_v77_pr
     ./build/test_open_source_os_v77_pr
 fi
+
+if [ -f "tests/test_open_source_os_missing_components_v78_pr.rs" ]; then
+    echo "Running Open Source OS Missing Components V78 PR test suite..."
+    mkdir -p build
+    rustc --test tests/test_open_source_os_missing_components_v78_pr.rs --edition=2021 -L build/ -o build/test_open_source_os_v78_pr
+    ./build/test_open_source_os_v78_pr
+fi
+
+if [ -f "tests/test_lfs_bsd_synthesis_v80_pr.rs" ]; then
+    echo "Running Sovereign LFS & BSD Synthesis V80 PR Gateway test suite..."
+    mkdir -p build
+    TMPDIR=$(pwd)/build rustc --test tests/test_lfs_bsd_synthesis_v80_pr.rs --edition=2021 -o build/test_lfs_bsd_v80_pr
+    ./build/test_lfs_bsd_v80_pr
+fi
 echo "All SigmaOS test suites completed."
+
+if [ -f "src/customization/sovereign_customized_editions.rs" ]; then
+    echo "Running Sovereign Customized Editions test suite..."
+    mkdir -p build
+    rustc --test src/customization/sovereign_customized_editions.rs --edition=2021 -o build/test_customized_editions
+    ./build/test_customized_editions
+fi
+
+if [ -f "src/productivity/sovereign_office_suites_engine.rs" ]; then
+    echo "Running Sovereign Office Suites Engine test suite..."
+    mkdir -p build
+    rustc --test src/productivity/sovereign_office_suites_engine.rs --edition=2021 -o build/test_office_suites
+    ./build/test_office_suites
+fi

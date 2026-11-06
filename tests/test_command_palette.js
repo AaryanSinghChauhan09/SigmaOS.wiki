@@ -96,6 +96,8 @@ const cmdInputEl = createMockElement("cmd-input");
 const allCommands = zenith.renderCommandResults("");
 console.log(`✓ Rendered all commands: count = ${allCommands.length}`);
 assert.strictEqual(allCommands.length, 14, "Expected 14 default system commands");
+assert.strictEqual(cmdResultsEl.getAttribute("role"), "listbox", "Expected role='listbox' on cmd-results");
+assert.strictEqual(cmdResultsEl.getAttribute("aria-label"), "Command suggestions", "Expected aria-label='Command suggestions' on cmd-results");
 assert.strictEqual(cmdInputEl.getAttribute("aria-activedescendant"), "cmd-option-0", "Expected aria-activedescendant to point to first option 'cmd-option-0'");
 assert.strictEqual(cmdResultsEl.children[0].id, "cmd-option-0", "Expected option child element to have id 'cmd-option-0'");
 assert.strictEqual(cmdResultsEl.children[0].role, "option", "Expected option element to have role='option'");
@@ -116,6 +118,7 @@ assert.strictEqual(cmdInputEl.getAttribute("aria-activedescendant"), undefined, 
 // Test 4: closeCommandPalette resets aria-expanded and initCommandPalette sets aria-haspopup
 zenith.initCommandPalette();
 assert.strictEqual(cmdInputEl.getAttribute("aria-haspopup"), "listbox", "Expected aria-haspopup='listbox' on cmdInput");
+assert.strictEqual(cmdInputEl.getAttribute("aria-controls"), "cmd-results", "Expected aria-controls='cmd-results' on cmdInput");
 
 zenith.renderCommandResults("");
 // Simulate ArrowDown key press on input to verify active option traversal and aria-activedescendant update
@@ -362,6 +365,13 @@ syscallSearch.value = "write";
 const syscallContainer = createMockElement("syscall-list-container");
 zenith.searchSyscalls();
 assert.strictEqual(syscallContainer.children.length, 1, "Expected searchSyscalls to filter 1 matching syscall");
+
+// Test searchSyscalls empty state for non-matching query
+syscallSearch.value = "unknown_syscall_xyz";
+zenith.searchSyscalls();
+assert.strictEqual(syscallContainer.children.length, 1, "Expected searchSyscalls empty state element when no match");
+assert.strictEqual(syscallContainer.children[0].getAttribute("role"), "status", "Expected searchSyscalls empty state role='status'");
+assert.strictEqual(syscallContainer.children[0].textContent.includes("No syscalls matching"), true, "Expected empty state suggestion text");
 
 const fmCrumbs = createMockElement("fm-breadcrumbs");
 zenith.fmBack();

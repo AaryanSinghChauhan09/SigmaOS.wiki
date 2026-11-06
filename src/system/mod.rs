@@ -13,11 +13,15 @@
 #![allow(clippy::collapsible_match)]
 #![allow(clippy::unnecessary_lazy_evaluations)]
 pub mod boot_manager;
+pub mod cleanup;
+pub mod firewall;
+pub mod logrotate;
 pub mod mint_tools;
 pub mod monitor;
 pub mod network_manager;
 pub mod power_manager;
 pub mod preload;
+pub mod restore;
 pub mod scheduler_manager;
 pub mod service_manager;
 pub mod settings_manager;
@@ -293,16 +297,13 @@ pub mod task_scheduler;
 pub mod update_manager;
 pub mod user_manager;
 
-// SigmaOS System Utilities Module
-// System-level utilities and tools
-
 pub mod abi;
 pub mod automation;
-pub mod cleanup;
 pub mod config;
 pub mod cron;
 pub mod declarative_state;
 pub mod defrag;
+pub mod dmesg;
 pub mod duplicate;
 pub mod generation_manager;
 pub mod memory;
@@ -315,9 +316,6 @@ pub mod snapshot;
 pub mod snapshot_schedule;
 pub mod sovereign_init_supervisor;
 pub mod startup;
-
-pub use sovereign_init_supervisor::*;
-pub mod dmesg;
 pub mod state;
 pub mod syslog;
 pub mod user;
@@ -334,9 +332,22 @@ pub use automation::{
 
 pub use boot_manager::{BootManager, StartupEntry, StartupStatistics, StartupType};
 pub use cleanup::{
-    CacheStrategy, CleanupError, CleanupStats, CleanupStrategy, LogFileStrategy,
-    SystemCleanupManager, TempFileStrategy,
+    get_system_cleanup, init_system_cleanup, CleanupCategory, CleanupOption, CleanupStats,
+    SystemCleanupManager,
 };
+pub use firewall::{
+    get_firewall, init_firewall, Direction, FirewallManager, FirewallProfile, FirewallRule,
+    Protocol, RuleAction,
+};
+pub use logrotate::{
+    get_log_rotate, init_log_rotate, CompressionType, LogFileConfig, LogRotateManager,
+    RotationSchedule,
+};
+pub use restore::{
+    get_system_restore, init_system_restore, RestorePoint, SnapshotStatus, SnapshotType,
+    SystemRestoreManager, SystemSnapshot,
+};
+
 pub use cron::{CronDaemon, CronError, CronField, CronJob, CronSchedule, SovereignCronDaemon};
 pub use defrag::{
     DefragError, DefragResult, DefragStrategy, DiskDefragmenter, FileBlockInfo,
@@ -492,7 +503,7 @@ pub use sigmafilm::{
 };
 pub use sigmafirewall::{
     create_rule, get_sigmafirewall, get_sigmafirewall_mut, init_sigmafirewall, FirewallAction,
-    FirewallChain, FirewallProtocol, FirewallRule, RuleState, SigmaFirewall,
+    FirewallChain, FirewallProtocol, FirewallRule as SigmaFirewallRule, RuleState, SigmaFirewall,
 };
 pub use sigmaflatpak::{
     add_flatpak, get_sigmaflatpak, init_sigmaflatpak, install_flatpak, Flatpak, FlatpakRemote,
@@ -550,7 +561,7 @@ pub use sigmalight::{
     LightType, LightingScene, SigmaLight,
 };
 pub use sigmalogrotate::{
-    get_sigmalogrotate, init_sigmalogrotate, rotate_log_file, CompressionMethod, LogFileConfig,
+    get_sigmalogrotate, init_sigmalogrotate, rotate_log_file, CompressionMethod, LogFileConfig as SigmaLogFileConfig,
     SigmaLogRotate,
 };
 pub use sigmalvm::{
@@ -910,6 +921,9 @@ pub use sovereign_init_and_supervisor_advancements_v63::*;
 pub mod sovereign_init_and_supervisor_advancements_v63_pr;
 pub use sovereign_init_and_supervisor_advancements_v63_pr::*;
 
+pub mod sovereign_init_and_supervisor_advancements_v88_pr;
+pub use sovereign_init_and_supervisor_advancements_v88_pr::*;
+
 pub mod sovereign_init_and_supervisor_advancements_v67;
 pub use sovereign_init_and_supervisor_advancements_v67::*;
 
@@ -926,6 +940,18 @@ pub use sovereign_init_and_supervisor_advancements_v75_pr::*;
 
 pub mod sovereign_init_and_supervisor_advancements_v76_pr;
 pub use sovereign_init_and_supervisor_advancements_v76_pr::*;
+
+pub mod sovereign_init_and_supervisor_advancements_v77_pr;
+pub use sovereign_init_and_supervisor_advancements_v77_pr::*;
+
+pub mod sovereign_init_and_supervisor_advancements_v78_pr;
+pub use sovereign_init_and_supervisor_advancements_v78_pr::*;
+
+pub mod sovereign_init_and_supervisor_advancements_v79_pr;
+pub use sovereign_init_and_supervisor_advancements_v79_pr::*;
+
+pub mod sovereign_init_and_supervisor_advancements_v82_pr;
+pub use sovereign_init_and_supervisor_advancements_v82_pr::*;
 
 pub use mint_tools::{
     get_system_tools, init_system_tools, BackupConfig, BackupJob as MintBackupJob,

@@ -43,6 +43,23 @@ pub enum KeyAction {
 }
 
 impl KeyAction {
+    pub fn category(&self) -> ShortcutCategory {
+        match self {
+            KeyAction::OpenLauncher
+            | KeyAction::OpenTerminal
+            | KeyAction::OpenFileManager
+            | KeyAction::OpenWebBrowser
+            | KeyAction::ShowDesktop
+            | KeyAction::LockScreen
+            | KeyAction::Screenshot
+            | KeyAction::ScreenRecording
+            | KeyAction::ToggleTheme => ShortcutCategory::Global,
+            KeyAction::MaximizeWindow | KeyAction::TileWindow | KeyAction::CloseWindow => {
+                ShortcutCategory::WindowManagement
+            }
+        }
+    }
+
     pub fn as_str(&self) -> &str {
         match self {
             KeyAction::OpenLauncher => "open_launcher",
@@ -201,6 +218,35 @@ impl KeyboardShortcutsManager {
         self.shortcuts.push(shortcut);
     }
 
+    /// Validate the shortcut registry before it is handed to a compositor.
+    ///
+    /// A conflicting registry is ambiguous: `handle_key_press` would return the
+    /// first matching action, making the result depend on registration order.
+    /// Keep registration permissive so configuration editors can show errors, but
+    /// make the invalid state explicit and machine-checkable.
+    pub fn validate(&self) -> Result<(), Vec<String>> {
+        let mut errors = Vec::new();
+        let mut combinations = std::collections::BTreeMap::<String, &KeyboardShortcut>::new();
+
+        for shortcut in &self.shortcuts {
+            let combination = shortcut.get_key_combination();
+            if let Some(previous) = combinations.insert(combination.clone(), shortcut) {
+                errors.push(format!(
+                    "conflicting shortcut '{}': {} and {}",
+                    combination,
+                    previous.action.as_str(),
+                    shortcut.action.as_str()
+                ));
+            }
+        }
+
+        if errors.is_empty() {
+            Ok(())
+        } else {
+            Err(errors)
+        }
+    }
+
     pub fn add_default_shortcuts(&mut self) {
         // Global shortcuts
         self.add_shortcut(KeyboardShortcut::new(
@@ -303,60 +349,11 @@ impl KeyboardShortcutsManager {
     }
 
     pub fn get_shortcuts_by_category(&self, category: ShortcutCategory) -> Vec<KeyboardShortcut> {
-        match category {
-            ShortcutCategory::Global => self
-                .shortcuts
-                .iter()
-                .filter(|s| {
-                    matches!(
-                        s.action,
-                        KeyAction::OpenLauncher
-                            | KeyAction::OpenTerminal
-                            | KeyAction::OpenFileManager
-                            | KeyAction::OpenWebBrowser
-                            | KeyAction::ShowDesktop
-                            | KeyAction::LockScreen
-                            | KeyAction::Screenshot
-                            | KeyAction::ScreenRecording
-                            | KeyAction::ToggleTheme
-                    )
-                })
-                .cloned()
-                .collect(),
-            ShortcutCategory::WindowManagement => self
-                .shortcuts
-                .iter()
-                .filter(|s| {
-                    matches!(
-                        s.action,
-                        KeyAction::MaximizeWindow | KeyAction::TileWindow | KeyAction::CloseWindow
-                    )
-                })
-                .cloned()
-                .collect(),
-            ShortcutCategory::Application => self
-                .shortcuts
-                .iter()
-                .filter(|s| {
-                    !matches!(
-                        s.action,
-                        KeyAction::OpenLauncher
-                            | KeyAction::OpenTerminal
-                            | KeyAction::OpenFileManager
-                            | KeyAction::OpenWebBrowser
-                            | KeyAction::ShowDesktop
-                            | KeyAction::LockScreen
-                            | KeyAction::Screenshot
-                            | KeyAction::ScreenRecording
-                            | KeyAction::ToggleTheme
-                            | KeyAction::MaximizeWindow
-                            | KeyAction::TileWindow
-                            | KeyAction::CloseWindow
-                    )
-                })
-                .cloned()
-                .collect(),
-        }
+        self.shortcuts
+            .iter()
+            .filter(|s| s.action.category() == category)
+            .cloned()
+            .collect()
     }
 
     /// Evaluates if a key combination matches a registered shortcut action.
@@ -391,25 +388,11 @@ impl KeyboardShortcutsManager {
     }
 
     pub fn list_global_shortcuts(&self) -> Vec<String> {
-        // Bolt ⚡ Optimization: Filter directly over `self.shortcuts.iter()` instead of calling
-        // `get_shortcuts_by_category()`. This eliminates creating temporary `Vec<KeyboardShortcut>`
-        // heap vectors and cloning inner `KeyboardShortcut` struct fields on every category listing.
+        // Bolt ⚡ Optimization: Filter directly over `self.shortcuts.iter()` using `s.action.category()`.
+        // This eliminates creating temporary `Vec<KeyboardShortcut>` heap vectors and cloning inner fields.
         self.shortcuts
             .iter()
-            .filter(|s| {
-                matches!(
-                    s.action,
-                    KeyAction::OpenLauncher
-                        | KeyAction::OpenTerminal
-                        | KeyAction::OpenFileManager
-                        | KeyAction::OpenWebBrowser
-                        | KeyAction::ShowDesktop
-                        | KeyAction::LockScreen
-                        | KeyAction::Screenshot
-                        | KeyAction::ScreenRecording
-                        | KeyAction::ToggleTheme
-                )
-            })
+            .filter(|s| s.action.category() == ShortcutCategory::Global)
             .map(|s| {
                 format!(
                     "{} - {} ({})",
@@ -422,17 +405,11 @@ impl KeyboardShortcutsManager {
     }
 
     pub fn list_window_shortcuts(&self) -> Vec<String> {
-        // Bolt ⚡ Optimization: Filter directly over `self.shortcuts.iter()` instead of calling
-        // `get_shortcuts_by_category()`. This eliminates creating temporary `Vec<KeyboardShortcut>`
-        // heap vectors and cloning inner `KeyboardShortcut` struct fields on every category listing.
+        // Bolt ⚡ Optimization: Filter directly over `self.shortcuts.iter()` using `s.action.category()`.
+        // This eliminates creating temporary `Vec<KeyboardShortcut>` heap vectors and cloning inner fields.
         self.shortcuts
             .iter()
-            .filter(|s| {
-                matches!(
-                    s.action,
-                    KeyAction::MaximizeWindow | KeyAction::TileWindow | KeyAction::CloseWindow
-                )
-            })
+            .filter(|s| s.action.category() == ShortcutCategory::WindowManagement)
             .map(|s| {
                 format!(
                     "{} - {} ({})",
@@ -450,15 +427,24 @@ impl KeyboardShortcutsManager {
         stats.push_str(&format!("Enabled: {}\n", self.config.enabled));
         stats.push_str(&format!("Allow override: {}\n", self.config.allow_override));
 
+        // Bolt ⚡ Optimization: Count matching category items directly via zero-allocation iterators.
+        // Avoids calling `get_shortcuts_by_category()`, preventing 3 heap vector allocations and
+        // unnecessary cloning of `KeyboardShortcut` instances on every statistics call.
         let global_count = self
-            .get_shortcuts_by_category(ShortcutCategory::Global)
-            .len();
+            .shortcuts
+            .iter()
+            .filter(|s| s.action.category() == ShortcutCategory::Global)
+            .count();
         let window_count = self
-            .get_shortcuts_by_category(ShortcutCategory::WindowManagement)
-            .len();
+            .shortcuts
+            .iter()
+            .filter(|s| s.action.category() == ShortcutCategory::WindowManagement)
+            .count();
         let app_count = self
-            .get_shortcuts_by_category(ShortcutCategory::Application)
-            .len();
+            .shortcuts
+            .iter()
+            .filter(|s| s.action.category() == ShortcutCategory::Application)
+            .count();
 
         stats.push_str(&format!("Global shortcuts: {}\n", global_count));
         stats.push_str(&format!("Window shortcuts: {}\n", window_count));
@@ -551,6 +537,30 @@ mod tests {
         let mut manager = KeyboardShortcutsManager::new();
         manager.add_default_shortcuts();
         assert!(!manager.shortcuts.is_empty());
+        assert!(manager.validate().is_ok());
+    }
+
+    #[test]
+    fn test_keyboard_shortcuts_manager_rejects_conflicting_registry() {
+        let mut manager = KeyboardShortcutsManager::new();
+        manager.add_shortcut(KeyboardShortcut::new(
+            vec![KeyModifier::Super],
+            String::from("T"),
+            KeyAction::OpenTerminal,
+            String::from("Open terminal"),
+        ));
+        manager.add_shortcut(KeyboardShortcut::new(
+            vec![KeyModifier::Super],
+            String::from("T"),
+            KeyAction::OpenLauncher,
+            String::from("Open launcher"),
+        ));
+
+        let errors = manager
+            .validate()
+            .expect_err("duplicate bindings must fail validation");
+        assert_eq!(errors.len(), 1);
+        assert!(errors[0].contains("Super+T"));
     }
 
     #[test]

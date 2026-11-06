@@ -18,7 +18,9 @@ use alloc::format;
 use alloc::string::{String, ToString};
 use alloc::vec::Vec;
 
+use super::anicraft_advancements_v75_pr::SovereignAnicraftAdvancementsV75MasterSuite;
 use super::anicraft_artcraft_parity_pr::SovereignAnicraftArtcraftParityPrGateway;
+use super::artcraft::ArtcraftAdvancementsMasterSuite;
 use super::artcraft_advancements_v75_pr::SovereignArtcraftAdvancementsV75MasterSuite;
 use super::cadcraft_artcraft_parity_pr::SovereignCadcraftArtcraftParityPrGateway;
 use super::craftlibs_artcraft_parity_pr::SovereignCraftlibsArtcraftParityPrGateway;
@@ -33,8 +35,8 @@ use super::gridcraft_artcraft_parity_pr::SovereignGridcraftArtcraftParityPrGatew
 use super::lightcraft_artcraft_parity_pr::SovereignLightcraftArtcraftParityPrGateway;
 use super::pdfcraft_artcraft_parity_pr::SovereignPdfcraftArtcraftParityPrGateway;
 use super::photocraft_artcraft_parity_pr::SovereignPhotocraftArtcraftParityPrGateway;
-use super::sovereign_artcraft_craftlibs_pr_engine::ArtcraftCraftlibsMasterPrDeploymentSuite;
 use super::soundcraft_artcraft_parity_pr::SovereignSoundcraftArtcraftParityPrGateway;
+use super::sovereign_artcraft_craftlibs_pr_engine::ArtcraftCraftlibsMasterPrDeploymentSuite;
 use super::threedcraft_artcraft_parity_pr::SovereignThreeDCraftArtcraftParityPrGateway;
 use super::voicecraft_artcraft_parity_pr::SovereignVoicecraftArtcraftParityPrGateway;
 use super::wordcraft_artcraft_parity_pr::SovereignWordcraftArtcraftParityPrGateway;
@@ -66,12 +68,14 @@ pub struct SovereignArtcraftCreativeSuiteMasterPrGateway {
     pub cadcraft_gateway: SovereignCadcraftArtcraftParityPrGateway,
     pub threedcraft_gateway: SovereignThreeDCraftArtcraftParityPrGateway,
     pub anicraft_gateway: SovereignAnicraftArtcraftParityPrGateway,
+    pub anicraft_v75_gateway: SovereignAnicraftAdvancementsV75MasterSuite,
     pub voicecraft_gateway: SovereignVoicecraftArtcraftParityPrGateway,
     pub figcraft_gateway: SovereignFigcraftArtcraftParityPrGateway,
     pub deckcraft_gateway: SovereignDeckcraftArtcraftParityPrGateway,
     pub craftlibs_gateway: SovereignCraftlibsArtcraftParityPrGateway,
     pub artcraftlibs_gateway: SovereignArtcraftCraftlibsParityPrGateway,
     pub artcraft_v75_gateway: SovereignArtcraftAdvancementsV75MasterSuite,
+    pub artcraft_advancements_engine: ArtcraftAdvancementsMasterSuite,
 }
 
 impl SovereignArtcraftCreativeSuiteMasterPrGateway {
@@ -90,12 +94,14 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
             cadcraft_gateway: SovereignCadcraftArtcraftParityPrGateway::new(),
             threedcraft_gateway: SovereignThreeDCraftArtcraftParityPrGateway::new(),
             anicraft_gateway: SovereignAnicraftArtcraftParityPrGateway::new(),
+            anicraft_v75_gateway: SovereignAnicraftAdvancementsV75MasterSuite::new(),
             voicecraft_gateway: SovereignVoicecraftArtcraftParityPrGateway::new(),
             figcraft_gateway: SovereignFigcraftArtcraftParityPrGateway::new(),
             deckcraft_gateway: SovereignDeckcraftArtcraftParityPrGateway::new(),
             craftlibs_gateway: SovereignCraftlibsArtcraftParityPrGateway::new(),
             artcraftlibs_gateway: SovereignArtcraftCraftlibsParityPrGateway::new(),
             artcraft_v75_gateway: SovereignArtcraftAdvancementsV75MasterSuite::new(),
+            artcraft_advancements_engine: ArtcraftAdvancementsMasterSuite::new(),
         }
     }
 
@@ -105,22 +111,38 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
         let film_ok = self.filmcraft_gateway.evaluate_filmcraft_artcraft_parity();
         let pdf_proposals = self.pdfcraft_gateway.collect_all_proposals();
         let pdf_ok = !pdf_proposals.is_empty();
-        let design_ok = self.designcraft_gateway.evaluate_designcraft_artcraft_parity();
-        let effect_ok = self.effectcraft_gateway.evaluate_effectcraft_artcraft_parity();
-        let light_ok = self.lightcraft_gateway.evaluate_lightcraft_artcraft_parity();
-        let sound_ok = self.soundcraft_gateway.evaluate_soundcraft_artcraft_parity();
+        let design_ok = self
+            .designcraft_gateway
+            .evaluate_designcraft_artcraft_parity();
+        let effect_ok = self
+            .effectcraft_gateway
+            .evaluate_effectcraft_artcraft_parity();
+        let light_ok = self
+            .lightcraft_gateway
+            .evaluate_lightcraft_artcraft_parity();
+        let sound_ok = self
+            .soundcraft_gateway
+            .evaluate_soundcraft_artcraft_parity();
         let grid_ok = self.gridcraft_gateway.evaluate_gridcraft_artcraft_parity();
         let word_ok = self.wordcraft_gateway.evaluate_wordcraft_artcraft_parity();
         let font_ok = self.fontcraft_gateway.evaluate_fontcraft_artcraft_parity();
         let cad_ok = self.cadcraft_gateway.evaluate_cadcraft_parity();
         let threed_ok = self.threedcraft_gateway.evaluate_3dcraft_parity();
         let ani_ok = self.anicraft_gateway.evaluate_anicraft_parity();
-        let voice_ok = self.voicecraft_gateway.evaluate_voicecraft_artcraft_parity();
+        let ani_v75_ok = self.anicraft_v75_gateway.evaluate_v75_anicraft_parity();
+        let voice_ok = self
+            .voicecraft_gateway
+            .evaluate_voicecraft_artcraft_parity();
         let fig_ok = self.figcraft_gateway.evaluate_figcraft_artcraft_parity();
         let deck_ok = self.deckcraft_gateway.evaluate_deckcraft_artcraft_parity();
         let craft_ok = self.craftlibs_gateway.evaluate_craftlibs_parity();
         let artcraftlibs_ok = self.artcraftlibs_gateway.evaluate_craftlibs_parity();
-        let v75_ok = self.artcraft_v75_gateway.evaluate_artcraft_advancements_v75_parity();
+        let v75_ok = self
+            .artcraft_v75_gateway
+            .evaluate_artcraft_advancements_v75_parity();
+        let advancements_ok = self
+            .artcraft_advancements_engine
+            .evaluate_all_advancements_parity();
 
         photo_ok
             && film_ok
@@ -135,6 +157,7 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
             && cad_ok
             && threed_ok
             && ani_ok
+            && ani_v75_ok
             && voice_ok
             && fig_ok
             && deck_ok
@@ -154,6 +177,18 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
                 pr_id: id_counter,
                 pr_title: p.pr_title,
                 creative_app: "PhotoCraft".to_string(),
+                target_subsystem: p.target_subsystem,
+                components_added_count: p.components_added.len(),
+                status: p.status,
+            });
+        }
+
+        for p in self.anicraft_v75_gateway.collect_all_pr_manifests() {
+            id_counter += 1;
+            proposals.push(ArtcraftMasterPrProposal {
+                pr_id: id_counter,
+                pr_title: p.pr_title,
+                creative_app: "AniCraft V75".to_string(),
                 target_subsystem: p.target_subsystem,
                 components_added_count: p.components_added.len(),
                 status: p.status,
@@ -376,6 +411,18 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
             });
         }
 
+        for p in self.artcraft_advancements_engine.collect_all_proposals() {
+            id_counter += 1;
+            proposals.push(ArtcraftMasterPrProposal {
+                pr_id: id_counter,
+                pr_title: p.pr_title,
+                creative_app: "ArtCraft Core".to_string(),
+                target_subsystem: p.target_subsystem,
+                components_added_count: p.components_added.len(),
+                status: p.status,
+            });
+        }
+
         proposals
     }
 
@@ -405,9 +452,7 @@ impl SovereignArtcraftCreativeSuiteMasterPrGateway {
         let proposals = self.collect_all_artcraft_pr_proposals();
         let parity_score = self.compute_artcraft_creative_suite_parity_score();
 
-        let mut manifest = format!(
-            "## Sovereign ArtCraft Creative Suite Master PR Manifest\n"
-        );
+        let mut manifest = format!("## Sovereign ArtCraft Creative Suite Master PR Manifest\n");
         manifest.push_str(&format!(
             "- **Total Master PR Proposals**: {}\n",
             proposals.len()
@@ -491,6 +536,7 @@ mod tests {
         assert!(markdown.contains("PhotoCraft"));
         assert!(markdown.contains("FilmCraft"));
         assert!(markdown.contains("PdfCraft"));
+        assert!(markdown.contains("ArtCraft Core"));
     }
 
     #[test]
