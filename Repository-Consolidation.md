@@ -19,3 +19,17 @@ like `neovim-0.5`…`neovim-0.10`) are consolidated into their canonical repo.
 Semantic components that merely share a suffix (e.g. `arch-kernel`,
 `packages-tools`, `file-manager`) are **not** consolidated — suffix alone
 doesn't imply duplication.
+
+## Case variants
+
+GitHub repo names are case-insensitive, so `SigmaOS-GTK`/`SigmaOS-gtk`,
+`SigmaOS-ISO`/`SigmaOS-iso`, `SigmaOS-NVIDIA`/`SigmaOS-nvidia`, etc. resolve
+to a single remote. Canonical casing is recorded in `consolidation-map.yaml`
+v2; non-canonical local dirs are excluded from the push pipeline.
+
+## Content-identity note
+
+~2,500 repos share an identical normalized `lib.rs` template hash — these are
+distinct components (kdevelop, sddm, cpufreq…) that are stubs awaiting real
+implementations, **not** duplicates. Consolidation keys on name variants and
+semantic similarity, not boilerplate equality.
