@@ -9,6 +9,7 @@ End-to-end path from source to bootable image, one repo per stage:
 | Initramfs image | `SigmaOS-initramfs` (+ `mkinitramfs` bin in workspace) | cpio `newc` archive builder, `pack_dir` staging |
 | Rootfs staging | `SigmaOS-sysroot` | `boot/`, `usr/bin/`, `etc/` assembly, collision checks, `MANIFEST` |
 | Boot entries | `SigmaOS-boot-manager` (`esp` module) | systemd-boot `loader/entries/*.conf` install, idempotent |
+| Disk image | `SigmaOS-image` | GPT partition table (protective MBR + EFI PART header + entries), ESP/rootfs layout, payload staging, deterministic GUID/CRC |
 | POSIX ABI | `SigmaOS-posix` | Errno table, x86_64 syscall numbers, path normalization, stat |
 | Syscall dispatch | `SigmaOS-sys` | `SyscallTable`, `SyscallHandler`, errno mapping, capabilities |
 
