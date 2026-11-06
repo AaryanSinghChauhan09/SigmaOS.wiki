@@ -9,7 +9,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | C library (glibc) | `SigmaOS-glibc` | Real impl: string/stdlib/ctype/errno/stdio + arena malloc, 11 tests |
 | C library (musl) | `SigmaOS-musl` | mallocng group/slot allocator, 7 tests |
 | ELF format | `SigmaOS-elf` | ELF64 headers/phdrs/shdrs/symbols, PT_LOAD, validation — binfmt_elf model, 5 tests |
-| POSIX ABI | `SigmaOS-posix` | errno table, x86_64 syscalls, path norm, stat |
+| POSIX ABI | `SigmaOS-posix` | modularised: errno/syscall/path/stat modules, errno table, x86_64 syscalls (~330), path norm, stat |
 | Syscall dispatch | `SigmaOS-sys` | SyscallTable, handlers, capabilities |
 | VFS | `SigmaOS-vfs` | mounts, longest-prefix, FileSystemNode trait |
 | Scheduler | `SigmaOS-scheduler` | CFS vruntime/weights/runqueue |
