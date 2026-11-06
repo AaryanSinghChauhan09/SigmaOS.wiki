@@ -1,0 +1,21 @@
+# Repository Consolidation
+
+SigmaOS maintains **one repository per component**. Auto-generated variant
+repos (suffix duplicates like `-tool`, `-3d-`, `-kernel`, versioned copies
+like `neovim-0.5`…`neovim-0.10`) are consolidated into their canonical repo.
+
+## Policy
+
+- Canonical repo = shortest/base name (e.g. `SigmaOS-neovim`)
+- Variants are **archived** on GitHub (reversible via unarchive), never deleted
+- Variants are excluded from the push pipeline (`push_list.txt`)
+- The full mapping lives in `SigmaOS/consolidation-map.yaml`
+
+## Archived so far
+
+`appimage-tools`, `arch-3d-kernel`, `arch-tools`, `backup-tool`,
+`bluetooth-tool`, `notification-center-plugin` → their canonical repos.
+
+Semantic components that merely share a suffix (e.g. `arch-kernel`,
+`packages-tools`, `file-manager`) are **not** consolidated — suffix alone
+doesn't imply duplication.
