@@ -11,6 +11,15 @@ like `neovim-0.5`…`neovim-0.10`) are consolidated into their canonical repo.
 - Variants are excluded from the push pipeline (`push_list.txt`)
 - The full mapping lives in `SigmaOS/consolidation-map.yaml`
 
+## Local deduplication
+
+Byte-level `diff -r` across all 65 mapped pairs: only `SigmaOS-iso` and
+`SigmaOS-gtk` were truly identical to their canonicals — those local dirs
+were removed. The other 63 pairs have real content differences and are kept.
+
+GitHub-side deletion of archived variants is pending the `delete_repo
+token scope` (`gh auth refresh -h github.com -s delete_repo`).
+
 ## Archived so far
 
 `appimage-tools`, `arch-3d-kernel`, `arch-tools`, `backup-tool`,
