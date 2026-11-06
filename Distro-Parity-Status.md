@@ -34,6 +34,12 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Assembler | `SigmaOS-as` | Real impl: instruction model (20 opcodes, operand types), label/symbol table, object sections/relocations, 3 tests |
 | Linker | `SigmaOS-ld` | Real impl: input (object/archive/shared), symbol resolution (defined/undefined/common), layout (segments/sections), output (exe/shared/PIE), 4 tests |
 
+| Network stack | `SigmaOS-network` | Real impl: IPv4/IPv6 headers/packets, TCP (flags/segments), UDP, socket model (state machine), routing table (prefix matching), network interfaces (MAC/MTU), ARP table, 7 tests |
+| ISO9660 filesystem | `SigmaOS-iso` | Real impl: volume descriptors (PVD/boot/terminator), directory records (flags), path tables, Rock Ridge extensions (POSIX attributes), 4 tests |
+| Audio subsystem | `SigmaOS-audio` | Real impl: ALSA (device/PCM/mixer), PipeWire (audio graph nodes/links), PulseAudio (server/sink/source), generic device (state/channels/rate), stream params, 5 tests |
+| Graphics subsystem | `SigmaOS-graphics` | Real impl: DRM/KMS (connectors/CRTCs/encoders/modes/planes), compositor (windows/layers), framebuffer (pixel formats), surface/buffer, RGBA rendering, 5 tests |
+| Filesystem model | `SigmaOS-filesystem` | Real impl: VFS (virtual filesystem, FileSystem trait), inodes (kind/mode/size), dentry cache, mount table, file descriptors (flags/table), permissions (mode bits), 6 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
