@@ -21,6 +21,11 @@ Audit of `src/*.rs` files never declared by `lib.rs`/`main.rs`/`mod.rs`
 - Bulk-wiring `config`/`error`/`service` stubs into 91 repos: 88 failed
   `cargo check` (missing deps e.g. tokio, missing root re-exports,
   `#![no_std]` conflicts). Reverted — requires per-repo repair.
+- **Final repos**: package-manager (created missing Op/Transaction/PackageManagerError),
+  terminal (Color/TermError types + stale test removal), keyring/live-iso/settings/panel
+  (missing error/panel/store types; fixed 127-char checksum bug), video/ide/nvidia
+  (trio wiring + corrupted-file repair), notification (stray mod.rs + no_std attr).
+  **Zero orphaned `src/*.rs` modules remain across all SigmaOS repos.**
 - **168-repo corrupted-main.rs batch**: all shared `fn main() -> Result<()> { -> Result<()> {`
   corruption + hyphenated struct names (`pub struct audio-recorder`) + missing
   config/error/service trio. Recipe: fix idents, wire mods, qualified service.rs
