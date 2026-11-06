@@ -23,7 +23,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Disk image | `SigmaOS-image` | GPT MBR+header+entries, payload staging |
 | Boot | `SigmaOS-boot-manager` | systemd-boot ESP install |
 | Workspace | `SigmaOS-workspace` | 13-member cargo workspace + mkinitramfs |
-| Package mgmt | `SigmaOS-pacman`/`apt`/`dpkg` | pre-existing real impls (500–1100 lines) |
+| Package mgmt | `SigmaOS-pacman`/`apt`/`dpkg` | pacman rewired: lib now exposes real pacman/package/cache/installer modules (was orphaned stub), latent borrow/type errors fixed, 16 tests |
 | Init system | `SigmaOS-systemd` | pre-existing (974 lines) |
 
 ## Known gaps
