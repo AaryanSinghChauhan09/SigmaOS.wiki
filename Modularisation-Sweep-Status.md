@@ -21,9 +21,12 @@ Audit of `src/*.rs` files never declared by `lib.rs`/`main.rs`/`mod.rs`
 - Bulk-wiring `config`/`error`/`service` stubs into 91 repos: 88 failed
   `cargo check` (missing deps e.g. tokio, missing root re-exports,
   `#![no_std]` conflicts). Reverted — requires per-repo repair.
-- ~40 repos still have orphaned modules. The no_std stub pattern is now
-  solved by a repeatable recipe (see below); remaining are non-stub libs
-  needing individual review.
+- ~90 repos still have orphaned modules. Two bulk attempts (69-repo std
+  batch, 91-repo stub batch) were tried and **reverted**: failures were
+  repo-specific (inline Config/Result name collisions, missing crate-internal
+  modules like `klib`/`productivity`, inter-module deps). Only per-repo
+  repair works — recipe below covers the stub pattern; non-stub libs need
+  individual review.
 
 ## Repeatable recipe (no_std stub pattern)
 
