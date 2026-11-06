@@ -13,14 +13,26 @@ Audit of `src/*.rs` files never declared by `lib.rs`/`main.rs`/`mod.rs`
 | SigmaOS-apt | cache/installer/package wired; LRU borrow + Vec contains &str fixed; 6 tests green; pushed. |
 | SigmaOS-dpkg | status module wired; 7 tests green; pushed. |
 | SigmaOS-audit / -auth / -bluetooth | config/error/service wired; pushed. |
+| 31-repo batch (ad, alpine, amd, amqp, cfengine, cypress, envoy, filebeat, github-action, graphql, grpc, http, https, intel, linkerd, mariadb, memcached, metricbeat, mqtt, nomad, presentation, proxy, qubes, rest, security-decryption, sftp, st, tails, vault, whonix, zipkin) | config/error/service wired + deps added (tokio/serde/thiserror/anyhow/toml/serde_json) + root re-exports; all compile, tests green. 6 pushed, 25 queued (remotes not yet created). |
 
 ## Reverted / pending
 
 - Bulk-wiring `config`/`error`/`service` stubs into 91 repos: 88 failed
   `cargo check` (missing deps e.g. tokio, missing root re-exports,
   `#![no_std]` conflicts). Reverted — requires per-repo repair.
-- ~74 repos still have orphaned modules (mostly the config/error/service
-  stub pattern). Each needs individual dependency/export fixes.
+- ~43 repos still have orphaned modules. The no_std stub pattern is now
+  solved by a repeatable recipe (see below); remaining are non-stub libs
+  needing individual review.
+
+## Repeatable recipe (no_std stub pattern)
+
+1. Remove `#![no_std]` (service impls need std).
+2. `pub mod config; pub mod error; pub mod service;` in lib.rs.
+3. Re-export `Config`, `Error`, `Result` (or `ComponentError`) at root.
+4. Add deps the modules import: anyhow, log, serde, thiserror, tokio,
+   toml, serde_json (scan `use` + path refs like `toml::`).
+5. `impl From<anyhow::Error> for ComponentError` if `?` crosses the boundary.
+6. `cargo check` + `cargo test`; commit only when green.
 
 ## Method
 
