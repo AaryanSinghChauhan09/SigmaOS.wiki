@@ -21,8 +21,12 @@ Audit of `src/*.rs` files never declared by `lib.rs`/`main.rs`/`mod.rs`
 - Bulk-wiring `config`/`error`/`service` stubs into 91 repos: 88 failed
   `cargo check` (missing deps e.g. tokio, missing root re-exports,
   `#![no_std]` conflicts). Reverted — requires per-repo repair.
-- ~90 repos still have orphaned modules. Two bulk attempts (69-repo std
-  batch, 91-repo stub batch) were tried and **reverted**: failures were
+- **168-repo corrupted-main.rs batch**: all shared `fn main() -> Result<()> { -> Result<()> {`
+  corruption + hyphenated struct names (`pub struct audio-recorder`) + missing
+  config/error/service trio. Recipe: fix idents, wire mods, qualified service.rs
+  imports, regenerate main.rs from detected methods. **146 compiled + committed**
+  (8 pushed, 138 queued); 22 reverted for deeper issues.
+- Two earlier bulk attempts (69-repo std batch, 91-repo stub batch) were tried and **reverted**: failures were
   repo-specific (inline Config/Result name collisions, missing crate-internal
   modules like `klib`/`productivity`, inter-module deps). Only per-repo
   repair works — recipe below covers the stub pattern; non-stub libs need
