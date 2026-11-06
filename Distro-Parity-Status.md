@@ -46,6 +46,11 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Virtualization | `SigmaOS-virtualization` | Real impl: VM lifecycle (states: stopped/running/paused), VM config (RAM/vCPUs/arch), hypervisor manager, VM snapshots, virtual devices (disk/NIC/console/USB), 4 tests |
 | Container runtime | `SigmaOS-container` | Real impl: container lifecycle (states: created/running/paused/stopped), container config (image/command/env), runtime manager, image manager, namespaces (mount/UTS/IPC/network/PID/user/cgroup), cgroup limits (memory/cpu/pids), 5 tests |
 
+| PCI bus | `SigmaOS-pci` | Real impl: BDF addressing (bus/device/function), PCI devices (vendor/class/revision), configuration space (vendor/device IDs, BARs), driver manager, 4 tests |
+| ACPI | `SigmaOS-acpi` | Real impl: RSDP (Root System Description Pointer), SDT header, FADT (Fixed ACPI Description Table), DSDT (AML bytecode), power states (S0-S5), ACPI device enumeration, 6 tests |
+| Firmware | `SigmaOS-firmware` | Real impl: UEFI tables/protocols, BIOS regions (firmware/NVRAM/ME), firmware volumes (GUID/blocks), TPM (v1.2/v2.0, PCRs), secure boot states, 5 tests |
+| USB stack | `SigmaOS-usb` | Real impl: USB devices/driver, TPM 2.0 implementation (PCR banks, commands, keys), USB formatter, 18 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
