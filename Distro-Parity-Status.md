@@ -26,6 +26,14 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Package mgmt | `SigmaOS-pacman`/`apt`/`dpkg` | pacman rewired: lib now exposes real pacman/package/cache/installer modules (was orphaned stub), latent borrow/type errors fixed, 16 tests |
 | Init system | `SigmaOS-systemd` | pre-existing (974 lines) |
 
+| Toolchain: binutils | `SigmaOS-binutils` | Real impl: ar archive (BSD/GNU format, long-name string table, symtab, thin archives) + ELF64 nm/objdump model, 5 tests |
+| Toolchain: gcc driver | `SigmaOS-gcc` | Real impl: flag parsing, arch-vendor-os triples, target specs (SysV/AAPCS64/SigmaKernel), pipeline stages (preprocess/compile/assemble/link), 8 tests |
+| Toolchain: LLVM model | `SigmaOS-llvm` | Real impl: IR (Module/Function/BB/Instruction/Value/Type), PassManager (Analysis/Pass traits), TargetMachine registry (x86_64/aarch64/riscv64/i386/arm), 4 tests |
+| Debian distribution | `SigmaOS-debian` | Real impl: release codenames (stable/testing/unstable/experimental), components (main/contrib/non-free), sources.list parsing, 4 tests |
+| Unix/POSIX API | `SigmaOS-unix` | Real impl: errno (28 kinds), fd/FdSet, mode/perm, process model, signals (20 kinds + sigset), poll/select model, 6 tests |
+| Assembler | `SigmaOS-as` | Real impl: instruction model (20 opcodes, operand types), label/symbol table, object sections/relocations, 3 tests |
+| Linker | `SigmaOS-ld` | Real impl: input (object/archive/shared), symbol resolution (defined/undefined/common), layout (segments/sections), output (exe/shared/PIE), 4 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
