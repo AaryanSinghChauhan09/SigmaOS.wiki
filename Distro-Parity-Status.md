@@ -8,6 +8,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 |---|---|---|
 | C library (glibc) | `SigmaOS-glibc` | Real impl: string/stdlib/ctype/errno/stdio + arena malloc, 11 tests |
 | C library (musl) | `SigmaOS-musl` | mallocng group/slot allocator, 7 tests |
+| ELF format | `SigmaOS-elf` | ELF64 headers/phdrs/shdrs/symbols, PT_LOAD, validation — binfmt_elf model, 5 tests |
 | POSIX ABI | `SigmaOS-posix` | errno table, x86_64 syscalls, path norm, stat |
 | Syscall dispatch | `SigmaOS-sys` | SyscallTable, handlers, capabilities |
 | VFS | `SigmaOS-vfs` | mounts, longest-prefix, FileSystemNode trait |
@@ -27,6 +28,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 
 ## Known gaps
 
-- `SigmaOS-libc` remains a 14-line stub (superseded by glibc/musl — candidate for consolidation)
+- `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
 - Locale/i18n, NSS, iconv depth in libc
 - Full filesystem drivers (ext4/btrfs write paths)
