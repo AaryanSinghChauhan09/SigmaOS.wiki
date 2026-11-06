@@ -1,0 +1,21 @@
+# SigmaOS-security-inspect
+
+SigmaOS security-inspect component.
+
+## Features
+- Built with Rust for memory safety
+- Follows SigmaOS engineering principles
+- Modular and extensible design
+
+## Installation
+```bash
+cargo install --path .
+```
+
+## Usage
+```bash
+security-inspect --help
+```
+
+## License
+MIT License
