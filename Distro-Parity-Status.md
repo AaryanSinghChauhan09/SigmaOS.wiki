@@ -154,3 +154,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | hostname command | `SigmaOS-hostname` | Real impl: display or set system hostname with address types, 2 tests |
 | id command | `SigmaOS-id` | Real impl: display user and group information with output formats, 2 tests |
 | whoami command | `SigmaOS-whoami` | Real impl: display current username with display modes, 2 tests |
+| ps command | `SigmaOS-ps` | Real impl: list running processes with sort and output format options, 2 tests |
+| killall command | `SigmaOS-killall` | Real impl: kill processes by name with signal types and match modes, 2 tests |
+| pkill command | `SigmaOS-pkill` | Real impl: kill processes by pattern with match modes, 2 tests |
+| pgrep command | `SigmaOS-pgrep` | Real impl: search for processes by pattern with match modes, 2 tests |
