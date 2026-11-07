@@ -1063,3 +1063,8 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | workspace-switcher | `SigmaOS-workspace-switcher` | Real impl: workspace switching (next/prev/goto) |
 | window-tiler | `SigmaOS-window-tiler` | Real impl: window tiling (windows/tile) |
 | window-snapper | `SigmaOS-window-snapper` | Real impl: window snapping (snap/unsnap) |
+| ibus | `SigmaOS-ibus` | Real impl: input method (engines/layouts) |
+| fcitx | `SigmaOS-fcitx` | Real impl: input method (engines/layouts) |
+| fcitx5 | `SigmaOS-fcitx5` | Real impl: input method (engines/layouts) |
+| xim | `SigmaOS-xim` | Real impl: X input method (engines/layouts) |
+| wayland-input-method | `SigmaOS-wayland-input-method` | Real impl: Wayland IM (engines/layouts) |
