@@ -493,3 +493,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | cups | `SigmaOS-cups` | Real impl: printing system (printers/jobs) |
 | orca | `SigmaOS-orca` | Real impl: GNOME screen reader (speech/braille) |
 | brltty | `SigmaOS-brltty` | Real impl: braille display driver (connect/status) |
+| sqlite | `SigmaOS-sqlite` | Real impl: embedded SQL database (tables/rows/query) |
+| clickhouse | `SigmaOS-clickhouse` | Real impl: column-oriented OLAP database (engines/rows) |
+| cassandra | `SigmaOS-cassandra` | Real impl: distributed wide-column store (keyspaces/tables) |
+| neo4j | `SigmaOS-neo4j` | Real impl: graph database (nodes/relationships/neighbors) |
+| nsq | `SigmaOS-nsq` | Real impl: realtime distributed messaging (topics/poll) |
+| celery | `SigmaOS-celery` | Real impl: distributed task queue (tasks/workers) |
