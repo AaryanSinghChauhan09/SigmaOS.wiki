@@ -629,3 +629,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rtorrent | `SigmaOS-rtorrent` | Real impl: terminal BitTorrent client (torrents/start/pause) |
 | aria2 | `SigmaOS-aria2` | Real impl: download utility (downloads/start) |
 | tixati | `SigmaOS-tixati` | Real impl: BitTorrent client (torrents/start/pause) |
+| pidgin | `SigmaOS-pidgin` | Real impl: multi-protocol IM client (accounts/messages/send) |
+| hexchat | `SigmaOS-hexchat` | Real impl: IRC client (servers/channels/messages) |
+| weechat | `SigmaOS-weechat` | Real impl: extensible IRC client (buffers/messages) |
+| irssi | `SigmaOS-irssi` | Real impl: terminal IRC client (servers/channels/messages) |
+| telegram | `SigmaOS-telegram` | Real impl: messaging app (chats/messages/send) |
+| signal | `SigmaOS-signal` | Real impl: privacy messaging (chats/messages/sealed) |
