@@ -114,3 +114,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | md5sum checksum | `SigmaOS-md5sum` | Real impl: compute MD5 checksums with binary/tag options, 2 tests |
 | base64 codec | `SigmaOS-base64` | Real impl: base64 encoding/decoding with wrap mode and ignore garbage, 2 tests |
 | tar archive | `SigmaOS-tar` | Real impl: create/extract tar archives with compression modes, 2 tests |
+| gzip compression | `SigmaOS-gzip` | Real impl: gzip compression/decompression with compression levels and file modes, 2 tests |
+| bzip2 compression | `SigmaOS-bzip2` | Real impl: bzip2 compression/decompression with compression levels and file modes, 2 tests |
+| xz compression | `SigmaOS-xz` | Real impl: XZ (LZMA2) compression/decompression with compression levels and file modes, 2 tests |
