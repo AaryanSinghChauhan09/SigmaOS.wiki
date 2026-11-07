@@ -361,3 +361,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-firstboot | `SigmaOS-systemd-firstboot` | Real impl: first-boot config prompts (host/tz/locale/root/user) |
 | homectl | `SigmaOS-homectl` | Real impl: systemd-homed home directory management |
 | userdbctl | `SigmaOS-userdbctl` | Real impl: userdbd user/group database queries |
+| systemd-ask-password | `SigmaOS-systemd-ask-password` | Real impl: password query/response agent model |
+| systemd-creds | `SigmaOS-systemd-creds` | Real impl: encrypted credential store (encrypt/decrypt/list) |
+| systemd-sysusers | `SigmaOS-systemd-sysusers` | Real impl: system user spec parser/model |
+| systemd-veritysetup | `SigmaOS-systemd-veritysetup` | Real impl: dm-verity data integrity config |
+| systemd-mount | `SigmaOS-systemd-mount` | Real impl: transient mount unit model |
+| systemd-hwdb | `SigmaOS-systemd-hwdb` | Real impl: hardware database modalias→properties |
