@@ -106,3 +106,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | find file search | `SigmaOS-find` | Real impl: search for files by name, type, size, recursive options, 2 tests |
 | xargs argument builder | `SigmaOS-xargs` | Real impl: build command lines from standard input with argument limits, 2 tests |
 | tee stream tee | `SigmaOS-tee` | Real impl: read from stdin and write to stdout and files with append mode, 2 tests |
+| patch application | `SigmaOS-patch` | Real impl: apply diff/patch files with hunks and reverse mode, 2 tests |
+| locate file database | `SigmaOS-locate` | Real impl: search file database for paths by pattern with case modes, 2 tests |
+| basename path | `SigmaOS-basename` | Real impl: extract base name from paths with suffix stripping, 2 tests |
+| dirname path | `SigmaOS-dirname` | Real impl: extract directory name from paths with trailing slash handling, 2 tests |
