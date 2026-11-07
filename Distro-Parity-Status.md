@@ -229,3 +229,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | reset command | `SigmaOS-reset` | Real impl: terminal reset with full/soft/hard modes and escape sequences, 2 tests |
 | scriptreplay command | `SigmaOS-scriptreplay` | Real impl: replay recorded terminal sessions with timing, 2 tests |
 | clear command | `SigmaOS-clear` | Real impl: clear terminal screen with termcap/terminfo modes, 2 tests |
+| tabs command | `SigmaOS-tabs` | Real impl: set tab stops with comma-separated specs, 2 tests |
+| colcrt command | `SigmaOS-colcrt` | Real impl: filter nroff output for crammed terminals, 2 tests |
+| ul command | `SigmaOS-ul` | Real impl: underline/standout text with terminal escapes, 2 tests |
+| numfmt command | `SigmaOS-numfmt` | Real impl: human-readable number formatting (K/M/G/T/P), 2 tests |
+| mktemp command | `SigmaOS-mktemp` | Real impl: create temporary files/dirs with template substitution, 2 tests |
+| install command | `SigmaOS-install` | Real impl: copy files with attributes, backup, strip modes, 2 tests |
