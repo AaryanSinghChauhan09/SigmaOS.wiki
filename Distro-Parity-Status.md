@@ -841,7 +841,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rosegarden | `SigmaOS-rosegarden` | Real impl: composition (compositions/tracks/play) |
 
 ## GitHub Sync Status
-- Remote repos created+pushed this session: ~2,442 (GitHub repo-creation rate limit hit twice; ~340 remaining queued for retry in `/tmp/still_missing.txt` on the build host)
+- Verified sync (full sweep of 2,567 queued repos): **449 exist on GitHub, 2,118 missing** — earlier push counts were inflated by a queue-format bug (mixed `SigmaOS-` prefixes). Retry pipeline running on the build host (`/tmp/still_missing_norm.txt`, `/tmp/patient_retry.log`); GitHub repo-creation rate limit is the blocker.
 - Wiki: this page tracks parity; see repo list under `AaryanSinghChauhan09`
 | gimp | `SigmaOS-gimp` | Real impl: image editor (images/layers/save) |
 | krita | `SigmaOS-krita` | Real impl: digital painting (images/layers) |
