@@ -511,3 +511,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gimp | `SigmaOS-gimp` | Real impl: image manipulation (layers/edits/save) |
 | darktable | `SigmaOS-darktable` | Real impl: RAW photo workflow (import/edit/export) |
 | handbrake | `SigmaOS-handbrake` | Real impl: video transcoder (jobs/presets) |
+| vlc | `SigmaOS-vlc` | Real impl: media player (playlist/play/next) |
+| mpv | `SigmaOS-mpv` | Real impl: media player (tracks/seek/pause) |
+| obs-studio | `SigmaOS-obs-studio` | Real impl: live streaming/recording (scenes/record/stream) |
+| audacity | `SigmaOS-audacity` | Real impl: audio editor (tracks/select/export) |
+| kdenlive | `SigmaOS-kdenlive` | Real impl: KDE video editor (tracks/clips/render) |
+| shotcut | `SigmaOS-shotcut` | Real impl: video editor (tracks/clips/export) |
