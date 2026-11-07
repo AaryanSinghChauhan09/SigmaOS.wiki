@@ -349,3 +349,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-networkd | `SigmaOS-systemd-networkd` | Real impl: network link/address management |
 | dbus-send | `SigmaOS-dbus-send` | Real impl: D-Bus message sender (dest/path/interface/member) |
 | polkit | `SigmaOS-polkit` | Real impl: privilege authorization actions |
+| dbus-monitor | `SigmaOS-dbus-monitor` | Real impl: D-Bus message snooping with member filter |
+| gdbus | `SigmaOS-gdbus` | Real impl: D-Bus CLI with call/introspect/list-names |
+| busctl | `SigmaOS-busctl` | Real impl: D-Bus object tree introspection and calls |
+| machinectl | `SigmaOS-machinectl` | Real impl: systemd-nspawn container management |
+| portablectl | `SigmaOS-portablectl` | Real impl: portable services via systemd-portabled |
+| kernel-install | `SigmaOS-kernel-install` | Real impl: kernel image/initrd install/remove |
