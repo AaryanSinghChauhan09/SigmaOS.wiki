@@ -187,3 +187,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | sha512sum command | `SigmaOS-sha512sum` | Real impl: SHA-512-style checksum digest with output modes, 2 tests |
 | b2sum command | `SigmaOS-b2sum` | Real impl: BLAKE2-style checksum digest with output modes, 2 tests |
 | sum command | `SigmaOS-sum` | Real impl: checksum calculation with CRC algorithms, 2 tests |
+| pr command | `SigmaOS-pr` | Real impl: format files for printing with pagination, 2 tests |
+| column command | `SigmaOS-column` | Real impl: arrange text in columns with fill modes, 2 tests |
+| expand command | `SigmaOS-expand` | Real impl: convert tabs to spaces with tab-size options, 2 tests |
+| rev command | `SigmaOS-rev` | Real impl: reverse characters in lines, 2 tests |
+| tac command | `SigmaOS-tac` | Real impl: print files with lines reversed, 2 tests |
+| shuf command | `SigmaOS-shuf` | Real impl: generate random permutations with deterministic shuffle, 2 tests |
