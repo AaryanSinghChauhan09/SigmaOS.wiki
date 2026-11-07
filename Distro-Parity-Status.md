@@ -563,3 +563,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | xephem | `SigmaOS-xephem` | Real impl: astronomy library (bodies/rise/set) |
 | marble | `SigmaOS-marble` | Real impl: virtual globe (placemarks/flyto) |
 | gpredict | `SigmaOS-gpredict` | Real impl: satellite tracking (satellites/passes) |
+| minecraft-server | `SigmaOS-minecraft-server` | Real impl: Minecraft dedicated server (players/motd) |
+| valheim | `SigmaOS-valheim` | Real impl: Valheim server (worlds/players) |
+| ark | `SigmaOS-ark` | Real impl: ARK server (tribes/players/map) |
+| rust | `SigmaOS-rust` | Real impl: Rust game server (players/wipe) |
+| satisfactory | `SigmaOS-satisfactory` | Real impl: Satisfactory server (sessions/players) |
+| factorio | `SigmaOS-factorio` | Real impl: Factorio server (saves/players/admin) |
