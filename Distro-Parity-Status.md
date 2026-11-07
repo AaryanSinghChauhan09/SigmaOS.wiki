@@ -939,3 +939,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | kgeography | `SigmaOS-kgeography` | Real impl: geography edu (profiles/activities) |
 | tuxpaint | `SigmaOS-tuxpaint` | Real impl: kids drawing (profiles/activities) |
 | childsplay | `SigmaOS-childsplay` | Real impl: kids games (profiles/activities) |
+| retroarch | `SigmaOS-retroarch` | Real impl: emulator frontend (roms/save/load) |
+| pcsx2 | `SigmaOS-pcsx2` | Real impl: PS2 emulator (roms/save/load) |
+| dolphin-emu | `SigmaOS-dolphin-emu` | Real impl: GameCube/Wii emulator (roms/save) |
+| cemu | `SigmaOS-cemu` | Real impl: Wii U emulator (roms/save/load) |
+| rpcs3 | `SigmaOS-rpcs3` | Real impl: PS3 emulator (roms/save/load) |
+| xemu | `SigmaOS-xemu` | Real impl: original Xbox emulator (roms/save) |
