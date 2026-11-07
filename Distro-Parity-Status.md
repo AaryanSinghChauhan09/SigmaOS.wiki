@@ -897,3 +897,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | onboard | `SigmaOS-onboard` | Real impl: on-screen keyboard (features/announce) |
 | caribou | `SigmaOS-caribou` | Real impl: on-screen keyboard (features/announce) |
 | xvkbd | `SigmaOS-xvkbd` | Real impl: virtual keyboard (features/announce) |
+| tesseract | `SigmaOS-tesseract` | Real impl: OCR (jobs/text) |
+| gimagereader | `SigmaOS-gimagereader` | Real impl: OCR GUI (jobs/text) |
+| ocrad | `SigmaOS-ocrad` | Real impl: OCR (jobs/text) |
+| gocr | `SigmaOS-gocr` | Real impl: OCR (jobs/text) |
+| cunei | `SigmaOS-cunei` | Real impl: OCR (jobs/text) |
+| ocropy | `SigmaOS-ocropy` | Real impl: OCR (jobs/text) |
