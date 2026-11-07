@@ -827,3 +827,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | xdm | `SigmaOS-xdm` | Real impl: X Display Manager (users/login) |
 | ly | `SigmaOS-ly` | Real impl: ly display manager (users/login) |
 | slim | `SigmaOS-slim` | Real impl: SLiM display manager (users/login) |
+| adwaita | `SigmaOS-adwaita` | Real impl: GNOME theme/icons (themes/activate) |
+| breeze | `SigmaOS-breeze` | Real impl: KDE Breeze theme (themes/activate) |
+| papirus | `SigmaOS-papirus` | Real impl: Papirus icon theme (themes/activate) |
+| numix | `SigmaOS-numix` | Real impl: Numix GTK theme (themes/activate) |
+| vertex-maia | `SigmaOS-vertex-maia` | Real impl: Vertex-Maia theme (themes/activate) |
+| sweet | `SigmaOS-sweet` | Real impl: Sweet GTK theme (themes/activate) |
