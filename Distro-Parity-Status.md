@@ -217,3 +217,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mesg command | `SigmaOS-mesg` | Real impl: control incoming write messages with enable/disable, 2 tests |
 | pinky command | `SigmaOS-pinky` | Real impl: lightweight user info lookup (who/finger style), 2 tests |
 | users command | `SigmaOS-users` | Real impl: list logged-in users with dedup and count modes, 2 tests |
+| who command | `SigmaOS-who` | Real impl: show logged-in users with idle/pid/hostname options, 2 tests |
+| w command | `SigmaOS-w` | Real impl: show logged-in users and their running commands, 2 tests |
+| last command | `SigmaOS-last` | Real impl: show last logged-in users from wtmp records, 2 tests |
+| finger command | `SigmaOS-finger` | Real impl: user information lookup with plan/project options, 2 tests |
+| talk command | `SigmaOS-talk` | Real impl: establish interactive conversation between users, 2 tests |
+| cal command | `SigmaOS-cal` | Real impl: display calendar with leap-year and month options, 2 tests |
