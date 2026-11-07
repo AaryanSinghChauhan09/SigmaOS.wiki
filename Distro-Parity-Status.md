@@ -1120,3 +1120,10 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | ifconfig | `SigmaOS-ifconfig` | Real impl: network config (interfaces) |
 | iproute2 | `SigmaOS-iproute2` | Real impl: routing (interfaces/routes) |
 | net-tools | `SigmaOS-net-tools` | Real impl: legacy net tools (ifconfig/route) |
+| alacritty | `SigmaOS-alacritty` | Real impl: GPU terminal (profiles/config) |
+| kitty | `SigmaOS-kitty` | Real impl: GPU terminal (profiles/config) |
+| wezterm | `SigmaOS-wezterm` | Real impl: cross-platform terminal (profiles/config) |
+| terminator | `SigmaOS-terminator` | Real impl: multi-terminal (grids/layout) |
+| gnome-terminal | `SigmaOS-gnome-terminal` | Real impl: GNOME terminal (profiles) |
+| konsole | `SigmaOS-konsole` | Real impl: KDE terminal (profiles) |
+| xterm | `SigmaOS-xterm` | Real impl: X terminal (config) |
