@@ -149,3 +149,8 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | bg command | `SigmaOS-bg` | Real impl: send job to background with continue option, 2 tests |
 | disown command | `SigmaOS-disown` | Real impl: remove jobs from shell job table with remove modes, 2 tests |
 | wait command | `SigmaOS-wait` | Real impl: wait for process completion with wait modes, 2 tests |
+| uptime command | `SigmaOS-uptime` | Real impl: display system uptime and load averages with time formats, 2 tests |
+| uname command | `SigmaOS-uname` | Real impl: display system information with info flags, 2 tests |
+| hostname command | `SigmaOS-hostname` | Real impl: display or set system hostname with address types, 2 tests |
+| id command | `SigmaOS-id` | Real impl: display user and group information with output formats, 2 tests |
+| whoami command | `SigmaOS-whoami` | Real impl: display current username with display modes, 2 tests |
