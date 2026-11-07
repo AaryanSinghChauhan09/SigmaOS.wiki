@@ -193,3 +193,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rev command | `SigmaOS-rev` | Real impl: reverse characters in lines, 2 tests |
 | tac command | `SigmaOS-tac` | Real impl: print files with lines reversed, 2 tests |
 | shuf command | `SigmaOS-shuf` | Real impl: generate random permutations with deterministic shuffle, 2 tests |
+| unexpand command | `SigmaOS-unexpand` | Real impl: convert spaces to tabs with tab-stop alignment, 2 tests |
+| col command | `SigmaOS-col` | Real impl: filter reverse line feeds for terminal display, 2 tests |
+| colrm command | `SigmaOS-colrm` | Real impl: remove specified column ranges from lines, 2 tests |
+| look command | `SigmaOS-look` | Real impl: display lines beginning with prefix with case modes, 2 tests |
+| tsort command | `SigmaOS-tsort` | Real impl: topological sort of directed graphs via Kahn's algorithm, 2 tests |
+| script command | `SigmaOS-script` | Real impl: record terminal sessions to typescript files, 2 tests |
