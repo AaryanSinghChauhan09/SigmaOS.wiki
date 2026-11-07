@@ -1093,3 +1093,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | skopeo | `SigmaOS-skopeo` | Real impl: image tool (images/copy) |
 | kaniko | `SigmaOS-kaniko` | Real impl: containerless builder (images/build) |
 | nerdctl | `SigmaOS-nerdctl` | Real impl: Docker-compatible CLI (containers/run) |
+| logrotate | `SigmaOS-logrotate` | Real impl: log rotation (logs/rotate) |
+| journalctl | `SigmaOS-journalctl` | Real impl: systemd logs (logs/query) |
+| rsyslog | `SigmaOS-rsyslog` | Real impl: syslog daemon (logs/forward) |
+| logstash | `SigmaOS-logstash` | Real impl: log pipeline (logs/parse) |
+| fluentd | `SigmaOS-fluentd` | Real impl: log collector (logs/forward) |
+| graylog | `SigmaOS-graylog` | Real impl: log management (logs/search) |
