@@ -861,3 +861,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | postgis | `SigmaOS-postgis` | Real impl: PostGIS spatial DB (layers/reproject) |
 | saga | `SigmaOS-saga` | Real impl: SAGA GIS (projects/layers) |
 | whitebox | `SigmaOS-whitebox` | Real impl: WhiteboxTools (projects/layers) |
+| stellarium | `SigmaOS-stellarium` | Real impl: planetarium (catalog/sessions) |
+| kstars | `SigmaOS-kstars` | Real impl: astronomy (catalog/sessions) |
+| celestia | `SigmaOS-celestia` | Real impl: space sim (catalog/sessions) |
+| sky-map | `SigmaOS-sky-map` | Real impl: sky map (catalog/sessions) |
+| starplot | `SigmaOS-starplot` | Real impl: star charts (catalog/sessions) |
+| xephem | `SigmaOS-xephem` | Real impl: ephemeris (catalog/sessions) |
