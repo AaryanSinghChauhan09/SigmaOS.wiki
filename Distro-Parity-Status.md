@@ -885,3 +885,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | koodo-reader | `SigmaOS-koodo-reader` | Real impl: e-book reader (books/progress) |
 | bookworm | `SigmaOS-bookworm` | Real impl: e-book reader (books/progress) |
 | sioyek | `SigmaOS-sioyek` | Real impl: e-book reader (books/progress) |
+| gnome-contacts | `SigmaOS-gnome-contacts` | Real impl: contacts (books/contacts/crud) |
+| kaddressbook | `SigmaOS-kaddressbook` | Real impl: KDE address book (books/contacts) |
+| cardbook | `SigmaOS-cardbook` | Real impl: Thunderbird address book (books/contacts) |
+| akonadi | `SigmaOS-akonadi` | Real impl: PIM backend (books/contacts) |
+| evolution-data-server | `SigmaOS-evolution-data-server` | Real impl: EDS backend (books/contacts) |
+| rolodex | `SigmaOS-rolodex` | Real impl: rolodex-style contacts (books/contacts) |
