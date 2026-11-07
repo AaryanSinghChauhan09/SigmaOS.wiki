@@ -175,3 +175,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | less command | `SigmaOS-less` | Real impl: view files with navigation and search, 2 tests |
 | nl command | `SigmaOS-nl` | Real impl: number lines with styles and formatting options, 2 tests |
 | od command | `SigmaOS-od` | Real impl: dump files in octal/hex/decimal formats with options, 2 tests |
+| hexdump command | `SigmaOS-hexdump` | Real impl: dump files in hexadecimal format with options, 2 tests |
+| strings command | `SigmaOS-strings` | Real impl: extract printable strings from binary files, 2 tests |
+| file command | `SigmaOS-file` | Real impl: determine file types with magic mode, 2 tests |
+| cksum command | `SigmaOS-cksum` | Real impl: calculate CRC checksums with algorithm options, 2 tests |
+| fold command | `SigmaOS-fold` | Real impl: wrap lines to specified width with break modes, 2 tests |
+| fmt command | `SigmaOS-fmt` | Real impl: format text by joining lines and reformatting paragraphs, 2 tests |
