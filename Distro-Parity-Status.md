@@ -54,6 +54,11 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-journal | `SigmaOS-journal` | Real impl: journal entries (fields/timestamp/priority), cursors (seqnum/iteration), priority levels (Emergency..Debug), filters (priority/field matching), rotation policies, 5 tests |
 | dmesg | `SigmaOS-dmesg` | Real impl: kernel ring buffer (max_size/fifo), dmesg messages (text/level/facility/flags/timestamp), facility codes (Kernel/User/Mail/Daemon/Auth/etc.), log levels (Emerg..Debug), 4 tests |
 
+| NTP daemon | `SigmaOS-ntp` | Real impl: NTP packets (version/mode/stratum/timestamps), peers (address/stratum/state/offset), clock adjustment (offset/drift), stratum levels (Reference/Primary/Secondary), 4 tests |
+| DNS resolver | `SigmaOS-dns` | Real impl: DNS queries (name/qtype/qclass), responses (id/rcode/records), record types (A/AAAA/MX/TXT/CNAME), DNS cache (entries/expiry), resolver (recursive/iterative, upstream), 5 tests |
+| Firewall | `SigmaOS-firewall` | Real impl: firewall rules (action/match criteria), rule sets (chains/policy), NAT rules (SNAT/DNAT/masquerade), connection tracking (state), 5 tests |
+| iptables/netfilter | `SigmaOS-iptables` | Real impl: tables (filter/nat/mangle/raw), chains (INPUT/OUTPUT/FORWARD/hooks), targets (accept/drop/reject/log/jump), match criteria (source/dest/protocol/port/interface), 5 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
