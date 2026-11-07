@@ -259,3 +259,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gdb command | `SigmaOS-gdb` | Real impl: debugger session with breakpoints/attach, 2 tests |
 | dwarfdump command | `SigmaOS-dwarfdump` | Real impl: DWARF debug info inspection, 2 tests |
 | c++filt command | `SigmaOS-cxxfilt` | Real impl: C++ symbol demangling detection, 2 tests |
+| iostat command | `SigmaOS-iostat` | Real impl: I/O statistics with CPU/device modes, 2 tests |
+| mpstat command | `SigmaOS-mpstat` | Real impl: per-CPU statistics collection, 2 tests |
+| pidstat command | `SigmaOS-pidstat` | Real impl: per-process CPU/memory/I/O stats, 2 tests |
+| dstat command | `SigmaOS-dstat` | Real impl: versatile resource stats with CSV/output modes, 2 tests |
+| vmstat command | `SigmaOS-vmstat` | Real impl: virtual memory statistics, 2 tests |
+| sar command | `SigmaOS-sar` | Real impl: system activity reports (cpu/mem/io/net), 2 tests |
