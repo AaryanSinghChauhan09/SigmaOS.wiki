@@ -599,3 +599,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | ngspice | `SigmaOS-ngspice` | Real impl: SPICE circuit simulator (components/simulations) |
 | qucs | `SigmaOS-qucs` | Real impl: circuit simulator (schematics/components) |
 | geda | `SigmaOS-geda` | Real impl: EDA (symbols/footprints) |
+| firefox | `SigmaOS-firefox` | Real impl: web browser (tabs/bookmarks) |
+| chromium | `SigmaOS-chromium` | Real impl: web browser (tabs/open) |
+| brave | `SigmaOS-brave` | Real impl: privacy browser (tabs/shield) |
+| vivaldi | `SigmaOS-vivaldi` | Real impl: web browser (tabs/pin) |
+| epiphany | `SigmaOS-epiphany` | Real impl: GNOME Web browser (tabs) |
+| qutebrowser | `SigmaOS-qutebrowser` | Real impl: keyboard-driven browser (tabs/navigate) |
