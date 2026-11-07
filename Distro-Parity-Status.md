@@ -117,3 +117,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gzip compression | `SigmaOS-gzip` | Real impl: gzip compression/decompression with compression levels and file modes, 2 tests |
 | bzip2 compression | `SigmaOS-bzip2` | Real impl: bzip2 compression/decompression with compression levels and file modes, 2 tests |
 | xz compression | `SigmaOS-xz` | Real impl: XZ (LZMA2) compression/decompression with compression levels and file modes, 2 tests |
+| gzip compression | `SigmaOS-gzip` | Real impl: gzip compression/decompression with compression levels and file modes, 2 tests |
+| bzip2 compression | `SigmaOS-bzip2` | Real impl: bzip2 compression/decompression with compression levels and file modes, 2 tests |
+| xz compression | `SigmaOS-xz` | Real impl: XZ (LZMA2) compression/decompression with compression levels and file modes, 2 tests |
+| environment variables | `SigmaOS-env` | Real impl: manage environment variables with set/get/unset/list operations, 2 tests |
+| printenv | `SigmaOS-printenv` | Real impl: print environment variables with filtering and null-terminated output, 2 tests |
+| which command | `SigmaOS-which` | Real impl: locate executable commands in PATH with search modes and options, 2 tests |
