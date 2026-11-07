@@ -1114,3 +1114,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | mkfs | `SigmaOS-mkfs` | Real impl: filesystem creation (fs/create) |
 | cryptsetup | `SigmaOS-cryptsetup` | Real impl: encryption setup (devices/open) |
 | luks | `SigmaOS-luks` | Real impl: LUKS encryption (keys/add) |
+| networkmanager | `SigmaOS-networkmanager` | Real impl: network manager (connections) |
+| nmcli | `SigmaOS-nmcli` | Real impl: NetworkManager CLI (connections/up/down) |
+| wpa_supplicant | `SigmaOS-wpa_supplicant` | Real impl: WPA supplicant (networks) |
+| ifconfig | `SigmaOS-ifconfig` | Real impl: network config (interfaces) |
+| iproute2 | `SigmaOS-iproute2` | Real impl: routing (interfaces/routes) |
+| net-tools | `SigmaOS-net-tools` | Real impl: legacy net tools (ifconfig/route) |
