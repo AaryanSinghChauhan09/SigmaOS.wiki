@@ -1139,3 +1139,8 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | libadwaita | `SigmaOS-libadwaita` | Real impl: GNOME 4+ UI lib (widgets) |
 | wayland-protocols | `SigmaOS-wayland-protocols` | Real impl: Wayland protocols (protocols/get) |
 | flatpak-spawn | `SigmaOS-flatpak-spawn` | Real impl: Flatpak spawning (apps/spawn/kill) |
+| polkit-gnome | `SigmaOS-polkit-gnome` | Real impl: authentication agent (services) |
+| gnome-settings-daemon | `SigmaOS-gnome-settings-daemon` | Real impl: GNOME settings (services) |
+| gsd-media-keys | `SigmaOS-gsd-media-keys` | Real impl: media keys (services) |
+| gnome-keyring | `SigmaOS-gnome-keyring` | Real impl: password storage (services) |
+| kwallet | `SigmaOS-kwallet` | Real impl: KDE wallet (services) |
