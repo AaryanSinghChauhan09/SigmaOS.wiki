@@ -915,3 +915,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | cinnamon-settings | `SigmaOS-cinnamon-settings` | Real impl: Cinnamon settings (panels/set/get) |
 | mate-control-center | `SigmaOS-mate-control-center` | Real impl: MATE settings (panels/set/get) |
 | xfce4-settings | `SigmaOS-xfce4-settings` | Real impl: XFCE settings (panels/set/get) |
+| gnome-tweaks | `SigmaOS-gnome-tweaks` | Real impl: GNOME tweaks (schemas/set/get/reset) |
+| dconf-editor | `SigmaOS-dconf-editor` | Real impl: dconf editor (schemas/set/get) |
+| gsettings | `SigmaOS-gsettings` | Real impl: GSettings CLI (schemas/set/get) |
+| dconf | `SigmaOS-dconf` | Real impl: dconf CLI (schemas/set/get) |
+| cinnamon-tweaks | `SigmaOS-cinnamon-tweaks` | Real impl: Cinnamon tweaks (schemas/set/get) |
+| qt5ct | `SigmaOS-qt5ct` | Real impl: Qt5 config (schemas/set/get) |
