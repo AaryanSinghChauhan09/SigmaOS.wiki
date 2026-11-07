@@ -1132,3 +1132,6 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | fish | `SigmaOS-fish` | Real impl: friendly shell (scripts/env) |
 | dash | `SigmaOS-dash` | Real impl: POSIX shell (scripts) |
 | tcsh | `SigmaOS-tcsh` | Real impl: C shell (scripts) |
+| helix | `SigmaOS-helix` | Real impl: modal editor (buffers/write/save) |
+| kakoune | `SigmaOS-kakoune` | Real impl: modal editor (buffers/write) |
+| neovim-vscode-sublime | `SigmaOS-neovim-vscode-sublime` | Real impl: modern editors (buffers/save) |
