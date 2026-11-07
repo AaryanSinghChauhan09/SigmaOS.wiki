@@ -313,3 +313,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | chkrootkit command | `SigmaOS-chkrootkit` | Real impl: rootkit detection scans for infected binaries, 2 tests |
 | rkhunter command | `SigmaOS-rkhunter` | Real impl: rootkit hunter with multi-check detection suite, 2 tests |
 | pam command | `SigmaOS-pam` | Real impl: PAM auth framework with auth/account/session/password phases, 2 tests |
+| sysctl command | `SigmaOS-sysctl` | Real impl: kernel parameter read/write with /proc/sys mapping, 2 tests |
+| modprobe command | `SigmaOS-modprobe` | Real impl: intelligent kernel module loading with deps and blacklist, 2 tests |
+| insmod command | `SigmaOS-insmod` | Real impl: insert kernel module directly with params, 2 tests |
+| rmmod command | `SigmaOS-rmmod` | Real impl: remove kernel module with wait/verbose, 2 tests |
+| lsmod command | `SigmaOS-lsmod` | Real impl: list loaded kernel modules with deps/users, 2 tests |
+| depmod command | `SigmaOS-depmod` | Real impl: generate module dependency files, 2 tests |
