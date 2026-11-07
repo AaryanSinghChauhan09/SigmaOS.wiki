@@ -158,3 +158,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | killall command | `SigmaOS-killall` | Real impl: kill processes by name with signal types and match modes, 2 tests |
 | pkill command | `SigmaOS-pkill` | Real impl: kill processes by pattern with match modes, 2 tests |
 | pgrep command | `SigmaOS-pgrep` | Real impl: search for processes by pattern with match modes, 2 tests |
+| useradd command | `SigmaOS-useradd` | Real impl: create user accounts with home directory and shell options, 2 tests |
+| userdel command | `SigmaOS-userdel` | Real impl: delete user accounts with home and file removal options, 2 tests |
+| groupadd command | `SigmaOS-groupadd` | Real impl: create user groups with system type and GID options, 2 tests |
+| groupdel command | `SigmaOS-groupdel` | Real impl: delete user groups with member removal options, 2 tests |
