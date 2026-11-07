@@ -773,3 +773,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gftp | `SigmaOS-gftp` | Real impl: GNOME FTP client (servers/transfers) |
 | kftp | `SigmaOS-kftp` | Real impl: KDE FTP client (servers/transfers) |
 | ftp | `SigmaOS-ftp` | Real impl: CLI FTP client (server/transfers) |
+| openssh | `SigmaOS-openssh` | Real impl: SSH suite (hosts/connect/scp/sftp) |
+| sshfs | `SigmaOS-sshfs` | Real impl: filesystem over SSH (mounts/unmount) |
+| autossh | `SigmaOS-autossh` | Real impl: auto-restart SSH (connections/reconnect) |
+| mosh | `SigmaOS-mosh` | Real impl: mobile shell (sessions/roaming) |
+| dropbear | `SigmaOS-dropbear` | Real impl: lightweight SSH server (connections) |
+| sshuttle | `SigmaOS-sshuttle` | Real impl: transparent proxy over SSH (tunnels) |
