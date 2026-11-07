@@ -1011,3 +1011,11 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | scons | `SigmaOS-scons` | Real impl: build (targets/build) |
 | qmake | `SigmaOS-qmake` | Real impl: Qt build (targets/build) |
 | premake | `SigmaOS-premake` | Real impl: build gen (targets/build) |
+| plugin-system | `SigmaOS-plugin-system` | Real impl: plugin lifecycle (plugins/register/enable/load) |
+| theme-engine | `SigmaOS-theme-engine` | Real impl: 24-color theme engine (themes/apply) |
+| omawrite | `SigmaOS-omawrite` | Real impl: writing app (documents/write/save) |
+| omacut | `SigmaOS-omacut` | Real impl: clip editing (clips/edit/export) |
+| omacalc | `SigmaOS-omacalc` | Real impl: calculator (history/clear) |
+| unified-menu | `SigmaOS-unified-menu` | Real impl: nested search menu (entries/search/launch) |
+| network-panel | `SigmaOS-network-panel` | Real impl: network manager (connections/connect) |
+| weather-panel | `SigmaOS-weather-panel` | Real impl: weather widget (forecasts/update) |
