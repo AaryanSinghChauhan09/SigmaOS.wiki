@@ -767,3 +767,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | dwm | `SigmaOS-dwm` | Real impl: dynamic WM (tags/windows) |
 | xmonad | `SigmaOS-xmonad` | Real impl: Haskell tiling WM (workspaces/windows) |
 | bspwm | `SigmaOS-bspwm` | Real impl: BSP WM (desktops/windows) |
+| filezilla | `SigmaOS-filezilla` | Real impl: FTP/SFTP client (servers/transfers) |
+| lftp | `SigmaOS-lftp` | Real impl: FTP client (servers/transfers) |
+| ncftp | `SigmaOS-ncftp` | Real impl: FTP client (servers/transfers) |
+| gftp | `SigmaOS-gftp` | Real impl: GNOME FTP client (servers/transfers) |
+| kftp | `SigmaOS-kftp` | Real impl: KDE FTP client (servers/transfers) |
+| ftp | `SigmaOS-ftp` | Real impl: CLI FTP client (server/transfers) |
