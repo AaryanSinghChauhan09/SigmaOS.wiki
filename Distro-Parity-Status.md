@@ -265,3 +265,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | dstat command | `SigmaOS-dstat` | Real impl: versatile resource stats with CSV/output modes, 2 tests |
 | vmstat command | `SigmaOS-vmstat` | Real impl: virtual memory statistics, 2 tests |
 | sar command | `SigmaOS-sar` | Real impl: system activity reports (cpu/mem/io/net), 2 tests |
+| ss command | `SigmaOS-ss` | Real impl: socket statistics with tcp/udp/unix modes, 2 tests |
+| tc command | `SigmaOS-tc` | Real impl: traffic control classes/queues, 2 tests |
+| ethtool command | `SigmaOS-ethtool` | Real impl: Ethernet device config (speed/duplex/link), 2 tests |
+| iwconfig command | `SigmaOS-iwconfig` | Real impl: wireless interface config (essid/bitrate/tx-power), 2 tests |
+| iw command | `SigmaOS-iw` | Real impl: wireless utility (station/link/scan/connect), 2 tests |
+| rfkill command | `SigmaOS-rfkill` | Real impl: RF kill switch management (wifi/bt/wwan/uwb), 2 tests |
