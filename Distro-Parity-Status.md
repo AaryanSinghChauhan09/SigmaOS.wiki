@@ -136,3 +136,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | sleep command | `SigmaOS-sleep` | Real impl: delay execution with time unit conversions, 2 tests |
 | true command | `SigmaOS-true` | Real impl: command that always succeeds (exit code 0), 1 test |
 | false command | `SigmaOS-false` | Real impl: command that always fails (exit code 1), 1 test |
+| cd command | `SigmaOS-cd` | Real impl: change directory with physical/logical path resolution, 2 tests |
+| pushd command | `SigmaOS-pushd` | Real impl: push directories onto stack with swap option, 2 tests |
+| popd command | `SigmaOS-popd` | Real impl: pop directories from stack with rotation modes, 2 tests |
+| dirs command | `SigmaOS-dirs` | Real impl: display directory stack with format options, 2 tests |
