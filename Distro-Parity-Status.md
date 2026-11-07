@@ -415,3 +415,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | fuzzel | `SigmaOS-fuzzel` | Real impl: fzf-style Wayland launcher |
 | bemenu | `SigmaOS-bemenu` | Real impl: generic menu tool (dlm-open) |
 | walker | `SigmaOS-walker` | Real impl: GTK4/Quickshell-style launcher with sublabels |
+| elephant | `SigmaOS-elephant` | Real impl: GTK4/Quickshell-style Wayland launcher |
+| caelestia | `SigmaOS-caelestia` | Real impl: plugin-based launcher with notifications |
+| anyrun | `SigmaOS-anyrun` | Real impl: plugin-switching launcher (apps/windows/clipboard) |
+| nwg-dock-hyprland | `SigmaOS-nwg-dock-hyprland` | Real impl: Wayland dock for Hyprland |
+| ags | `SigmaOS-ags` | Real impl: Aylur's GTK Shell bar/modules |
+| eww | `SigmaOS-eww` | Real impl: Elkowars Wacky Widgets system |
