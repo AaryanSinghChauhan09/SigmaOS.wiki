@@ -695,3 +695,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | totem | `SigmaOS-totem` | Real impl: GNOME media player (tracks/play) |
 | parole | `SigmaOS-parole` | Real impl: Xfce media player (tracks/play) |
 | celluloid | `SigmaOS-celluloid` | Real impl: GTK media player (tracks/play) |
+| flameshot | `SigmaOS-flameshot` | Real impl: screenshot tool (captures/region) |
+| shutter | `SigmaOS-shutter` | Real impl: screenshot tool (captures/region) |
+| scrot | `SigmaOS-scrot` | Real impl: CLI screenshot tool (captures/region) |
+| maim | `SigmaOS-maim` | Real impl: CLI screenshot tool (captures/region) |
+| gnome-screenshot | `SigmaOS-gnome-screenshot` | Real impl: GNOME screenshot tool (captures/region) |
+| spectacle | `SigmaOS-spectacle` | Real impl: KDE screenshot tool (captures/region) |
