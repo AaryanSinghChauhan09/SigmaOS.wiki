@@ -167,3 +167,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | time command | `SigmaOS-time` | Real impl: measure command execution time with output formats, 2 tests |
 | watch command | `SigmaOS-watch` | Real impl: execute commands periodically with update modes, 2 tests |
 | nohup command | `SigmaOS-nohup` | Real impl: run commands immune to hangup signals with output modes, 2 tests |
+| wc command | `SigmaOS-wc` | Real impl: count lines, words, bytes, and characters with count modes, 2 tests |
+| split command | `SigmaOS-split` | Real impl: split files into pieces with split modes, 2 tests |
+| join command | `SigmaOS-join` | Real impl: join lines from files based on common field with join modes, 2 tests |
+| paste command | `SigmaOS-paste` | Real impl: merge lines from files with delimiter modes, 2 tests |
