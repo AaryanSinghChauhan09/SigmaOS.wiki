@@ -162,3 +162,8 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | userdel command | `SigmaOS-userdel` | Real impl: delete user accounts with home and file removal options, 2 tests |
 | groupadd command | `SigmaOS-groupadd` | Real impl: create user groups with system type and GID options, 2 tests |
 | groupdel command | `SigmaOS-groupdel` | Real impl: delete user groups with member removal options, 2 tests |
+| su command | `SigmaOS-su` | Real impl: substitute user identity with login and environment options, 2 tests |
+| sudo command | `SigmaOS-sudo` | Real impl: execute commands with elevated privileges and auth modes, 2 tests |
+| time command | `SigmaOS-time` | Real impl: measure command execution time with output formats, 2 tests |
+| watch command | `SigmaOS-watch` | Real impl: execute commands periodically with update modes, 2 tests |
+| nohup command | `SigmaOS-nohup` | Real impl: run commands immune to hangup signals with output modes, 2 tests |
