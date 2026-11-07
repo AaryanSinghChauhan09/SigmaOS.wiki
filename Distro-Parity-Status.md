@@ -557,3 +557,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | scilab | `SigmaOS-scilab` | Real impl: scientific computing (variables) |
 | maxima | `SigmaOS-maxima` | Real impl: computer algebra system (expressions) |
 | gap | `SigmaOS-gap` | Real impl: computational discrete algebra (groups) |
+| stellarium | `SigmaOS-stellarium` | Real impl: planetarium (objects/location/time) |
+| celestia | `SigmaOS-celestia` | Real impl: space simulation (bodies/time scale) |
+| kstars | `SigmaOS-kstars` | Real impl: KDE astronomy (objects/observer) |
+| xephem | `SigmaOS-xephem` | Real impl: astronomy library (bodies/rise/set) |
+| marble | `SigmaOS-marble` | Real impl: virtual globe (placemarks/flyto) |
+| gpredict | `SigmaOS-gpredict` | Real impl: satellite tracking (satellites/passes) |
