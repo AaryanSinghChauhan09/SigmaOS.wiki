@@ -1104,3 +1104,5 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | bluetoothctl | `SigmaOS-bluetoothctl` | Real impl: Bluetooth control (devices/pair/connect) |
 | bluez | `SigmaOS-bluez` | Real impl: Bluetooth stack (adapters/power) |
 | pactl | `SigmaOS-pactl` | Real impl: PulseAudio control (sinks/volume) |
+| auto-cpufreq | `SigmaOS-auto-cpufreq` | Real impl: CPU auto-tuning (governor/turbo) |
+| frequency-scaling | `SigmaOS-frequency-scaling` | Real impl: CPU freq control (min/max/governor) |
