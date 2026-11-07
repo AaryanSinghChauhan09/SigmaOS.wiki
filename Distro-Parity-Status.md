@@ -397,3 +397,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | xmessage | `SigmaOS-xmessage` | Real impl: message/confirm dialog boxes |
 | xclipboard | `SigmaOS-xclipboard` | Real impl: X clipboard manager with history |
 | xev | `SigmaOS-xev` | Real impl: X event viewer with type filter |
+| wayland-info | `SigmaOS-wayland-info` | Real impl: Wayland display/compositor info |
+| wlr-randr | `SigmaOS-wlr-randr` | Real impl: wlroots output mode/scale/position |
+| swaymsg | `SigmaOS-swaymsg` | Real impl: sway/wlroots IPC command sender |
+| wtype | `SigmaOS-wtype` | Real impl: virtual keyboard input (type/key) |
+| ydotool | `SigmaOS-ydotool` | Real impl: uinput virtual input device |
+| grim | `SigmaOS-grim` | Real impl: Wayland screenshot capture |
