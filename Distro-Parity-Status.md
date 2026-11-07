@@ -867,3 +867,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | sky-map | `SigmaOS-sky-map` | Real impl: sky map (catalog/sessions) |
 | starplot | `SigmaOS-starplot` | Real impl: star charts (catalog/sessions) |
 | xephem | `SigmaOS-xephem` | Real impl: ephemeris (catalog/sessions) |
+| mariadb | `SigmaOS-mariadb` | Real impl: MariaDB (databases/collections/docs) |
+| postgresql | `SigmaOS-postgresql` | Real impl: PostgreSQL (databases/collections/docs) |
+| mongodb | `SigmaOS-mongodb` | Real impl: MongoDB (databases/collections/docs) |
+| couchdb | `SigmaOS-couchdb` | Real impl: CouchDB (databases/collections/docs) |
+| cassandra | `SigmaOS-cassandra` | Real impl: Cassandra (databases/collections/docs) |
+| rethinkdb | `SigmaOS-rethinkdb` | Real impl: RethinkDB (databases/collections/docs) |
