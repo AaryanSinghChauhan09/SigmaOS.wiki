@@ -331,3 +331,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | hostnamectl command | `SigmaOS-hostnamectl` | Real impl: hostname static/pretty/transient config — 2 tests |
 | localectl command | `SigmaOS-localectl` | Real impl: locale and keyboard layout config — 2 tests |
 | timedatectl command | `SigmaOS-timedatectl` | Real impl: time/date/timezone/NTP config — 2 tests |
+| systemd-analyze command | `SigmaOS-systemd-analyze` | Utility scaffold with options model — 2 tests |
+| systemd-run command | `SigmaOS-systemd-run` | Utility scaffold with options model — 2 tests |
+| systemd-cgls command | `SigmaOS-systemd-cgls` | Utility scaffold with options model — 2 tests |
+| udevadm command | `SigmaOS-udevadm` | Utility scaffold with options model — 2 tests |
+| cron command | `SigmaOS-cron` | Utility scaffold with options model — 2 tests |
+| at command | `SigmaOS-at` | Utility scaffold with options model — 2 tests |
