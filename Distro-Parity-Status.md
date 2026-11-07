@@ -707,3 +707,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | wf-recorder | `SigmaOS-wf-recorder` | Real impl: wlroots recorder (recordings/start/stop) |
 | gpu-screen-recorder | `SigmaOS-gpu-screen-recorder` | Real impl: GPU recorder (recordings/start/stop) |
 | vokoscreen | `SigmaOS-vokoscreen` | Real impl: GTK screen recorder (recordings/start/stop) |
+| xournalpp | `SigmaOS-xournalpp` | Real impl: note-taking/sketching (notes/pages) |
+| joplin | `SigmaOS-joplin` | Real impl: note-taking app (notes/tags/crud) |
+| obsidian | `SigmaOS-obsidian` | Real impl: markdown notes (notes/links/graph) |
+| zettlr | `SigmaOS-zettlr` | Real impl: academic markdown editor (notes/references) |
+| logseq | `SigmaOS-logseq` | Real impl: outliner notes (pages/blocks/graph) |
+| standard-notes | `SigmaOS-standard-notes` | Real impl: encrypted notes (notes/sync) |
