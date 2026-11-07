@@ -821,3 +821,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | lxde | `SigmaOS-lxde` | Real impl: LXDE desktop (sessions/components) |
 | mate | `SigmaOS-mate` | Real impl: MATE desktop (sessions/components) |
 | cinnamon | `SigmaOS-cinnamon` | Real impl: Cinnamon desktop (sessions/components) |
+| gdm | `SigmaOS-gdm` | Real impl: GNOME Display Manager (users/login) |
+| sddm | `SigmaOS-sddm` | Real impl: SDDM (users/login/logout) |
+| lightdm | `SigmaOS-lightdm` | Real impl: LightDM (users/login/logout) |
+| xdm | `SigmaOS-xdm` | Real impl: X Display Manager (users/login) |
+| ly | `SigmaOS-ly` | Real impl: ly display manager (users/login) |
+| slim | `SigmaOS-slim` | Real impl: SLiM display manager (users/login) |
