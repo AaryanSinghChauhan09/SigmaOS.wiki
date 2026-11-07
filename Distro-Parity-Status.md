@@ -779,3 +779,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mosh | `SigmaOS-mosh` | Real impl: mobile shell (sessions/roaming) |
 | dropbear | `SigmaOS-dropbear` | Real impl: lightweight SSH server (connections) |
 | sshuttle | `SigmaOS-sshuttle` | Real impl: transparent proxy over SSH (tunnels) |
+| dnf | `SigmaOS-dnf` | Real impl: DNF package manager (packages/install/remove) |
+| zypper | `SigmaOS-zypper` | Real impl: openSUSE package manager (packages/install/remove) |
+| xbps | `SigmaOS-xbps` | Real impl: XBPS package manager (packages/install/remove) |
+| nix | `SigmaOS-nix` | Real impl: Nix package manager (packages/generations) |
+| guix | `SigmaOS-guix` | Real impl: GNU Guix package manager (packages/generations) |
+| slackpkg | `SigmaOS-slackpkg` | Real impl: Slackware package tool (packages/install/remove) |
