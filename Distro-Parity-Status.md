@@ -97,3 +97,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | awk text processing | `SigmaOS-awk` | Real impl: pattern-action language, field splitting, pattern matching (begin/end/regex/expression), actions (print/assignment/if-then), records with fields, awk program rules, 4 tests |
 | sort line sorting | `SigmaOS-sort` | Real impl: line sorting (alphabetic/numeric/version), sort order (ascending/descending), unique output, sort keys (string/numeric/month) with field ranges, 3 tests |
 | cut field extraction | `SigmaOS-cut` | Real impl: byte/character/field cutting, delimiter-based field selection, range specification (start/end), cut options with mode, 3 tests |
+| tr character translation | `SigmaOS-tr` | Real impl: character-by-character translation, deletion, squeeze, complement operations, translation sets, 3 tests |
+| head line prefix | `SigmaOS-head` | Real impl: output first N lines, line/byte count options, head command, 1 test |
+| tail line suffix | `SigmaOS-tail` | Real impl: output last N lines, line/byte count options, follow mode for monitoring, 1 test |
