@@ -551,3 +551,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Omarchy Configuration | `SigmaOS-omarchy-config` | Real impl: Declarative configuration parser, schema validation, key-value store; AAA unit tests passing |
 | Omarchy Power Tweaks | `SigmaOS-omarchy-tweaks` | Real impl: Advanced desktop customizations, font rendering adjustments; AAA unit tests passing |
 | Arch Rebuild Detector | `SigmaOS-rebuild-detector` | Real impl: SONAME dependency checker, broken dynamic link detection, ELF ABI verifier; AAA unit tests passing |
+| octave | `SigmaOS-octave` | Real impl: GNU Octave numerical computing (variables/scripts) |
+| julia | `SigmaOS-julia` | Real impl: high-performance numerical computing (modules/functions) |
+| r | `SigmaOS-r` | Real impl: statistical computing (variables/packages) |
+| scilab | `SigmaOS-scilab` | Real impl: scientific computing (variables) |
+| maxima | `SigmaOS-maxima` | Real impl: computer algebra system (expressions) |
+| gap | `SigmaOS-gap` | Real impl: computational discrete algebra (groups) |
