@@ -343,3 +343,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | udevadm | `SigmaOS-udevadm` | Real impl: udev device info/trigger/rules |
 | cron | `SigmaOS-cron` | Real impl: cron schedule parser (5-field, ranges, steps) |
 | at | `SigmaOS-at` | Real impl: at/batch job queue with list/remove |
+| crontab | `SigmaOS-crontab` | Real impl: per-user cron table with add/remove/list |
+| anacron | `SigmaOS-anacron` | Real impl: catch-up scheduler with period_days/last_run |
+| systemd-tmpfiles | `SigmaOS-systemd-tmpfiles` | Real impl: tmpfiles.d rules (d/f/e/r types, age cleanup) |
+| systemd-networkd | `SigmaOS-systemd-networkd` | Real impl: network link/address management |
+| dbus-send | `SigmaOS-dbus-send` | Real impl: D-Bus message sender (dest/path/interface/member) |
+| polkit | `SigmaOS-polkit` | Real impl: privilege authorization actions |
