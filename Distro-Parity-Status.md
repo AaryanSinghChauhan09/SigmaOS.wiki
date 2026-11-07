@@ -653,3 +653,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | peazip | `SigmaOS-peazip` | Real impl: archive manager (archives/create/extract) |
 | p7zip | `SigmaOS-p7zip` | Real impl: 7-Zip CLI (archives/create/extract) |
 | xarchiver | `SigmaOS-xarchiver` | Real impl: GTK archive manager (archives/create/extract) |
+| gparted | `SigmaOS-gparted` | Real impl: partition editor (disks/partitions/create/delete) |
+| baobab | `SigmaOS-baobab` | Real impl: disk usage analyzer (directories/scan) |
+| bleachbit | `SigmaOS-bleachbit` | Real impl: system cleaner (cleaners/clean) |
+| timeshift | `SigmaOS-timeshift` | Real impl: system snapshots (snapshots/create/delete) |
+| gnome-disks | `SigmaOS-gnome-disks` | Real impl: GNOME disk utility (drives/partitions/format) |
+| smartmontools | `SigmaOS-smartmontools` | Real impl: SMART monitoring (drives/health/check) |
