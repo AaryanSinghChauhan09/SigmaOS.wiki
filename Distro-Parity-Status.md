@@ -409,3 +409,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rofi | `SigmaOS-rofi` | Real impl: window switcher/launcher modes |
 | dunst | `SigmaOS-dunst` | Real impl: notification daemon with urgency/timeout |
 | waybar | `SigmaOS-waybar` | Real impl: Wayland status bar module list |
+| mako | `SigmaOS-mako` | Real impl: Wayland notification daemon with actions |
+| swaylock | `SigmaOS-swaylock` | Real impl: Wayland screen locker with password check |
+| swayidle | `SigmaOS-swayidle` | Real impl: Wayland idle manager (idle/lock/unlock events) |
+| fuzzel | `SigmaOS-fuzzel` | Real impl: fzf-style Wayland launcher |
+| bemenu | `SigmaOS-bemenu` | Real impl: generic menu tool (dlm-open) |
+| walker | `SigmaOS-walker` | Real impl: GTK4/Quickshell-style launcher with sublabels |
