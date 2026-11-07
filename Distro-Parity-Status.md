@@ -355,3 +355,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | machinectl | `SigmaOS-machinectl` | Real impl: systemd-nspawn container management |
 | portablectl | `SigmaOS-portablectl` | Real impl: portable services via systemd-portabled |
 | kernel-install | `SigmaOS-kernel-install` | Real impl: kernel image/initrd install/remove |
+| bootctl | `SigmaOS-bootctl` | Real impl: boot loader entry management (systemd-boot/EFI) |
+| systemd-cryptenroll | `SigmaOS-systemd-cryptenroll` | Real impl: LUKS token enrollment (tpm2/smartcard/fido2) |
+| systemd-repart | `SigmaOS-systemd-repart` | Real impl: repartition disks with partition table model |
+| systemd-firstboot | `SigmaOS-systemd-firstboot` | Real impl: first-boot config prompts (host/tz/locale/root/user) |
+| homectl | `SigmaOS-homectl` | Real impl: systemd-homed home directory management |
+| userdbctl | `SigmaOS-userdbctl` | Real impl: userdbd user/group database queries |
