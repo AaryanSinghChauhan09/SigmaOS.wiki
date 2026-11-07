@@ -963,3 +963,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | hledger | `SigmaOS-hledger` | Real impl: ledger CLI (accounts/transfers) |
 | beancount | `SigmaOS-beancount` | Real impl: beancount (accounts/transfers) |
 | skrooge | `SigmaOS-skrooge` | Real impl: KDE finance (accounts/transfers) |
+| jellyfin | `SigmaOS-jellyfin` | Real impl: media server (items/sessions/progress) |
+| emby | `SigmaOS-emby` | Real impl: media server (items/sessions) |
+| kodi | `SigmaOS-kodi` | Real impl: media center (items/sessions) |
+| stremio | `SigmaOS-stremio` | Real impl: streaming (items/sessions) |
+| tautulli | `SigmaOS-tautulli` | Real impl: Plex monitor (items/sessions) |
+| overseerr | `SigmaOS-overseerr` | Real impl: request manager (items/sessions) |
