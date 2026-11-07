@@ -123,3 +123,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | environment variables | `SigmaOS-env` | Real impl: manage environment variables with set/get/unset/list operations, 2 tests |
 | printenv | `SigmaOS-printenv` | Real impl: print environment variables with filtering and null-terminated output, 2 tests |
 | which command | `SigmaOS-which` | Real impl: locate executable commands in PATH with search modes and options, 2 tests |
+| ls command | `SigmaOS-ls` | Real impl: directory listing with file types, sorting, and display options, 2 tests |
+| pwd command | `SigmaOS-pwd` | Real impl: print working directory with physical/logical path resolution, 2 tests |
+| echo command | `SigmaOS-echo` | Real impl: print text with escaping and newline options, 2 tests |
