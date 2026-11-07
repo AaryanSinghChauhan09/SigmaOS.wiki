@@ -737,3 +737,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | vim | `SigmaOS-vim` | Real impl: terminal text editor (documents/edit/save) |
 | emacs | `SigmaOS-emacs` | Real impl: extensible text editor (documents/edit/save) |
 | micro | `SigmaOS-micro` | Real impl: modern terminal editor (documents/edit/save) |
+| gnome-system-monitor | `SigmaOS-gnome-system-monitor` | Real impl: GNOME system monitor (processes/kill) |
+| ksysguard | `SigmaOS-ksysguard` | Real impl: KDE system monitor (processes/kill) |
+| htop | `SigmaOS-htop` | Real impl: interactive process viewer (processes/sort) |
+| btop | `SigmaOS-btop` | Real impl: resource monitor (processes/sort) |
+| glances | `SigmaOS-glances` | Real impl: system monitoring (processes/sort) |
+| conky | `SigmaOS-conky` | Real impl: light system monitor (metrics/processes) |
