@@ -873,3 +873,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | couchdb | `SigmaOS-couchdb` | Real impl: CouchDB (databases/collections/docs) |
 | cassandra | `SigmaOS-cassandra` | Real impl: Cassandra (databases/collections/docs) |
 | rethinkdb | `SigmaOS-rethinkdb` | Real impl: RethinkDB (databases/collections/docs) |
+| apache | `SigmaOS-apache` | Real impl: Apache httpd (sites/enable/start) |
+| nginx | `SigmaOS-nginx` | Real impl: nginx (sites/enable/start) |
+| caddy | `SigmaOS-caddy` | Real impl: Caddy (sites/enable/start) |
+| lighttpd | `SigmaOS-lighttpd` | Real impl: lighttpd (sites/enable/start) |
+| tomcat | `SigmaOS-tomcat` | Real impl: Tomcat (sites/enable/start) |
+| jetty | `SigmaOS-jetty` | Real impl: Jetty (sites/enable/start) |
