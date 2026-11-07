@@ -1099,3 +1099,5 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | logstash | `SigmaOS-logstash` | Real impl: log pipeline (logs/parse) |
 | fluentd | `SigmaOS-fluentd` | Real impl: log collector (logs/forward) |
 | graylog | `SigmaOS-graylog` | Real impl: log management (logs/search) |
+| hwclock | `SigmaOS-hwclock` | Real impl: hardware clock (rtc/sys sync) |
+| rdate | `SigmaOS-rdate` | Real impl: remote time sync (sync/remote) |
