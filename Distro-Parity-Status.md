@@ -981,3 +981,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | sdparm | `SigmaOS-sdparm` | Real impl: SCSI tuning (disks/health) |
 | sg3-utils | `SigmaOS-sg3-utils` | Real impl: SCSI utils (disks/health) |
 | testdisk | `SigmaOS-testdisk` | Real impl: partition recovery (disks/health) |
+| gnupg | `SigmaOS-gnupg` | Real impl: PGP keys/sign/verify |
+| openssl | `SigmaOS-openssl` | Real impl: TLS/certs (keys/sign/verify) |
+| ssh-keygen | `SigmaOS-ssh-keygen` | Real impl: SSH keys (keys/sign) |
+| minisign | `SigmaOS-minisign` | Real impl: signing (keys/sign) |
+| age | `SigmaOS-age` | Real impl: encryption (keys/sign) |
+| pass | `SigmaOS-pass` | Real impl: password store (keys/sign) |
