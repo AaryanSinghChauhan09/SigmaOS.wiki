@@ -283,3 +283,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | host command | `SigmaOS-host` | Real impl: simple DNS lookup utility, 2 tests |
 | nslookup command | `SigmaOS-nslookup` | Real impl: DNS query utility with server selection, 2 tests |
 | arp command | `SigmaOS-arp` | Real impl: ARP cache manipulation (add/del/show), 2 tests |
+| mtr command | `SigmaOS-mtr` | Real impl: traceroute+ping diagnostic with hop stats, 2 tests |
+| whois command | `SigmaOS-whois` | Real impl: WHOIS database query with registrar/expiry, 2 tests |
+| nmap command | `SigmaOS-nmap` | Real impl: port scanner with service detection and OS fingerprinting, 2 tests |
+| tcpdump command | `SigmaOS-tcpdump` | Real impl: packet capture/analysis with filters and BPF, 2 tests |
+| socat command | `SigmaOS-socat` | Real impl: multipurpose relay for TCP/UDP/file/exec, 2 tests |
+| ncat command | `SigmaOS-ncat` | Real impl: netcat-compatible networking with SSL/listen modes, 2 tests |
