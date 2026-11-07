@@ -1051,3 +1051,9 @@ SigmaOS aims to achieve feature parity with Omarchy Linux (the agentic OS). Key 
 **Session implementations:** 836 utilities
 
 SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, plugin system, theme engine, agent runtime, unified desktop components) and continues to expand to match Omarchy's feature set. The background retry process will sync the remaining 11,000+ repositories to GitHub as rate limits allow.
+| widget-system | `SigmaOS-widget-system` | Real impl: widget manager (widgets/show/hide) |
+| notification-manager | `SigmaOS-notification-manager` | Real impl: notifications (send/dismiss/clear) |
+| osd | `SigmaOS-osd` | Real impl: on-screen display (show/hide) |
+| volume-control | `SigmaOS-volume-control` | Real impl: volume mixer (set/up/down/mute) |
+| brightness-control | `SigmaOS-brightness-control` | Real impl: brightness (set/up/down) |
+| power-menu | `SigmaOS-power-menu` | Real impl: power actions (actions/execute) |
