@@ -463,3 +463,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | chef | `SigmaOS-chef` | Real impl: cookbooks/recipes/nodes |
 | puppet | `SigmaOS-puppet` | Real impl: modules/manifests/nodes |
 | nomad | `SigmaOS-nomad` | Real impl: workload orchestrator (jobs/allocations) |
+| consul | `SigmaOS-consul` | Real impl: service discovery/health checks (register/deregister) |
+| vault | `SigmaOS-vault` | Real impl: secrets management (write/read/versioned mounts) |
+| packer | `SigmaOS-packer` | Real impl: machine image builder (build/inspect artifacts) |
+| argocd | `SigmaOS-argocd` | Real impl: GitOps CD for Kubernetes (apps/sync) |
+| flux | `SigmaOS-flux` | Real impl: GitOps toolkit (sources/kustomizations) |
+| istio | `SigmaOS-istio` | Real impl: service mesh (services/virtual services/destination rules) |
