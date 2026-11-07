@@ -1068,3 +1068,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | fcitx5 | `SigmaOS-fcitx5` | Real impl: input method (engines/layouts) |
 | xim | `SigmaOS-xim` | Real impl: X input method (engines/layouts) |
 | wayland-input-method | `SigmaOS-wayland-input-method` | Real impl: Wayland IM (engines/layouts) |
+| clipboard | `SigmaOS-clipboard` | Real impl: clipboard manager (history/selection) |
+| screenshot | `SigmaOS-screenshot` | Real impl: screenshot tool (capture/region) |
+| screencast | `SigmaOS-screencast` | Real impl: screen recording (record/stop) |
+| lock-screen | `SigmaOS-lock-screen` | Real impl: lock screen (lock/unlock) |
+| screensaver | `SigmaOS-screensaver` | Real impl: screensaver (activate/deactivate) |
+| idle | `SigmaOS-idle` | Real impl: idle manager (timeouts/idle) |
