@@ -921,3 +921,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | dconf | `SigmaOS-dconf` | Real impl: dconf CLI (schemas/set/get) |
 | cinnamon-tweaks | `SigmaOS-cinnamon-tweaks` | Real impl: Cinnamon tweaks (schemas/set/get) |
 | qt5ct | `SigmaOS-qt5ct` | Real impl: Qt5 config (schemas/set/get) |
+| system-config-printer | `SigmaOS-system-config-printer` | Real impl: printer config (devices/jobs) |
+| hplip | `SigmaOS-hplip` | Real impl: HP Linux imaging (devices/jobs) |
+| cups-filters | `SigmaOS-cups-filters` | Real impl: CUPS filters (devices/jobs) |
+| simple-scan | `SigmaOS-simple-scan` | Real impl: scanner (devices/jobs) |
+| xsane | `SigmaOS-xsane` | Real impl: scanner (devices/jobs) |
+| skanlite | `SigmaOS-skanlite` | Real impl: KDE scanner (devices/jobs) |
