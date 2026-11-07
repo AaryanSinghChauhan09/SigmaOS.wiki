@@ -749,3 +749,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | bash-it | `SigmaOS-bash-it` | Real impl: bash framework (plugins/aliases) |
 | liquidprompt | `SigmaOS-liquidprompt` | Real impl: adaptive bash prompt (features) |
 | zsh-autosuggestions | `SigmaOS-zsh-autosuggestions` | Real impl: fish-like suggestions (history/suggest) |
+| ncdu | `SigmaOS-ncdu` | Real impl: disk usage analyzer (dirs/entries) |
+| dust | `SigmaOS-dust` | Real impl: disk usage tool (dirs/sort) |
+| dua | `SigmaOS-dua` | Real impl: disk usage analyzer (dirs/sort) |
+| ranger | `SigmaOS-ranger` | Real impl: console file manager (entries/navigate) |
+| nnn | `SigmaOS-nnn` | Real impl: terminal file manager (entries/navigate) |
+| vifm | `SigmaOS-vifm` | Real impl: vi file manager (entries/navigate) |
