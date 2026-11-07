@@ -433,3 +433,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | kwriteconfig5 | `SigmaOS-kwriteconfig5` | Real impl: write/delete KDE config entries |
 | kdialog | `SigmaOS-kdialog` | Real impl: KDE dialog boxes (yesno/msgbox/inputbox/progress) |
 | konsole | `SigmaOS-konsole` | Real impl: KDE terminal profile management |
+| balooctl | `SigmaOS-balooctl` | Real impl: KDE file indexer (index/search/suspend/resume) |
+| kdeconnect | `SigmaOS-kdeconnect` | Real impl: KDE Connect device pairing/notifications |
+| qemu | `SigmaOS-qemu` | Real impl: QEMU/KVM VM create/start/stop |
+| libvirt | `SigmaOS-libvirt` | Real impl: libvirt domain/network management API |
+| virsh | `SigmaOS-virsh` | Real impl: libvirt CLI VM management |
+| virt-manager | `SigmaOS-virt-manager` | Real impl: GUI VM management model |
