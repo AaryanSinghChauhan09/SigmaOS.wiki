@@ -91,3 +91,4 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mkdir directory creation | `SigmaOS-mkdir` | Real impl: mkdir options (create parents, verbose, mode default 0o755), mkdir command (path with options), 1 test |
 | mv file move/rename | `SigmaOS-mv` | Real impl: mv options (force, verbose, interactive), mv command (source/destination/options), 1 test |
 | cp file copy | `SigmaOS-cp` | Real impl: cp options (recursive, preserve, verbose, force), cp command (source/destination/options), 1 test |
+| rm file removal | `SigmaOS-rm` | Real impl: rm options (recursive, force, verbose, interactive), rm command (multiple paths, options), 1 test |
