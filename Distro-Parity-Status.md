@@ -891,3 +891,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | akonadi | `SigmaOS-akonadi` | Real impl: PIM backend (books/contacts) |
 | evolution-data-server | `SigmaOS-evolution-data-server` | Real impl: EDS backend (books/contacts) |
 | rolodex | `SigmaOS-rolodex` | Real impl: rolodex-style contacts (books/contacts) |
+| orca | `SigmaOS-orca` | Real impl: screen reader (features/announce) |
+| speech-dispatcher | `SigmaOS-speech-dispatcher` | Real impl: speech output (features/announce) |
+| brltty | `SigmaOS-brltty` | Real impl: braille display (features/announce) |
+| onboard | `SigmaOS-onboard` | Real impl: on-screen keyboard (features/announce) |
+| caribou | `SigmaOS-caribou` | Real impl: on-screen keyboard (features/announce) |
+| xvkbd | `SigmaOS-xvkbd` | Real impl: virtual keyboard (features/announce) |
