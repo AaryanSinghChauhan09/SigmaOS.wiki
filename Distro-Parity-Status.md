@@ -1149,3 +1149,7 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | gtk-layer-shell | `SigmaOS-gtk-layer-shell` | Real impl: GTK layer shell (surfaces) |
 | layer-shell-sway | `SigmaOS-layer-shell-sway` | Real impl: Sway layer shell (surfaces) |
 | idle-inhibit | `SigmaOS-idle-inhibit` | Real impl: idle inhibitor (surfaces) |
+| xdg-desktop-portal-gnome | `SigmaOS-xdg-desktop-portal-gnome` | Real impl: GNOME portal (dialogs) |
+| zenity | `SigmaOS-zenity` | Real impl: GTK dialog (dialogs/show) |
+| yad | `SigmaOS-yad` | Real impl: GTK dialog (dialogs/show) |
+| matedialog | `SigmaOS-matedialog` | Real impl: MATE dialog (dialogs/show) |
