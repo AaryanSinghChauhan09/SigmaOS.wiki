@@ -617,3 +617,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | keepassxc | `SigmaOS-keepassxc` | Real impl: password manager (groups/entries/find) |
 | bitwarden | `SigmaOS-bitwarden` | Real impl: password manager (logins/notes/sync) |
 | pass | `SigmaOS-pass` | Real impl: password-store (entries/insert/get/delete) |
+| openvpn | `SigmaOS-openvpn` | Real impl: VPN client/server (configs/connect) |
+| wireguard | `SigmaOS-wireguard` | Real impl: modern VPN protocol (interfaces/peers) |
+| tunnelblick | `SigmaOS-tunnelblick` | Real impl: OpenVPN client model (configs/connect) |
+| openconnect | `SigmaOS-openconnect` | Real impl: AnyConnect/Cisco VPN (servers/connect) |
+| strongswan | `SigmaOS-strongswan` | Real impl: IPsec VPN (connections/up/down) |
+| libreswan | `SigmaOS-libreswan` | Real impl: IPsec VPN fork (connections/up/down) |
