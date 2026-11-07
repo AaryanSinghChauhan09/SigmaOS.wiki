@@ -271,3 +271,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | iwconfig command | `SigmaOS-iwconfig` | Real impl: wireless interface config (essid/bitrate/tx-power), 2 tests |
 | iw command | `SigmaOS-iw` | Real impl: wireless utility (station/link/scan/connect), 2 tests |
 | rfkill command | `SigmaOS-rfkill` | Real impl: RF kill switch management (wifi/bt/wwan/uwb), 2 tests |
+| ip command | `SigmaOS-ip` | Real impl: IP address/route/link/neighbor management, 2 tests |
+| ifconfig command | `SigmaOS-ifconfig` | Real impl: network interface configuration, 2 tests |
+| route command | `SigmaOS-route` | Real impl: routing table manipulation (add/del/show), 2 tests |
+| nft command | `SigmaOS-nft` | Real impl: nftables packet filtering (tables/chains/rules), 2 tests |
+| bridge command | `SigmaOS-bridge` | Real impl: Ethernet bridge management, 2 tests |
+| vlan command | `SigmaOS-vlan` | Real impl: VLAN interface management, 2 tests |
