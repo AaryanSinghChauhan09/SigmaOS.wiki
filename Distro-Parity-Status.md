@@ -575,3 +575,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | libreoffice | `SigmaOS-libreoffice` | Real impl: office suite (documents/save) |
 | onlyoffice | `SigmaOS-onlyoffice` | Real impl: office suite (documents/share) |
 | sigil | `SigmaOS-sigil` | Real impl: EPUB e-book editor (books/chapters/export) |
+| terraria | `SigmaOS-terraria` | Real impl: Terraria server (worlds/players/teams) |
+| starbound | `SigmaOS-starbound` | Real impl: Starbound server (universe/players) |
+| palworld | `SigmaOS-palworld` | Real impl: Palworld server (players/pals) |
+| sons-of-forest | `SigmaOS-sons-of-forest` | Real impl: Sons of the Forest server (world/players) |
+| conan-exiles | `SigmaOS-conan-exiles` | Real impl: Conan Exiles server (map/players) |
+| 7-days-to-die | `SigmaOS-7-days-to-die` | Real impl: 7 Days to Die server (world/players) |
