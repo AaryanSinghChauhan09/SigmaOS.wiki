@@ -719,3 +719,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | pdftk | `SigmaOS-pdftk` | Real impl: PDF toolkit (documents/merge/split) |
 | qpdf | `SigmaOS-qpdf` | Real impl: PDF transform (documents/encrypt/decrypt) |
 | pdfcpu | `SigmaOS-pdfcpu` | Real impl: PDF processor CLI (documents/merge/encrypt) |
+| taskwarrior | `SigmaOS-taskwarrior` | Real impl: CLI task manager (tasks/crud) |
+| korganizer | `SigmaOS-korganizer` | Real impl: KDE calendar/scheduler (events/todos) |
+| gnome-calendar | `SigmaOS-gnome-calendar` | Real impl: GNOME calendar (events/crud) |
+| calcurse | `SigmaOS-calcurse` | Real impl: text calendar (events/crud) |
+| vit | `SigmaOS-vit` | Real impl: terminal calendar (events/crud) |
+| khal | `SigmaOS-khal` | Real impl: terminal calendar (events/crud) |
