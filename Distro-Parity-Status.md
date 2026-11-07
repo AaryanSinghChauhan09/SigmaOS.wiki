@@ -379,3 +379,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-delta | `SigmaOS-systemd-delta` | Real impl: unit file override detection |
 | systemd-socket-activate | `SigmaOS-systemd-socket-activate` | Real impl: socket unit activation model |
 | systemd-path | `SigmaOS-systemd-path` | Real impl: path-based unit activation watches |
+| systemd-notify | `SigmaOS-systemd-notify` | Real impl: sd_notify status/watchdog/ready messages |
+| systemd-inhibit | `SigmaOS-systemd-inhibit` | Real impl: inhibitor locks (sleep/shutdown/idle/handle-power-key) |
+| systemd-cat | `SigmaOS-systemd-cat` | Real impl: stdin/stdout→journal bridge |
+| systemd-sysext | `SigmaOS-systemd-sysext` | Real impl: system extension image merge/unmerge |
+| systemd-confext | `SigmaOS-systemd-confext` | Real impl: /etc extension image merge/unmerge |
+| systemd-portabled | `SigmaOS-systemd-portabled` | Real impl: portable service attach/start/stop |
