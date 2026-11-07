@@ -755,3 +755,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | ranger | `SigmaOS-ranger` | Real impl: console file manager (entries/navigate) |
 | nnn | `SigmaOS-nnn` | Real impl: terminal file manager (entries/navigate) |
 | vifm | `SigmaOS-vifm` | Real impl: vi file manager (entries/navigate) |
+| tmux | `SigmaOS-tmux` | Real impl: terminal multiplexer (sessions/windows/attach) |
+| screen | `SigmaOS-screen` | Real impl: terminal multiplexer (sessions/windows/attach) |
+| zellij | `SigmaOS-zellij` | Real impl: Rust terminal multiplexer (sessions/tabs) |
+| byobu | `SigmaOS-byobu` | Real impl: tmux/screen wrapper (sessions/windows) |
+| dtach | `SigmaOS-dtach` | Real impl: detach/attach sessions (sessions/attach) |
+| abduco | `SigmaOS-abduco` | Real impl: session manager (sessions/attach) |
