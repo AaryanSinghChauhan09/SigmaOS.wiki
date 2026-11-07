@@ -439,3 +439,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | libvirt | `SigmaOS-libvirt` | Real impl: libvirt domain/network management API |
 | virsh | `SigmaOS-virsh` | Real impl: libvirt CLI VM management |
 | virt-manager | `SigmaOS-virt-manager` | Real impl: GUI VM management model |
+| docker | `SigmaOS-docker` | Real impl: Docker container/image management (pull/run/list/stop) |
+| podman | `SigmaOS-podman` | Real impl: daemonless container engine (run/stop/list) |
+| nerdctl | `SigmaOS-nerdctl` | Real impl: containerd CLI, Docker-compatible (run/pull/namespace) |
+| buildah | `SigmaOS-buildah` | Real impl: daemonless image builder (from/commit/images/containers) |
+| lxc | `SigmaOS-lxc` | Real impl: Linux Containers (create/start/stop/list) |
+| lxd | `SigmaOS-lxd` | Real impl: system container/VM manager (launch/stop/list) |
