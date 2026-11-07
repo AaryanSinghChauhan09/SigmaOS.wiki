@@ -211,3 +211,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | timeout command | `SigmaOS-timeout` | Real impl: run command with time limit and kill signals, 2 tests |
 | yes command | `SigmaOS-yes` | Real impl: output string repeatedly with bounded generation, 2 tests |
 | printf command | `SigmaOS-printf` | Real impl: formatted output with escape interpretation, 2 tests |
+| logger command | `SigmaOS-logger` | Real impl: syslog message logging with facility/priority parsing, 2 tests |
+| wall command | `SigmaOS-wall` | Real impl: broadcast messages to all logged-in users, 2 tests |
+| write command | `SigmaOS-write` | Real impl: write message to another user, 2 tests |
+| mesg command | `SigmaOS-mesg` | Real impl: control incoming write messages with enable/disable, 2 tests |
+| pinky command | `SigmaOS-pinky` | Real impl: lightweight user info lookup (who/finger style), 2 tests |
+| users command | `SigmaOS-users` | Real impl: list logged-in users with dedup and count modes, 2 tests |
