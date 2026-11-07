@@ -987,3 +987,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | minisign | `SigmaOS-minisign` | Real impl: signing (keys/sign) |
 | age | `SigmaOS-age` | Real impl: encryption (keys/sign) |
 | pass | `SigmaOS-pass` | Real impl: password store (keys/sign) |
+| borg | `SigmaOS-borg` | Real impl: backup (backups/create/restore/delete) |
+| restic | `SigmaOS-restic` | Real impl: backup (backups/create) |
+| duplicati | `SigmaOS-duplicati` | Real impl: backup (backups/create) |
+| timeshift | `SigmaOS-timeshift` | Real impl: system snapshots (backups/create) |
+| deja-dup | `SigmaOS-deja-dup` | Real impl: backup (backups/create) |
+| backintime | `SigmaOS-backintime` | Real impl: backup (backups/create) |
