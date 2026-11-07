@@ -725,3 +725,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | calcurse | `SigmaOS-calcurse` | Real impl: text calendar (events/crud) |
 | vit | `SigmaOS-vit` | Real impl: terminal calendar (events/crud) |
 | khal | `SigmaOS-khal` | Real impl: terminal calendar (events/crud) |
+| calligra | `SigmaOS-calligra` | Real impl: KDE office suite (documents/save) |
+| softmaker-freeoffice | `SigmaOS-softmaker-freeoffice` | Real impl: FreeOffice suite (documents/save) |
+| collabora-online | `SigmaOS-collabora-online` | Real impl: web office suite (documents/share) |
+| gnumeric | `SigmaOS-gnumeric` | Real impl: GNOME spreadsheet (workbooks/cells) |
+| abiword | `SigmaOS-abiword` | Real impl: word processor (documents/save) |
+| lyx | `SigmaOS-lyx` | Real impl: document processor (documents/save) |
