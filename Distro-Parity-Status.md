@@ -581,3 +581,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | sons-of-forest | `SigmaOS-sons-of-forest` | Real impl: Sons of the Forest server (world/players) |
 | conan-exiles | `SigmaOS-conan-exiles` | Real impl: Conan Exiles server (map/players) |
 | 7-days-to-die | `SigmaOS-7-days-to-die` | Real impl: 7 Days to Die server (world/players) |
+| ardour | `SigmaOS-ardour` | Real impl: digital audio workstation (sessions/tracks) |
+| lmms | `SigmaOS-lmms` | Real impl: Linux MultiMedia Studio (songs/tracks) |
+| mixxx | `SigmaOS-mixxx` | Real impl: DJ software (decks/load/play) |
+| hydrogen | `SigmaOS-hydrogen` | Real impl: drum machine/sequencer (patterns/instruments) |
+| rosegarden | `SigmaOS-rosegarden` | Real impl: MIDI/audio sequencer (compositions/tracks) |
+| musescore | `SigmaOS-musescore` | Real impl: music notation (scores/measures/notes) |
