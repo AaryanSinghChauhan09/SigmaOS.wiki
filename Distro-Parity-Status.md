@@ -301,3 +301,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gpg command | `SigmaOS-gpg` | Real impl: GPG encrypt/decrypt/sign/verify with OpenPGP, 2 tests |
 | openssl command | `SigmaOS-openssl` | Real impl: cryptographic toolkit with key gen, X.509, TLS, 2 tests |
 | certutil command | `SigmaOS-certutil` | Real impl: certificate database management (NSS-style), 2 tests |
+| ssh-copy-id command | `SigmaOS-ssh-copy-id` | Real impl: install SSH public key on remote host, 2 tests |
+| sshfs command | `SigmaOS-sshfs` | Real impl: mount remote filesystem via SFTP/SSH, 2 tests |
+| firewalld command | `SigmaOS-firewalld` | Real impl: dynamic firewall zones/services/ports/rules, 2 tests |
+| ufw command | `SigmaOS-ufw` | Real impl: uncomplicated firewall with allow/deny rules, 2 tests |
+| fail2ban command | `SigmaOS-fail2ban` | Real impl: intrusion prevention with jails and IP bans, 2 tests |
+| selinux command | `SigmaOS-selinux` | Real impl: SELinux MAC with contexts, policies, enforcing mode, 2 tests |
