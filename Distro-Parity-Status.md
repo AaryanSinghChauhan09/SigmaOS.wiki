@@ -307,3 +307,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | ufw command | `SigmaOS-ufw` | Real impl: uncomplicated firewall with allow/deny rules, 2 tests |
 | fail2ban command | `SigmaOS-fail2ban` | Real impl: intrusion prevention with jails and IP bans, 2 tests |
 | selinux command | `SigmaOS-selinux` | Real impl: SELinux MAC with contexts, policies, enforcing mode, 2 tests |
+| apparmor command | `SigmaOS-apparmor` | Real impl: AppArmor MAC profiles with enforce/complain modes, 2 tests |
+| auditd command | `SigmaOS-auditd` | Real impl: Linux audit daemon with syscall rules and event log, 2 tests |
+| aide command | `SigmaOS-aide` | Real impl: file integrity checker with hash database, 2 tests |
+| chkrootkit command | `SigmaOS-chkrootkit` | Real impl: rootkit detection scans for infected binaries, 2 tests |
+| rkhunter command | `SigmaOS-rkhunter` | Real impl: rootkit hunter with multi-check detection suite, 2 tests |
+| pam command | `SigmaOS-pam` | Real impl: PAM auth framework with auth/account/session/password phases, 2 tests |
