@@ -181,3 +181,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | cksum command | `SigmaOS-cksum` | Real impl: calculate CRC checksums with algorithm options, 2 tests |
 | fold command | `SigmaOS-fold` | Real impl: wrap lines to specified width with break modes, 2 tests |
 | fmt command | `SigmaOS-fmt` | Real impl: format text by joining lines and reformatting paragraphs, 2 tests |
+| comm command | `SigmaOS-comm` | Real impl: compare sorted files line-by-line with column suppression, 2 tests |
+| cmp command | `SigmaOS-cmp` | Real impl: compare files byte-by-byte with diff position reporting, 3 tests |
+| sha1sum command | `SigmaOS-sha1sum` | Real impl: SHA-1-style checksum digest with output modes, 2 tests |
+| sha512sum command | `SigmaOS-sha512sum` | Real impl: SHA-512-style checksum digest with output modes, 2 tests |
+| b2sum command | `SigmaOS-b2sum` | Real impl: BLAKE2-style checksum digest with output modes, 2 tests |
+| sum command | `SigmaOS-sum` | Real impl: checksum calculation with CRC algorithms, 2 tests |
