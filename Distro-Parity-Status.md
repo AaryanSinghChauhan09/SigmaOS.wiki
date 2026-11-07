@@ -367,3 +367,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-veritysetup | `SigmaOS-systemd-veritysetup` | Real impl: dm-verity data integrity config |
 | systemd-mount | `SigmaOS-systemd-mount` | Real impl: transient mount unit model |
 | systemd-hwdb | `SigmaOS-systemd-hwdb` | Real impl: hardware database modalias→properties |
+| resolvectl | `SigmaOS-resolvectl` | Real impl: systemd-resolved DNS link/global config |
+| networkctl | `SigmaOS-networkctl` | Real impl: networkd link status/up/down/renew |
+| systemd-stdio-bridge | `SigmaOS-systemd-stdio-bridge` | Real impl: stdio↔D-Bus socket bridge |
+| systemd-nspawn | `SigmaOS-systemd-nspawn` | Real impl: lightweight container manager |
+| systemd-oomd | `SigmaOS-systemd-oomd` | Real impl: PSI-based OOM kill decisions |
+| systemd-resolve | `SigmaOS-systemd-resolve` | Real impl: DNS resolution cache |
