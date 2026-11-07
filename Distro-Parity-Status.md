@@ -457,3 +457,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | kind | `SigmaOS-kind` | Real impl: Kubernetes-in-Docker clusters (create/delete) |
 | k3s | `SigmaOS-k3s` | Real impl: lightweight Kubernetes distribution (server/agent) |
 | prometheus | `SigmaOS-prometheus` | Real impl: metrics collection/alerting (ingest/query/rules) |
+| grafana | `SigmaOS-grafana` | Real impl: dashboards/data sources (add/get/list) |
+| jenkins | `SigmaOS-jenkins` | Real impl: CI/CD jobs/builds (trigger/list) |
+| salt | `SigmaOS-salt` | Real impl: event-driven automation (minions/states) |
+| chef | `SigmaOS-chef` | Real impl: cookbooks/recipes/nodes |
+| puppet | `SigmaOS-puppet` | Real impl: modules/manifests/nodes |
+| nomad | `SigmaOS-nomad` | Real impl: workload orchestrator (jobs/allocations) |
