@@ -67,3 +67,12 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
 - Locale/i18n, NSS, iconv depth in libc
 - Full filesystem drivers (ext4/btrfs write paths)
+| rsync algorithm | `SigmaOS-rsync` | Real impl: file lists, rolling checksums, delta transfer, protocol model, 5 tests |
+| SCP protocol | `SigmaOS-scp` | Real impl: transfer model, progress tracking, session management, path handling, 4 tests |
+| Telnet protocol | `SigmaOS-telnet` | Real impl: telnet options, commands, sessions, terminal handling, 4 tests |
+|
+| wget HTTP client | `SigmaOS-wget` | Real impl: URL model (scheme/host/port/path), HTTP request (method/headers/body), download state tracking, progress model (bytes transferred), 4 tests |
+| curl HTTP client | `SigmaOS-curl` | Real impl: curl client with options (verbose/follow redirects/etc.), request/response models, authentication (basic/bearer/digest/NTLM), cookie jar for session management, 5 tests |
+| httpd HTTP server | `SigmaOS-httpd` | Real impl: HTTP server config/lifecycle, request (method/version/path/headers/body), response (status codes/headers/body), router for path-based routing, middleware chain, 5 tests |
+| FTP client | `SigmaOS-ftp-client` | Real impl: FTP client config/lifecycle, FTP commands (USER/PASS/LIST/RETR/STOR/etc.), response status codes, transfer state/progress, transfer modes (ASCII/Binary), connection modes (Active/Passive), 5 tests |
+| FTP server | `SigmaOS-ftp-server` | Real impl: FTP server config/lifecycle, session management with authentication, virtual filesystem for file operations, authentication (anonymous/username/password/SSL/TLS), connection model with client address, 5 tests |
