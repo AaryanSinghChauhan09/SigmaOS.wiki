@@ -505,3 +505,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | spamassassin | `SigmaOS-spamassassin` | Real impl: spam filtering (rules/classify) |
 | clamav | `SigmaOS-clamav` | Real impl: antivirus engine (signatures/scan) |
 | sieve | `SigmaOS-sieve` | Real impl: mail filtering language (rules/match) |
+| ffmpeg | `SigmaOS-ffmpeg` | Real impl: multimedia framework (conversions/streams/probe) |
+| imagemagick | `SigmaOS-imagemagick` | Real impl: image processing (load/apply/convert) |
+| graphicsmagick | `SigmaOS-graphicsmagick` | Real impl: image processing fork (load/convert/identify) |
+| gimp | `SigmaOS-gimp` | Real impl: image manipulation (layers/edits/save) |
+| darktable | `SigmaOS-darktable` | Real impl: RAW photo workflow (import/edit/export) |
+| handbrake | `SigmaOS-handbrake` | Real impl: video transcoder (jobs/presets) |
