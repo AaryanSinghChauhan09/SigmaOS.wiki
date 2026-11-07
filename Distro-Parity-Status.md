@@ -975,3 +975,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | zabbix | `SigmaOS-zabbix` | Real impl: monitoring (hosts/alerts) |
 | nagios | `SigmaOS-nagios` | Real impl: monitoring (hosts/alerts) |
 | cacti | `SigmaOS-cacti` | Real impl: RRDtool graphs (hosts/alerts) |
+| smartmontools | `SigmaOS-smartmontools` | Real impl: SMART health (disks/health/temp) |
+| nvme-cli | `SigmaOS-nvme-cli` | Real impl: NVMe mgmt (disks/health) |
+| hdparm | `SigmaOS-hdparm` | Real impl: SATA tuning (disks/health) |
+| sdparm | `SigmaOS-sdparm` | Real impl: SCSI tuning (disks/health) |
+| sg3-utils | `SigmaOS-sg3-utils` | Real impl: SCSI utils (disks/health) |
+| testdisk | `SigmaOS-testdisk` | Real impl: partition recovery (disks/health) |
