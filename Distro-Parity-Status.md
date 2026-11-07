@@ -903,3 +903,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gocr | `SigmaOS-gocr` | Real impl: OCR (jobs/text) |
 | cunei | `SigmaOS-cunei` | Real impl: OCR (jobs/text) |
 | ocropy | `SigmaOS-ocropy` | Real impl: OCR (jobs/text) |
+| poedit | `SigmaOS-poedit` | Real impl: PO editor (projects/strings/progress) |
+| gtranslator | `SigmaOS-gtranslator` | Real impl: translation (projects/strings) |
+| weblate | `SigmaOS-weblate` | Real impl: web localization (projects/strings) |
+| lokalize | `SigmaOS-lokalize` | Real impl: KDE localization (projects/strings) |
+| virtaal | `SigmaOS-virtaal` | Real impl: translation (projects/strings) |
+| translate-toolkit | `SigmaOS-translate-toolkit` | Real impl: l10n toolkit (projects/strings) |
