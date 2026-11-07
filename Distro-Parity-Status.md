@@ -277,3 +277,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | nft command | `SigmaOS-nft` | Real impl: nftables packet filtering (tables/chains/rules), 2 tests |
 | bridge command | `SigmaOS-bridge` | Real impl: Ethernet bridge management, 2 tests |
 | vlan command | `SigmaOS-vlan` | Real impl: VLAN interface management, 2 tests |
+| ping command | `SigmaOS-ping` | Real impl: ICMP echo with interval/count/size/timeout, 2 tests |
+| traceroute command | `SigmaOS-traceroute` | Real impl: trace packet route with ttl/probes, 2 tests |
+| dig command | `SigmaOS-dig` | Real impl: DNS lookup with record types and short/trace modes, 2 tests |
+| host command | `SigmaOS-host` | Real impl: simple DNS lookup utility, 2 tests |
+| nslookup command | `SigmaOS-nslookup` | Real impl: DNS query utility with server selection, 2 tests |
+| arp command | `SigmaOS-arp` | Real impl: ARP cache manipulation (add/del/show), 2 tests |
