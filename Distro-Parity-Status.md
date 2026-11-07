@@ -683,3 +683,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mupdf | `SigmaOS-mupdf` | Real impl: lightweight PDF viewer (documents/pages) |
 | xpdf | `SigmaOS-xpdf` | Real impl: lightweight PDF viewer (documents/pages) |
 | qpdfview | `SigmaOS-qpdfview` | Real impl: Qt PDF viewer (documents/pages/zoom) |
+| eog | `SigmaOS-eog` | Real impl: GNOME image viewer (images/zoom) |
+| feh | `SigmaOS-feh` | Real impl: lightweight image viewer (images/zoom) |
+| gwenview | `SigmaOS-gwenview` | Real impl: KDE image viewer (images/zoom) |
+| gthumb | `SigmaOS-gthumb` | Real impl: GNOME image viewer/editor (images/zoom) |
+| ristretto | `SigmaOS-ristretto` | Real impl: lightweight image viewer (images/zoom) |
+| sxiv | `SigmaOS-sxiv` | Real impl: simple X image viewer (images/zoom) |
