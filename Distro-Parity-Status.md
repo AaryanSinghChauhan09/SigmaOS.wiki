@@ -839,3 +839,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | lmms | `SigmaOS-lmms` | Real impl: music studio (projects/tracks/bpm) |
 | milkytracker | `SigmaOS-milkytracker` | Real impl: tracker (songs/tracks/play) |
 | rosegarden | `SigmaOS-rosegarden` | Real impl: composition (compositions/tracks/play) |
+
+## GitHub Sync Status
+- Remote repos created+pushed this session: ~2,364 (rate limit hit; ~350 remaining queued for retry)
+- Wiki: this page tracks parity; see repo list under `AaryanSinghChauhan09`
