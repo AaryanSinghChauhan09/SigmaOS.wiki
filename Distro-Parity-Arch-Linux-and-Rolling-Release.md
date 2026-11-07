@@ -62,3 +62,53 @@ flowchart LR
 - **Worse is Better / Simplicity**: Like Arch Linux, prioritize simple, clean implementations over baroque, over-engineered abstractions.
 - **Pristine Sources**: Keep code repositories lean, self-contained, and free of extraneous documentation; maintain all long-form architectural guides in `SigmaOS.wiki`.
 - **Open Standards & Interoperability**: Support standard POSIX and Linux interfaces to benefit from the existing world of open-source software rather than reinventing every utility from scratch.
+
+---
+
+## 4. Operational Architecture: Arch Linux Subsystem Implementations in SigmaOS
+
+All Arch Linux-inspired components have been implemented in production Rust, verified with strict Arrange-Act-Assert (AAA) unit tests, and integrated across both core SigmaOS and dedicated component repositories.
+
+```mermaid
+flowchart TD
+    subgraph ArchCore["Arch Linux-Inspired Core Infrastructure"]
+        ALPM["Pacman libalpm Engine<br/>PacmanDb & ArchMirrorSync"]
+        AUR["AUR RPC v5 Client<br/>AurHelper & TTL Cache"]
+        MAKEPKG["makepkg Sandbox<br/>SigmaPkgBuild & Namcap Linter"]
+        ROLLING["Rolling Release Engine<br/>Reflector & PacnewHandler"]
+    end
+
+    subgraph KernelInit["Kernel & Systemd Layer"]
+        DKMS["DKMS Manager<br/>Dynamic Module Builds & modprobe.d"]
+        INIT["SigmaInit Systemd Parity<br/>Journald, Sockets & Timers"]
+        NET["Network Control<br/>iwd Daemon & netctl Profiles"]
+    end
+
+    subgraph Tooling["Ecosystem & Developer Tools"]
+        DOCKER["Docker OCI Engine<br/>ContainerRuntime & Specs"]
+        WARP["Warp Terminal<br/>AI Command Blocks & Workflows"]
+        CLINE["Cline Coding Agent<br/>Autonomous Tool Orchestration"]
+    end
+
+    ALPM --> ROLLING
+    MAKEPKG --> AUR
+    DKMS --> KernelInit
+    INIT --> NET
+    Tooling --> ArchCore
+```
+
+### 4.1. Package Management & Distribution Layer
+- **`PacmanDb` & `ArchMirrorSync`** (`SigmaOS-linux-arch`): High-performance BTreeMap-backed local database replicating `/var/lib/pacman/local` with full search, topological dependency ordering, and multi-repo mirror synchronization (`core`, `extra`, `multilib`).
+- **`SigmaPkgBuild` & `MakepkgRunner`** (`SigmaOS/src/sigpkg/makepkg.rs`): Direct `PKGBUILD` compilation pipeline with builder pattern, SHA-256 integrity validation, prepare/build/check/package execution phases, and `NamecapLinter` enforcing FHS conventions and metadata requirements.
+- **`Reflector` & `PacnewHandler`** (`SigmaOS/src/sigpkg/rolling_release.rs`): Latency and protocol filtering (HTTPS/Rsync) for mirror ranking, continuous rolling release version bumps with instant rollback mechanisms, and three-way diff inspection for `.pacnew` configuration merges.
+- **`AurClient` & `AurHelper`** (`SigmaOS/src/sigpkg/aur.rs`): Complete AUR RPC v5 client with TTL in-memory caching, PKGBUILD generator, dependency tree traversal, and `yay`/`paru`-style batch update discovery.
+
+### 4.2. Kernel, Systemd & Networking Parity
+- **`DkmsManager` & `ModprobeConf`** (`SigmaOS/src/kernel/module_loader.rs`): Out-of-tree kernel module lifecycle management (Added $\rightarrow$ Built $\rightarrow$ Installed) with automatic multi-kernel rebuilds (`dkms autoinstall`) and comprehensive `/etc/modprobe.d/*.conf` parsing (module options, parameter overrides, alias resolution, and driver blacklisting).
+- **Structured Journald & Socket Activation** (`SigmaOS/src/init/sigmainit.rs`): RFC 5424 priority-mapped log ring buffer with unit and priority filtering, lazy on-demand `.socket` activation for zero-footprint daemon startup, and monotonic/calendar `.timer` unit execution.
+- **`IwdManager` & `NetctlManager`** (`SigmaOS/src/net/network_config.rs`): Clean separation between kernel wireless state and profile policies, supporting WPA2/WPA3-SAE configurations, alongside declarative `netctl` profile generation for Ethernet, Wi-Fi, bonding, and bridges.
+
+### 4.3. Tooling & Container Subsystems
+- **`DockerRuntime` & `ContainerSpec`** (`SigmaOS-tools-docker`): OCI container specification builder, network port mappings, volume bind mounts, restart policies, and state lifecycle supervision (Created $\rightarrow$ Running $\rightarrow$ Exited).
+- **`WarpTerminal` & `WarpBlock`** (`SigmaOS-tools-warp`): Command execution history grouped into discrete, reproducible AI blocks with duration metrics, alongside parameterized terminal workflows supporting argument templating.
+- **`ClineAgent` & Tool Approval Gate** (`SigmaOS-tools-cline`): Autonomous coding task lifecycle tracking, token usage instrumentation, and configurable risk-based approval gates (Low risk auto-approved; Medium/High/Critical requiring explicit operator clearance).
