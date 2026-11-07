@@ -713,3 +713,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | zettlr | `SigmaOS-zettlr` | Real impl: academic markdown editor (notes/references) |
 | logseq | `SigmaOS-logseq` | Real impl: outliner notes (pages/blocks/graph) |
 | standard-notes | `SigmaOS-standard-notes` | Real impl: encrypted notes (notes/sync) |
+| masterpdfeditor | `SigmaOS-masterpdfeditor` | Real impl: PDF editor (documents/pages) |
+| pdfsam | `SigmaOS-pdfsam` | Real impl: PDF split/merge (documents/merge) |
+| pdfarranger | `SigmaOS-pdfarranger` | Real impl: PDF page arranger (documents/reorder) |
+| pdftk | `SigmaOS-pdftk` | Real impl: PDF toolkit (documents/merge/split) |
+| qpdf | `SigmaOS-qpdf` | Real impl: PDF transform (documents/encrypt/decrypt) |
+| pdfcpu | `SigmaOS-pdfcpu` | Real impl: PDF processor CLI (documents/merge/encrypt) |
