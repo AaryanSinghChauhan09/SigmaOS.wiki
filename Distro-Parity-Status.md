@@ -659,3 +659,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | timeshift | `SigmaOS-timeshift` | Real impl: system snapshots (snapshots/create/delete) |
 | gnome-disks | `SigmaOS-gnome-disks` | Real impl: GNOME disk utility (drives/partitions/format) |
 | smartmontools | `SigmaOS-smartmontools` | Real impl: SMART monitoring (drives/health/check) |
+| backintime | `SigmaOS-backintime` | Real impl: Linux backup tool (backups/create/delete) |
+| deja-dup | `SigmaOS-deja-dup` | Real impl: GNOME backup tool (backups/create/delete) |
+| rsnapshot | `SigmaOS-rsnapshot` | Real impl: filesystem snapshots (snapshots/create/delete) |
+| borg | `SigmaOS-borg` | Real impl: deduplicating backup (repositories/archives) |
+| restic | `SigmaOS-restic` | Real impl: fast backup (repositories/snapshots) |
+| duplicity | `SigmaOS-duplicity` | Real impl: encrypted backup (backups/create/delete) |
