@@ -421,3 +421,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | nwg-dock-hyprland | `SigmaOS-nwg-dock-hyprland` | Real impl: Wayland dock for Hyprland |
 | ags | `SigmaOS-ags` | Real impl: Aylur's GTK Shell bar/modules |
 | eww | `SigmaOS-eww` | Real impl: Elkowars Wacky Widgets system |
+| hyprctl | `SigmaOS-hyprctl` | Real impl: Hyprland compositor control (clients/workspaces/dispatch) |
+| hyprpaper | `SigmaOS-hyprpaper` | Real impl: Hyprland wallpaper daemon per-monitor |
+| hyprshot | `SigmaOS-hyprshot` | Real impl: Hyprland screenshot tool (region/window/format) |
+| nwg-look | `SigmaOS-nwg-look` | Real impl: NWG look theme config (gtk/icon/cursor) |
+| nwg-panel | `SigmaOS-nwg-panel` | Real impl: NWG panel module positions |
+| quickshell | `SigmaOS-quickshell` | Real impl: QML-based Wayland shell loader |
