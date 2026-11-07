@@ -809,3 +809,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | dhclient | `SigmaOS-dhclient` | Real impl: DHCP client (leases/request/renew) |
 | dhcpd | `SigmaOS-dhcpd` | Real impl: DHCP server (pools/leases) |
 | wpa_supplicant | `SigmaOS-wpa_supplicant` | Real impl: WPA supplicant (networks/connect) |
+| lxc | `SigmaOS-lxc` | Real impl: Linux Containers (create/start/stop) |
+| openvz | `SigmaOS-openvz` | Real impl: OpenVZ containers (create/start/stop) |
+| virt-manager | `SigmaOS-virt-manager` | Real impl: libvirt management (domains/connections) |
+| virt-viewer | `SigmaOS-virt-viewer` | Real impl: libvirt viewer (domains/view) |
+| spice | `SigmaOS-spice` | Real impl: SPICE protocol (channels/connect) |
+| vagrant | `SigmaOS-vagrant` | Real impl: dev env automation (machines/up/halt) |
