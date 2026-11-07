@@ -241,3 +241,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | numactl command | `SigmaOS-numactl` | Real impl: NUMA memory/cpu policies (bind/preferred/interleave), 2 tests |
 | ldd command | `SigmaOS-ldd` | Real impl: list dynamic dependencies with verbose/unused modes, 2 tests |
 | getconf command | `SigmaOS-getconf` | Real impl: system configuration values (PAGE_SIZE/CLK_TCK/OPEN_MAX), 2 tests |
+| readelf command | `SigmaOS-readelf` | Real impl: ELF header/section/segment parsing, 2 tests |
+| nm command | `SigmaOS-nm` | Real impl: symbol table listing with type classification, 2 tests |
+| size command | `SigmaOS-size` | Real impl: section size totals (text/data/bss), 2 tests |
+| strip command | `SigmaOS-strip` | Real impl: symbol/debug stripping with keep-symbols, 2 tests |
+| addr2line command | `SigmaOS-addr2line` | Real impl: address to file/line/function resolution, 2 tests |
+| objdump command | `SigmaOS-objdump` | Real impl: object file disassembly with arch/syntax options, 2 tests |
