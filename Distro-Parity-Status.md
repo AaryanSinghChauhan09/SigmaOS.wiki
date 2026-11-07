@@ -325,3 +325,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mkinitcpio command | `SigmaOS-mkinitcpio` | Real impl: Arch-style initramfs with hooks/presets, 2 tests |
 | grub-mkconfig command | `SigmaOS-grub-mkconfig` | Real impl: GRUB config generator from OS entries, 2 tests |
 | update-grub command | `SigmaOS-update-grub` | Real impl: GRUB bootloader update with entry detection, 2 tests |
+| systemctl command | `SigmaOS-systemctl` | Real impl: systemd unit control (start/stop/restart/enable/status) — 2 tests |
+| journalctl command | `SigmaOS-journalctl` | Real impl: systemd journal query with priorities and time filters — 2 tests |
+| loginctl command | `SigmaOS-loginctl` | Real impl: login session/seat management — 2 tests |
+| hostnamectl command | `SigmaOS-hostnamectl` | Real impl: hostname static/pretty/transient config — 2 tests |
+| localectl command | `SigmaOS-localectl` | Real impl: locale and keyboard layout config — 2 tests |
+| timedatectl command | `SigmaOS-timedatectl` | Real impl: time/date/timezone/NTP config — 2 tests |
