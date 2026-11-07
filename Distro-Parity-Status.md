@@ -100,3 +100,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | tr character translation | `SigmaOS-tr` | Real impl: character-by-character translation, deletion, squeeze, complement operations, translation sets, 3 tests |
 | head line prefix | `SigmaOS-head` | Real impl: output first N lines, line/byte count options, head command, 1 test |
 | tail line suffix | `SigmaOS-tail` | Real impl: output last N lines, line/byte count options, follow mode for monitoring, 1 test |
+| wc word count | `SigmaOS-wc` | Real impl: count lines, words, characters, bytes with configurable modes, 2 tests |
+| diff file difference | `SigmaOS-diff` | Real impl: line-by-line comparison, diff changes (added/removed/unchanged), diff options with format, 2 tests |
+| uniq duplicate filter | `SigmaOS-uniq` | Real impl: filter duplicate lines from sorted input, count mode, ignore case option, 2 tests |
