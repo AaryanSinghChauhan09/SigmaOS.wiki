@@ -289,3 +289,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | tcpdump command | `SigmaOS-tcpdump` | Real impl: packet capture/analysis with filters and BPF, 2 tests |
 | socat command | `SigmaOS-socat` | Real impl: multipurpose relay for TCP/UDP/file/exec, 2 tests |
 | ncat command | `SigmaOS-ncat` | Real impl: netcat-compatible networking with SSL/listen modes, 2 tests |
+| telnet command | `SigmaOS-telnet` | Real impl: telnet client with escape/binary/echo modes, 2 tests |
+| scp command | `SigmaOS-scp` | Real impl: secure copy over SSH with recursive/preserve modes, 2 tests |
+| sftp command | `SigmaOS-sftp` | Real impl: secure FTP client with get/put/ls operations, 2 tests |
+| rsync command | `SigmaOS-rsync` | Real impl: fast remote file sync with archive/compress/delete modes, 2 tests |
+| rsh command | `SigmaOS-rsh` | Real impl: remote shell command execution, 2 tests |
+| rlogin command | `SigmaOS-rlogin` | Real impl: remote login with terminal/user options, 2 tests |
