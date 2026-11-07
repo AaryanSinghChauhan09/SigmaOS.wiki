@@ -791,3 +791,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd | `SigmaOS-systemd` | Real impl: system/service manager (units/targets) |
 | sysvinit | `SigmaOS-sysvinit` | Real impl: System V init (services/runlevels) |
 | openrc | `SigmaOS-openrc` | Real impl: OpenRC init (services/runlevels) |
+| ufw | `SigmaOS-ufw` | Real impl: UFW firewall (rules/allow/deny) |
+| firewalld | `SigmaOS-firewalld` | Real impl: firewalld (zones/services/ports) |
+| fail2ban | `SigmaOS-fail2ban` | Real impl: fail2ban (jails/bans/unban) |
+| apparmor | `SigmaOS-apparmor` | Real impl: AppArmor MAC (profiles/rules) |
+| selinux | `SigmaOS-selinux` | Real impl: SELinux (policies/contexts) |
+| clamav | `SigmaOS-clamav` | Real impl: ClamAV (signatures/scans/threats) |
