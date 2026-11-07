@@ -94,3 +94,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rm file removal | `SigmaOS-rm` | Real impl: rm options (recursive, force, verbose, interactive), rm command (multiple paths, options), 1 test |
 | grep pattern search | `SigmaOS-grep` | Real impl: pattern types (fixed/regex/extended), pattern model, match results, highlighter with color scheme, 3 tests |
 | sed stream editor | `SigmaOS-sed` | Real impl: sed commands (substitution/delete/print/quit), substitution with flags, address ranges (line number/regex/last line), sed script, 3 tests |
+| awk text processing | `SigmaOS-awk` | Real impl: pattern-action language, field splitting, pattern matching (begin/end/regex/expression), actions (print/assignment/if-then), records with fields, awk program rules, 4 tests |
+| sort line sorting | `SigmaOS-sort` | Real impl: line sorting (alphabetic/numeric/version), sort order (ascending/descending), unique output, sort keys (string/numeric/month) with field ranges, 3 tests |
+| cut field extraction | `SigmaOS-cut` | Real impl: byte/character/field cutting, delimiter-based field selection, range specification (start/end), cut options with mode, 3 tests |
