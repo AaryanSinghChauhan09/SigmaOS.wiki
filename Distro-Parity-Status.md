@@ -647,3 +647,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | dolphin | `SigmaOS-dolphin` | Real impl: KDE file manager (navigate/bookmarks) |
 | nautilus | `SigmaOS-nautilus` | Real impl: GNOME file manager (navigate/bookmarks) |
 | krusader | `SigmaOS-krusader` | Real impl: KDE file manager (panels/navigate) |
+| file-roller | `SigmaOS-file-roller` | Real impl: GNOME archive manager (archives/create/extract) |
+| engrampa | `SigmaOS-engrampa` | Real impl: MATE archive manager (archives/create/extract) |
+| ark | `SigmaOS-ark` | Real impl: KDE archive manager (archives/create/extract) |
+| peazip | `SigmaOS-peazip` | Real impl: archive manager (archives/create/extract) |
+| p7zip | `SigmaOS-p7zip` | Real impl: 7-Zip CLI (archives/create/extract) |
+| xarchiver | `SigmaOS-xarchiver` | Real impl: GTK archive manager (archives/create/extract) |
