@@ -247,3 +247,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | strip command | `SigmaOS-strip` | Real impl: symbol/debug stripping with keep-symbols, 2 tests |
 | addr2line command | `SigmaOS-addr2line` | Real impl: address to file/line/function resolution, 2 tests |
 | objdump command | `SigmaOS-objdump` | Real impl: object file disassembly with arch/syntax options, 2 tests |
+| ar command | `SigmaOS-ar` | Real impl: archive member management with thin/deterministic modes, 2 tests |
+| ranlib command | `SigmaOS-ranlib` | Real impl: generate archive symbol index, 2 tests |
+| objcopy command | `SigmaOS-objcopy` | Real impl: object file copy/translate with strip/prefix modes, 2 tests |
+| ldconfig command | `SigmaOS-ldconfig` | Real impl: shared library cache management, 2 tests |
+| ld.so model | `SigmaOS-ldso` | Real impl: dynamic linker/loader with audit/trace modes, 2 tests |
+| gprof command | `SigmaOS-gprof` | Real impl: execution profile analysis with flat/call-graph, 2 tests |
