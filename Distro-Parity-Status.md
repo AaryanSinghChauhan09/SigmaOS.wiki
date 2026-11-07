@@ -999,3 +999,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | owncloud-client | `SigmaOS-owncloud-client` | Real impl: cloud sync (remotes/mount) |
 | dropbox | `SigmaOS-dropbox` | Real impl: cloud sync (remotes/mount) |
 | seafile-client | `SigmaOS-seafile-client` | Real impl: cloud sync (remotes/mount) |
+| docker-registry | `SigmaOS-docker-registry` | Real impl: registry (images/push/pull/delete) |
+| ghcr | `SigmaOS-ghcr` | Real impl: registry (images/push/pull) |
+| quay | `SigmaOS-quay` | Real impl: registry (images/push/pull) |
+| harbor | `SigmaOS-harbor` | Real impl: registry (images/push/pull) |
+| gitlab-registry | `SigmaOS-gitlab-registry` | Real impl: registry (images/push/pull) |
+| zot | `SigmaOS-zot` | Real impl: OCI registry (images/push/pull) |
