@@ -785,3 +785,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | nix | `SigmaOS-nix` | Real impl: Nix package manager (packages/generations) |
 | guix | `SigmaOS-guix` | Real impl: GNU Guix package manager (packages/generations) |
 | slackpkg | `SigmaOS-slackpkg` | Real impl: Slackware package tool (packages/install/remove) |
+| grub2 | `SigmaOS-grub2` | Real impl: GRUB bootloader (entries/default/boot) |
+| systemd-boot | `SigmaOS-systemd-boot` | Real impl: UEFI boot manager (entries/default/boot) |
+| refind | `SigmaOS-refind` | Real impl: rEFInd boot manager (entries/icons) |
+| systemd | `SigmaOS-systemd` | Real impl: system/service manager (units/targets) |
+| sysvinit | `SigmaOS-sysvinit` | Real impl: System V init (services/runlevels) |
+| openrc | `SigmaOS-openrc` | Real impl: OpenRC init (services/runlevels) |
