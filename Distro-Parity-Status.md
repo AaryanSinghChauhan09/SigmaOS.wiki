@@ -205,3 +205,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | primes command | `SigmaOS-primes` | Real impl: generate primes with sieve/trial-division modes, 3 tests |
 | expr command | `SigmaOS-expr` | Real impl: integer/string expression evaluator with arithmetic and comparisons, 2 tests |
 | test command | `SigmaOS-test` | Real impl: conditional expression evaluator for shell tests, 2 tests |
+| bc command | `SigmaOS-bc` | Real impl: arbitrary precision calculator with scale/ibase/obase, 2 tests |
+| dc command | `SigmaOS-dc` | Real impl: RPN desk calculator with stack-based execution, 2 tests |
+| units command | `SigmaOS-units` | Real impl: unit conversion with common unit table, 2 tests |
+| timeout command | `SigmaOS-timeout` | Real impl: run command with time limit and kill signals, 2 tests |
+| yes command | `SigmaOS-yes` | Real impl: output string repeatedly with bounded generation, 2 tests |
+| printf command | `SigmaOS-printf` | Real impl: formatted output with escape interpretation, 2 tests |
