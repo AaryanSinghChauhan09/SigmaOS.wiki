@@ -51,6 +51,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Firmware | `SigmaOS-firmware` | Real impl: UEFI tables/protocols, BIOS regions (firmware/NVRAM/ME), firmware volumes (GUID/blocks), TPM (v1.2/v2.0, PCRs), secure boot states, 5 tests |
 | USB stack | `SigmaOS-usb` | Real impl: USB devices/driver, TPM 2.0 implementation (PCR banks, commands, keys), USB formatter, 18 tests |
 
+| systemd-journal | `SigmaOS-journal` | Real impl: journal entries (fields/timestamp/priority), cursors (seqnum/iteration), priority levels (Emergency..Debug), filters (priority/field matching), rotation policies, 5 tests |
+| dmesg | `SigmaOS-dmesg` | Real impl: kernel ring buffer (max_size/fifo), dmesg messages (text/level/facility/flags/timestamp), facility codes (Kernel/User/Mail/Daemon/Auth/etc.), log levels (Emerg..Debug), 4 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
