@@ -833,3 +833,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | numix | `SigmaOS-numix` | Real impl: Numix GTK theme (themes/activate) |
 | vertex-maia | `SigmaOS-vertex-maia` | Real impl: Vertex-Maia theme (themes/activate) |
 | sweet | `SigmaOS-sweet` | Real impl: Sweet GTK theme (themes/activate) |
+| audacity | `SigmaOS-audacity` | Real impl: audio editor (projects/tracks/record) |
+| ardour | `SigmaOS-ardour` | Real impl: DAW (sessions/tracks/buses) |
+| hydrogen | `SigmaOS-hydrogen` | Real impl: drum machine (patterns/steps/play) |
+| lmms | `SigmaOS-lmms` | Real impl: music studio (projects/tracks/bpm) |
+| milkytracker | `SigmaOS-milkytracker` | Real impl: tracker (songs/tracks/play) |
+| rosegarden | `SigmaOS-rosegarden` | Real impl: composition (compositions/tracks/play) |
