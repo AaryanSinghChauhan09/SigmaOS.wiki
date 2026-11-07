@@ -499,3 +499,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | neo4j | `SigmaOS-neo4j` | Real impl: graph database (nodes/relationships/neighbors) |
 | nsq | `SigmaOS-nsq` | Real impl: realtime distributed messaging (topics/poll) |
 | celery | `SigmaOS-celery` | Real impl: distributed task queue (tasks/workers) |
+| sendmail | `SigmaOS-sendmail` | Real impl: mail transfer agent (queue/send) |
+| fetchmail | `SigmaOS-fetchmail` | Real impl: mail retrieval/forwarding (servers) |
+| procmail | `SigmaOS-procmail` | Real impl: mail filtering/LDA (recipes) |
+| spamassassin | `SigmaOS-spamassassin` | Real impl: spam filtering (rules/classify) |
+| clamav | `SigmaOS-clamav` | Real impl: antivirus engine (signatures/scan) |
+| sieve | `SigmaOS-sieve` | Real impl: mail filtering language (rules/match) |
