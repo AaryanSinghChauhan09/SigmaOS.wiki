@@ -59,6 +59,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | Firewall | `SigmaOS-firewall` | Real impl: firewall rules (action/match criteria), rule sets (chains/policy), NAT rules (SNAT/DNAT/masquerade), connection tracking (state), 5 tests |
 | iptables/netfilter | `SigmaOS-iptables` | Real impl: tables (filter/nat/mangle/raw), chains (INPUT/OUTPUT/FORWARD/hooks), targets (accept/drop/reject/log/jump), match criteria (source/dest/protocol/port/interface), 5 tests |
 
+| SSH client/server | `SigmaOS-ssh` | Real impl: SSH keys (Rsa/Ed25519/Ecdsa/Dsa), authentication (password/public-key/keyboard/GSSAPI), sessions (Connecting/Authenticating/Established), channels (Session/DirectTcpip/X11/AgentForwarding), config (host key verification, compression), 5 tests |
+| SFTP protocol | `SigmaOS-sftp` | Real impl: SFTP files (path/mode/handle), directories (entries), file attributes (size/permissions), packets (Init/Version/Open/Close/Read/Write/Opendir/Readdir), handle manager, 5 tests |
+
 ## Known gaps
 
 - `SigmaOS-libc` stub mapped to `SigmaOS-glibc` in consolidation-map v4
