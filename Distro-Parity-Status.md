@@ -223,3 +223,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | finger command | `SigmaOS-finger` | Real impl: user information lookup with plan/project options, 2 tests |
 | talk command | `SigmaOS-talk` | Real impl: establish interactive conversation between users, 2 tests |
 | cal command | `SigmaOS-cal` | Real impl: display calendar with leap-year and month options, 2 tests |
+| stty command | `SigmaOS-stty` | Real impl: terminal line settings with termios model, 2 tests |
+| setterm command | `SigmaOS-setterm` | Real impl: set terminal attributes (colors/font/cursor), 2 tests |
+| tput command | `SigmaOS-tput` | Real impl: query terminfo capabilities with init/set modes, 2 tests |
+| reset command | `SigmaOS-reset` | Real impl: terminal reset with full/soft/hard modes and escape sequences, 2 tests |
+| scriptreplay command | `SigmaOS-scriptreplay` | Real impl: replay recorded terminal sessions with timing, 2 tests |
+| clear command | `SigmaOS-clear` | Real impl: clear terminal screen with termcap/terminfo modes, 2 tests |
