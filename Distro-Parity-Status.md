@@ -1005,3 +1005,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | harbor | `SigmaOS-harbor` | Real impl: registry (images/push/pull) |
 | gitlab-registry | `SigmaOS-gitlab-registry` | Real impl: registry (images/push/pull) |
 | zot | `SigmaOS-zot` | Real impl: OCI registry (images/push/pull) |
+| meson | `SigmaOS-meson` | Real impl: build (targets/build/clean) |
+| bazel | `SigmaOS-bazel` | Real impl: build (targets/build) |
+| buck | `SigmaOS-buck` | Real impl: build (targets/build) |
+| scons | `SigmaOS-scons` | Real impl: build (targets/build) |
+| qmake | `SigmaOS-qmake` | Real impl: Qt build (targets/build) |
+| premake | `SigmaOS-premake` | Real impl: build gen (targets/build) |
