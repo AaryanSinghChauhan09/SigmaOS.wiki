@@ -671,3 +671,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | vnc | `SigmaOS-vnc` | Real impl: VNC server/client (sessions/connect) |
 | teamviewer | `SigmaOS-teamviewer` | Real impl: remote desktop (sessions/connect) |
 | xrdp | `SigmaOS-xrdp` | Real impl: RDP server (sessions/accept) |
+| gnome-terminal | `SigmaOS-gnome-terminal` | Real impl: GNOME terminal emulator (profiles/tabs) |
+| konsole | `SigmaOS-konsole` | Real impl: KDE terminal emulator (profiles/tabs) |
+| alacritty | `SigmaOS-alacritty` | Real impl: GPU terminal (configs/sessions) |
+| kitty | `SigmaOS-kitty` | Real impl: GPU terminal (configs/windows) |
+| wezterm | `SigmaOS-wezterm` | Real impl: GPU terminal (configs/panes) |
+| foot | `SigmaOS-foot` | Real impl: Wayland terminal (configs/windows) |
