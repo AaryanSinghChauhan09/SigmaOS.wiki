@@ -469,3 +469,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | argocd | `SigmaOS-argocd` | Real impl: GitOps CD for Kubernetes (apps/sync) |
 | flux | `SigmaOS-flux` | Real impl: GitOps toolkit (sources/kustomizations) |
 | istio | `SigmaOS-istio` | Real impl: service mesh (services/virtual services/destination rules) |
+| nginx | `SigmaOS-nginx` | Real impl: web server/reverse proxy (servers/locations/ssl) |
+| caddy | `SigmaOS-caddy` | Real impl: automatic HTTPS web server (sites/tls) |
+| traefik | `SigmaOS-traefik` | Real impl: cloud-native reverse proxy (routers/services) |
+| haproxy | `SigmaOS-haproxy` | Real impl: TCP/HTTP load balancer (frontends/backends) |
+| envoy | `SigmaOS-envoy` | Real impl: cloud-native proxy/service mesh data plane |
+| dnsmasq | `SigmaOS-dnsmasq` | Real impl: lightweight DNS/DHCP server (ranges/hosts) |
