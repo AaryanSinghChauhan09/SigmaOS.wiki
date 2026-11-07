@@ -451,3 +451,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | docker-compose | `SigmaOS-docker-compose` | Real impl: multi-container orchestration (services/up/down) |
 | kubectl | `SigmaOS-kubectl` | Real impl: Kubernetes CLI (get/list/delete resources) |
 | helm | `SigmaOS-helm` | Real impl: Kubernetes package manager (install/uninstall releases) |
+| terraform | `SigmaOS-terraform` | Real impl: infrastructure-as-code (plan/apply/destroy resources) |
+| ansible | `SigmaOS-ansible` | Real impl: config management (hosts/playbooks/adhoc) |
+| minikube | `SigmaOS-minikube` | Real impl: local Kubernetes cluster (start/stop/status) |
+| kind | `SigmaOS-kind` | Real impl: Kubernetes-in-Docker clusters (create/delete) |
+| k3s | `SigmaOS-k3s` | Real impl: lightweight Kubernetes distribution (server/agent) |
+| prometheus | `SigmaOS-prometheus` | Real impl: metrics collection/alerting (ingest/query/rules) |
