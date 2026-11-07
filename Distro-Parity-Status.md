@@ -171,3 +171,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | split command | `SigmaOS-split` | Real impl: split files into pieces with split modes, 2 tests |
 | join command | `SigmaOS-join` | Real impl: join lines from files based on common field with join modes, 2 tests |
 | paste command | `SigmaOS-paste` | Real impl: merge lines from files with delimiter modes, 2 tests |
+| more command | `SigmaOS-more` | Real impl: page through files with scroll modes and search, 2 tests |
+| less command | `SigmaOS-less` | Real impl: view files with navigation and search, 2 tests |
+| nl command | `SigmaOS-nl` | Real impl: number lines with styles and formatting options, 2 tests |
+| od command | `SigmaOS-od` | Real impl: dump files in octal/hex/decimal formats with options, 2 tests |
