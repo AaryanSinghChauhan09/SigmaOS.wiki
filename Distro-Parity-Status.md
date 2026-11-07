@@ -1057,3 +1057,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | volume-control | `SigmaOS-volume-control` | Real impl: volume mixer (set/up/down/mute) |
 | brightness-control | `SigmaOS-brightness-control` | Real impl: brightness (set/up/down) |
 | power-menu | `SigmaOS-power-menu` | Real impl: power actions (actions/execute) |
+| workspaces | `SigmaOS-workspaces` | Real impl: workspace manager (workspaces/activate) |
+| virtual-desktops | `SigmaOS-virtual-desktops` | Real impl: virtual desktops (desktops/windows) |
+| layout-engine | `SigmaOS-layout-engine` | Real impl: layout engine (layouts/apply) |
+| workspace-switcher | `SigmaOS-workspace-switcher` | Real impl: workspace switching (next/prev/goto) |
+| window-tiler | `SigmaOS-window-tiler` | Real impl: window tiling (windows/tile) |
+| window-snapper | `SigmaOS-window-snapper` | Real impl: window snapping (snap/unsnap) |
