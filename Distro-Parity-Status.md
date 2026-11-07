@@ -623,3 +623,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | openconnect | `SigmaOS-openconnect` | Real impl: AnyConnect/Cisco VPN (servers/connect) |
 | strongswan | `SigmaOS-strongswan` | Real impl: IPsec VPN (connections/up/down) |
 | libreswan | `SigmaOS-libreswan` | Real impl: IPsec VPN fork (connections/up/down) |
+| transmission | `SigmaOS-transmission` | Real impl: BitTorrent client (torrents/start/pause) |
+| qbittorrent | `SigmaOS-qbittorrent` | Real impl: BitTorrent client (torrents/start/pause) |
+| deluge | `SigmaOS-deluge` | Real impl: BitTorrent client (torrents/start/pause) |
+| rtorrent | `SigmaOS-rtorrent` | Real impl: terminal BitTorrent client (torrents/start/pause) |
+| aria2 | `SigmaOS-aria2` | Real impl: download utility (downloads/start) |
+| tixati | `SigmaOS-tixati` | Real impl: BitTorrent client (torrents/start/pause) |
