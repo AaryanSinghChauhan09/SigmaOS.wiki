@@ -88,3 +88,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | screen subsystem | `SigmaOS-screen` | Real impl: screen recorder (config/format/fps/region/audio/cursor, state machine, start/pause/resume/stop), screenshot tool (mode/format/cursor/border/timestamp, auto-filename), 8 tests |
 | du disk usage | `SigmaOS-du` | Real impl: du entry (path/type/size/blocks), du calculator (block size, size calculation, recursive), human formatter (bytes/KB/MB/GB, auto-scaling), 3 tests |
 | df disk free space | `SigmaOS-df` | Real impl: filesystem (device/fs type/stats: total/used/available bytes, total/used inodes), mount point (device/mount dir/fs type/options), mount table, df formatter (human-readable/bytes/inodes), 3 tests |
+| mkdir directory creation | `SigmaOS-mkdir` | Real impl: mkdir options (create parents, verbose, mode default 0o755), mkdir command (path with options), 1 test |
+| mv file move/rename | `SigmaOS-mv` | Real impl: mv options (force, verbose, interactive), mv command (source/destination/options), 1 test |
+| cp file copy | `SigmaOS-cp` | Real impl: cp options (recursive, preserve, verbose, force), cp command (source/destination/options), 1 test |
