@@ -373,3 +373,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-nspawn | `SigmaOS-systemd-nspawn` | Real impl: lightweight container manager |
 | systemd-oomd | `SigmaOS-systemd-oomd` | Real impl: PSI-based OOM kill decisions |
 | systemd-resolve | `SigmaOS-systemd-resolve` | Real impl: DNS resolution cache |
+| coredumpctl | `SigmaOS-coredumpctl` | Real impl: coredump list/info/gdb command generation |
+| systemd-coredump | `SigmaOS-systemd-coredump` | Real impl: coredump capture handler with size limits |
+| systemd-escape | `SigmaOS-systemd-escape` | Real impl: unit-name string escaping/unescaping (\xNN) |
+| systemd-delta | `SigmaOS-systemd-delta` | Real impl: unit file override detection |
+| systemd-socket-activate | `SigmaOS-systemd-socket-activate` | Real impl: socket unit activation model |
+| systemd-path | `SigmaOS-systemd-path` | Real impl: path-based unit activation watches |
