@@ -605,3 +605,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | vivaldi | `SigmaOS-vivaldi` | Real impl: web browser (tabs/pin) |
 | epiphany | `SigmaOS-epiphany` | Real impl: GNOME Web browser (tabs) |
 | qutebrowser | `SigmaOS-qutebrowser` | Real impl: keyboard-driven browser (tabs/navigate) |
+| thunderbird | `SigmaOS-thunderbird` | Real impl: email client (accounts/messages) |
+| evolution | `SigmaOS-evolution` | Real impl: GNOME email/calendar (accounts/messages) |
+| geary | `SigmaOS-geary` | Real impl: simple GNOME email client (accounts/messages) |
+| mutt | `SigmaOS-mutt` | Real impl: terminal email client (mailboxes/messages) |
+| alpine | `SigmaOS-alpine` | Real impl: text-based email client (mailboxes/messages) |
+| neomutt | `SigmaOS-neomutt` | Real impl: terminal email client fork (mailboxes/messages) |
