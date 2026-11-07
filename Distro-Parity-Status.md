@@ -110,3 +110,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | locate file database | `SigmaOS-locate` | Real impl: search file database for paths by pattern with case modes, 2 tests |
 | basename path | `SigmaOS-basename` | Real impl: extract base name from paths with suffix stripping, 2 tests |
 | dirname path | `SigmaOS-dirname` | Real impl: extract directory name from paths with trailing slash handling, 2 tests |
+| sha256sum checksum | `SigmaOS-sha256sum` | Real impl: compute SHA-256 checksums with binary/tag options, 2 tests |
+| md5sum checksum | `SigmaOS-md5sum` | Real impl: compute MD5 checksums with binary/tag options, 2 tests |
+| base64 codec | `SigmaOS-base64` | Real impl: base64 encoding/decoding with wrap mode and ignore garbage, 2 tests |
+| tar archive | `SigmaOS-tar` | Real impl: create/extract tar archives with compression modes, 2 tests |
