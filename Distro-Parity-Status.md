@@ -144,3 +144,8 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | unalias command | `SigmaOS-unalias` | Real impl: remove shell aliases with single/all modes, 2 tests |
 | history command | `SigmaOS-history` | Real impl: command history management with max size and formats, 2 tests |
 | export command | `SigmaOS-export` | Real impl: export environment variables with persistence options, 2 tests |
+| jobs command | `SigmaOS-jobs` | Real impl: list active jobs with display format options, 2 tests |
+| fg command | `SigmaOS-fg` | Real impl: bring background job to foreground with target modes, 2 tests |
+| bg command | `SigmaOS-bg` | Real impl: send job to background with continue option, 2 tests |
+| disown command | `SigmaOS-disown` | Real impl: remove jobs from shell job table with remove modes, 2 tests |
+| wait command | `SigmaOS-wait` | Real impl: wait for process completion with wait modes, 2 tests |
