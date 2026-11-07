@@ -427,3 +427,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | nwg-look | `SigmaOS-nwg-look` | Real impl: NWG look theme config (gtk/icon/cursor) |
 | nwg-panel | `SigmaOS-nwg-panel` | Real impl: NWG panel module positions |
 | quickshell | `SigmaOS-quickshell` | Real impl: QML-based Wayland shell loader |
+| gsettings | `SigmaOS-gsettings` | Real impl: GNOME GSettings schema/key get/set/reset |
+| dconf | `SigmaOS-dconf` | Real impl: low-level GNOME config database |
+| kreadconfig5 | `SigmaOS-kreadconfig5` | Real impl: read KDE config files by group/key |
+| kwriteconfig5 | `SigmaOS-kwriteconfig5` | Real impl: write/delete KDE config entries |
+| kdialog | `SigmaOS-kdialog` | Real impl: KDE dialog boxes (yesno/msgbox/inputbox/progress) |
+| konsole | `SigmaOS-konsole` | Real impl: KDE terminal profile management |
