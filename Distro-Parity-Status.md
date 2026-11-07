@@ -743,3 +743,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | btop | `SigmaOS-btop` | Real impl: resource monitor (processes/sort) |
 | glances | `SigmaOS-glances` | Real impl: system monitoring (processes/sort) |
 | conky | `SigmaOS-conky` | Real impl: light system monitor (metrics/processes) |
+| starship | `SigmaOS-starship` | Real impl: cross-shell prompt (modules/toggle) |
+| oh-my-zsh | `SigmaOS-oh-my-zsh` | Real impl: zsh framework (plugins/theme) |
+| powerlevel10k | `SigmaOS-powerlevel10k` | Real impl: zsh theme (segments/toggle) |
+| bash-it | `SigmaOS-bash-it` | Real impl: bash framework (plugins/aliases) |
+| liquidprompt | `SigmaOS-liquidprompt` | Real impl: adaptive bash prompt (features) |
+| zsh-autosuggestions | `SigmaOS-zsh-autosuggestions` | Real impl: fish-like suggestions (history/suggest) |
