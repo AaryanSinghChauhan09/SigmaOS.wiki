@@ -1081,3 +1081,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | restic-client | `SigmaOS-restic-client` | Real impl: backup client (snapshots/restore) |
 | postman-alternative | `SigmaOS-postman-alternative` | Real impl: API testing (collections/requests) |
 | swagger-client | `SigmaOS-swagger-client` | Real impl: OpenAPI client (endpoints/call) |
+| pgadmin | `SigmaOS-pgadmin` | Real impl: PostgreSQL GUI (connections/queries) |
+| mysql-workbench | `SigmaOS-mysql-workbench` | Real impl: MySQL GUI (connections/queries) |
+| dbeaver | `SigmaOS-dbeaver` | Real impl: universal DB tool (connections/queries) |
+| redis-client | `SigmaOS-redis-client` | Real impl: Redis client (connections/queries) |
+| mongodb-compass | `SigmaOS-mongodb-compass` | Real impl: MongoDB GUI (connections/queries) |
+| sqlite-browser | `SigmaOS-sqlite-browser` | Real impl: SQLite GUI (connections/queries) |
