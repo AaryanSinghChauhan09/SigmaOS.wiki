@@ -1074,3 +1074,6 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | lock-screen | `SigmaOS-lock-screen` | Real impl: lock screen (lock/unlock) |
 | screensaver | `SigmaOS-screensaver` | Real impl: screensaver (activate/deactivate) |
 | idle | `SigmaOS-idle` | Real impl: idle manager (timeouts/idle) |
+| system-monitor-enhanced | `SigmaOS-system-monitor-enhanced` | Real impl: enhanced monitor (metrics/update) |
+| process-tree | `SigmaOS-process-tree` | Real impl: process tree (processes/tree) |
+| network-activity-monitor | `SigmaOS-network-activity-monitor` | Real impl: network activity (connections/update) |
