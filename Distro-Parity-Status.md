@@ -529,3 +529,25 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | brlcad | `SigmaOS-brlcad` | Real impl: constructive solid geometry (primitives) |
 | qgis | `SigmaOS-qgis` | Real impl: GIS/mapping (layers/features) |
 | grass | `SigmaOS-grass` | Real impl: geographic analysis (mapsets/regions) |
+
+## Newly Integrated Subsystems (Parity Depth & Distro Inspirations)
+
+| Area | Repo | Status & Test Evidence |
+|---|---|---|
+| MS Excel Interoperability | `SigmaOS-data-science-tools-ms-excel` | Real impl: OpenXML/XLSX parser, formula evaluation, cell coordinate mapping, workbook streams; AAA unit tests passing |
+| MS Data Science Ecosystem | `SigmaOS-data-science-tools-ms` | Real impl: OpenXML connectors, Azure ML bridge, PowerBI dataset models, endpoint supervisor; AAA unit tests passing |
+| Mint IPTV Player | `SigmaOS-hypnotix` | Real impl: M3U parsing, channel management, streaming player lifecycle; AAA unit tests passing |
+| Mint Image Viewer | `SigmaOS-xviewer` | Real impl: Xviewer image inspection, EXIF metadata, viewport zoom engine; AAA unit tests passing |
+| Mint Photo Organizer | `SigmaOS-pix` | Real impl: Pix photo library, tagging engine, metadata catalog; AAA unit tests passing |
+| Mint Slick Greeter | `SigmaOS-slick-greeter` | Real impl: Display manager greeter, session selector, PAM bridge, secure defaults; AAA unit tests passing |
+| Mint Application Menu | `SigmaOS-mintmenu` | Real impl: MintMenu launcher, category browser, instant index search; AAA unit tests passing |
+| Mint System Reports | `SigmaOS-mintreport` | Real impl: System diagnostic engine, crash reporting, severity auditing; AAA unit tests passing |
+| Mint Batch Renamer | `SigmaOS-bulky` | Real impl: Bulky batch renamer, regex substitutions, plan generator; AAA unit tests passing |
+| Omarchy Desktop Shell | `SigmaOS-omarchy-desktop` | Real impl: Modern tiling workspace manager, Wayland compositor glue; AAA unit tests passing |
+| Omarchy Theme System | `SigmaOS-omarchy-theme` | Real impl: GTK/Qt colour tokens, nord dark palettes, visual style adapter; AAA unit tests passing |
+| Omarchy Control Center | `SigmaOS-omarchy-control-center` | Real impl: Unified hardware settings, power profiles (Performance/Balanced/PowerSaver); AAA unit tests passing |
+| Omarchy System Installer | `SigmaOS-omarchy-installer` | Real impl: Declarative partitioner, root filesystem validator, profile engine; AAA unit tests passing |
+| Omarchy Core Runtime | `SigmaOS-omarchy-core` | Real impl: Minimal runtime daemon, system IPC, thread-safe lifecycle; AAA unit tests passing |
+| Omarchy Configuration | `SigmaOS-omarchy-config` | Real impl: Declarative configuration parser, schema validation, key-value store; AAA unit tests passing |
+| Omarchy Power Tweaks | `SigmaOS-omarchy-tweaks` | Real impl: Advanced desktop customizations, font rendering adjustments; AAA unit tests passing |
+| Arch Rebuild Detector | `SigmaOS-rebuild-detector` | Real impl: SONAME dependency checker, broken dynamic link detection, ELF ABI verifier; AAA unit tests passing |

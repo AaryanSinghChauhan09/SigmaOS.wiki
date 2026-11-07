@@ -267,3 +267,44 @@ svntogit-packages, arch-repro-status, arch-historical-archive,
 arch-release-promotion, archmanweb, releng, dbscripts, repod, archivetools,
 rebuilderd-website, archbbs, tu-bylaws, conf-archlinux-org, sandcrawler,
 state, pyalpm, alpm-rs, pytest-pacman, linux.
+
+## Linux Mint & Omarchy–Inspired Subsystems (added 2026-11-07)
+
+Component repositories created, verified, and integrated following pristine source standards, AAA testing, and zero documentation files on main:
+
+- **Linux Mint Subsystems**:
+  - `SigmaOS-hypnotix`: Streaming IPTV player and M3U playlist engine
+  - `SigmaOS-xviewer`: Fast image viewer, EXIF inspection, and viewport zoom
+  - `SigmaOS-pix`: Photo collection organizer and tag catalog
+  - `SigmaOS-slick-greeter`: LightDM display manager greeter with secure PAM authentication
+  - `SigmaOS-mintmenu`: Advanced category-indexed application launcher
+  - `SigmaOS-mintreport`: Automated system diagnostic engine and hardware crash auditor
+  - `SigmaOS-bulky`: Batch file renamer with regular expression substitution planning
+- **Omarchy Subsystems**:
+  - `SigmaOS-omarchy-desktop`: Modern dynamic tiling workspace manager and Wayland compositor glue
+  - `SigmaOS-omarchy-theme`: Unified design tokens, GTK/Qt colour adapters, and Nord Dark palette
+  - `SigmaOS-omarchy-control-center`: Hardware management and power profile governor (Performance/Balanced/PowerSaver)
+  - `SigmaOS-omarchy-installer`: Declarative disk partitioner and filesystem validator
+  - `SigmaOS-omarchy-core`: Minimal runtime daemon and thread-safe system IPC
+  - `SigmaOS-omarchy-config`: Declarative configuration parser and schema validator
+  - `SigmaOS-omarchy-tweaks`: Advanced font rendering adjustments and desktop customization
+- **Arch Parity**:
+  - `SigmaOS-rebuild-detector`: Dynamic linkage scanner and SONAME ABI breakage detector
+
+## Data Science Tools Architecture (added 2026-11-07)
+
+- `SigmaOS-data-science-tools-ms-excel`: Native XLSX parsing, cell formulas, coordinate grids, and zero-copy tabular streams
+- `SigmaOS-data-science-tools-ms`: Enterprise OpenXML connectors, Azure ML runtime bridge, and PowerBI tabular models
+- Detailed design and architecture: see [[Data-Science-Tools]]
+
+## Wiki Master Index & Consolidated Documentation
+
+All architecture policies, specifications, and plans are consolidated within this GitHub Wiki:
+- [[Principles]]: Definitive reference for all 103+ software engineering and design principles
+- [[Architecture]]: Multi-tier microkernel and component isolation architecture
+- [[Components-Catalog]]: Complete directory of all SigmaOS repositories and contracts
+- [[Distro-Parity-Status]]: Cross-distro parity verification vs Arch, Mint, Debian, and Omarchy
+- [[Tri-Distro-Superiority-Architecture]]: Comprehensive synthesis of Arch, Mint, and Debian paradigms
+- [[Data-Science-Tools]]: Tabular compute, Excel OpenXML, and analytics strategy
+- [[Craft-Creative-Tools-Strategy]]: Creative suite architecture (3D, Vector, Sound, Word, CAD, Animation)
+- [[BetterOffice-and-RDBMS-Strategy]]: Office suite and enterprise relational database engines
