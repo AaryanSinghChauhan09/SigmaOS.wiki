@@ -1077,3 +1077,7 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | system-monitor-enhanced | `SigmaOS-system-monitor-enhanced` | Real impl: enhanced monitor (metrics/update) |
 | process-tree | `SigmaOS-process-tree` | Real impl: process tree (processes/tree) |
 | network-activity-monitor | `SigmaOS-network-activity-monitor` | Real impl: network activity (connections/update) |
+| httpie | `SigmaOS-httpie` | Real impl: CLI HTTP client (requests/history) |
+| restic-client | `SigmaOS-restic-client` | Real impl: backup client (snapshots/restore) |
+| postman-alternative | `SigmaOS-postman-alternative` | Real impl: API testing (collections/requests) |
+| swagger-client | `SigmaOS-swagger-client` | Real impl: OpenAPI client (endpoints/call) |
