@@ -1135,3 +1135,7 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | helix | `SigmaOS-helix` | Real impl: modal editor (buffers/write/save) |
 | kakoune | `SigmaOS-kakoune` | Real impl: modal editor (buffers/write) |
 | neovim-vscode-sublime | `SigmaOS-neovim-vscode-sublime` | Real impl: modern editors (buffers/save) |
+| hyprland | `SigmaOS-hyprland` | Real impl: Wayland compositor (workspaces/windows) |
+| libadwaita | `SigmaOS-libadwaita` | Real impl: GNOME 4+ UI lib (widgets) |
+| wayland-protocols | `SigmaOS-wayland-protocols` | Real impl: Wayland protocols (protocols/get) |
+| flatpak-spawn | `SigmaOS-flatpak-spawn` | Real impl: Flatpak spawning (apps/spawn/kill) |
