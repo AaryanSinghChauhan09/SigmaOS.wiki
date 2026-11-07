@@ -391,3 +391,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | xwininfo | `SigmaOS-xwininfo` | Real impl: X window geometry/class/map-state info |
 | xprop | `SigmaOS-xprop` | Real impl: X window property get/set/list |
 | xauth | `SigmaOS-xauth` | Real impl: X authority file entry management |
+| xlsclients | `SigmaOS-xlsclients` | Real impl: list X client applications |
+| xlsfonts | `SigmaOS-xlsfonts` | Real impl: list X server fonts by family |
+| xfd | `SigmaOS-xfd` | Real impl: display font glyph bitmaps |
+| xmessage | `SigmaOS-xmessage` | Real impl: message/confirm dialog boxes |
+| xclipboard | `SigmaOS-xclipboard` | Real impl: X clipboard manager with history |
+| xev | `SigmaOS-xev` | Real impl: X event viewer with type filter |
