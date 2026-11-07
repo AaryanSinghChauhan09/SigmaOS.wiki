@@ -319,3 +319,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rmmod command | `SigmaOS-rmmod` | Real impl: remove kernel module with wait/verbose, 2 tests |
 | lsmod command | `SigmaOS-lsmod` | Real impl: list loaded kernel modules with deps/users, 2 tests |
 | depmod command | `SigmaOS-depmod` | Real impl: generate module dependency files, 2 tests |
+| kmod command | `SigmaOS-kmod` | Real impl: unified kernel module load/unload/list, 2 tests |
+| dkms command | `SigmaOS-dkms` | Real impl: Dynamic Kernel Module Support for multiple kernels, 2 tests |
+| dracut command | `SigmaOS-dracut` | Real impl: initramfs generator with modules/drivers config, 2 tests |
+| mkinitcpio command | `SigmaOS-mkinitcpio` | Real impl: Arch-style initramfs with hooks/presets, 2 tests |
+| grub-mkconfig command | `SigmaOS-grub-mkconfig` | Real impl: GRUB config generator from OS entries, 2 tests |
+| update-grub command | `SigmaOS-update-grub` | Real impl: GRUB bootloader update with entry detection, 2 tests |
