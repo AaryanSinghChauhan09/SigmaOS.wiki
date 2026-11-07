@@ -523,3 +523,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | avidemux | `SigmaOS-avidemux` | Real impl: video editor (jobs/streams) |
 | melt | `SigmaOS-melt` | Real impl: MLT multimedia framework (producers/consumers) |
 | blender | `SigmaOS-blender` | Real impl: 3D creation suite (objects/scenes/render) |
+| freecad | `SigmaOS-freecad` | Real impl: parametric 3D CAD (bodies/parts/export) |
+| librecad | `SigmaOS-librecad` | Real impl: 2D CAD (layers/entities) |
+| openscad | `SigmaOS-openscad` | Real impl: scriptable 3D CAD (modules/render) |
+| brlcad | `SigmaOS-brlcad` | Real impl: constructive solid geometry (primitives) |
+| qgis | `SigmaOS-qgis` | Real impl: GIS/mapping (layers/features) |
+| grass | `SigmaOS-grass` | Real impl: geographic analysis (mapsets/regions) |
