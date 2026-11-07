@@ -517,3 +517,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | audacity | `SigmaOS-audacity` | Real impl: audio editor (tracks/select/export) |
 | kdenlive | `SigmaOS-kdenlive` | Real impl: KDE video editor (tracks/clips/render) |
 | shotcut | `SigmaOS-shotcut` | Real impl: video editor (tracks/clips/export) |
+| openshot | `SigmaOS-openshot` | Real impl: video editor (tracks/clips/export) |
+| pitivi | `SigmaOS-pitivi` | Real impl: GNOME video editor (tracks/clips/render) |
+| arctime | `SigmaOS-arctime` | Real impl: 3D animation/keyframe editor |
+| avidemux | `SigmaOS-avidemux` | Real impl: video editor (jobs/streams) |
+| melt | `SigmaOS-melt` | Real impl: MLT multimedia framework (producers/consumers) |
+| blender | `SigmaOS-blender` | Real impl: 3D creation suite (objects/scenes/render) |
