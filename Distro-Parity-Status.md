@@ -385,3 +385,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | systemd-sysext | `SigmaOS-systemd-sysext` | Real impl: system extension image merge/unmerge |
 | systemd-confext | `SigmaOS-systemd-confext` | Real impl: /etc extension image merge/unmerge |
 | systemd-portabled | `SigmaOS-systemd-portabled` | Real impl: portable service attach/start/stop |
+| xrandr | `SigmaOS-xrandr` | Real impl: X RandR display/output mode config |
+| xset | `SigmaOS-xset` | Real impl: X server prefs (bell/mouse/dpms/blank) |
+| xdpyinfo | `SigmaOS-xdpyinfo` | Real impl: X server display info and extensions |
+| xwininfo | `SigmaOS-xwininfo` | Real impl: X window geometry/class/map-state info |
+| xprop | `SigmaOS-xprop` | Real impl: X window property get/set/list |
+| xauth | `SigmaOS-xauth` | Real impl: X authority file entry management |
