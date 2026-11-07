@@ -843,3 +843,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 ## GitHub Sync Status
 - Remote repos created+pushed this session: ~2,442 (GitHub repo-creation rate limit hit twice; ~340 remaining queued for retry in `/tmp/still_missing.txt` on the build host)
 - Wiki: this page tracks parity; see repo list under `AaryanSinghChauhan09`
+| gimp | `SigmaOS-gimp` | Real impl: image editor (images/layers/save) |
+| krita | `SigmaOS-krita` | Real impl: digital painting (images/layers) |
+| inkscape | `SigmaOS-inkscape` | Real impl: vector graphics (images/layers) |
+| darktable | `SigmaOS-darktable` | Real impl: RAW photo workflow (images/layers) |
+| rawtherapee | `SigmaOS-rawtherapee` | Real impl: RAW developer (images/layers) |
+| shotwell | `SigmaOS-shotwell` | Real impl: photo manager (images/layers) |
