@@ -481,3 +481,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mongodb | `SigmaOS-mongodb` | Real impl: document database (collections/documents) |
 | elasticsearch | `SigmaOS-elasticsearch` | Real impl: distributed search engine (indices/search) |
 | influxdb | `SigmaOS-influxdb` | Real impl: time-series database (points/query) |
+| rabbitmq | `SigmaOS-rabbitmq` | Real impl: AMQP message broker (queues/exchanges/publish/consume) |
+| kafka | `SigmaOS-kafka` | Real impl: distributed event streaming (topics/produce/consume) |
+| etcd | `SigmaOS-etcd` | Real impl: distributed key-value store (put/get/lease) |
+| zookeeper | `SigmaOS-zookeeper` | Real impl: distributed coordination (znodes/ephemeral/sequence) |
+| nats | `SigmaOS-nats` | Real impl: cloud-native messaging (subjects/pub/sub) |
+| memcached | `SigmaOS-memcached` | Real impl: distributed memory object caching (set/get) |
