@@ -1144,3 +1144,8 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | gsd-media-keys | `SigmaOS-gsd-media-keys` | Real impl: media keys (services) |
 | gnome-keyring | `SigmaOS-gnome-keyring` | Real impl: password storage (services) |
 | kwallet | `SigmaOS-kwallet` | Real impl: KDE wallet (services) |
+| mutter | `SigmaOS-mutter` | Real impl: Wayland compositor (surfaces) |
+| mutter-wayland | `SigmaOS-mutter-wayland` | Real impl: Wayland mutter (surfaces) |
+| gtk-layer-shell | `SigmaOS-gtk-layer-shell` | Real impl: GTK layer shell (surfaces) |
+| layer-shell-sway | `SigmaOS-layer-shell-sway` | Real impl: Sway layer shell (surfaces) |
+| idle-inhibit | `SigmaOS-idle-inhibit` | Real impl: idle inhibitor (surfaces) |
