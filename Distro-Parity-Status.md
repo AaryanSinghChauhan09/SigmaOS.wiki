@@ -445,3 +445,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | buildah | `SigmaOS-buildah` | Real impl: daemonless image builder (from/commit/images/containers) |
 | lxc | `SigmaOS-lxc` | Real impl: Linux Containers (create/start/stop/list) |
 | lxd | `SigmaOS-lxd` | Real impl: system container/VM manager (launch/stop/list) |
+| incus | `SigmaOS-incus` | Real impl: system container/VM manager (LXD fork, launch/delete) |
+| vagrant | `SigmaOS-vagrant` | Real impl: VM provisioning with boxes/machines (up/halt/destroy) |
+| virtualbox | `SigmaOS-virtualbox` | Real impl: Oracle VirtualBox VM management (create/start/delete) |
+| docker-compose | `SigmaOS-docker-compose` | Real impl: multi-container orchestration (services/up/down) |
+| kubectl | `SigmaOS-kubectl` | Real impl: Kubernetes CLI (get/list/delete resources) |
+| helm | `SigmaOS-helm` | Real impl: Kubernetes package manager (install/uninstall releases) |
