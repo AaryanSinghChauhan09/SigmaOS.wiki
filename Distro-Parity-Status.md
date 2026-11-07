@@ -1108,3 +1108,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | frequency-scaling | `SigmaOS-frequency-scaling` | Real impl: CPU freq control (min/max/governor) |
 | rpm | `SigmaOS-rpm` | Real impl: RPM package manager (packages/install/remove) |
 | appimage-toolbox | `SigmaOS-appimage-toolbox` | Real impl: AppImage manager (appimages/integrate) |
+| mount | `SigmaOS-mount` | Real impl: mount filesystems (mounts) |
+| umount | `SigmaOS-umount` | Real impl: unmount filesystems (mounts) |
+| fsck | `SigmaOS-fsck` | Real impl: filesystem check (fs/check) |
+| mkfs | `SigmaOS-mkfs` | Real impl: filesystem creation (fs/create) |
+| cryptsetup | `SigmaOS-cryptsetup` | Real impl: encryption setup (devices/open) |
+| luks | `SigmaOS-luks` | Real impl: LUKS encryption (keys/add) |
