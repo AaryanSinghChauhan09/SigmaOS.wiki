@@ -593,3 +593,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gthumb | `SigmaOS-gthumb` | Real impl: GNOME image viewer/editor (view/edit) |
 | pinta | `SigmaOS-pinta` | Real impl: simple image editor (layers/save) |
 | krita | `SigmaOS-krita` | Real impl: digital painting (documents/layers) |
+| prusa-slicer | `SigmaOS-prusa-slicer` | Real impl: 3D print slicer (models/jobs) |
+| cura | `SigmaOS-cura` | Real impl: Ultimaker Cura slicer (models/jobs) |
+| kicad | `SigmaOS-kicad` | Real impl: PCB design (boards/components/traces) |
+| ngspice | `SigmaOS-ngspice` | Real impl: SPICE circuit simulator (components/simulations) |
+| qucs | `SigmaOS-qucs` | Real impl: circuit simulator (schematics/components) |
+| geda | `SigmaOS-geda` | Real impl: EDA (symbols/footprints) |
