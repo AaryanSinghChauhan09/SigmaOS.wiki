@@ -103,3 +103,6 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | wc word count | `SigmaOS-wc` | Real impl: count lines, words, characters, bytes with configurable modes, 2 tests |
 | diff file difference | `SigmaOS-diff` | Real impl: line-by-line comparison, diff changes (added/removed/unchanged), diff options with format, 2 tests |
 | uniq duplicate filter | `SigmaOS-uniq` | Real impl: filter duplicate lines from sorted input, count mode, ignore case option, 2 tests |
+| find file search | `SigmaOS-find` | Real impl: search for files by name, type, size, recursive options, 2 tests |
+| xargs argument builder | `SigmaOS-xargs` | Real impl: build command lines from standard input with argument limits, 2 tests |
+| tee stream tee | `SigmaOS-tee` | Real impl: read from stdin and write to stdout and files with append mode, 2 tests |
