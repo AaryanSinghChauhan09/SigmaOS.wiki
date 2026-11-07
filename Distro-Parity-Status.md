@@ -797,3 +797,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | apparmor | `SigmaOS-apparmor` | Real impl: AppArmor MAC (profiles/rules) |
 | selinux | `SigmaOS-selinux` | Real impl: SELinux (policies/contexts) |
 | clamav | `SigmaOS-clamav` | Real impl: ClamAV (signatures/scans/threats) |
+| dkms | `SigmaOS-dkms` | Real impl: Dynamic Kernel Module Support (build/install) |
+| akmod | `SigmaOS-akmod` | Real impl: automatic kernel module build (build/install) |
+| depmod | `SigmaOS-depmod` | Real impl: module deps generator (deps/aliases) |
+| modinfo | `SigmaOS-modinfo` | Real impl: module info (find/info/list) |
+| insmod | `SigmaOS-insmod` | Real impl: insert module (load/unload) |
+| rmmod | `SigmaOS-rmmod` | Real impl: remove module (load/unload) |
