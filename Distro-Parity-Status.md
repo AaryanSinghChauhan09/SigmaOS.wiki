@@ -295,3 +295,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rsync command | `SigmaOS-rsync` | Real impl: fast remote file sync with archive/compress/delete modes, 2 tests |
 | rsh command | `SigmaOS-rsh` | Real impl: remote shell command execution, 2 tests |
 | rlogin command | `SigmaOS-rlogin` | Real impl: remote login with terminal/user options, 2 tests |
+| ssh-keygen command | `SigmaOS-ssh-keygen` | Real impl: SSH key generation with RSA/ECDSA/Ed25519 types, 2 tests |
+| ssh-agent command | `SigmaOS-ssh-agent` | Real impl: SSH agent with key storage and forwarding, 2 tests |
+| ssh-add command | `SigmaOS-ssh-add` | Real impl: add/remove/list SSH keys in agent, 2 tests |
+| gpg command | `SigmaOS-gpg` | Real impl: GPG encrypt/decrypt/sign/verify with OpenPGP, 2 tests |
+| openssl command | `SigmaOS-openssl` | Real impl: cryptographic toolkit with key gen, X.509, TLS, 2 tests |
+| certutil command | `SigmaOS-certutil` | Real impl: certificate database management (NSS-style), 2 tests |
