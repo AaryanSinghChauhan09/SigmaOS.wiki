@@ -951,3 +951,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | wesnoth | `SigmaOS-wesnoth` | Real impl: strategy (sessions/players) |
 | openttd | `SigmaOS-openttd` | Real impl: transport sim (sessions/players) |
 | warzone2100 | `SigmaOS-warzone2100` | Real impl: RTS (sessions/players) |
+| gnuplot | `SigmaOS-gnuplot` | Real impl: plotting (datasets/plots/stats) |
+| labplot | `SigmaOS-labplot` | Real impl: plotting (datasets/plots) |
+| kig | `SigmaOS-kig` | Real impl: KDE geometry (datasets/plots) |
+| geogebra | `SigmaOS-geogebra` | Real impl: math/geometry (datasets/plots) |
+| qalculate | `SigmaOS-qalculate` | Real impl: calculator (datasets/stats) |
+| wxmaxima | `SigmaOS-wxmaxima` | Real impl: CAS (datasets/stats) |
