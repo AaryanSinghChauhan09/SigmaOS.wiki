@@ -337,3 +337,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | udevadm command | `SigmaOS-udevadm` | Utility scaffold with options model — 2 tests |
 | cron command | `SigmaOS-cron` | Utility scaffold with options model — 2 tests |
 | at command | `SigmaOS-at` | Utility scaffold with options model — 2 tests |
+| systemd-analyze | `SigmaOS-systemd-analyze` | Real impl: boot time analysis with unit blame/critical-chain |
+| systemd-run | `SigmaOS-systemd-run` | Real impl: transient service/scope unit runner |
+| systemd-cgls | `SigmaOS-systemd-cgls` | Real impl: cgroup tree listing |
+| udevadm | `SigmaOS-udevadm` | Real impl: udev device info/trigger/rules |
+| cron | `SigmaOS-cron` | Real impl: cron schedule parser (5-field, ranges, steps) |
+| at | `SigmaOS-at` | Real impl: at/batch job queue with list/remove |
