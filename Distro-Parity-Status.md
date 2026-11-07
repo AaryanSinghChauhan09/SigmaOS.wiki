@@ -235,3 +235,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | numfmt command | `SigmaOS-numfmt` | Real impl: human-readable number formatting (K/M/G/T/P), 2 tests |
 | mktemp command | `SigmaOS-mktemp` | Real impl: create temporary files/dirs with template substitution, 2 tests |
 | install command | `SigmaOS-install` | Real impl: copy files with attributes, backup, strip modes, 2 tests |
+| ionice command | `SigmaOS-ionice` | Real impl: I/O scheduling class/priority (none/rt/be/idle), 2 tests |
+| chrt command | `SigmaOS-chrt` | Real impl: real-time scheduling policies (fifo/rr/deadline), 2 tests |
+| taskset command | `SigmaOS-taskset` | Real impl: CPU affinity mask parse/format, 2 tests |
+| numactl command | `SigmaOS-numactl` | Real impl: NUMA memory/cpu policies (bind/preferred/interleave), 2 tests |
+| ldd command | `SigmaOS-ldd` | Real impl: list dynamic dependencies with verbose/unused modes, 2 tests |
+| getconf command | `SigmaOS-getconf` | Real impl: system configuration values (PAGE_SIZE/CLK_TCK/OPEN_MAX), 2 tests |
