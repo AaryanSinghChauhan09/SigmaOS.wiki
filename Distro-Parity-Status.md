@@ -1127,3 +1127,8 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | gnome-terminal | `SigmaOS-gnome-terminal` | Real impl: GNOME terminal (profiles) |
 | konsole | `SigmaOS-konsole` | Real impl: KDE terminal (profiles) |
 | xterm | `SigmaOS-xterm` | Real impl: X terminal (config) |
+| bash | `SigmaOS-bash` | Real impl: GNU shell (scripts/env) |
+| zsh | `SigmaOS-zsh` | Real impl: Z shell (scripts/env) |
+| fish | `SigmaOS-fish` | Real impl: friendly shell (scripts/env) |
+| dash | `SigmaOS-dash` | Real impl: POSIX shell (scripts) |
+| tcsh | `SigmaOS-tcsh` | Real impl: C shell (scripts) |
