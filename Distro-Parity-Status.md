@@ -126,3 +126,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | ls command | `SigmaOS-ls` | Real impl: directory listing with file types, sorting, and display options, 2 tests |
 | pwd command | `SigmaOS-pwd` | Real impl: print working directory with physical/logical path resolution, 2 tests |
 | echo command | `SigmaOS-echo` | Real impl: print text with escaping and newline options, 2 tests |
+| cat command | `SigmaOS-cat` | Real impl: concatenate files with line numbering and display options, 2 tests |
+| touch command | `SigmaOS-touch` | Real impl: update file timestamps with reference/date modes, 2 tests |
+| chmod command | `SigmaOS-chmod` | Real impl: change file permissions with octal/symbolic modes, 2 tests |
+| chown command | `SigmaOS-chown` | Real impl: change file owner and group, 2 tests |
+| ln command | `SigmaOS-ln` | Real impl: create hard and symbolic links, 2 tests |
+| stat command | `SigmaOS-stat` | Real impl: display file status information, 2 tests |
