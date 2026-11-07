@@ -933,3 +933,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | fontconfig | `SigmaOS-fontconfig` | Real impl: font config (fonts/find) |
 | gucharmap | `SigmaOS-gucharmap` | Real impl: character map (fonts/find) |
 | kcharselect | `SigmaOS-kcharselect` | Real impl: KDE char select (fonts/find) |
+| gcompris | `SigmaOS-gcompris` | Real impl: kids edu suite (profiles/activities/scores) |
+| step | `SigmaOS-step` | Real impl: physics edu (profiles/activities) |
+| kalgebra | `SigmaOS-kalgebra` | Real impl: KDE math (profiles/activities) |
+| kgeography | `SigmaOS-kgeography` | Real impl: geography edu (profiles/activities) |
+| tuxpaint | `SigmaOS-tuxpaint` | Real impl: kids drawing (profiles/activities) |
+| childsplay | `SigmaOS-childsplay` | Real impl: kids games (profiles/activities) |
