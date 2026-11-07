@@ -1153,3 +1153,7 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | zenity | `SigmaOS-zenity` | Real impl: GTK dialog (dialogs/show) |
 | yad | `SigmaOS-yad` | Real impl: GTK dialog (dialogs/show) |
 | matedialog | `SigmaOS-matedialog` | Real impl: MATE dialog (dialogs/show) |
+| gnome-software-plugin | `SigmaOS-gnome-software-plugin` | Real impl: software plugin (packages/install) |
+| packagekit | `SigmaOS-packagekit` | Real impl: package management daemon (packages) |
+| plasma-discover | `SigmaOS-plasma-discover` | Real impl: KDE software center (packages) |
+| gnome-software-kde | `SigmaOS-gnome-software-kde` | Real impl: GNOME software (packages) |
