@@ -689,3 +689,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gthumb | `SigmaOS-gthumb` | Real impl: GNOME image viewer/editor (images/zoom) |
 | ristretto | `SigmaOS-ristretto` | Real impl: lightweight image viewer (images/zoom) |
 | sxiv | `SigmaOS-sxiv` | Real impl: simple X image viewer (images/zoom) |
+| vlc | `SigmaOS-vlc` | Real impl: media player (tracks/play/pause/next) |
+| mpv | `SigmaOS-mpv` | Real impl: media player (tracks/play/pause/next) |
+| smplayer | `SigmaOS-smplayer` | Real impl: MPlayer GUI frontend (tracks/play) |
+| totem | `SigmaOS-totem` | Real impl: GNOME media player (tracks/play) |
+| parole | `SigmaOS-parole` | Real impl: Xfce media player (tracks/play) |
+| celluloid | `SigmaOS-celluloid` | Real impl: GTK media player (tracks/play) |
