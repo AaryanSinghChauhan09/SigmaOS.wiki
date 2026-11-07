@@ -803,3 +803,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | modinfo | `SigmaOS-modinfo` | Real impl: module info (find/info/list) |
 | insmod | `SigmaOS-insmod` | Real impl: insert module (load/unload) |
 | rmmod | `SigmaOS-rmmod` | Real impl: remove module (load/unload) |
+| ifupdown | `SigmaOS-ifupdown` | Real impl: Debian network config (interfaces/dns) |
+| netplan | `SigmaOS-netplan` | Real impl: YAML network config (interfaces/dns) |
+| connman | `SigmaOS-connman` | Real impl: ConnMan manager (connections/connect) |
+| dhclient | `SigmaOS-dhclient` | Real impl: DHCP client (leases/request/renew) |
+| dhcpd | `SigmaOS-dhcpd` | Real impl: DHCP server (pools/leases) |
+| wpa_supplicant | `SigmaOS-wpa_supplicant` | Real impl: WPA supplicant (networks/connect) |
