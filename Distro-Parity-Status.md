@@ -569,3 +569,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rust | `SigmaOS-rust` | Real impl: Rust game server (players/wipe) |
 | satisfactory | `SigmaOS-satisfactory` | Real impl: Satisfactory server (sessions/players) |
 | factorio | `SigmaOS-factorio` | Real impl: Factorio server (saves/players/admin) |
+| calibre | `SigmaOS-calibre` | Real impl: e-book management/conversion (books/convert) |
+| foliate | `SigmaOS-foliate` | Real impl: e-book reader (open/progress) |
+| zotero | `SigmaOS-zotero` | Real impl: reference manager (items/collections/search) |
+| libreoffice | `SigmaOS-libreoffice` | Real impl: office suite (documents/save) |
+| onlyoffice | `SigmaOS-onlyoffice` | Real impl: office suite (documents/share) |
+| sigil | `SigmaOS-sigil` | Real impl: EPUB e-book editor (books/chapters/export) |
