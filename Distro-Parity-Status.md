@@ -969,3 +969,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | stremio | `SigmaOS-stremio` | Real impl: streaming (items/sessions) |
 | tautulli | `SigmaOS-tautulli` | Real impl: Plex monitor (items/sessions) |
 | overseerr | `SigmaOS-overseerr` | Real impl: request manager (items/sessions) |
+| nmap | `SigmaOS-nmap` | Real impl: network scanner (hosts/scan/alerts) |
+| wireshark | `SigmaOS-wireshark` | Real impl: packet analyzer (hosts/scan) |
+| netdata | `SigmaOS-netdata` | Real impl: metrics (hosts/alerts) |
+| zabbix | `SigmaOS-zabbix` | Real impl: monitoring (hosts/alerts) |
+| nagios | `SigmaOS-nagios` | Real impl: monitoring (hosts/alerts) |
+| cacti | `SigmaOS-cacti` | Real impl: RRDtool graphs (hosts/alerts) |
