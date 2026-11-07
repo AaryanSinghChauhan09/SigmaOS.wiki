@@ -665,3 +665,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | borg | `SigmaOS-borg` | Real impl: deduplicating backup (repositories/archives) |
 | restic | `SigmaOS-restic` | Real impl: fast backup (repositories/snapshots) |
 | duplicity | `SigmaOS-duplicity` | Real impl: encrypted backup (backups/create/delete) |
+| remmina | `SigmaOS-remmina` | Real impl: remote desktop client (connections/connect) |
+| freerdp | `SigmaOS-freerdp` | Real impl: FreeRDP client (connections/connect) |
+| krfb | `SigmaOS-krfb` | Real impl: KDE VNC server (sessions/start/stop) |
+| vnc | `SigmaOS-vnc` | Real impl: VNC server/client (sessions/connect) |
+| teamviewer | `SigmaOS-teamviewer` | Real impl: remote desktop (sessions/connect) |
+| xrdp | `SigmaOS-xrdp` | Real impl: RDP server (sessions/accept) |
