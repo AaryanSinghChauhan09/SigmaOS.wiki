@@ -1087,3 +1087,9 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | redis-client | `SigmaOS-redis-client` | Real impl: Redis client (connections/queries) |
 | mongodb-compass | `SigmaOS-mongodb-compass` | Real impl: MongoDB GUI (connections/queries) |
 | sqlite-browser | `SigmaOS-sqlite-browser` | Real impl: SQLite GUI (connections/queries) |
+| docker-compose | `SigmaOS-docker-compose` | Real impl: container orchestration (services/up/down) |
+| podman | `SigmaOS-podman` | Real impl: container runtime (containers/run) |
+| buildah | `SigmaOS-buildah` | Real impl: image builder (images/build) |
+| skopeo | `SigmaOS-skopeo` | Real impl: image tool (images/copy) |
+| kaniko | `SigmaOS-kaniko` | Real impl: containerless builder (images/build) |
+| nerdctl | `SigmaOS-nerdctl` | Real impl: Docker-compatible CLI (containers/run) |
