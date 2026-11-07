@@ -253,3 +253,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | ldconfig command | `SigmaOS-ldconfig` | Real impl: shared library cache management, 2 tests |
 | ld.so model | `SigmaOS-ldso` | Real impl: dynamic linker/loader with audit/trace modes, 2 tests |
 | gprof command | `SigmaOS-gprof` | Real impl: execution profile analysis with flat/call-graph, 2 tests |
+| perf command | `SigmaOS-perf` | Real impl: performance analysis with event parsing, 2 tests |
+| valgrind command | `SigmaOS-valgrind` | Real impl: memory debugging with memcheck/callgrind/cachegrind modes, 2 tests |
+| ltrace command | `SigmaOS-ltrace` | Real impl: library call tracing with filters, 2 tests |
+| gdb command | `SigmaOS-gdb` | Real impl: debugger session with breakpoints/attach, 2 tests |
+| dwarfdump command | `SigmaOS-dwarfdump` | Real impl: DWARF debug info inspection, 2 tests |
+| c++filt command | `SigmaOS-cxxfilt` | Real impl: C++ symbol demangling detection, 2 tests |
