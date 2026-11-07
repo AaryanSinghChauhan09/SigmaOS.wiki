@@ -677,3 +677,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | kitty | `SigmaOS-kitty` | Real impl: GPU terminal (configs/windows) |
 | wezterm | `SigmaOS-wezterm` | Real impl: GPU terminal (configs/panes) |
 | foot | `SigmaOS-foot` | Real impl: Wayland terminal (configs/windows) |
+| evince | `SigmaOS-evince` | Real impl: GNOME PDF viewer (documents/pages/zoom) |
+| okular | `SigmaOS-okular` | Real impl: KDE PDF viewer (documents/pages/zoom) |
+| zathura | `SigmaOS-zathura` | Real impl: GTK PDF viewer (documents/pages/zoom) |
+| mupdf | `SigmaOS-mupdf` | Real impl: lightweight PDF viewer (documents/pages) |
+| xpdf | `SigmaOS-xpdf` | Real impl: lightweight PDF viewer (documents/pages) |
+| qpdfview | `SigmaOS-qpdfview` | Real impl: Qt PDF viewer (documents/pages/zoom) |
