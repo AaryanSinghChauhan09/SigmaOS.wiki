@@ -761,3 +761,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | byobu | `SigmaOS-byobu` | Real impl: tmux/screen wrapper (sessions/windows) |
 | dtach | `SigmaOS-dtach` | Real impl: detach/attach sessions (sessions/attach) |
 | abduco | `SigmaOS-abduco` | Real impl: session manager (sessions/attach) |
+| i3 | `SigmaOS-i3` | Real impl: tiling WM (workspaces/windows) |
+| sway | `SigmaOS-sway` | Real impl: Wayland tiling WM (workspaces/windows) |
+| awesome | `SigmaOS-awesome` | Real impl: configurable WM (workspaces/windows) |
+| dwm | `SigmaOS-dwm` | Real impl: dynamic WM (tags/windows) |
+| xmonad | `SigmaOS-xmonad` | Real impl: Haskell tiling WM (workspaces/windows) |
+| bspwm | `SigmaOS-bspwm` | Real impl: BSP WM (desktops/windows) |
