@@ -611,3 +611,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mutt | `SigmaOS-mutt` | Real impl: terminal email client (mailboxes/messages) |
 | alpine | `SigmaOS-alpine` | Real impl: text-based email client (mailboxes/messages) |
 | neomutt | `SigmaOS-neomutt` | Real impl: terminal email client fork (mailboxes/messages) |
+| liferea | `SigmaOS-liferea` | Real impl: GNOME feed reader (feeds/items/read) |
+| newsboat | `SigmaOS-newsboat` | Real impl: terminal RSS reader (feeds/items/read) |
+| freshrss | `SigmaOS-freshrss` | Real impl: self-hosted RSS reader (feeds/items/read) |
+| keepassxc | `SigmaOS-keepassxc` | Real impl: password manager (groups/entries/find) |
+| bitwarden | `SigmaOS-bitwarden` | Real impl: password manager (logins/notes/sync) |
+| pass | `SigmaOS-pass` | Real impl: password-store (entries/insert/get/delete) |
