@@ -1106,3 +1106,5 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | pactl | `SigmaOS-pactl` | Real impl: PulseAudio control (sinks/volume) |
 | auto-cpufreq | `SigmaOS-auto-cpufreq` | Real impl: CPU auto-tuning (governor/turbo) |
 | frequency-scaling | `SigmaOS-frequency-scaling` | Real impl: CPU freq control (min/max/governor) |
+| rpm | `SigmaOS-rpm` | Real impl: RPM package manager (packages/install/remove) |
+| appimage-toolbox | `SigmaOS-appimage-toolbox` | Real impl: AppImage manager (appimages/integrate) |
