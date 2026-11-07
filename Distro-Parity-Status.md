@@ -1101,3 +1101,6 @@ SigmaOS has implemented the core Omarchy architecture (Quickshell-style shell, p
 | graylog | `SigmaOS-graylog` | Real impl: log management (logs/search) |
 | hwclock | `SigmaOS-hwclock` | Real impl: hardware clock (rtc/sys sync) |
 | rdate | `SigmaOS-rdate` | Real impl: remote time sync (sync/remote) |
+| bluetoothctl | `SigmaOS-bluetoothctl` | Real impl: Bluetooth control (devices/pair/connect) |
+| bluez | `SigmaOS-bluez` | Real impl: Bluetooth stack (adapters/power) |
+| pactl | `SigmaOS-pactl` | Real impl: PulseAudio control (sinks/volume) |
