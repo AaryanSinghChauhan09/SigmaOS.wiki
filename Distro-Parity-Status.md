@@ -475,3 +475,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | haproxy | `SigmaOS-haproxy` | Real impl: TCP/HTTP load balancer (frontends/backends) |
 | envoy | `SigmaOS-envoy` | Real impl: cloud-native proxy/service mesh data plane |
 | dnsmasq | `SigmaOS-dnsmasq` | Real impl: lightweight DNS/DHCP server (ranges/hosts) |
+| postgres | `SigmaOS-postgres` | Real impl: PostgreSQL server/client (createdb/dropdb) |
+| mysql | `SigmaOS-mysql` | Real impl: MySQL/MariaDB (createdb/grant/query) |
+| redis | `SigmaOS-redis` | Real impl: in-memory key-value store (set/get/del) |
+| mongodb | `SigmaOS-mongodb` | Real impl: document database (collections/documents) |
+| elasticsearch | `SigmaOS-elasticsearch` | Real impl: distributed search engine (indices/search) |
+| influxdb | `SigmaOS-influxdb` | Real impl: time-series database (points/query) |
