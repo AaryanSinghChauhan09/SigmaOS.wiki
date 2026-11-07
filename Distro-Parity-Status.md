@@ -993,3 +993,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | timeshift | `SigmaOS-timeshift` | Real impl: system snapshots (backups/create) |
 | deja-dup | `SigmaOS-deja-dup` | Real impl: backup (backups/create) |
 | backintime | `SigmaOS-backintime` | Real impl: backup (backups/create) |
+| rclone | `SigmaOS-rclone` | Real impl: cloud sync (remotes/mount/sync) |
+| syncthing | `SigmaOS-syncthing` | Real impl: file sync (remotes/mount/sync) |
+| nextcloud-client | `SigmaOS-nextcloud-client` | Real impl: cloud sync (remotes/mount) |
+| owncloud-client | `SigmaOS-owncloud-client` | Real impl: cloud sync (remotes/mount) |
+| dropbox | `SigmaOS-dropbox` | Real impl: cloud sync (remotes/mount) |
+| seafile-client | `SigmaOS-seafile-client` | Real impl: cloud sync (remotes/mount) |
