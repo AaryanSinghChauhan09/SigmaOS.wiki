@@ -92,3 +92,5 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | mv file move/rename | `SigmaOS-mv` | Real impl: mv options (force, verbose, interactive), mv command (source/destination/options), 1 test |
 | cp file copy | `SigmaOS-cp` | Real impl: cp options (recursive, preserve, verbose, force), cp command (source/destination/options), 1 test |
 | rm file removal | `SigmaOS-rm` | Real impl: rm options (recursive, force, verbose, interactive), rm command (multiple paths, options), 1 test |
+| grep pattern search | `SigmaOS-grep` | Real impl: pattern types (fixed/regex/extended), pattern model, match results, highlighter with color scheme, 3 tests |
+| sed stream editor | `SigmaOS-sed` | Real impl: sed commands (substitution/delete/print/quit), substitution with flags, address ranges (line number/regex/last line), sed script, 3 tests |
