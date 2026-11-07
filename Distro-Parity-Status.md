@@ -731,3 +731,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | gnumeric | `SigmaOS-gnumeric` | Real impl: GNOME spreadsheet (workbooks/cells) |
 | abiword | `SigmaOS-abiword` | Real impl: word processor (documents/save) |
 | lyx | `SigmaOS-lyx` | Real impl: document processor (documents/save) |
+| gedit | `SigmaOS-gedit` | Real impl: GNOME text editor (documents/edit/save) |
+| kate | `SigmaOS-kate` | Real impl: KDE text editor (documents/edit/save) |
+| nano | `SigmaOS-nano` | Real impl: terminal text editor (documents/edit/save) |
+| vim | `SigmaOS-vim` | Real impl: terminal text editor (documents/edit/save) |
+| emacs | `SigmaOS-emacs` | Real impl: extensible text editor (documents/edit/save) |
+| micro | `SigmaOS-micro` | Real impl: modern terminal editor (documents/edit/save) |
