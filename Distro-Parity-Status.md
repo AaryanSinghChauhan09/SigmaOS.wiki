@@ -855,3 +855,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | meshlab | `SigmaOS-meshlab` | Real impl: mesh processing (models/objects) |
 | librecad | `SigmaOS-librecad` | Real impl: 2D CAD (models/objects) |
 | calculix | `SigmaOS-calculix` | Real impl: FEA solver (models/objects) |
+| qgis | `SigmaOS-qgis` | Real impl: GIS desktop (projects/layers/reproject) |
+| grass | `SigmaOS-grass` | Real impl: GIS analysis (projects/layers) |
+| gdal | `SigmaOS-gdal` | Real impl: geospatial data lib (layers/reproject) |
+| postgis | `SigmaOS-postgis` | Real impl: PostGIS spatial DB (layers/reproject) |
+| saga | `SigmaOS-saga` | Real impl: SAGA GIS (projects/layers) |
+| whitebox | `SigmaOS-whitebox` | Real impl: WhiteboxTools (projects/layers) |
