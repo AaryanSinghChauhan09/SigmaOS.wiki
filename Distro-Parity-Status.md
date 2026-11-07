@@ -849,3 +849,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | darktable | `SigmaOS-darktable` | Real impl: RAW photo workflow (images/layers) |
 | rawtherapee | `SigmaOS-rawtherapee` | Real impl: RAW developer (images/layers) |
 | shotwell | `SigmaOS-shotwell` | Real impl: photo manager (images/layers) |
+| blender | `SigmaOS-blender` | Real impl: 3D modeling (models/objects/export) |
+| freecad | `SigmaOS-freecad` | Real impl: parametric CAD (models/objects) |
+| openscad | `SigmaOS-openscad` | Real impl: scriptable CAD (models/objects) |
+| meshlab | `SigmaOS-meshlab` | Real impl: mesh processing (models/objects) |
+| librecad | `SigmaOS-librecad` | Real impl: 2D CAD (models/objects) |
+| calculix | `SigmaOS-calculix` | Real impl: FEA solver (models/objects) |
