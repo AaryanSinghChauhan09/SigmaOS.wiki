@@ -701,3 +701,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | maim | `SigmaOS-maim` | Real impl: CLI screenshot tool (captures/region) |
 | gnome-screenshot | `SigmaOS-gnome-screenshot` | Real impl: GNOME screenshot tool (captures/region) |
 | spectacle | `SigmaOS-spectacle` | Real impl: KDE screenshot tool (captures/region) |
+| kazam | `SigmaOS-kazam` | Real impl: screen recorder (recordings/start/stop) |
+| peek | `SigmaOS-peek` | Real impl: GIF recorder (recordings/start/stop) |
+| simplescreenrecorder | `SigmaOS-simplescreenrecorder` | Real impl: screen recorder (recordings/start/stop) |
+| wf-recorder | `SigmaOS-wf-recorder` | Real impl: wlroots recorder (recordings/start/stop) |
+| gpu-screen-recorder | `SigmaOS-gpu-screen-recorder` | Real impl: GPU recorder (recordings/start/stop) |
+| vokoscreen | `SigmaOS-vokoscreen` | Real impl: GTK screen recorder (recordings/start/stop) |
