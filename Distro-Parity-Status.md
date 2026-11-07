@@ -879,3 +879,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | lighttpd | `SigmaOS-lighttpd` | Real impl: lighttpd (sites/enable/start) |
 | tomcat | `SigmaOS-tomcat` | Real impl: Tomcat (sites/enable/start) |
 | jetty | `SigmaOS-jetty` | Real impl: Jetty (sites/enable/start) |
+| calibre | `SigmaOS-calibre` | Real impl: e-book manager (books/progress) |
+| foliate | `SigmaOS-foliate` | Real impl: e-book reader (books/progress) |
+| librera | `SigmaOS-librera` | Real impl: e-book reader (books/progress) |
+| koodo-reader | `SigmaOS-koodo-reader` | Real impl: e-book reader (books/progress) |
+| bookworm | `SigmaOS-bookworm` | Real impl: e-book reader (books/progress) |
+| sioyek | `SigmaOS-sioyek` | Real impl: e-book reader (books/progress) |
