@@ -487,3 +487,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | zookeeper | `SigmaOS-zookeeper` | Real impl: distributed coordination (znodes/ephemeral/sequence) |
 | nats | `SigmaOS-nats` | Real impl: cloud-native messaging (subjects/pub/sub) |
 | memcached | `SigmaOS-memcached` | Real impl: distributed memory object caching (set/get) |
+| postfix | `SigmaOS-postfix` | Real impl: mail transfer agent (queue/enqueue/deliver) |
+| dovecot | `SigmaOS-dovecot` | Real impl: IMAP/POP3 mail server (mailboxes/messages) |
+| exim | `SigmaOS-exim` | Real impl: mail transfer agent (routers/transport) |
+| cups | `SigmaOS-cups` | Real impl: printing system (printers/jobs) |
+| orca | `SigmaOS-orca` | Real impl: GNOME screen reader (speech/braille) |
+| brltty | `SigmaOS-brltty` | Real impl: braille display driver (connect/status) |
