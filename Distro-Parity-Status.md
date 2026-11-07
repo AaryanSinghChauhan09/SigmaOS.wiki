@@ -587,3 +587,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | hydrogen | `SigmaOS-hydrogen` | Real impl: drum machine/sequencer (patterns/instruments) |
 | rosegarden | `SigmaOS-rosegarden` | Real impl: MIDI/audio sequencer (compositions/tracks) |
 | musescore | `SigmaOS-musescore` | Real impl: music notation (scores/measures/notes) |
+| rawtherapee | `SigmaOS-rawtherapee` | Real impl: RAW photo editor (open/apply/export) |
+| digikam | `SigmaOS-digikam` | Real impl: KDE photo management (photos/albums/tags) |
+| shotwell | `SigmaOS-shotwell` | Real impl: GNOME photo manager (photos/events/tags) |
+| gthumb | `SigmaOS-gthumb` | Real impl: GNOME image viewer/editor (view/edit) |
+| pinta | `SigmaOS-pinta` | Real impl: simple image editor (layers/save) |
+| krita | `SigmaOS-krita` | Real impl: digital painting (documents/layers) |
