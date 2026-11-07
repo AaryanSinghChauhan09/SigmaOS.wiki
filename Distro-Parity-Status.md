@@ -815,3 +815,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | virt-viewer | `SigmaOS-virt-viewer` | Real impl: libvirt viewer (domains/view) |
 | spice | `SigmaOS-spice` | Real impl: SPICE protocol (channels/connect) |
 | vagrant | `SigmaOS-vagrant` | Real impl: dev env automation (machines/up/halt) |
+| gnome | `SigmaOS-gnome` | Real impl: GNOME desktop (sessions/components) |
+| kde | `SigmaOS-kde` | Real impl: KDE Plasma (sessions/components) |
+| xfce | `SigmaOS-xfce` | Real impl: Xfce desktop (sessions/components) |
+| lxde | `SigmaOS-lxde` | Real impl: LXDE desktop (sessions/components) |
+| mate | `SigmaOS-mate` | Real impl: MATE desktop (sessions/components) |
+| cinnamon | `SigmaOS-cinnamon` | Real impl: Cinnamon desktop (sessions/components) |
