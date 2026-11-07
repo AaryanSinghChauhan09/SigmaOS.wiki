@@ -927,3 +927,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | simple-scan | `SigmaOS-simple-scan` | Real impl: scanner (devices/jobs) |
 | xsane | `SigmaOS-xsane` | Real impl: scanner (devices/jobs) |
 | skanlite | `SigmaOS-skanlite` | Real impl: KDE scanner (devices/jobs) |
+| fontforge | `SigmaOS-fontforge` | Real impl: font editor (fonts/install/find) |
+| font-manager | `SigmaOS-font-manager` | Real impl: font manager (fonts/install) |
+| gnome-font-viewer | `SigmaOS-gnome-font-viewer` | Real impl: font viewer (fonts/find) |
+| fontconfig | `SigmaOS-fontconfig` | Real impl: font config (fonts/find) |
+| gucharmap | `SigmaOS-gucharmap` | Real impl: character map (fonts/find) |
+| kcharselect | `SigmaOS-kcharselect` | Real impl: KDE char select (fonts/find) |
