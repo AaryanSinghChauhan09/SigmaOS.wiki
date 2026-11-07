@@ -403,3 +403,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | wtype | `SigmaOS-wtype` | Real impl: virtual keyboard input (type/key) |
 | ydotool | `SigmaOS-ydotool` | Real impl: uinput virtual input device |
 | grim | `SigmaOS-grim` | Real impl: Wayland screenshot capture |
+| slurp | `SigmaOS-slurp` | Real impl: wlroots region selection (x,y WxH) |
+| wl-copy | `SigmaOS-wl-copy` | Real impl: Wayland clipboard copy with MIME |
+| wofi | `SigmaOS-wofi` | Real impl: wlroots dmenu-style launcher with filter |
+| rofi | `SigmaOS-rofi` | Real impl: window switcher/launcher modes |
+| dunst | `SigmaOS-dunst` | Real impl: notification daemon with urgency/timeout |
+| waybar | `SigmaOS-waybar` | Real impl: Wayland status bar module list |
