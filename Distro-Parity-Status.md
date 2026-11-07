@@ -641,3 +641,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | teamspeak | `SigmaOS-teamspeak` | Real impl: voice chat server/client (servers/channels) |
 | mumble | `SigmaOS-mumble` | Real impl: low-latency voice chat (servers/channels) |
 | jitsi-meet | `SigmaOS-jitsi-meet` | Real impl: self-hosted video conferencing (rooms/recording) |
+| nemo | `SigmaOS-nemo` | Real impl: Cinnamon file manager (navigate/bookmarks) |
+| thunar | `SigmaOS-thunar` | Real impl: XFCE file manager (navigate/bookmarks) |
+| pcmanfm | `SigmaOS-pcmanfm` | Real impl: LXDE/LXQt file manager (navigate/bookmarks) |
+| dolphin | `SigmaOS-dolphin` | Real impl: KDE file manager (navigate/bookmarks) |
+| nautilus | `SigmaOS-nautilus` | Real impl: GNOME file manager (navigate/bookmarks) |
+| krusader | `SigmaOS-krusader` | Real impl: KDE file manager (panels/navigate) |
