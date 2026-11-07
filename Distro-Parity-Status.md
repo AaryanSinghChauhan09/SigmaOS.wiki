@@ -957,3 +957,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | geogebra | `SigmaOS-geogebra` | Real impl: math/geometry (datasets/plots) |
 | qalculate | `SigmaOS-qalculate` | Real impl: calculator (datasets/stats) |
 | wxmaxima | `SigmaOS-wxmaxima` | Real impl: CAS (datasets/stats) |
+| gnucash | `SigmaOS-gnucash` | Real impl: accounting (accounts/transfers/balances) |
+| homebank | `SigmaOS-homebank` | Real impl: finance (accounts/transfers) |
+| kmymoney | `SigmaOS-kmymoney` | Real impl: KDE finance (accounts/transfers) |
+| hledger | `SigmaOS-hledger` | Real impl: ledger CLI (accounts/transfers) |
+| beancount | `SigmaOS-beancount` | Real impl: beancount (accounts/transfers) |
+| skrooge | `SigmaOS-skrooge` | Real impl: KDE finance (accounts/transfers) |
