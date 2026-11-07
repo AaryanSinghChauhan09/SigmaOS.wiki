@@ -635,3 +635,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | irssi | `SigmaOS-irssi` | Real impl: terminal IRC client (servers/channels/messages) |
 | telegram | `SigmaOS-telegram` | Real impl: messaging app (chats/messages/send) |
 | signal | `SigmaOS-signal` | Real impl: privacy messaging (chats/messages/sealed) |
+| linphone | `SigmaOS-linphone` | Real impl: SIP VoIP client (accounts/calls/answer) |
+| ekiga | `SigmaOS-ekiga` | Real impl: GNOME VoIP client (accounts/calls) |
+| jitsi | `SigmaOS-jitsi` | Real impl: video conferencing (rooms/join/leave) |
+| teamspeak | `SigmaOS-teamspeak` | Real impl: voice chat server/client (servers/channels) |
+| mumble | `SigmaOS-mumble` | Real impl: low-latency voice chat (servers/channels) |
+| jitsi-meet | `SigmaOS-jitsi-meet` | Real impl: self-hosted video conferencing (rooms/recording) |
