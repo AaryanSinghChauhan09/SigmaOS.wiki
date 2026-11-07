@@ -945,3 +945,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | cemu | `SigmaOS-cemu` | Real impl: Wii U emulator (roms/save/load) |
 | rpcs3 | `SigmaOS-rpcs3` | Real impl: PS3 emulator (roms/save/load) |
 | xemu | `SigmaOS-xemu` | Real impl: original Xbox emulator (roms/save) |
+| minetest | `SigmaOS-minetest` | Real impl: voxel game (sessions/players/scores) |
+| supertuxkart | `SigmaOS-supertuxkart` | Real impl: kart racer (sessions/players) |
+| 0ad | `SigmaOS-0ad` | Real impl: RTS (sessions/players) |
+| wesnoth | `SigmaOS-wesnoth` | Real impl: strategy (sessions/players) |
+| openttd | `SigmaOS-openttd` | Real impl: transport sim (sessions/players) |
+| warzone2100 | `SigmaOS-warzone2100` | Real impl: RTS (sessions/players) |
