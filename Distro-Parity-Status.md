@@ -841,5 +841,5 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | rosegarden | `SigmaOS-rosegarden` | Real impl: composition (compositions/tracks/play) |
 
 ## GitHub Sync Status
-- Remote repos created+pushed this session: ~2,364 (rate limit hit; ~350 remaining queued for retry)
+- Remote repos created+pushed this session: ~2,442 (GitHub repo-creation rate limit hit twice; ~340 remaining queued for retry in `/tmp/still_missing.txt` on the build host)
 - Wiki: this page tracks parity; see repo list under `AaryanSinghChauhan09`
