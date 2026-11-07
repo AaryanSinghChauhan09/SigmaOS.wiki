@@ -909,3 +909,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | lokalize | `SigmaOS-lokalize` | Real impl: KDE localization (projects/strings) |
 | virtaal | `SigmaOS-virtaal` | Real impl: translation (projects/strings) |
 | translate-toolkit | `SigmaOS-translate-toolkit` | Real impl: l10n toolkit (projects/strings) |
+| gnome-control-center | `SigmaOS-gnome-control-center` | Real impl: GNOME settings (panels/set/get) |
+| kcmshell | `SigmaOS-kcmshell` | Real impl: KDE settings (panels/set/get) |
+| lxappearance | `SigmaOS-lxappearance` | Real impl: LX appearance (panels/set/get) |
+| cinnamon-settings | `SigmaOS-cinnamon-settings` | Real impl: Cinnamon settings (panels/set/get) |
+| mate-control-center | `SigmaOS-mate-control-center` | Real impl: MATE settings (panels/set/get) |
+| xfce4-settings | `SigmaOS-xfce4-settings` | Real impl: XFCE settings (panels/set/get) |
