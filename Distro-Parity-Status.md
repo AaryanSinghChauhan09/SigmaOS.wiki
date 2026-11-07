@@ -132,3 +132,7 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | chown command | `SigmaOS-chown` | Real impl: change file owner and group, 2 tests |
 | ln command | `SigmaOS-ln` | Real impl: create hard and symbolic links, 2 tests |
 | stat command | `SigmaOS-stat` | Real impl: display file status information, 2 tests |
+| date command | `SigmaOS-date` | Real impl: display/set system date/time with output formats, 2 tests |
+| sleep command | `SigmaOS-sleep` | Real impl: delay execution with time unit conversions, 2 tests |
+| true command | `SigmaOS-true` | Real impl: command that always succeeds (exit code 0), 1 test |
+| false command | `SigmaOS-false` | Real impl: command that always fails (exit code 1), 1 test |
