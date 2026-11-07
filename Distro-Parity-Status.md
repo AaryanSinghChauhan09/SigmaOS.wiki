@@ -199,3 +199,9 @@ Audit of SigmaOS component coverage vs Arch Linux and Debian core functionality.
 | look command | `SigmaOS-look` | Real impl: display lines beginning with prefix with case modes, 2 tests |
 | tsort command | `SigmaOS-tsort` | Real impl: topological sort of directed graphs via Kahn's algorithm, 2 tests |
 | script command | `SigmaOS-script` | Real impl: record terminal sessions to typescript files, 2 tests |
+| seq command | `SigmaOS-seq` | Real impl: print number sequences with increment/format options, 2 tests |
+| jot command | `SigmaOS-jot` | Real impl: generate sequential data with count/repeat modes, 2 tests |
+| factor command | `SigmaOS-factor` | Real impl: prime factorization via trial division, 2 tests |
+| primes command | `SigmaOS-primes` | Real impl: generate primes with sieve/trial-division modes, 3 tests |
+| expr command | `SigmaOS-expr` | Real impl: integer/string expression evaluator with arithmetic and comparisons, 2 tests |
+| test command | `SigmaOS-test` | Real impl: conditional expression evaluator for shell tests, 2 tests |
