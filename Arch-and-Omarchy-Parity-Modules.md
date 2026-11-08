@@ -53,3 +53,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 - pacman-contrib suite: 36 unit tests (`rustc --test` standalone harness)
 - omarchy suite: 12 unit tests
 - `cargo check --lib` clean on `main`
+
+## Security fix (commit 52e5a221fe)
+
+`sigpkg::https_mirror_client` previously verified mirror downloads against a stub SHA-256 that always returned zeroed digests. It now uses `crypto::primitives::sha256_hash`, closing a checksum-verification bypass flagged in the component audit.
