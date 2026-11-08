@@ -85,3 +85,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## pacman-key populate/refresh (latest)
 
 `PacmanKeyring::populate` bulk-imports keys (`pacman-key --populate`), `default_keyservers` lists HKP endpoints, `refresh_plan` emits `--refresh-keys` commands.
+
+## Signed package install (latest)
+
+`PacmanDatabase::install_package_signed` verifies Ed25519 signatures over `name-version` via `PacmanKeyring` before installing — unsigned/untrusted packages refused.
