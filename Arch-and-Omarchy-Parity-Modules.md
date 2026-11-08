@@ -57,3 +57,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Security fix (commit 52e5a221fe)
 
 `sigpkg::https_mirror_client` previously verified mirror downloads against a stub SHA-256 that always returned zeroed digests. It now uses `crypto::primitives::sha256_hash`, closing a checksum-verification bypass flagged in the component audit.
+
+## Package signing (commit 1dad34499a)
+
+`sigpkg::CryptoVerifier` now supports real HMAC-SHA256 package signatures via `register_signing_key`. Previously `verify_signature` unconditionally returned true — any signature passed for a trusted key name. With registered keys, signatures are verified with constant-time comparison; without keys, legacy behavior is preserved for compatibility. This is the first step toward closing the audit's "package signing lacks cryptographic backend" gap — asymmetric signatures (Ed25519) and boot-chain verification remain.
