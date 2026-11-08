@@ -1,6 +1,8 @@
 # Consolidation and Component Federation Architecture
 
 > **Engineering Mandate**: Avoid repository fragmentation, maximize functional cohesion, and minimize coupling by consolidating single-utility and overlapping repositories into 13 high-cohesion, contract-driven domain suites.
+>
+> **Migration status (2026-11-08)**: This is the target architecture, not a claim that every repository has been migrated. The read-only [`consolidation registry audit`](Consolidation-Registry-Audit.md) currently finds 100 constituent names absent from `COMPONENTS.toml` and 8 without local checkouts. Resolve these mappings before treating the suites as complete.
 
 ---
 
@@ -19,7 +21,7 @@ flowchart TD
         F4["timeshift, mintbackup, mintupdate..."]
     end
 
-    subgraph Federation["13 Consolidated Domain Suites (Current Standard)"]
+    subgraph Federation["13 Consolidated Domain Suites (Target Architecture)"]
         S1["SigmaOS-daemon-apt<br/>(APT & Debian Packaging)"]
         S2["SigmaOS-office<br/>(Office & Productivity Suite)"]
         S3["SigmaOS-craft-core<br/>(Craft Creative Workstation)"]

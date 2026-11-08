@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **1642 declarations**, **1591 distinct component names**, **11 names with repeated declarations**, and **1566 distinct repository URLs**.
+Registry snapshot: **1643 declarations**, **1592 distinct component names**, **11 names with repeated declarations**, and **1567 distinct repository URLs**.
 
 ## Creative
 
@@ -31,6 +31,10 @@ Registry snapshot: **1642 declarations**, **1591 distinct component names**, **1
 - [SigmaOS-viewer](Component-SigmaOS-viewer.md)
 - [SigmaOS-webcam-recorder](Component-SigmaOS-webcam-recorder.md)
 - [SigmaOS-xreader](Component-SigmaOS-xreader.md)
+
+## Creative & Design
+
+- [SigmaOS-craft-core](Component-SigmaOS-craft-core.md)
 
 ## Desktop/UI
 
