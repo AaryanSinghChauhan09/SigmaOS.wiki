@@ -89,3 +89,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Signed package install (latest)
 
 `PacmanDatabase::install_package_signed` verifies Ed25519 signatures over `name-version` via `PacmanKeyring` before installing — unsigned/untrusted packages refused.
+
+## namcap parity (latest)
+
+`NamcapEngine` lints built-package contents: path traversal, /etc files missing from backup, unstripped binaries, empty files, missing docs, empty packages — severity-ranked findings with summarize().
