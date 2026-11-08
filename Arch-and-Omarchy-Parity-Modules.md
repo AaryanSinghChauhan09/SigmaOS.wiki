@@ -69,3 +69,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Ed25519 verifier integration (commit 1835475da5)
 
 `CryptoVerifier` now has `trusted_ed25519_keys`, `register_ed25519_key(name, pubkey)`, and `verify_ed25519_signature(key, sig, data)` — real asymmetric package-signature verification with no secret material on the verifier side. Test covers valid sig, tampered payload, untrusted key, truncated sig, and cross-signer forgery.
+
+## Signed repo-add (commit bf0f9d6a48)
+
+`SovereignDbscriptsEngine::repo_add_signed` verifies the hex-encoded Ed25519 signature over the canonical `name-version-sha256` payload via `CryptoVerifier`'s trust store before accepting a `RepoDbPackageEntry` — unsigned, malformed, or forged entries are rejected. `signing_payload()` defines covered bytes. Test covers untrusted key, valid sig, tampered version, malformed hex.
