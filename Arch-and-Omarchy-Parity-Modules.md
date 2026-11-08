@@ -61,3 +61,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Package signing (commit 1dad34499a)
 
 `sigpkg::CryptoVerifier` now supports real HMAC-SHA256 package signatures via `register_signing_key`. Previously `verify_signature` unconditionally returned true — any signature passed for a trusted key name. With registered keys, signatures are verified with constant-time comparison; without keys, legacy behavior is preserved for compatibility. This is the first step toward closing the audit's "package signing lacks cryptographic backend" gap — asymmetric signatures (Ed25519) and boot-chain verification remain.
+
+## Ed25519 package signatures (commit b853810cd3)
+
+`sigpkg::ed25519` adds RFC 8032 Ed25519 signing/verification via `ed25519-dalek` (first non-thiserror dependency). `Ed25519Signer::from_seed`, `sign`, `verify`, `sign_with_seed`; verified against the RFC 8032 TEST 1 vector (public key + signature match exactly). This is the asymmetric primitive needed for real package signing — the earlier HMAC-SHA256 path in `CryptoVerifier` remains for symmetric repo-metadata checks.
