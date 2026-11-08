@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Software center component for SigmaOS |
+| `description` | Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-software-center |
 | `engine` | software_manager |
 | `category` | Package Management |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
