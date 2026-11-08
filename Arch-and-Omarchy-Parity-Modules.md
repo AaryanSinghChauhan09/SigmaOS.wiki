@@ -81,3 +81,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## pacman-key parity (commit 5380000a56)
 
 `PacmanKeyring`/`PacmanKey` in pacman_contrib manage trusted Ed25519 package-signing keys: add/remove/list, trust levels (ultimate/full/marginal/never), `verify_package`/`verify_package_hex` returning the signing fingerprint. Skips `never`-trust keys.
+
+## pacman-key populate/refresh (latest)
+
+`PacmanKeyring::populate` bulk-imports keys (`pacman-key --populate`), `default_keyservers` lists HKP endpoints, `refresh_plan` emits `--refresh-keys` commands.
