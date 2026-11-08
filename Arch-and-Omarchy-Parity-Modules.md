@@ -1,0 +1,55 @@
+# Arch & Omarchy Parity Modules
+
+Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and Omarchy user-facing tools, added to SigmaOS under `src/sigpkg/pacman_contrib.rs` and `src/omarchy/mod.rs`.
+
+## pacman-contrib parity (`src/sigpkg/pacman_contrib.rs`)
+
+| Utility | SigmaOS type | Coverage |
+| --- | --- | --- |
+| paccache | `PacCacheTrimmer` | version-aware cache pruning |
+| pacdiff | `PacDiffConfigResolver` | .pacnew/.pacsave 3-way merge |
+| checkupdates | `CheckUpdatesEngine` | ALPM version compare (epoch/pkgrel) |
+| paclist | `PacListRepoFilter` | repo filtering |
+| updpkgsums | `UpdPkgSumsGenerator` | PKGBUILD sha256sums rewrite |
+| paclog | `PacLogAuditor` | pacman.log parsing |
+| pacfiles / pacman -Qo/-Ql | `PacFilesDb` | file ownership + dir-prefix resolution |
+| paccheck / pacman -Qk | `PacCheckVerifier` | sha256/size integrity verification |
+| pacreport | `PacReportAnalyzer` | unrequired optdepends, orphans, disk usage |
+| pkgfile / pacman -F | `PkgFileSearcher` | exact + glob file search |
+| pacman -Fy / pkgfile -u | `SyncFileDbManager` | sync file-db refresh/merge |
+| pacman -Qi/-Si | `PacmanQueryFormatter` | aligned query output |
+| pactree | `PacTreeRenderer` | recursive trees, reverse mode, cycle marks |
+| expac | `ExpacFormatter` | %-token format strings |
+| pacgraph / pactree --graph | `PacGraphRenderer` | Graphviz DOT output |
+| yay -Y --devel | `DevelUpdateChecker` | VCS revision diff detection |
+| pacnews | `PacNewsParser` | news feed parsing |
+| pacman -D / -Qe / -Qd | `PacmanDbMarker` | explicit/deps marking |
+| checkpkg | `CheckpkgEngine` | PKGBUILD lint rules |
+| makechrootpkg / extra-x86_64-build | `MakechrootpkgOrchestrator` | clean-chroot build stages + trap cleanup |
+| repo-add / repo-remove | `RepoDbManager` | local repo db management |
+
+## Omarchy parity (`src/omarchy/mod.rs`)
+
+| Command | SigmaOS type | Coverage |
+| --- | --- | --- |
+| omarchy-theme-set | `ThemeFileParser`, `OmarchyThemeSetEngine` | .theme files → GTK/Qt/Hyprland/ghostty/quickshell writes |
+| omarchy-update | `OmarchyUpdateOrchestrator` | mirrors → pacman -Syu → AUR/devel → paccache → reboot check |
+| omarchy-menu (walker/elephant) | `OmarchyMenu` | fuzzy subsequence scoring, categories |
+| omarchy-toggle-* | `OmarchyToggleEngine` | dark/light, animations, nightlight, mic, bt, wifi |
+| omarchy-disk-speed-test | `OmarchyDiskSpeedTest` | fio pass generation + MiB/s/IOPS report |
+| omarchy dev env | `OmarchyDevEnvInstaller` | base/rust/node/python/go pacman+AUR plans |
+| omarchy-refresh-* | `OmarchyRefreshRegistry` | refresh command catalog + session gating |
+| omarchy power menu | `OmarchyPowerMenu` | shutdown/reboot/suspend/lock + confirm gating |
+| omarchy-launch-* | `OmarchyAppLauncher` | curated apps, terminal wrapping |
+| omarchy-migrate-from-* | `OmarchyMigrationHelper` | macOS/Windows/Linux step lists |
+| hypridle/hyprlock | `OmarchyIdleLockConfig` | idle listener + lock config rendering |
+
+## Orphan module wiring
+
+`omarchy_bar`, `omarchy_overlay`, `omarchy_plugin`, `quickshell`, `wallpaper_palette`, and `theming::omarchy_theme_suite` were previously unreferenced files; they are now declared in `src/lib.rs` / `src/theming/mod.rs` and compile into the crate.
+
+## Testing
+
+- pacman-contrib suite: 36 unit tests (`rustc --test` standalone harness)
+- omarchy suite: 12 unit tests
+- `cargo check --lib` clean on `main`
