@@ -65,3 +65,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Ed25519 package signatures (commit b853810cd3)
 
 `sigpkg::ed25519` adds RFC 8032 Ed25519 signing/verification via `ed25519-dalek` (first non-thiserror dependency). `Ed25519Signer::from_seed`, `sign`, `verify`, `sign_with_seed`; verified against the RFC 8032 TEST 1 vector (public key + signature match exactly). This is the asymmetric primitive needed for real package signing — the earlier HMAC-SHA256 path in `CryptoVerifier` remains for symmetric repo-metadata checks.
+
+## Ed25519 verifier integration (commit 1835475da5)
+
+`CryptoVerifier` now has `trusted_ed25519_keys`, `register_ed25519_key(name, pubkey)`, and `verify_ed25519_signature(key, sig, data)` — real asymmetric package-signature verification with no secret material on the verifier side. Test covers valid sig, tampered payload, untrusted key, truncated sig, and cross-signer forgery.
