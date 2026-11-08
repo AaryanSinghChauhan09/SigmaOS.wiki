@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firewall component for SigmaOS |
+| `description` | Reusable firewall rule, chain, NAT, and connection-tracking policy models; no host rules are applied by this crate |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firewall |
 | `engine` | firewall |
-| `category` | Utilities |
-| `language` | shell |
+| `category` | Security |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
