@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registered component names: **1591**.
+Registry snapshot: **1642 declarations**, **1591 distinct component names**, **11 names with repeated declarations**, and **1566 distinct repository URLs**.
 
 ## Creative
 
