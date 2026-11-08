@@ -77,3 +77,7 @@ Native Rust implementations of Arch Linux pacman-contrib/devtools utilities and 
 ## Secure boot + db-update Ed25519 (commit 5db4d9e57e)
 
 `SecureBootVerifier` gains `ed25519_db` + `enroll_ed25519_key` + `verify_kernel_signature_ed25519` — real RFC 8032 kernel signature verification with dbx revocation (legacy `[u8;64]` db path remains `VerifierUnavailable` pending a PQ backend). `SovereignDbscriptsEngine::db_update_signed` enforces per-entry Ed25519 signatures on bulk repo updates, returning accepted/rejected counts.
+
+## pacman-key parity (commit 5380000a56)
+
+`PacmanKeyring`/`PacmanKey` in pacman_contrib manage trusted Ed25519 package-signing keys: add/remove/list, trust levels (ultimate/full/marginal/never), `verify_package`/`verify_package_hex` returning the signing fingerprint. Skips `never`-trust keys.
