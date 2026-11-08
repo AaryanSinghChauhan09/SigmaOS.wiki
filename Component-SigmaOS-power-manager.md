@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Battery / power-profile & idle management |
+| `description` | Pure Rust policy for lid-close and idle-timeout decisions; delegates hardware actions to integration backends |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager |
 | `engine` | power_manager |
 | `category` | System Services |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
