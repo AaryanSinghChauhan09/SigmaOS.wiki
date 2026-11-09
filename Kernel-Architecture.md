@@ -5,6 +5,13 @@ Multiboot1 via GRUB). It is a single translation unit by design for the bring-up
 phase; subsystems are separated by comment-banner sections and will be split
 into modules as the kernel stabilises.
 
+## Shell UX (Omarchy-inspired)
+
+- Aliases: `ll`/`la`→`ls`, `cls`→`clear`, `quit`→`halt`, `q`, `sys`→`status`, `rm-rf`→`rm`
+- History: `!!` last cmd, `!N` Nth most recent; `history` lists 16 entries
+- Line editing: `Ctrl+U` clear, `Ctrl+W` delete word, `Ctrl+C` cancel, Backspace
+- Prompt: `sigmaos:/cwd#` shows working directory
+
 ## Boot sequence
 
 ```
@@ -32,7 +39,7 @@ GRUB multiboot -> kernel_main
 | PIC/PIT | 8259A remap, 100 Hz tick | `timer` command |
 | PMM | 4 KiB bitmap allocator, 4 GiB coverage | `memalloc` command |
 | ATA PIO | LBA28 read, primary+secondary | `disk`, `read` |
-| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir`, `write`, `append`, `rm`, `rmdir`, `mv`, `cp`, `hex`, `stat`, `grep`, `uptime`, `ver` |
+| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir`, `write`, `append`, `rm`, `rmdir`, `mv`, `cp`, `hex`, `stat`, `grep`, `wc`, `uptime`, `ver` |
 | Ring 3 | `user` test + `exec` loader | see below |
 | Scheduler | preemptive tick context switch | `fg` resumes |
 | Syscalls | int 0x80, 9 calls | see ABI below |
