@@ -1,9 +1,5 @@
-# Component Index
+# Component documentation
 
-| Component | Repository |
-|---|---|
-| SigmaOS | https://github.com/AaryanSinghChauhan09/SigmaOS |
-| SigmaOS | https://github.com/AaryanSinghChauhan09/SigmaOS |
-| SigmaOS Packages | https://github.com/AaryanSinghChauhan09/SigmaOS-packages |
+The [component index](Components.md) is generated from `COMPONENTS.toml` in the [SigmaOS umbrella repository](https://github.com/AaryanSinghChauhan09/SigmaOS). It links one page per distinct registered component name. Each page records registry metadata and links to the repository responsible for that component.
 
-All SigmaOS components follow the uniform repository layout: `main` branch only, no `.md`/`.txt` files outside README/LICENSE, documentation in this wiki.
+Use the generated index and pages as the canonical wiki directory. Update the registry and regenerate pages with `scripts/generate_component_wiki.py` when component names, repository ownership, categories, dependencies, or inspirations change. Do not infer repository availability, implementation maturity, or test coverage from a registry entry.

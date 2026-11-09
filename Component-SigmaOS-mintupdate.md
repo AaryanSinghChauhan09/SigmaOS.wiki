@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS software update manager inspired by mintupdate |
+| `description` | Mint-inspired update policy and backend-reported update lifecycle; no repository or package operations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate |
 | `engine` | update_checker |
 | `category` | Package Management |
@@ -20,6 +20,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
+- [SigmaOS-packages](Component-SigmaOS-packages.md)
 - [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations

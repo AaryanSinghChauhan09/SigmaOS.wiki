@@ -1,21 +1,26 @@
 # SigmaOS
 
-> SigmaOS component: `SigmaOS`
+SigmaOS is a free and open-source operating-system project organized around independently described components. Arch Linux, Linux Mint, and Omarchy are project inspirations; their designs and policies are not automatically SigmaOS guarantees.
 
-## Overview
+## Start here
 
-`SigmaOS` is a component of [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS), the free and open-source SigmaOS operating system. Each SigmaOS component lives in its own repository (single repository per component), following the same conventions as Arch Linux, Linux Mint, and Omarchy packaging.
+- [Architecture](Architecture.md) — component boundaries and how integrations are described.
+- [Engineering principles](Principles.md) — decision guidance for design and implementation.
+- [Component index](Components.md) — generated index of registered components.
+- [Component index overview](Component-Index.md) — how the registry and component pages fit together.
 
-- **Source repository:** https://github.com/AaryanSinghChauhan09/SigmaOS
-- **SigmaOS main repository:** https://github.com/AaryanSinghChauhan09/SigmaOS
-- **Package registry:** https://github.com/AaryanSinghChauhan09/SigmaOS-packages
+## Source of truth
 
-## Documentation
+The [SigmaOS repository](https://github.com/AaryanSinghChauhan09/SigmaOS) owns the component registry in `COMPONENTS.toml`. The registry records component names, repository URLs, categories, languages, visibility, declared dependencies, and inspirations. The generated component pages expose that metadata; they do not certify that a repository exists, is public, builds, or implements its description.
 
-- [Architecture](Architecture.md)
-- [Engineering Principles](Principles.md)
-- [Component Index](Component-Index.md)
+Each registered component has a dedicated wiki page. Its linked repository owns the implementation, releases, and implementation-specific documentation. Update registry metadata and its generated wiki pages together when ownership, repository URL, or integration metadata changes.
 
-## Status
+## Repository and branch status
 
-This wiki is the canonical documentation space for `SigmaOS`. The main branch of the source repository intentionally contains no `.md`/`.txt` documentation files — all prose documentation lives here.
+As checked on 2026-11-09, the SigmaOS umbrella repository uses `main` as its default and only branch, has no open pull requests, and has no root-level `.md` or `.txt` files. This is a point-in-time check of the umbrella repository; it does not establish the branch or pull-request status of every component repository.
+
+The GitHub Wiki is maintained on its `master` branch, following GitHub Wiki's repository convention. Its branch history was consolidated with the former `main` history on 2026-11-09. Component repositories use their own GitHub default branch and contribution workflow.
+
+## Registry snapshot
+
+The current registry contains **1,643 declarations** for **1,592 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
