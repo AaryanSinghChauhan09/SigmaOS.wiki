@@ -94,8 +94,9 @@ address spaces yet.
 ## Known limitations
 
 - No SMP, no APIC, no user page tables (single shared identity map)
-- FAT is read-only, no writes; LFN names resolve in `ls`/`cat`/`exec`/
-  `SYS_OPEN` paths (checksum-validated), though `ls` still displays 8.3
+- FAT is read-only, no writes; LFN fully supported — `ls`/`cat`/`exec`/
+  `SYS_OPEN` resolve and display long names (checksum-validated fragment
+  assembly, ASCII-only; non-ASCII chars render as `?`)
 - Single user process, preemptively scheduled but no per-process address
   spaces; `SYS_exit`/preempt return to the shell via saved kernel context
 - No ELF loader yet; flat PIC binaries only
