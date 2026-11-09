@@ -74,6 +74,7 @@ GRUB multiboot -> kernel_main
 | 11 | SYS_CREAT | ebx = ptr to name in cwd | create empty file (attr 0x20, size 0) |
 | 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite single-cluster file |
 | 13 | SYS_RENAME | ebx=old, ecx=new | rename file in cwd |
+| 14 | SYS_APPEND | ebx=name, ecx=buf, edx=len | append data to file in cwd |
 
 Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],
 edx→regs[5]. User pointers are bounds-checked against the 4 MiB user
