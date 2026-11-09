@@ -34,7 +34,8 @@ GRUB multiboot -> kernel_main
 | ATA PIO | LBA28 read, primary+secondary | `disk`, `read` |
 | MBR/FAT | partition parse, FAT12/16/32 read | `part`, `fs`, `ls`, `cat` |
 | Ring 3 | `user` test + `exec` loader | see below |
-| Syscalls | int 0x80, 4 calls | see ABI below |
+| Scheduler | preemptive tick context switch | `fg` resumes |
+| Syscalls | int 0x80, 9 calls | see ABI below |
 
 ## int 0x80 syscall ABI
 
@@ -42,10 +43,20 @@ GRUB multiboot -> kernel_main
 
 | nr | name | args | returns |
 |---|---|---|---|
-| 0 | SYS_exit | — | logs exit |
+| 0 | SYS_exit | — | terminates process, returns to shell |
 | 1 | SYS_write | ebx = ptr to NUL-terminated string (max 512) | 0 |
 | 2 | SYS_GETCHAR | — | char in eax |
 | 3 | SYS_TICKS | — | PIT tick count |
+| 4 | SYS_OPEN | ebx = path | fd (0-7) or -1 |
+| 5 | SYS_READ | ebx=fd, ecx=buf, edx=len (≤64KiB) | bytes read, 0=EOF |
+| 6 | SYS_CLOSE | ebx = fd | 0/-1 |
+| 7 | SYS_SEEK | ebx=fd, ecx=offset | 0/-1 (absolute) |
+| 8 | SYS_WRITE_LEN | ebx=ptr, ecx=len (≤64KiB) | binary-safe write |
+
+Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],
+edx→regs[5]. User pointers are bounds-checked against the 4 MiB user
+region. File I/O uses a cached FAT mount (`fat_ensure_mounted`) and an
+8-entry fd table tracking cluster-chain position.
 
 Gate is DPL=3 so ring-3 code can invoke it; kernel handler runs on the TSS
 kernel stack. User pages are supervisor-readable (U/S PDE) — there is no
@@ -58,18 +69,35 @@ Loads a **flat position-independent binary** from the FAT volume:
 - Path resolved via `fat_lookup` (8.3 names, `/` separators, subdirs OK)
 - Size cap 2 MiB; copied to user region at `base + 0x1000`
 - User stack at `base + 0x300000`, `_start` ABI on esp:
-  `[argc=1][argv0][NULL][envp=NULL]`, argv0 string copied into region
+  `[argc][argv0][argv1|NULL][NULL][envp=NULL]`. argv[0]=program path,
+  argv[1]=rest of the exec command line. Strings copied into the region.
 - `iret` to ring 3 (`cs=0x1B ss=0x23`)
+- `SYS_exit` returns control to the kernel shell: `enter_user` saves the
+  kernel resume context, and `syscall_entry` diverts the iret frame to it.
 
-User programs must be PIC (see `user/hello.S` — call/pop EIP trick).
-Binaries are gitignored; `make -C user` produces `hello.bin`.
+User programs must be PIC (see `user/hello.S`, `user/cat.S` — call/pop
+EIP trick). Binaries are gitignored; `make -C user` produces `hello.bin`,
+`cat.bin`. Example: `exec CAT.BIN HELLO.BIN` (file must be on the FAT
+volume under an 8.3 name).
+
+## Scheduling
+
+Cooperative-looking but actually preemptive: every 10 PIT ticks (100 ms)
+while ring-3 code is running, `irq_handler` saves the full user context
+(8 pushal regs + eip/cs/eflags/esp/ss) and the IRQ entry diverts the
+iret to the kernel resume context — the same mechanism `SYS_exit` uses.
+The shell regains control with `[sched] user preempted`; `fg`/`resume`
+rebuilds the context via `resume_user()` and irets back to the exact
+interrupted instruction. One user process at a time; no per-process
+address spaces yet.
 
 ## Known limitations
 
 - No SMP, no APIC, no user page tables (single shared identity map)
 - FAT is read-only, 8.3 names only, no LFN, no writes
-- `exec`'d programs can't return to the shell — exit/int3 raises an exception
-  frame and halts. A real scheduler/context-switch is the next milestone.
-- No ELF loader yet; flat binaries only
+- Single user process, preemptively scheduled but no per-process address
+  spaces; `SYS_exit`/preempt return to the shell via saved kernel context
+- No ELF loader yet; flat PIC binaries only
 - IRQ handlers print via polled console paths; nesting is masked by `cli`
   in `irq_common_entry` but long handlers still stall the system
+- Exceptions in user mode print a fault frame and halt (no kill+resume)
