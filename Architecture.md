@@ -23,3 +23,7 @@ The registry includes components for core system services, kernel and filesystem
 ## Documentation flow
 
 `COMPONENTS.toml` is the source for generated component wiki pages and `Components.md`. Update source metadata first, then regenerate and review the affected pages. Keep implementation guides and API contracts with the owning repository when they are specific to that component.
+
+## Security implementation status
+
+- [LUKS2 filesystem encryption status](LUKS2-Status.md): the current implementation rejects device opening and cryptographic operations while header validation and real cryptographic primitives are unavailable.
