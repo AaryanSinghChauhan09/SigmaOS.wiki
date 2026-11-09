@@ -20,6 +20,7 @@ unreadable to spec-compliant FAT implementations.
 - History: `!!` last cmd, `!N` Nth most recent; `history` lists 16 entries
 - Line editing: `Ctrl+U` clear, `Ctrl+W` delete word, `Ctrl+C` cancel, Backspace
 - Prompt: `sigmaos:/cwd#` shows working directory
+- Tab: completes command names and cwd filenames (LFN-aware, common-prefix + match list)
 
 ## Boot sequence
 
