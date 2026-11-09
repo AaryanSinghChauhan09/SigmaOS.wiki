@@ -105,3 +105,21 @@ address spaces yet.
 - IRQ handlers print via polled console paths; nesting is masked by `cli`
   in `irq_common_entry` but long handlers still stall the system
 - Exceptions in user mode print a fault frame and halt (no kill+resume)
+
+## User disk image & QEMU test
+
+`scripts/make_userdisk.sh` builds `user/sigmaos-userdisk.img` — a 1.44 MB
+FAT12 floppy containing `HELLO.BIN`, `CAT.BIN`, `README.TXT` (binaries are
+gitignored; rebuild with `make -C user && scripts/make_userdisk.sh`).
+
+Boot test (once QEMU is installed):
+
+```
+qemu-system-x86_64 -m 256M \
+    -cdrom build/sigmaos-desktop-preview.iso \
+    -drive format=raw,file=user/sigmaos-userdisk.img,if=ide,index=0 \
+    -serial stdio
+```
+
+The ATA driver scans 0x1F0 (primary master), so the image appears as the
+FAT volume for `fs`/`ls`/`cat`/`df`/`cd`/`exec`.
