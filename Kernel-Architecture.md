@@ -32,7 +32,7 @@ GRUB multiboot -> kernel_main
 | PIC/PIT | 8259A remap, 100 Hz tick | `timer` command |
 | PMM | 4 KiB bitmap allocator, 4 GiB coverage | `memalloc` command |
 | ATA PIO | LBA28 read, primary+secondary | `disk`, `read` |
-| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir` |
+| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir`, `write` |
 | Ring 3 | `user` test + `exec` loader | see below |
 | Scheduler | preemptive tick context switch | `fg` resumes |
 | Syscalls | int 0x80, 9 calls | see ABI below |
@@ -96,8 +96,9 @@ address spaces yet.
 - No SMP, no APIC; user processes run on a dedicated page directory
   copied from the kernel PD — only the user region is U/S, all other
   RAM stays supervisor (single user slot, not yet per-process)
-- FAT writes: `mkdir` creates dirs (cluster alloc + dirent +
-  `.`/`..` init); file creation not yet implemented; persistent cwd (`cd`/`pwd`, `.`/`..` normalized) applies to `ls`/`cat`/`exec`/`SYS_OPEN`; LFN fully supported — `ls`/`cat`/`exec`/
+- FAT writes: `mkdir`, `write <name> <text>` (single-cluster
+  files); cluster alloc + dirent machinery in place; `rm` pending;
+  persistent cwd (`cd`/`pwd`, `.`/`..` normalized) applies to `ls`/`cat`/`exec`/`SYS_OPEN`; LFN fully supported — `ls`/`cat`/`exec`/
   `SYS_OPEN` resolve and display long names (checksum-validated fragment
   assembly, ASCII-only; non-ASCII chars render as `?`)
 - Single user process, preemptively scheduled but no per-process address
