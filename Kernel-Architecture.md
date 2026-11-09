@@ -161,3 +161,12 @@ qemu-system-x86_64 -m 256M \
 
 The ATA driver scans 0x1F0 (primary master), so the image appears as the
 FAT volume for `fs`/`ls`/`cat`/`df`/`cd`/`exec`.
+
+## virtio-blk legacy driver
+
+- `virtio_probe()` runs at boot after PIC init: PCI-scans for vendor `0x1AF4` / device `0x1001` (legacy transitional virtio-blk).
+- Legacy virtio-pci IO-BAR registers: host/guest features, queue PFN, queue select/notify, status, ISR, device config (capacity u64 at `VP_DEV_CFG`).
+- Polling virtqueue in `.bss` (`g_vq`, 8 KiB, 4K-aligned, identity-mapped): 128 descs max/request; `virtio_xfer(type, sector, buf, nsec)` builds header+data+status descs, posts avail ring, polls used ring.
+- `virtio_blk_read` / `virtio_blk_write` wrap type 0/1 requests.
+- Shell command `vdisk` prints capacity and reads sector 0 for a hexdump sanity check.
+- Not yet wired into the FAT mount path (ATA PIO remains primary); QEMU boot test pending.
