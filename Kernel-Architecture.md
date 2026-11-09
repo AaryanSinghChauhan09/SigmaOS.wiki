@@ -55,6 +55,7 @@ GRUB multiboot -> kernel_main
 | 9 | SYS_UNLINK | ebx = ptr to name in cwd | delete file (regular files only) |
 | 10 | SYS_MKDIR | ebx = ptr to name in cwd | create dir (single component, ≤12 chars) |
 | 11 | SYS_CREAT | ebx = ptr to name in cwd | create empty file (attr 0x20, size 0) |
+| 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite single-cluster file |
 
 Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],
 edx→regs[5]. User pointers are bounds-checked against the 4 MiB user
