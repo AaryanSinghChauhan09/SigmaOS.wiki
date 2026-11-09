@@ -4,7 +4,7 @@ Ring-3 user programs run on isolated per-process page directories and
 reach the kernel via `int 0x80`. ABI: `eax`=nr, args in `ebx/ecx/edx`,
 return in `eax` (0/-1 or value).
 
-## Syscall table (21)
+## Syscall table (22)
 
 | nr | name | args | result |
 |----|------|------|--------|
@@ -29,6 +29,7 @@ return in `eax` (0/-1 or value).
 | 18 | SYS_CHDIR | ebx=name | chdir, eax=0/-1 |
 | 19 | SYS_READDIR | ebx=buf, ecx=len | "name\n" list of cwd |
 | 20 | SYS_READDIRX | ebx=buf, ecx=len | "d|f name size\n" records |
+| 21 | SYS_STATFS | ebx=buf | 3xu32 {free,total,clus_bytes} |
 
 ## User programs (userdisk, FAT12)
 
