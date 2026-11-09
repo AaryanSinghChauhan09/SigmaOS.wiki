@@ -85,6 +85,7 @@ GRUB multiboot -> kernel_main
 | 23 | SYS_STATX | ebx=name | eax=(is_dir<<31)\|size, -1 |
 | 24 | SYS_LINK | ebx=old, ecx=new | hardlink, eax=0/-1 |
 | 25 | SYS_RMDIR | ebx=name | remove empty dir, eax=0/-1 |
+| 26 | SYS_TRUNC | ebx=name, ecx=size | shrink file, eax=0/-1 |
 | 19 | SYS_READDIR | ebx=buf, ecx=len | "name\n" list in cwd, eax=bytes |
 
 Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],

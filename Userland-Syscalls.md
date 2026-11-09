@@ -4,7 +4,7 @@ Ring-3 user programs run on isolated per-process page directories and
 reach the kernel via `int 0x80`. ABI: `eax`=nr, args in `ebx/ecx/edx`,
 return in `eax` (0/-1 or value).
 
-## Syscall table (26)
+## Syscall table (27)
 
 | nr | name | args | result |
 |----|------|------|--------|
@@ -34,6 +34,7 @@ return in `eax` (0/-1 or value).
 | 23 | SYS_STATX | ebx=name | eax=(is_dir<<31)\|size, -1 |
 | 24 | SYS_LINK | ebx=old, ecx=new | hardlink, eax=0/-1 |
 | 25 | SYS_RMDIR | ebx=name | remove empty dir, eax=0/-1 |
+| 26 | SYS_TRUNC | ebx=name, ecx=size | shrink file, eax=0/-1 |
 
 ## User programs (userdisk, FAT12)
 
