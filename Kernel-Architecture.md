@@ -5,6 +5,15 @@ Multiboot1 via GRUB). It is a single translation unit by design for the bring-up
 phase; subsystems are separated by comment-banner sections and will be split
 into modules as the kernel stabilises.
 
+## FAT dirent cluster layout (bugfix)
+
+Cluster field is spec-correct now: FAT12/16 u16 @ bytes 26-27 (20-21
+reserved); FAT32 high u16 @ 20-21 + low u16 @ 26-27. Helpers
+`fat_dirent_cluster()`/`fat_dirent_set_cluster()` used by all write paths
+(mkdir/write/append/rm/rmdir/mv/cp + SYS_UNLINK/MKDIR/CREAT/WRITE_FILE).
+Previously kernel wrote swapped offsets — kernel-created files were
+unreadable to spec-compliant FAT implementations.
+
 ## Shell UX (Omarchy-inspired)
 
 - Aliases: `ll`/`la`→`ls`, `cls`→`clear`, `quit`→`halt`, `q`, `sys`→`status`, `rm-rf`→`rm`, `neofetch`/`fetch`→`fastfetch`
