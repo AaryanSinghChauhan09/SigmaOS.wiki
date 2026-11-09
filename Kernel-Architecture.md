@@ -49,7 +49,7 @@ GRUB multiboot -> kernel_main
 | PIC/PIT | 8259A remap, 100 Hz tick | `timer` command |
 | PMM | 4 KiB bitmap allocator, 4 GiB coverage | `memalloc` command |
 | ATA PIO | LBA28 read, primary+secondary | `disk`, `read` |
-| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir`, `write`, `append`, `rm`, `rmdir`, `mv`, `cp`, `hex`, `stat`, `grep`, `wc`, `uptime`, `ver`, `fastfetch`, `whoami`, `uname`, `free` (PMM total/used/free), `sleep`, `which`, `head`, `tail`, `seq`, `alias`, `id`, `arch`, `hostname`; `uname` supports -a/-s/-n/-r/-m/-v | `ls -l` long listing, Tab completion |
+| MBR/FAT | partition parse, FAT12/16/32 read, cwd, free-space | `part`, `fs`, `ls`, `cat`, `cd`, `pwd`, `df`, `mkdir`, `write`, `append`, `rm`, `rmdir`, `mv`, `cp`, `hex`, `stat`, `grep`, `wc`, `uptime`, `ver`, `fastfetch`, `whoami`, `uname`, `free` (PMM total/used/free), `sleep`, `which`, `head`, `tail`, `seq`, `alias`, `id`, `arch`, `hostname`; `uname` supports -a/-s/-n/-r/-m/-v | `ls -l`/`-a` flags, Tab completion |
 | Ring 3 | `user` test + `exec` loader | see below |
 | Scheduler | preemptive tick context switch | `fg` resumes |
 | Syscalls | int 0x80, 9 calls | see ABI below |
