@@ -20,7 +20,7 @@ return in `eax` (0/-1 or value).
 | 9 | SYS_UNLINK | ebx=name | delete file |
 | 10 | SYS_MKDIR | ebx=name | create dir |
 | 11 | SYS_CREAT | ebx=name | create empty file |
-| 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite (single cluster) |
+| 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite (multi-cluster, ≤1MB) |
 | 13 | SYS_RENAME | ebx=old, ecx=new | rename in cwd |
 | 14 | SYS_APPEND | ebx=name, ecx=buf, edx=len | append to file |
 | 15 | SYS_FSTAT | ebx=fd | size in eax, -1 bad fd |

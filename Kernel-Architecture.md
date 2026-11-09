@@ -72,7 +72,7 @@ GRUB multiboot -> kernel_main
 | 9 | SYS_UNLINK | ebx = ptr to name in cwd | delete file (regular files only) |
 | 10 | SYS_MKDIR | ebx = ptr to name in cwd | create dir (single component, ≤12 chars) |
 | 11 | SYS_CREAT | ebx = ptr to name in cwd | create empty file (attr 0x20, size 0) |
-| 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite single-cluster file |
+| 12 | SYS_WRITE_FILE | ebx=name, ecx=buf, edx=len | create/overwrite multi-cluster file (≤1MB) |
 | 13 | SYS_RENAME | ebx=old, ecx=new | rename file in cwd |
 | 14 | SYS_APPEND | ebx=name, ecx=buf, edx=len | append data to file in cwd |
 | 15 | SYS_FSTAT | ebx=fd | file size in eax, -1 bad fd |
