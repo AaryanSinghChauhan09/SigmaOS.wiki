@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **1643 declarations**, **1592 distinct component names**, **11 names with repeated declarations**, and **1567 distinct repository URLs**.
+Registry snapshot: **1645 declarations**, **1594 distinct component names**, **11 names with repeated declarations**, and **1569 distinct repository URLs**.
 
 ## Creative
 
@@ -993,6 +993,7 @@ Registry snapshot: **1643 declarations**, **1592 distinct component names**, **1
 - [SigmaOS-logging](Component-SigmaOS-logging.md)
 - [SigmaOS-logging-tools](Component-SigmaOS-logging-tools.md)
 - [SigmaOS-m1n1](Component-SigmaOS-m1n1.md)
+- [SigmaOS-main](Component-SigmaOS-main.md)
 - [SigmaOS-memory-manager](Component-SigmaOS-memory-manager.md)
 - [SigmaOS-mint-faq-system](Component-SigmaOS-mint-faq-system.md)
 - [SigmaOS-mint-helpdesk](Component-SigmaOS-mint-helpdesk.md)
@@ -1178,6 +1179,7 @@ Registry snapshot: **1643 declarations**, **1592 distinct component names**, **1
 - [SigmaOS](Component-SigmaOS.md)
 - [SigmaOS-accessibility](Component-SigmaOS-accessibility.md)
 - [SigmaOS-actions](Component-SigmaOS-actions.md)
+- [SigmaOS-alsa-utils](Component-SigmaOS-alsa-utils.md)
 - [SigmaOS-apps](Component-SigmaOS-apps.md)
 - [SigmaOS-arch](Component-SigmaOS-arch.md)
 - [SigmaOS-arch-am](Component-SigmaOS-arch-am.md)

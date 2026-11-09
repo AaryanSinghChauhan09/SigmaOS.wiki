@@ -8,6 +8,7 @@ SigmaOS is a free and open-source operating-system project organized around inde
 - [Engineering principles](Principles.md) — decision guidance for design and implementation.
 - [Component index](Components.md) — generated index of registered components.
 - [Component index overview](Component-Index.md) — how the registry and component pages fit together.
+- [Fleet status](Fleet-Status.md) — current repository, branch, pull-request, and registry audit.
 
 ## Source of truth
 
@@ -23,4 +24,4 @@ The GitHub Wiki is maintained on its `master` branch, following GitHub Wiki's re
 
 ## Registry snapshot
 
-The current registry contains **1,643 declarations** for **1,592 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
+The current registry contains **1,645 declarations** for **1,594 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
