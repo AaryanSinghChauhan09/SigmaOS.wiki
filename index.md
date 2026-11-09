@@ -33,6 +33,23 @@ SigmaOS is a sovereign, AI-native operating system that combines the best practi
 - [Security Framework](security-framework.md) - Security policies and enforcement
 - [Update System](update-system.md) - System and package updates
 
+### System Daemons & Services
+
+- [D-Bus](dbus.md) - IPC message bus daemon
+- [GeoClue](geoclue.md) - Location service daemon
+- [GVfs](gvfs.md) - Virtual filesystem daemon
+- [libinput](libinput.md) - Input device management
+- [ModemManager](modemmanager.md) - Cellular modem management
+- [tuned](tuned.md) - Dynamic system tuning
+- [UDisks](udisks.md) - Storage device management
+- [unattended-upgrades](unattended-upgrades.md) - Automatic security updates
+- [UPower](upower.md) - Power management daemon
+- [user-manager](user-manager.md) - User and group account management
+- [wpa_supplicant](wpa-supplicant.md) - Wi-Fi authentication daemon
+- [zram-generator](zram-generator.md) - Compressed RAM swap generator
+- [chfn](chfn.md) - GECOS information editor
+- [chsh](chsh.md) - Login shell management
+
 ### Development Components
 
 - [Development Tools](development-tools.md) - Development environment and tools
