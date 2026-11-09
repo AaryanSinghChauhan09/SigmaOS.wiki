@@ -169,4 +169,5 @@ FAT volume for `fs`/`ls`/`cat`/`df`/`cd`/`exec`.
 - Polling virtqueue in `.bss` (`g_vq`, 8 KiB, 4K-aligned, identity-mapped): 128 descs max/request; `virtio_xfer(type, sector, buf, nsec)` builds header+data+status descs, posts avail ring, polls used ring.
 - `virtio_blk_read` / `virtio_blk_write` wrap type 0/1 requests.
 - Shell command `vdisk` prints capacity and reads sector 0 for a hexdump sanity check.
-- Not yet wired into the FAT mount path (ATA PIO remains primary); QEMU boot test pending.
+- Block layer: `blk_read_lba`/`blk_write_lba` wrappers route all 74 former direct ATA call sites — virtio-blk preferred when present, ATA PIO master (0x1F0) as fallback; virtio requests chunked to 128 sectors.
+- QEMU boot test pending.
