@@ -81,6 +81,7 @@ GRUB multiboot -> kernel_main
 | 18 | SYS_CHDIR | ebx=name | chdir, eax=0/-1 |
 | 20 | SYS_READDIRX | ebx=buf, ecx=len | "d|f name size\n" records |
 | 21 | SYS_STATFS | ebx=buf | 3xu32 {free,total,clus_bytes} |
+| 22 | SYS_UNAME | ebx=buf, ecx=len | uname string |
 | 19 | SYS_READDIR | ebx=buf, ecx=len | "name\n" list in cwd, eax=bytes |
 
 Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],
