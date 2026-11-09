@@ -53,6 +53,7 @@ GRUB multiboot -> kernel_main
 | 7 | SYS_SEEK | ebx=fd, ecx=offset | 0/-1 (absolute) |
 | 8 | SYS_WRITE_LEN | ebx=ptr, ecx=len (≤64KiB) | binary-safe write |
 | 9 | SYS_UNLINK | ebx = ptr to name in cwd | delete file (regular files only) |
+| 10 | SYS_MKDIR | ebx = ptr to name in cwd | create dir (single component, ≤12 chars) |
 
 Arg registers map to the pushal frame as ebx→regs[4], ecx→regs[6],
 edx→regs[5]. User pointers are bounds-checked against the 4 MiB user
