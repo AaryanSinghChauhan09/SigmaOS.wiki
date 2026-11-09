@@ -7,7 +7,7 @@ into modules as the kernel stabilises.
 
 ## Shell UX (Omarchy-inspired)
 
-- Aliases: `ll`/`la`→`ls`, `cls`→`clear`, `quit`→`halt`, `q`, `sys`→`status`, `rm-rf`→`rm`
+- Aliases: `ll`/`la`→`ls`, `cls`→`clear`, `quit`→`halt`, `q`, `sys`→`status`, `rm-rf`→`rm`, `neofetch`/`fetch`→`fastfetch`
 - History: `!!` last cmd, `!N` Nth most recent; `history` lists 16 entries
 - Line editing: `Ctrl+U` clear, `Ctrl+W` delete word, `Ctrl+C` cancel, Backspace
 - Prompt: `sigmaos:/cwd#` shows working directory
