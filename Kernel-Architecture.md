@@ -1,0 +1,75 @@
+# SigmaOS Boot Kernel — Architecture
+
+The bootable kernel lives in `boot/sigma_kernel_core.c` (i386, freestanding C,
+Multiboot1 via GRUB). It is a single translation unit by design for the bring-up
+phase; subsystems are separated by comment-banner sections and will be split
+into modules as the kernel stabilises.
+
+## Boot sequence
+
+```
+GRUB multiboot -> kernel_main
+  serial_init / vga_init
+  parse Multiboot info (mem map, modules, cmdline)
+  paging_init()   — 4 MiB PSE pages, identity map of all RAM (up to 4 GiB)
+  gdt_init()      — kernel/user code+data, TSS (esp0 = kernel stack)
+  idt_init()      — 256 gates: exceptions 0-31, IRQs 32-47, int 0x80 @ DPL3
+  pit_init()      — PIT ch0 -> 100 Hz
+  pic_init()      — 8259A remap (master 0x20, slave 0x28)
+  sti
+  shell loop
+```
+
+## Subsystems
+
+| Subsystem | Status | Notes |
+|---|---|---|
+| Console | VGA text + COM1 serial | `kputc`/`kputs`/`kprint_*` |
+| Memory map | Multiboot mmap parse | `mem` command |
+| Paging | 4 MiB identity map, CR0.PG | `paging` command |
+| GDT/TSS | ring 0/3 segments | `gdt` command |
+| IDT | exceptions + IRQs + syscall gate | fault frames printed |
+| PIC/PIT | 8259A remap, 100 Hz tick | `timer` command |
+| PMM | 4 KiB bitmap allocator, 4 GiB coverage | `memalloc` command |
+| ATA PIO | LBA28 read, primary+secondary | `disk`, `read` |
+| MBR/FAT | partition parse, FAT12/16/32 read | `part`, `fs`, `ls`, `cat` |
+| Ring 3 | `user` test + `exec` loader | see below |
+| Syscalls | int 0x80, 4 calls | see ABI below |
+
+## int 0x80 syscall ABI
+
+`eax` = syscall number, `ebx`/`ecx`/`edx` = args, return value in `eax`.
+
+| nr | name | args | returns |
+|---|---|---|---|
+| 0 | SYS_exit | — | logs exit |
+| 1 | SYS_write | ebx = ptr to NUL-terminated string (max 512) | 0 |
+| 2 | SYS_GETCHAR | — | char in eax |
+| 3 | SYS_TICKS | — | PIT tick count |
+
+Gate is DPL=3 so ring-3 code can invoke it; kernel handler runs on the TSS
+kernel stack. User pages are supervisor-readable (U/S PDE) — there is no
+SMAP/SMEP yet, and no per-process address spaces.
+
+## exec <file> — process loader
+
+Loads a **flat position-independent binary** from the FAT volume:
+
+- Path resolved via `fat_lookup` (8.3 names, `/` separators, subdirs OK)
+- Size cap 2 MiB; copied to user region at `base + 0x1000`
+- User stack at `base + 0x300000`, `_start` ABI on esp:
+  `[argc=1][argv0][NULL][envp=NULL]`, argv0 string copied into region
+- `iret` to ring 3 (`cs=0x1B ss=0x23`)
+
+User programs must be PIC (see `user/hello.S` — call/pop EIP trick).
+Binaries are gitignored; `make -C user` produces `hello.bin`.
+
+## Known limitations
+
+- No SMP, no APIC, no user page tables (single shared identity map)
+- FAT is read-only, 8.3 names only, no LFN, no writes
+- `exec`'d programs can't return to the shell — exit/int3 raises an exception
+  frame and halts. A real scheduler/context-switch is the next milestone.
+- No ELF loader yet; flat binaries only
+- IRQ handlers print via polled console paths; nesting is masked by `cli`
+  in `irq_common_entry` but long handlers still stall the system
