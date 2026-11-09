@@ -24,4 +24,4 @@ The GitHub Wiki is maintained on its `master` branch, following GitHub Wiki's re
 
 ## Registry snapshot
 
-The current registry contains **1,645 declarations** for **1,594 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
+The current registry contains **2,495 declarations** for **2,444 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
