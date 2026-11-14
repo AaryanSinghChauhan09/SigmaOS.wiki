@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **2495 declarations**, **2444 distinct component names**, **45 names with repeated declarations**, and **2417 distinct repository URLs**.
+Registry snapshot: **2505 declarations**, **2454 distinct component names**, **45 names with repeated declarations**, and **2427 distinct repository URLs**.
 
 ## Creative
 
@@ -743,6 +743,10 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-vulnerability-scanner](Component-SigmaOS-vulnerability-scanner.md)
 - [SigmaOS-xorg-server](Component-SigmaOS-xorg-server.md)
 
+## Kernel
+
+- [SigmaOS-kernel-modules](Component-SigmaOS-kernel-modules.md)
+
 ## Network
 
 - [SigmaOS-arch-net](Component-SigmaOS-arch-net.md)
@@ -751,6 +755,7 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-arch-network-manager](Component-SigmaOS-arch-network-manager.md)
 - [SigmaOS-arch-nm](Component-SigmaOS-arch-nm.md)
 - [SigmaOS-chatroom](Component-SigmaOS-chatroom.md)
+- [SigmaOS-ethernet](Component-SigmaOS-ethernet.md)
 - [SigmaOS-job-stream](Component-SigmaOS-job-stream.md)
 - [SigmaOS-LAN-fileshare](Component-SigmaOS-LAN-fileshare.md)
 - [SigmaOS-lang](Component-SigmaOS-lang.md)
@@ -762,6 +767,7 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-network](Component-SigmaOS-network.md)
 - [SigmaOS-network-adapter](Component-SigmaOS-network-adapter.md)
 - [SigmaOS-network-config](Component-SigmaOS-network-config.md)
+- [SigmaOS-network-configuration](Component-SigmaOS-network-configuration.md)
 - [SigmaOS-network-controller](Component-SigmaOS-network-controller.md)
 - [SigmaOS-network-discovery](Component-SigmaOS-network-discovery.md)
 - [SigmaOS-network-integration](Component-SigmaOS-network-integration.md)
@@ -771,6 +777,7 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-network-monitor](Component-SigmaOS-network-monitor.md)
 - [SigmaOS-network-protocol](Component-SigmaOS-network-protocol.md)
 - [SigmaOS-network-scripts](Component-SigmaOS-network-scripts.md)
+- [SigmaOS-network-setup](Component-SigmaOS-network-setup.md)
 - [SigmaOS-network-stack](Component-SigmaOS-network-stack.md)
 - [SigmaOS-network-tools](Component-SigmaOS-network-tools.md)
 - [SigmaOS-network-utility](Component-SigmaOS-network-utility.md)
@@ -782,10 +789,13 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-omarchy-network-manager](Component-SigmaOS-omarchy-network-manager.md)
 - [SigmaOS-omarchy-nm](Component-SigmaOS-omarchy-nm.md)
 - [SigmaOS-plane](Component-SigmaOS-plane.md)
+- [SigmaOS-qos](Component-SigmaOS-qos.md)
 - [SigmaOS-radio-stream](Component-SigmaOS-radio-stream.md)
 - [SigmaOS-remote-desktop](Component-SigmaOS-remote-desktop.md)
 - [SigmaOS-ssh-port-forward-plugin](Component-SigmaOS-ssh-port-forward-plugin.md)
 - [SigmaOS-stream](Component-SigmaOS-stream.md)
+- [SigmaOS-team](Component-SigmaOS-team.md)
+- [SigmaOS-traffic](Component-SigmaOS-traffic.md)
 - [SigmaOS-upload](Component-SigmaOS-upload.md)
 - [SigmaOS-vpn-pia](Component-SigmaOS-vpn-pia.md)
 - [SigmaOS-wifi](Component-SigmaOS-wifi.md)
@@ -896,6 +906,12 @@ Registry snapshot: **2495 declarations**, **2444 distinct component names**, **4
 - [SigmaOS-security-tools](Component-SigmaOS-security-tools.md)
 - [SigmaOS-security-utility](Component-SigmaOS-security-utility.md)
 - [SigmaOS-security-utility-2](Component-SigmaOS-security-utility-2.md)
+
+## System
+
+- [SigmaOS-inittab](Component-SigmaOS-inittab.md)
+- [SigmaOS-job-control](Component-SigmaOS-job-control.md)
+- [SigmaOS-runlevel](Component-SigmaOS-runlevel.md)
 
 ## System Services
 
