@@ -140,3 +140,73 @@ flowchart LR
 | **Phase 4** | Desktop Experience | Hyprland + Waybar + Wallust launch with 0 crashing logs; `./run.sh` succeeds. |
 | **Phase 5** | Package Flow | `sigpkg update` updates system packages; signature check passes. |
 | **Phase 6** | GA 1.0 Release | Full hardware test matrix passed; Craft suite launched; signed ISO published. |
+
+---
+
+## Phase 4 Addendum: Installing sigmaos-arch and omarchy-shell
+
+### Installing `sigmaos-arch`
+
+```bash
+# From the SigmaOS-linux-arch repo
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch
+cd SigmaOS-linux-arch
+cargo build --release
+cp target/release/sigmaos-arch ~/.local/bin/
+# verify
+sigmaos-arch --version
+sigmaos-arch doctor
+```
+
+### Installing `omarchy-shell`
+
+```bash
+# From the SigmaOS-linux-omarchy repo
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS-linux-omarchy
+cd SigmaOS-linux-omarchy
+cargo build --release
+cp target/release/omarchy-shell ~/.local/bin/
+# verify
+omarchy-shell theme list
+omarchy-shell binds | head -20
+```
+
+### One-line install (via SigmaOS install.sh)
+
+```bash
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS
+cd SigmaOS
+bash install.sh
+# installs: sigmaos, sigpkg, pacman->sigpkg, sigmaos-arch, omarchy-shell
+```
+
+### Hyprland Session Setup
+
+After running `install.sh` or `launch_arch_persona.sh`:
+
+```bash
+# Deploy Hyprland config
+bash scripts/launch_arch_persona.sh
+# This writes:
+#   ~/.config/hypr/hyprland.conf   (full compositor config)
+#   ~/.config/sigmaos/omarchy/hyprland/hyprland-binds.conf  (50+ keybinds)
+
+# Then start Hyprland from TTY
+Hyprland
+```
+
+### Key Bindings (Hyprland)
+
+| Keybind | Action |
+|---------|--------|
+| `Super+Return` | Open terminal (foot) |
+| `Super+Shift+Return` | Rofi app launcher |
+| `Super+O` | Next Omarchy theme |
+| `Super+Shift+O` | Omarchy menu |
+| `Super+U` | Update (omarchy-shell update) |
+| `Super+Ctrl+R` | Refresh desktop |
+| `Super+Q` | Kill active window |
+| `Super+F` | Fullscreen |
+| `Super+L` | Lock screen (swaylock) |
+| `Super+1-0` | Switch workspace |
+| `Print` | Screenshot (region) |
