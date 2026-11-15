@@ -1,21 +1,28 @@
-# Process Manager Plan
+# SigmaOS Process Manager Master Architecture & Support Matrix Plan
 
-## Components
-| Component | Role |
-|-----------|------|
-| `kernel/fork.c` | `fork()` / `clone()` implementation |
-| `kernel/exec.c` | `execve()` with ELF loader |
-| `kernel/exit.c` | Process cleanup and zombie reaping |
-| `kernel/signal.c` | Signal delivery and masking |
-| `fs/proc/` | `/proc/<pid>/` procfs entries |
+## Design and Safety Rules
+- Separate kernel lifecycle from service policy
+- Reap every child
+- Avoid PID-reuse races in management
+- Bound service recovery
+- Keep service dependencies declarative and cycle-checked
 
-## Process Lifecycle
-```
-fork() -> TASK_RUNNING -> [blocked/sleeping] -> TASK_INTERRUPTIBLE
-                                            -> TASK_UNINTERRUPTIBLE
-                                            -> exit() -> TASK_ZOMBIE -> wait() -> freed
-```
+## Proposed PR Sequence
+19-PR structured sequence roadmap.
 
-## Namespace Support
-SigmaOS supports all Linux namespaces for container isolation:
-pid, net, mnt, uts, ipc, user, cgroup, time.
+## Recommended First Milestone
+Delivery of baseline PID allocation and child reaping.
+
+## Periodic Maintenance PR Cadence
+Scheduled maintenance and regression runs.
+
+## Component-Specific Rules
+Process table bounds, signal delivery safety, and service manager supervision.
+
+## PR Template and Merge Gates
+Review checklist, tests, and evidence proof.
+
+## Completion Gates
+- Prototype
+- Integrated
+- Supported

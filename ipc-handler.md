@@ -1,17 +1,37 @@
-# IPC Handler
+# SigmaOS IPC Handler Master Architecture, Support Matrix, and Program Plan
 
-## Architecture
-SigmaOS IPC uses Unix domain sockets at `/run/sigmaos/ipc.sock`.
+## Repository Context and Scope
+Comprehensive architecture for IPC in SigmaOS.
 
-## Protocol
-Messages are length-prefixed JSON: `[u32 length][JSON payload]`.
+## Scope and Boundaries
+Pipes, Unix domain sockets, message queues, and shared memory.
 
-## Handler Registration
-```rust
-ipc::register_handler("shutdown", |msg| { /* ... */ });
-ipc::register_handler("reload-config", |msg| { /* ... */ });
-```
+## Periodic Task Cadence
+Continuous regression, fuzzing, and security audits.
 
-## Security
-Socket owned by `root:sigmaos` with permissions `0660`.
-Access controlled by supplementary group membership.
+## Development Phases
+Phase 1 to Phase 5 structured implementation.
+
+## Missing Components Matrix
+Status and mapping across all IPC mechanisms.
+
+## Industry-Standard Rules
+Engineering best practices for IPC systems.
+
+## Correctness Rules
+Zero message loss, race-free wakeups.
+
+## Security Rules
+Capability-based boundary checks.
+
+## Rust-Specific Rules
+Safe memory ownership and zero-copy slicing.
+
+## Testing Rules
+Deterministic mock testing and edge condition coverage.
+
+## First 10 IPC PR Sequence
+Roadmap for core IPC delivery.
+
+## Governance and Merge Policy
+Evidence-based merge gating.

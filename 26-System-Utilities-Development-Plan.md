@@ -1,18 +1,71 @@
-# 26 — System Utilities Development Plan
+# SigmaOS System Utilities Development Plan
 
-## Scope
-Core userland utilities: `sigmash`, `sigmapkg`, `sigmanvim`, `sigmactl`, `sigmamon`.
+## Baseline rules
+- Define each command’s contract: synopsis, options, exit codes, side effects.
+- Make tools composable: predictable standard I/O streams.
+- Treat JSON as a separate interface: structured output via --json.
+- Separate inspection from mutation: read-only by default.
+- Never claim success for an unavailable backend: fail early and explicitly.
+- Test runtime behavior: execute utilities directly in test suites.
+- Keep periodic checks safe and bounded: deterministic timeouts and rollback.
+- Use focused PRs and protected branches: everything through review gates.
 
-## Milestones
-| Milestone | Tool | Target |
-|-----------|------|--------|
-| M1 | sigmash POSIX shell | POSIX.1-2017 §2 conformance |
-| M2 | sigmapkg pacman wrapper | AUR + arch repos |
-| M3 | sigmactl systemd integration | unit file generator |
-| M4 | sigmamon process monitor | /proc polling 1 Hz |
-| M5 | sigmanvim config distribution | LazyVim baseline |
+## Proposed PR roadmap
+| 1 | `docs(utils): audit current tools and define compatibility policy` |
+| 2 | `feat(utils): implement minimal file and directory utilities` |
+| 3 | `feat(utils): text stream processing utilities` |
+| 4 | `feat(utils): POSIX-compliant argument parser` |
+| 5 | `feat(utils): command execution supervisor` |
+| 6 | `feat(utils): process activity monitors` |
+| 7 | `feat(utils): storage and volume inspectors` |
+| 8 | `feat(utils): user, group, and session managers` |
+| 9 | `feat(utils): network diagnostic utilities` |
+| 10 | `feat(utils): service state query utilities` |
+| 11 | `feat(utils): JSON structured telemetry emitters` |
+| 12 | `feat(utils): shell helper composability suite` |
+| 13 | `feat(utils): bounded maintenance runner` |
+| 14 | `feat(utils): system diagnostics snapshot generator` |
+| 15 | `feat(utils): hardware probe and inventory reporter` |
+| 16 | `feat(utils): audit trail validator` |
+| 17 | `feat(utils): core utility stress test harness` |
+| 18 | `release(utils): publish utility support matrix` |
 
-## Design Principles
-- Single responsibility per binary
-- Zero external runtime dependencies beyond libc
-- Statically linked where possible (musl target)
+Initial High-Value Sequence Focus: PRs 1–4, 11, and 15.
+
+## Periodic maintenance PRs
+- Every PR
+- Weekly
+- Monthly
+- Quarterly
+- Each release candidate
+- After each incident
+
+## Component rules
+- File utilities: safe removal, boundary checks.
+- Text utilities: bounded streaming, line-buffered.
+- Process utilities: explicit signaling.
+- Storage utilities: block device safety.
+- System reporting: zero side-effect inspection.
+- Maintenance runner: non-blocking bounded tasks.
+- Documentation: manual pages and syntax summaries.
+- Testing: unit, integration, and mock filesystem checks.
+
+## PR review template and merge gates
+## Summary
+Detailed summary of changes.
+
+## Command contract
+POSIX interface and argument handling.
+
+## Runtime evidence
+Verification logs and output.
+
+## Safety and side effects
+Sandboxing and permission model.
+
+## Checklist
+- [x] Conformance verified
+
+## Completion gate
+- Integrated
+- Supported

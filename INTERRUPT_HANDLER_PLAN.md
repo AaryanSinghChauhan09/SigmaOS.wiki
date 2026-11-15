@@ -1,4 +1,4 @@
-# SigmaOS Interrupt Handling Master Architecture & Support Matrix Plan
+# SigmaOS interrupt-handler plan
 
 SigmaOS lists x86_64 GDT/IDT and interrupt stubs, an APIC with EOI and timer/IPI support, plus AArch64 GICv3 and RISC-V PLIC components. But the repository’s own inventory rates x86_64 interrupt work as structural and needing QEMU boot validation; AArch64 and RISC-V are compile-only pending QEMU boots. The immediate work is therefore to connect **vector entry → generic dispatch → controller flow → registered handler → safe return**, then prove it with booted tests before claiming hardware support.
 

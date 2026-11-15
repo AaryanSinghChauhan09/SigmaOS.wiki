@@ -1,22 +1,49 @@
-# Physical Memory Manager Plan
+# SigmaOS Physical Memory Manager (PMM) Architecture & PR Plan
 
-## Algorithm
-Buddy allocator with 11 orders (4KiB to 8MiB pages).
+## Invariants
+- Only explicitly usable RAM is allocatable.
+- Keep physical and virtual addresses distinct.
+- Use checked arithmetic everywhere.
+- Define ownership and page states.
+- Keep PMM and VMM responsibilities separate.
+- Zero memory before exposing it to a less-trusted consumer.
+- Make allocation context explicit.
+- Keep DMA policy in a DMA API.
+- Do not overbuild NUMA/zones prematurely.
+- Support observability without exposing writable allocator internals.
+- Evidence gates capability claims.
 
-## Components
-| Component | Role |
-|-----------|------|
-| `mm/page_alloc.c` | Core buddy allocator |
-| `mm/vmalloc.c` | Virtual memory mapping |
-| `mm/slab.c` | SLAB/SLUB object cache |
-| `mm/compaction.c` | Memory compaction |
-| `mm/oom_kill.c` | OOM killer |
+## PR Roadmap
+| 1 | Baseline memory map audit |
+| 2 | Page frame allocator core |
+| 3 | Page state tracking |
+| 4 | Bitmap allocator implementation |
+| 5 | Buddy allocator implementation |
+| 6 | Free page scrubbing and zeroing |
+| 7 | Allocation flags and context |
+| 8 | Physical page refcounting |
+| 9 | Reclaim watermarks and notification |
+| 10 | Reserved memory regions protection |
+| 11 | Early boot bootmem handoff |
+| 12 | Contiguous physical memory allocator |
+| 13 | Multi-pool allocation policies |
+| 14 | Page poison and corruption detection |
+| 15 | Lockless page freelists |
+| 16 | Cache-coloring page placement |
+| 17 | NUMA node physical awareness |
+| 18 | Microbenchmarking suite |
+| 19 | Memory telemetry and observability |
+| 20 | Multi-arch verification and stress testing |
 
-## Memory Zones
-- ZONE_DMA (0-16MiB): legacy DMA devices
-- ZONE_DMA32 (0-4GiB): 32-bit DMA capable
-- ZONE_NORMAL (above 4GiB): general allocation
-- ZONE_HIGHMEM: not used (x86_64 only)
+## Maintenance Cadence
+- Every PR
+- Weekly
+- Monthly
+- Quarterly
+- Each release candidate
+- After each incident
 
-## Huge Pages
-THP (Transparent Huge Pages) enabled with `always` policy for desktop workloads.
+## Completion Criteria
+- Prototype: Basic allocation
+- Integrated: Kernel runtime path
+- Supported: Production multi-arch evidence
