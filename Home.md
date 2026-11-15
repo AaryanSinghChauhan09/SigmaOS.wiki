@@ -6,6 +6,8 @@ SigmaOS is a free and open-source operating-system project organized around inde
 
 - [Architecture](Architecture.md) — component boundaries and how integrations are described.
 - [Engineering principles](Principles.md) — decision guidance for design and implementation.
+- [90-Day Launch Roadmap](SigmaOS-90-Day-Launch-Roadmap.md) — 6-phase plan from consolidation to 1.0 General Availability.
+- [Periodic Development Tasks](Periodic-Development-Tasks.md) — daily, weekly, and monthly maintenance checklists and verification gates.
 - [Component index](Components.md) — generated index of registered components.
 - [Component index overview](Component-Index.md) — how the registry and component pages fit together.
 - [Fleet status](Fleet-Status.md) — current repository, branch, pull-request, and registry audit.
