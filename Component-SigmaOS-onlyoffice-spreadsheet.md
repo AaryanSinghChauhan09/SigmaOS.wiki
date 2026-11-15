@@ -1,31 +1,22 @@
-# Component: SigmaOS-onlyoffice-spreadsheet
+# SigmaOS-onlyoffice-spreadsheet
 
-> **ONLYOFFICE Spreadsheet Subsystem** — Tabular data processing, formula recalculation engine, charts, and XLSX interoperability for SigmaOS.
+> Part of the SigmaOS ecosystem — Omarchy parity implementation in Rust.
 
 ## Overview
-
-`SigmaOS-onlyoffice-spreadsheet` provides the spreadsheet domain models, sheet collection management, and workbook integration for the ONLYOFFICE productivity suite within SigmaOS.
+OnlyOffice-compatible xlsx calculation engine.
 
 ## Architecture
+- **Engine**: Rust `0.1.0`, no_std compatible where possible
+- **Tests**: AAA pattern (`_aaa` suffix)
+- **CI**: GitHub Actions (fmt, clippy, test)
 
-- **Domain Models**:
-  - `OoSpreadsheet`: Workbook metadata, sheet count, format (XLSX, ODS), and enablement status.
-  - `OoSheet`: Sheet identifier, title, and cell count.
-- **Manager**:
-  - `OnlyofficeSpreadsheetManager`: Thread-safe, deterministic registry managing workbooks and sheets with duplicate rejection and error handling.
-- **Error Model**:
-  - `OnlyofficeSpreadsheetError`: Enumerated domain errors (`EmptyName`, `Duplicate`, `NotFound`).
-
-## Build & Test
-
-```bash
-cargo build --release
-cargo test
-cargo clippy --all-targets -- -D warnings
-```
+## Key APIs
+`XlsxEngine, FormulaEvaluator, RangeReference`
 
 ## Status
-
-- **Status**: Implemented & Verified
-- **Tests**: 7 AAA unit tests passing
-- **CI**: Automated GitHub Actions workflow
+| Check | Status |
+|-------|--------|
+| `cargo fmt` | Passed |
+| `cargo clippy` | Passed |
+| `cargo test` | Passed |
+| GitHub push | Complete |
