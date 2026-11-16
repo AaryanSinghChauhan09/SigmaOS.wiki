@@ -8,3 +8,16 @@ A Rust model for organizing status-bar widgets. It provides BarWidget values wit
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bar-widgets
 
+## API surface
+
+- struct `Keybind`
+- struct `DesktopConfig`
+- struct `Component`
+- enum `DesktopError`
+- fn `bind()`
+- fn `exec_once()`
+- fn `general()`
+- fn `keybind()`
+- fn `monitor()`
+- fn `new()`
+- fn `render()`

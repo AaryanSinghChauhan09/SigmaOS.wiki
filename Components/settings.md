@@ -8,3 +8,13 @@ System settings UI for SigmaOS with panels for display, sound, network, privacy,
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-settings
 
+## API surface
+
+- struct `SettingsComponent`
+- struct `SettingsStore`
+- enum `SettingsError`
+- trait `Component`
+- trait `SettingsPanel`
+- fn `get()`
+- fn `new()`
+- fn `set()`

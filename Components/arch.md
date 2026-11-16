@@ -8,3 +8,11 @@ Architecture and hardware abstraction code for SigmaOS. The crate exposes arch a
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

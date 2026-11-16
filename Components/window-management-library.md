@@ -8,3 +8,11 @@ Compositor / window-manager library
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-window-management-library
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

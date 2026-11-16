@@ -8,3 +8,10 @@ SigmaOS archivetools component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools
 
+## API surface
+
+- struct `Archivetools`
+- enum `ArchivetoolsError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

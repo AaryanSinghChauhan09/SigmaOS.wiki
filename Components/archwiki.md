@@ -8,3 +8,10 @@ SigmaOS archwiki component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki
 
+## API surface
+
+- struct `Archwiki`
+- enum `ArchwikiError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

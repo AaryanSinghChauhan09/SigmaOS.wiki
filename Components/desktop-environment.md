@@ -8,3 +8,16 @@ Polyglot desktop environment, compositor, shell, panels, menus, and window-manag
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment
 
+## API surface
+
+- struct `Keybind`
+- struct `DesktopConfig`
+- struct `Component`
+- enum `DesktopError`
+- fn `bind()`
+- fn `exec_once()`
+- fn `general()`
+- fn `keybind()`
+- fn `monitor()`
+- fn `new()`
+- fn `render()`

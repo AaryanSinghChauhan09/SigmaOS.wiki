@@ -8,3 +8,10 @@ SigmaOS rebuilderd-website component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd-website
 
+## API surface
+
+- struct `RebuilderdWebsite`
+- enum `RebuilderdWebsiteError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

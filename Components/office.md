@@ -8,3 +8,6 @@ Unified productivity suite & style integration (OpenOffice, LibreOffice, GenOffi
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office
 
+## API surface
+
+- enum `ComponentError`

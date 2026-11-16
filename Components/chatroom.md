@@ -8,3 +8,6 @@ LAN chat server & client
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-chatroom
 
+## API surface
+
+- enum `ComponentError`

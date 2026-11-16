@@ -8,3 +8,6 @@ Application menu & menu database
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-menus
 
+## API surface
+
+- enum `ComponentError`

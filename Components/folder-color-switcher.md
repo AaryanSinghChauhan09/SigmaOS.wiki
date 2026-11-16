@@ -8,3 +8,6 @@ Colour-code folders in the file manager
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-folder-color-switcher
 
+## API surface
+
+- enum `ComponentError`

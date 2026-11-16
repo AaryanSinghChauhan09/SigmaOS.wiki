@@ -8,3 +8,11 @@ SigmaOS component: SigmaOS-linux-parrot
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot
 
+## API surface
+
+- struct `Config`
+- struct `State`
+- struct `Supervisor`
+- fn `initialize()`
+- fn `is_healthy()`
+- fn `new()`

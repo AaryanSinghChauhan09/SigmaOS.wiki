@@ -8,3 +8,7 @@ SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmi
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer
 
+## API surface
+
+- struct `Config`
+- fn `init()`

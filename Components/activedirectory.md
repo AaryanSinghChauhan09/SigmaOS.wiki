@@ -8,3 +8,7 @@ This repository is currently a minimal no_std component identity scaffold. Its l
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-activedirectory
 
+## API surface
+
+- struct `Component`
+- fn `new()`

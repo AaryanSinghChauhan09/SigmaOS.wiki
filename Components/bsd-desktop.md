@@ -8,3 +8,11 @@ SigmaOS component: SigmaOS-bsd-desktop
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop
 
+## API surface
+
+- struct `Config`
+- struct `State`
+- struct `Supervisor`
+- fn `initialize()`
+- fn `is_healthy()`
+- fn `new()`

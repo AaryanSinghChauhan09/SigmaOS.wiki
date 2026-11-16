@@ -8,3 +8,16 @@ A Rust library for modeling boot-menu settings, kernel parameters, and boot entr
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot-config
 
+## API surface
+
+- struct `BootConfigItem`
+- struct `BootConfigConfig`
+- struct `BootConfigManager`
+- enum `BootConfigError`
+- fn `add_config()`
+- fn `add_item()`
+- fn `config_count()`
+- fn `count()`
+- fn `get_item()`
+- fn `new()`
+- fn `set_enabled()`

@@ -8,3 +8,11 @@ Dashboard of component health & parity gaps
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

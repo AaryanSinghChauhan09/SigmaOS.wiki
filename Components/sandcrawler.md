@@ -8,3 +8,10 @@ SigmaOS sandcrawler component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sandcrawler
 
+## API surface
+
+- struct `Sandcrawler`
+- enum `SandcrawlerError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

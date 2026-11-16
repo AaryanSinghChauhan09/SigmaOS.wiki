@@ -8,3 +8,11 @@ An evolving no_std Rust library for audit-related data structures and policy pro
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audit
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`
