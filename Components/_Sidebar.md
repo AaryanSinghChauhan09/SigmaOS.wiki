@@ -743,6 +743,7 @@
 * [SigmaOS-compatibility](Components/compatibility.md) — Developer Tools
 * [SigmaOS-compiler](Components/compiler.md) — Developer Tools
 * [SigmaOS-component](Components/component.md) — Developer Tools
+* [SigmaOS-compose-multiplatform](Components/compose-multiplatform.md) — Platform
 * [SigmaOS-compositor](Components/compositor.md) — Desktop/UI
 * [SigmaOS-conf-archlinux-org](Components/conf-archlinux-org.md) — Messaging
 * [SigmaOS-conference](Components/conference.md) — Developer Tools
@@ -1110,6 +1111,7 @@
 * [SigmaOS-electron2](Components/electron2.md) — Application Framework
 * [SigmaOS-elementaryos](Components/elementaryos.md) — Distribution
 * [SigmaOS-elf-loader](Components/elf-loader.md) — Kernel
+* [SigmaOS-elm-ui](Components/elm-ui.md) — Platform
 * [SigmaOS-elsewhen](Components/elsewhen.md) — Developer Tools
 * [SigmaOS-emacs](Components/emacs.md) — Text Editors
 * [SigmaOS-emacs-3d-ambition-theme-directory](Components/emacs-3d-ambition-theme-directory.md) — Text Editors
@@ -1283,6 +1285,7 @@
 * [SigmaOS-forestry](Components/forestry.md) — Utilities
 * [SigmaOS-forum-themes](Components/forum-themes.md) — Desktop/UI
 * [SigmaOS-forums-theme](Components/forums-theme.md) — Desktop/UI
+* [SigmaOS-foton](Components/foton.md) — Platform
 * [SigmaOS-framework](Components/framework.md) — Developer Tools
 * [SigmaOS-framework-apis](Components/framework-apis.md) — Developer Tools
 * [SigmaOS-framework-apis-2](Components/framework-apis-2.md) — Developer Tools
@@ -1294,6 +1297,7 @@
 * [SigmaOS-fsharp2](Components/fsharp2.md) — Runtime
 * [SigmaOS-ftp-client2](Components/ftp-client2.md) — Network
 * [SigmaOS-ftp-server2](Components/ftp-server2.md) — Network
+* [SigmaOS-fudgets](Components/fudgets.md) — Platform
 * [SigmaOS-functions](Components/functions.md) — Developer Tools
 * [SigmaOS-furybsd](Components/furybsd.md) — Distribution
 * [SigmaOS-futex](Components/futex.md) — Kernel
@@ -1318,9 +1322,11 @@
 * [SigmaOS-genoffice-slides](Components/genoffice-slides.md) — Office
 * [SigmaOS-genoffice-tests](Components/genoffice-tests.md) — Office
 * [SigmaOS-genoffice2](Components/genoffice2.md) — Office
+* [SigmaOS-ggplotnim](Components/ggplotnim.md) — Platform
 * [SigmaOS-ghostbsd](Components/ghostbsd.md) — Distribution
 * [SigmaOS-gimp](Components/gimp.md) — Graphics
 * [SigmaOS-gimp2](Components/gimp2.md) — Creative
+* [SigmaOS-gintro](Components/gintro.md) — Platform
 * [SigmaOS-gio](Components/gio.md) — Library
 * [SigmaOS-github-action](Components/github-action.md) — Developer Tools
 * [SigmaOS-github-actions](Components/github-actions.md) — Utilities
@@ -1330,6 +1336,7 @@
 * [SigmaOS-gliff](Components/gliff.md) — Developer Tools
 * [SigmaOS-global-packages](Components/global-packages.md) — Package Management
 * [SigmaOS-gluebuddy](Components/gluebuddy.md) — Databases
+* [SigmaOS-gluon](Components/gluon.md) — Platform
 * [SigmaOS-gmail2](Components/gmail2.md) — Collaboration
 * [SigmaOS-gnome-desktop](Components/gnome-desktop.md) — Desktop/UI
 * [SigmaOS-gnome-system-monitor](Components/gnome-system-monitor.md) — Desktop Environment
@@ -1346,6 +1353,7 @@
 * [SigmaOS-gpu-manager2](Components/gpu-manager2.md) — System
 * [SigmaOS-gpusched](Components/gpusched.md) — Graphics
 * [SigmaOS-gradient-generator](Components/gradient-generator.md) — Developer Tools
+* [SigmaOS-graffi](Components/graffi.md) — Platform
 * [SigmaOS-graphic-effects](Components/graphic-effects.md) — Developer Tools
 * [SigmaOS-graphics](Components/graphics.md) — System Services
 * [SigmaOS-graphics-core](Components/graphics-core.md) — Developer Tools
@@ -1368,6 +1376,7 @@
 * [SigmaOS-guide-translations](Components/guide-translations.md) — Documentation
 * [SigmaOS-guide-troubleshooting](Components/guide-troubleshooting.md) — Documentation
 * [SigmaOS-guide-user](Components/guide-user.md) — Documentation
+* [SigmaOS-gwidgets](Components/gwidgets.md) — Platform
 * [SigmaOS-haiku-kernel](Components/haiku-kernel.md) — Kernel
 * [SigmaOS-handbrake2](Components/handbrake2.md) — Creative
 * [SigmaOS-hardenedbsd](Components/hardenedbsd.md) — BSD
@@ -1459,6 +1468,7 @@
 * [SigmaOS-job-runner](Components/job-runner.md) — Developer Tools
 * [SigmaOS-job-scheduler](Components/job-scheduler.md) — Developer Tools
 * [SigmaOS-job-stream](Components/job-stream.md) — Network
+* [SigmaOS-jrubyfx](Components/jrubyfx.md) — Platform
 * [SigmaOS-jsework](Components/jsework.md) — Developer Tools
 * [SigmaOS-jupyter2](Components/jupyter2.md) — Data Tools
 * [SigmaOS-kali](Components/kali.md) — Distribution
@@ -1858,6 +1868,7 @@
 * [SigmaOS-ml](Components/ml.md) — Developer Tools
 * [SigmaOS-mm](Components/mm.md) — System Services
 * [SigmaOS-mobile](Components/mobile.md) — Developer Tools
+* [SigmaOS-modern-hta](Components/modern-hta.md) — Platform
 * [SigmaOS-module](Components/module.md) — Developer Tools
 * [SigmaOS-module-loader](Components/module-loader.md) — Kernel
 * [SigmaOS-module-manager](Components/module-manager.md) — System Services
@@ -1868,10 +1879,13 @@
 * [SigmaOS-mozjs](Components/mozjs.md) — Developer Tools
 * [SigmaOS-ms-access2](Components/ms-access2.md) — Data Tools
 * [SigmaOS-ms-excel2](Components/ms-excel2.md) — Data Tools
+* [SigmaOS-muon](Components/muon.md) — Platform
 * [SigmaOS-music](Components/music.md) — Developer Tools
 * [SigmaOS-mysql2](Components/mysql2.md) — Database
 * [SigmaOS-nano](Components/nano.md) — Text Editors
 * [SigmaOS-nasm](Components/nasm.md) — Compilers
+* [SigmaOS-nativegui](Components/nativegui.md) — Platform
+* [SigmaOS-neel](Components/neel.md) — Platform
 * [SigmaOS-nemo](Components/nemo.md) — System Services
 * [SigmaOS-nemo-extensions](Components/nemo-extensions.md) — Developer Tools
 * [SigmaOS-neoasknot](Components/neoasknot.md) — Unclassified
@@ -1900,8 +1914,11 @@
 * [SigmaOS-network-utility](Components/network-utility.md) — Network
 * [SigmaOS-network-utility-2](Components/network-utility-2.md) — Network
 * [SigmaOS-networking](Components/networking.md) — Network
+* [SigmaOS-neutralinojs](Components/neutralinojs.md) — Platform
 * [SigmaOS-newgrp](Components/newgrp.md) — System Utilities
+* [SigmaOS-nidium](Components/nidium.md) — Platform
 * [SigmaOS-nightlight](Components/nightlight.md) — Desktop/UI
+* [SigmaOS-nimview](Components/nimview.md) — Platform
 * [SigmaOS-nmap2](Components/nmap2.md) — Data Tools
 * [SigmaOS-nodejs-binary](Components/nodejs-binary.md) — Developer Tools
 * [SigmaOS-nomadbsd](Components/nomadbsd.md) — Distribution
@@ -2146,6 +2163,7 @@
 * [SigmaOS-output-scripts](Components/output-scripts.md) — Developer Tools
 * [SigmaOS-output-utility](Components/output-utility.md) — Developer Tools
 * [SigmaOS-output-utility-2](Components/output-utility-2.md) — Developer Tools
+* [SigmaOS-owlkettle](Components/owlkettle.md) — Platform
 * [SigmaOS-package](Components/package.md) — Package Management
 * [SigmaOS-package-db](Components/package-db.md) — Package Management
 * [SigmaOS-package-manager](Components/package-manager.md) — Package Management
@@ -2185,8 +2203,11 @@
 * [SigmaOS-penetration-testing](Components/penetration-testing.md) — Developer Tools
 * [SigmaOS-performance-tools](Components/performance-tools.md) — Developer Tools
 * [SigmaOS-peripheral](Components/peripheral.md) — Developer Tools
+* [SigmaOS-perl-executing-browser](Components/perl-executing-browser.md) — Platform
 * [SigmaOS-permissions](Components/permissions.md) — Security
 * [SigmaOS-pharmacy](Components/pharmacy.md) — Developer Tools
+* [SigmaOS-photino-dotnet](Components/photino-dotnet.md) — Platform
+* [SigmaOS-photinox](Components/photinox.md) — Platform
 * [SigmaOS-photo-viewer](Components/photo-viewer.md) — Creative
 * [SigmaOS-pipes](Components/pipes.md) — Shell
 * [SigmaOS-pipewire](Components/pipewire.md) — Utilities
@@ -2247,6 +2268,7 @@
 * [SigmaOS-qemu2](Components/qemu2.md) — Virtualization
 * [SigmaOS-qos](Components/qos.md) — Network
 * [SigmaOS-qt3](Components/qt3.md) — GUI Framework
+* [SigmaOS-qtbindings](Components/qtbindings.md) — Platform
 * [SigmaOS-quickpanel](Components/quickpanel.md) — Desktop/UI
 * [SigmaOS-quickshell](Components/quickshell.md) — Desktop Environment
 * [SigmaOS-quickshell](Components/quickshell.md) — Developer Tools
@@ -2255,6 +2277,7 @@
 * [SigmaOS-rcu](Components/rcu.md) — Kernel
 * [SigmaOS-rdbms](Components/rdbms.md) — Database
 * [SigmaOS-rdbms-dbearer](Components/rdbms-dbearer.md) — Databases
+* [SigmaOS-react-native-desktop](Components/react-native-desktop.md) — Platform
 * [SigmaOS-react-native2](Components/react-native2.md) — Application Framework
 * [SigmaOS-reactos-kernel](Components/reactos-kernel.md) — Kernel
 * [SigmaOS-readelf](Components/readelf.md) — Debugging
@@ -2280,6 +2303,7 @@
 * [SigmaOS-renamer-bulk](Components/renamer-bulk.md) — Utilities
 * [SigmaOS-renamer-file](Components/renamer-file.md) — Utilities
 * [SigmaOS-renice](Components/renice.md) — System Utilities
+* [SigmaOS-renweb](Components/renweb.md) — Platform
 * [SigmaOS-repair](Components/repair.md) — Developer Tools
 * [SigmaOS-repo-mirror](Components/repo-mirror.md) — Utilities
 * [SigmaOS-repod](Components/repod.md) — Version Control
@@ -2288,11 +2312,13 @@
 * [SigmaOS-research](Components/research.md) — Developer Tools
 * [SigmaOS-resort](Components/resort.md) — Developer Tools
 * [SigmaOS-restore](Components/restore.md) — Developer Tools
+* [SigmaOS-revery-ui](Components/revery-ui.md) — Platform
 * [SigmaOS-ripgrep](Components/ripgrep.md) — Developer Tools
 * [SigmaOS-rollback](Components/rollback.md) — Documentation
 * [SigmaOS-rolling-release](Components/rolling-release.md) — Utilities
 * [SigmaOS-rpg](Components/rpg.md) — Developer Tools
 * [SigmaOS-rstudio2](Components/rstudio2.md) — Data Tools
+* [SigmaOS-ruby-gnome](Components/ruby-gnome.md) — Platform
 * [SigmaOS-run-configs](Components/run-configs.md) — Developer Tools
 * [SigmaOS-runit](Components/runit.md) — Init System
 * [SigmaOS-runlevel](Components/runlevel.md) — System
@@ -2383,6 +2409,7 @@
 * [SigmaOS-spamassassin](Components/spamassassin.md) — Security
 * [SigmaOS-spectacle](Components/spectacle.md) — Documentation
 * [SigmaOS-spice](Components/spice.md) — Remote Access
+* [SigmaOS-spidereye](Components/spidereye.md) — Platform
 * [SigmaOS-spinning](Components/spinning.md) — Developer Tools
 * [SigmaOS-sports](Components/sports.md) — Developer Tools
 * [SigmaOS-spreadsheet](Components/spreadsheet.md) — Creative
@@ -2599,9 +2626,11 @@
 * [SigmaOS-thermal-manager2](Components/thermal-manager2.md) — System
 * [SigmaOS-thingy](Components/thingy.md) — Utilities
 * [SigmaOS-threejs](Components/threejs.md) — Runtime
+* [SigmaOS-threepenny-qui](Components/threepenny-qui.md) — Platform
 * [SigmaOS-thunderbird2](Components/thunderbird2.md) — Collaboration
 * [SigmaOS-timer2](Components/timer2.md) — Utilities
 * [SigmaOS-timeshift](Components/timeshift.md) — Utilities
+* [SigmaOS-tkx](Components/tkx.md) — Platform
 * [SigmaOS-tmp-configs](Components/tmp-configs.md) — Developer Tools
 * [SigmaOS-tool](Components/tool.md) — Developer Tools
 * [SigmaOS-tool-apis](Components/tool-apis.md) — Developer Tools
@@ -2613,6 +2642,7 @@
 * [SigmaOS-tools-hermes-agent](Components/tools-hermes-agent.md) — System Services
 * [SigmaOS-tools-notepadpp](Components/tools-notepadpp.md) — Text Editors
 * [SigmaOS-top](Components/top.md) — System Utilities
+* [SigmaOS-toqa](Components/toqa.md) — Platform
 * [SigmaOS-tor-browser](Components/tor-browser.md) — Browser
 * [SigmaOS-tourism](Components/tourism.md) — Developer Tools
 * [SigmaOS-toybox](Components/toybox.md) — Shell
@@ -2625,6 +2655,7 @@
 * [SigmaOS-translations](Components/translations.md) — Documentation
 * [SigmaOS-transportation](Components/transportation.md) — Developer Tools
 * [SigmaOS-travel](Components/travel.md) — Developer Tools
+* [SigmaOS-traveling-ruby](Components/traveling-ruby.md) — Platform
 * [SigmaOS-tray-icon](Components/tray-icon.md) — Desktop/UI
 * [SigmaOS-trello2](Components/trello2.md) — Collaboration
 * [SigmaOS-troubleshooting-tool](Components/troubleshooting-tool.md) — Utilities
