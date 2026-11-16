@@ -8,7 +8,3 @@ Proxy Server proxy server compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-proxy-server2
 
-## API surface
-
-- struct `NetworkServer`
-- fn `new()`

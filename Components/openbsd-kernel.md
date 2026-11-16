@@ -8,7 +8,3 @@ OpenBSD kernel compatibility layer for SigmaOS with kernel abstractions and syst
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openbsd-kernel
 
-## API surface
-
-- struct `Kernel`
-- fn `new()`

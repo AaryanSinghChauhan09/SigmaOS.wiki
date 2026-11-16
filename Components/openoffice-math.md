@@ -8,8 +8,3 @@ No GitHub description is set; component scope remains unclassified.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math
 
-## API surface
-
-- struct `MathFormula`
-- enum `MathNode`
-- fn `fraction()`

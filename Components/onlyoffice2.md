@@ -8,7 +8,3 @@ OnlyOffice compatibility layer for SigmaOS with document, spreadsheet, and prese
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice2
 
-## API surface
-
-- struct `Office`
-- fn `new()`
