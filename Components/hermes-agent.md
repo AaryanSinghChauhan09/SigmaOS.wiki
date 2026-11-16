@@ -1,0 +1,9 @@
+# SigmaOS-hermes-agent
+
+**Engine:** `Rust`  
+**Category:** AI Framework  
+**Language:** 
+
+Hermes Agent AI agent compatibility layer for SigmaOS
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent

@@ -1,0 +1,9 @@
+# SigmaOS-xfce-desktop2
+
+**Engine:** `Rust`  
+**Category:** Desktop/UI  
+**Language:** 
+
+Xfce desktop environment compatibility layer with session, windows, settings, and panel
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xfce-desktop2

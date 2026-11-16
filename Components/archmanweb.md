@@ -1,0 +1,9 @@
+# SigmaOS-archmanweb
+
+**Engine:** `messaging`  
+**Category:** Messaging  
+**Language:** rust
+
+SigmaOS archmanweb component (Arch Linux inspired)
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb

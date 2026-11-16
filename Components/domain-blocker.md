@@ -1,0 +1,9 @@
+# SigmaOS-domain-blocker
+
+**Engine:** `domain_blocker`  
+**Category:** Security  
+**Language:** shell
+
+Block domains system-wide via /etc/hosts
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-domain-blocker

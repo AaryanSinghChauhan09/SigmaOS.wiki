@@ -1,0 +1,9 @@
+# SigmaOS-arch-print
+
+**Engine:** `printer_manager`  
+**Category:** Utilities  
+**Language:** c
+
+Printer manager for SigmaOS inspired by Arch Linux
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-print

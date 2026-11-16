@@ -1,0 +1,9 @@
+# SigmaOS-gnome-desktop
+
+**Engine:** `Rust`  
+**Category:** Desktop/UI  
+**Language:** 
+
+GNOME desktop environment compatibility layer (session, shell, windows, applications, settings, notifications, workspaces, panels, docks)
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnome-desktop

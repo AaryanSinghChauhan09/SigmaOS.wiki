@@ -1,0 +1,9 @@
+# SigmaOS-nuttx-kernel
+
+**Engine:** `Rust`  
+**Category:** Kernel  
+**Language:** 
+
+NuttX kernel compatibility layer for SigmaOS with kernel abstractions and system calls
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nuttx-kernel

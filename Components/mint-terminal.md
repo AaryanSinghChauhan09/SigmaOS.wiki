@@ -1,0 +1,9 @@
+# SigmaOS-mint-terminal
+
+**Engine:** `terminal`  
+**Category:** Utilities  
+**Language:** c
+
+Terminal for SigmaOS inspired by Linux Mint
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal

@@ -1,0 +1,9 @@
+# SigmaOS-traffic
+
+**Engine:** `common_lib`  
+**Category:** Network  
+**Language:** rust
+
+Interface traffic counters and rate derivation for SigmaOS
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-traffic

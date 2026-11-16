@@ -1,0 +1,9 @@
+# SigmaOS-svntogit-community
+
+**Engine:** `gui_toolkit`  
+**Category:** GUI Frameworks  
+**Language:** rust
+
+SigmaOS svntogit-community component (Arch Linux inspired)
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community

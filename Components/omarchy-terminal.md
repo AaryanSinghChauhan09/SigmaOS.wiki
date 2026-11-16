@@ -1,0 +1,9 @@
+# SigmaOS-omarchy-terminal
+
+**Engine:** `terminal`  
+**Category:** Utilities  
+**Language:** c
+
+Terminal emulator for SigmaOS inspired by Omarchy Linux
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal

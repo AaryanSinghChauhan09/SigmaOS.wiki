@@ -1,0 +1,9 @@
+# SigmaOS-service-manager
+
+**Engine:** `sysadmin`  
+**Category:** System Services  
+**Language:** unknown
+
+Service manager component for SigmaOS
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-service-manager

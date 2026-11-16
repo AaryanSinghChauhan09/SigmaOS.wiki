@@ -1,0 +1,9 @@
+# SigmaOS-update-service
+
+**Engine:** `update_checker`  
+**Category:** Package Management  
+**Language:** unknown
+
+Update service component for SigmaOS
+
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-update-service
