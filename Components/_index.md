@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 3324
+Total components: 3330
 
 - [Sigma](Components/Sigma.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/SigmaOS.md) — Utilities (`os_root`)
@@ -901,9 +901,11 @@ Total components: 3324
 - [SigmaOS-boot-failure-recovery](Components/boot-failure-recovery.md) — Boot (`boot`)
 - [SigmaOS-boot-manager](Components/boot-manager.md) — System Services (`sysadmin`)
 - [SigmaOS-boot-performance](Components/boot-performance.md) — Boot (`boot`)
+- [SigmaOS-boot-performance-analyzer](Components/boot-performance-analyzer.md) — Boot (`boot`)
 - [SigmaOS-boot-service](Components/boot-service.md) — Developer Tools (`common_lib`)
 - [SigmaOS-boot_config](Components/boot_config.md) — System Services (`kernel_core`)
 - [SigmaOS-bootloader](Components/bootloader.md) — System Services (`bootloader`)
+- [SigmaOS-bootloader-theme](Components/bootloader-theme.md) — Boot (`boot`)
 - [SigmaOS-boson](Components/boson.md) — Platform (`gui_toolkit`)
 - [SigmaOS-bpf-lsm](Components/bpf-lsm.md) — Security (`security`)
 - [SigmaOS-brand](Components/brand.md) — Utilities (`brand_assets`)
@@ -1666,6 +1668,7 @@ Total components: 3324
 - [SigmaOS-grocery](Components/grocery.md) — Developer Tools (`common_lib`)
 - [SigmaOS-groff](Components/groff.md) — Components (`component`)
 - [SigmaOS-grub](Components/grub.md) — System Services (`bootloader`)
+- [SigmaOS-grub-config-manager](Components/grub-config-manager.md) — Boot (`boot`)
 - [SigmaOS-grub-configurator](Components/grub-configurator.md) — System Services (`bootloader`)
 - [SigmaOS-grub-customizer](Components/grub-customizer.md) — System Services (`configurator`)
 - [SigmaOS-grub-rescue](Components/grub-rescue.md) — System Services (`rescue_system`)
@@ -1822,6 +1825,7 @@ Total components: 3324
 - [SigmaOS-kernel-object](Components/kernel-object.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-optimization](Components/kernel-optimization.md) — System Services (`kernel_optimization`)
 - [SigmaOS-kernel-panic](Components/kernel-panic.md) — Kernel (`kernel_subsystem`)
+- [SigmaOS-kernel-panic-handler](Components/kernel-panic-handler.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-parameter](Components/kernel-parameter.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-preemption](Components/kernel-preemption.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-reactos](Components/kernel-reactos.md) — Components (`component`)
@@ -1832,6 +1836,7 @@ Total components: 3324
 - [SigmaOS-kernel-threads](Components/kernel-threads.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-timer](Components/kernel-timer.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-version](Components/kernel-version.md) — Kernel (`kernel_subsystem`)
+- [SigmaOS-kernel-version-selection](Components/kernel-version-selection.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-kernel-xnu](Components/kernel-xnu.md) — Components (`component`)
 - [SigmaOS-keyring](Components/keyring.md) — User Management (`user_management`)
 - [SigmaOS-keyserver](Components/keyserver.md) — Security (`security`)
@@ -3093,6 +3098,7 @@ Total components: 3324
 - [SigmaOS-tu-bylaws](Components/tu-bylaws.md) — Documentation (`governance_doc`)
 - [SigmaOS-udev-rules](Components/udev-rules.md) — Components (`component`)
 - [SigmaOS-uefi-boot](Components/uefi-boot.md) — Boot (`boot`)
+- [SigmaOS-uefi-boot-manager](Components/uefi-boot-manager.md) — Boot (`boot`)
 - [SigmaOS-uefi-runtime](Components/uefi-runtime.md) — Boot (`boot`)
 - [SigmaOS-umask](Components/umask.md) — System Utilities (`cli`)
 - [SigmaOS-ungoogled-chromium](Components/ungoogled-chromium.md) — Browser (`Rust`)

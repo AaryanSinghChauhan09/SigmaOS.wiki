@@ -899,9 +899,11 @@
 * [SigmaOS-boot-failure-recovery](Components/boot-failure-recovery.md) — Boot
 * [SigmaOS-boot-manager](Components/boot-manager.md) — System Services
 * [SigmaOS-boot-performance](Components/boot-performance.md) — Boot
+* [SigmaOS-boot-performance-analyzer](Components/boot-performance-analyzer.md) — Boot
 * [SigmaOS-boot-service](Components/boot-service.md) — Developer Tools
 * [SigmaOS-boot_config](Components/boot_config.md) — System Services
 * [SigmaOS-bootloader](Components/bootloader.md) — System Services
+* [SigmaOS-bootloader-theme](Components/bootloader-theme.md) — Boot
 * [SigmaOS-boson](Components/boson.md) — Platform
 * [SigmaOS-bpf-lsm](Components/bpf-lsm.md) — Security
 * [SigmaOS-brand](Components/brand.md) — Utilities
@@ -1664,6 +1666,7 @@
 * [SigmaOS-grocery](Components/grocery.md) — Developer Tools
 * [SigmaOS-groff](Components/groff.md) — Components
 * [SigmaOS-grub](Components/grub.md) — System Services
+* [SigmaOS-grub-config-manager](Components/grub-config-manager.md) — Boot
 * [SigmaOS-grub-configurator](Components/grub-configurator.md) — System Services
 * [SigmaOS-grub-customizer](Components/grub-customizer.md) — System Services
 * [SigmaOS-grub-rescue](Components/grub-rescue.md) — System Services
@@ -1820,6 +1823,7 @@
 * [SigmaOS-kernel-object](Components/kernel-object.md) — Kernel
 * [SigmaOS-kernel-optimization](Components/kernel-optimization.md) — System Services
 * [SigmaOS-kernel-panic](Components/kernel-panic.md) — Kernel
+* [SigmaOS-kernel-panic-handler](Components/kernel-panic-handler.md) — Kernel
 * [SigmaOS-kernel-parameter](Components/kernel-parameter.md) — Kernel
 * [SigmaOS-kernel-preemption](Components/kernel-preemption.md) — Kernel
 * [SigmaOS-kernel-reactos](Components/kernel-reactos.md) — Components
@@ -1830,6 +1834,7 @@
 * [SigmaOS-kernel-threads](Components/kernel-threads.md) — Kernel
 * [SigmaOS-kernel-timer](Components/kernel-timer.md) — Kernel
 * [SigmaOS-kernel-version](Components/kernel-version.md) — Kernel
+* [SigmaOS-kernel-version-selection](Components/kernel-version-selection.md) — Kernel
 * [SigmaOS-kernel-xnu](Components/kernel-xnu.md) — Components
 * [SigmaOS-keyring](Components/keyring.md) — User Management
 * [SigmaOS-keyserver](Components/keyserver.md) — Security
@@ -3091,6 +3096,7 @@
 * [SigmaOS-tu-bylaws](Components/tu-bylaws.md) — Documentation
 * [SigmaOS-udev-rules](Components/udev-rules.md) — Components
 * [SigmaOS-uefi-boot](Components/uefi-boot.md) — Boot
+* [SigmaOS-uefi-boot-manager](Components/uefi-boot-manager.md) — Boot
 * [SigmaOS-uefi-runtime](Components/uefi-runtime.md) — Boot
 * [SigmaOS-umask](Components/umask.md) — System Utilities
 * [SigmaOS-ungoogled-chromium](Components/ungoogled-chromium.md) — Browser
