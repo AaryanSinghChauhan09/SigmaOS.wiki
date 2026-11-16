@@ -8,3 +8,11 @@ SigmaOS SigmaOS-groff component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-groff
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

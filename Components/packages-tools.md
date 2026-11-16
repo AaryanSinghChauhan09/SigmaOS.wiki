@@ -10,4 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-packages-tools
 
 ## API surface
 
-- enum `ComponentError`
+- struct `CacheEntry`
+- struct `PackageCache`
+- fn `add()`
+- fn `cleanup_expired()`
+- fn `get()`
+- fn `is_expired()`
+- fn `new()`
+- fn `remove()`
+- fn `touch()`

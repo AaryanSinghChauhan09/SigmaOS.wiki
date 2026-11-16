@@ -10,4 +10,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-icon
 
 ## API surface
 
-- enum `ComponentError`
+- struct `Config`
+- fn `from_file()`
+- fn `new()`
+- fn `process()`
+- fn `to_file()`

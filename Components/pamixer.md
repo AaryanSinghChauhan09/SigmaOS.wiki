@@ -8,3 +8,11 @@ SigmaOS SigmaOS-pamixer component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pamixer
 
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

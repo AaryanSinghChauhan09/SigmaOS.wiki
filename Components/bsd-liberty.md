@@ -8,3 +8,11 @@ SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-liberty
 
+## API surface
+
+- struct `Config`
+- struct `State`
+- struct `Supervisor`
+- fn `initialize()`
+- fn `is_healthy()`
+- fn `new()`
