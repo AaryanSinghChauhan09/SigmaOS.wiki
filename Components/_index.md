@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2818
+Total components: 2827
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -1502,13 +1502,18 @@ Total components: 2818
 - [SigmaOS-leatherworking](Components/leatherworking.md) — Developer Tools (`common_lib`)
 - [SigmaOS-legal](Components/legal.md) — Documentation (`docs_site`)
 - [SigmaOS-libappindicator](Components/libappindicator.md) — Developer Tools (`xapp_lib`)
+- [SigmaOS-libcrypt](Components/libcrypt.md) — System Libraries (`system_library`)
 - [SigmaOS-libcrypt2](Components/libcrypt2.md) — GNU Tools (`Rust`)
+- [SigmaOS-libdl](Components/libdl.md) — System Libraries (`system_library`)
 - [SigmaOS-libdl2](Components/libdl2.md) — GNU Tools (`Rust`)
 - [SigmaOS-libertybsd](Components/libertybsd.md) — Distribution (`Rust`)
 - [SigmaOS-libinput](Components/libinput.md) — Display (`windowing_protocol`)
+- [SigmaOS-libm](Components/libm.md) — System Libraries (`system_library`)
 - [SigmaOS-libm2](Components/libm2.md) — GNU Tools (`Rust`)
+- [SigmaOS-libnss](Components/libnss.md) — System Libraries (`system_library`)
 - [SigmaOS-libnss2](Components/libnss2.md) — GNU Tools (`Rust`)
 - [SigmaOS-libpng](Components/libpng.md) — System Libraries (`system_library`)
+- [SigmaOS-libpthread](Components/libpthread.md) — System Libraries (`system_library`)
 - [SigmaOS-library](Components/library.md) — Developer Tools (`common_lib`)
 - [SigmaOS-library-2](Components/library-2.md) — Developer Tools (`common_lib`)
 - [SigmaOS-library-3](Components/library-3.md) — Developer Tools (`common_lib`)
@@ -1528,8 +1533,10 @@ Total components: 2818
 - [SigmaOS-libreoffice2](Components/libreoffice2.md) — Office (`Rust`)
 - [SigmaOS-libreswan](Components/libreswan.md) — Networking (`vpn_daemon`)
 - [SigmaOS-librewolf](Components/librewolf.md) — Browser (`Rust`)
+- [SigmaOS-librt](Components/librt.md) — System Libraries (`system_library`)
 - [SigmaOS-librt2](Components/librt2.md) — GNU Tools (`Rust`)
 - [SigmaOS-libstdc2](Components/libstdc2.md) — GNU Tools (`Rust`)
+- [SigmaOS-libsystemd](Components/libsystemd.md) — System Libraries (`system_library`)
 - [SigmaOS-libudev0-shim](Components/libudev0-shim.md) — System Libraries (`system_library`)
 - [SigmaOS-libva](Components/libva.md) — System Libraries (`system_library`)
 - [SigmaOS-libvirt](Components/libvirt.md) — Virtualization (`virtualization`)
@@ -2356,6 +2363,7 @@ Total components: 2818
 - [SigmaOS-software-manager](Components/software-manager.md) — Package Management (`software_manager`)
 - [SigmaOS-software-updater2](Components/software-updater2.md) — System (`Rust`)
 - [SigmaOS-sons-of-forest](Components/sons-of-forest.md) — Unclassified (`unknown`)
+- [SigmaOS-sosreport](Components/sosreport.md) — Diagnostics (`diagnostics`)
 - [SigmaOS-spaceship](Components/spaceship.md) — Developer Tools (`common_lib`)
 - [SigmaOS-spamassassin](Components/spamassassin.md) — Security (`spam_filter`)
 - [SigmaOS-spectacle](Components/spectacle.md) — Documentation (`documentation`)
@@ -2761,6 +2769,7 @@ Total components: 2818
 - [SigmaOS-vpn-pia](Components/vpn-pia.md) — Network (`vpn_manager`)
 - [SigmaOS-vpn2](Components/vpn2.md) — Network (`Rust`)
 - [SigmaOS-vscode2](Components/vscode2.md) — Application (`Rust`)
+- [SigmaOS-vulkan-loader](Components/vulkan-loader.md) — System Libraries (`system_library`)
 - [SigmaOS-vulnerability-scanner](Components/vulnerability-scanner.md) — Drivers & Hardware (`scanner`)
 - [SigmaOS-wallpaper-engine](Components/wallpaper-engine.md) — Desktop/UI (`wallpaper`)
 - [SigmaOS-wallpaper-manager2](Components/wallpaper-manager2.md) — Customization (`Rust`)

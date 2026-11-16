@@ -1500,13 +1500,18 @@
 * [SigmaOS-leatherworking](Components/leatherworking.md) — Developer Tools
 * [SigmaOS-legal](Components/legal.md) — Documentation
 * [SigmaOS-libappindicator](Components/libappindicator.md) — Developer Tools
+* [SigmaOS-libcrypt](Components/libcrypt.md) — System Libraries
 * [SigmaOS-libcrypt2](Components/libcrypt2.md) — GNU Tools
+* [SigmaOS-libdl](Components/libdl.md) — System Libraries
 * [SigmaOS-libdl2](Components/libdl2.md) — GNU Tools
 * [SigmaOS-libertybsd](Components/libertybsd.md) — Distribution
 * [SigmaOS-libinput](Components/libinput.md) — Display
+* [SigmaOS-libm](Components/libm.md) — System Libraries
 * [SigmaOS-libm2](Components/libm2.md) — GNU Tools
+* [SigmaOS-libnss](Components/libnss.md) — System Libraries
 * [SigmaOS-libnss2](Components/libnss2.md) — GNU Tools
 * [SigmaOS-libpng](Components/libpng.md) — System Libraries
+* [SigmaOS-libpthread](Components/libpthread.md) — System Libraries
 * [SigmaOS-library](Components/library.md) — Developer Tools
 * [SigmaOS-library-2](Components/library-2.md) — Developer Tools
 * [SigmaOS-library-3](Components/library-3.md) — Developer Tools
@@ -1526,8 +1531,10 @@
 * [SigmaOS-libreoffice2](Components/libreoffice2.md) — Office
 * [SigmaOS-libreswan](Components/libreswan.md) — Networking
 * [SigmaOS-librewolf](Components/librewolf.md) — Browser
+* [SigmaOS-librt](Components/librt.md) — System Libraries
 * [SigmaOS-librt2](Components/librt2.md) — GNU Tools
 * [SigmaOS-libstdc2](Components/libstdc2.md) — GNU Tools
+* [SigmaOS-libsystemd](Components/libsystemd.md) — System Libraries
 * [SigmaOS-libudev0-shim](Components/libudev0-shim.md) — System Libraries
 * [SigmaOS-libva](Components/libva.md) — System Libraries
 * [SigmaOS-libvirt](Components/libvirt.md) — Virtualization
@@ -2354,6 +2361,7 @@
 * [SigmaOS-software-manager](Components/software-manager.md) — Package Management
 * [SigmaOS-software-updater2](Components/software-updater2.md) — System
 * [SigmaOS-sons-of-forest](Components/sons-of-forest.md) — Unclassified
+* [SigmaOS-sosreport](Components/sosreport.md) — Diagnostics
 * [SigmaOS-spaceship](Components/spaceship.md) — Developer Tools
 * [SigmaOS-spamassassin](Components/spamassassin.md) — Security
 * [SigmaOS-spectacle](Components/spectacle.md) — Documentation
@@ -2759,6 +2767,7 @@
 * [SigmaOS-vpn-pia](Components/vpn-pia.md) — Network
 * [SigmaOS-vpn2](Components/vpn2.md) — Network
 * [SigmaOS-vscode2](Components/vscode2.md) — Application
+* [SigmaOS-vulkan-loader](Components/vulkan-loader.md) — System Libraries
 * [SigmaOS-vulnerability-scanner](Components/vulnerability-scanner.md) — Drivers & Hardware
 * [SigmaOS-wallpaper-engine](Components/wallpaper-engine.md) — Desktop/UI
 * [SigmaOS-wallpaper-manager2](Components/wallpaper-manager2.md) — Customization
