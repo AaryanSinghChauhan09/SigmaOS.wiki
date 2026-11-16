@@ -1333,7 +1333,9 @@
 * [SigmaOS-gmail2](Components/gmail2.md) — Collaboration
 * [SigmaOS-gnome-desktop](Components/gnome-desktop.md) — Desktop/UI
 * [SigmaOS-gnome-system-monitor](Components/gnome-system-monitor.md) — Desktop Environment
+* [SigmaOS-gnu-as](Components/gnu-as.md) — Compilers
 * [SigmaOS-gnu-binutils2](Components/gnu-binutils2.md) — GNU Tools
+* [SigmaOS-gnu-ld](Components/gnu-ld.md) — Compilers
 * [SigmaOS-gnu-shepherd](Components/gnu-shepherd.md) — Init System
 * [SigmaOS-gnumeric](Components/gnumeric.md) — Office
 * [SigmaOS-gobject](Components/gobject.md) — Library
@@ -1486,6 +1488,7 @@
 * [SigmaOS-ksysguard](Components/ksysguard.md) — System Utilities
 * [SigmaOS-kwin](Components/kwin.md) — Desktop
 * [SigmaOS-laboratory](Components/laboratory.md) — Developer Tools
+* [SigmaOS-lamp](Components/lamp.md) — System Services
 * [SigmaOS-lang](Components/lang.md) — Network
 * [SigmaOS-langchain](Components/langchain.md) — AI Framework
 * [SigmaOS-launch-ready](Components/launch-ready.md) — Developer Tools
@@ -1577,6 +1580,7 @@
 * [SigmaOS-live-installer](Components/live-installer.md) — Utilities
 * [SigmaOS-live-iso](Components/live-iso.md) — DevOps
 * [SigmaOS-live-session](Components/live-session.md) — System Services
+* [SigmaOS-lld](Components/lld.md) — Compilers
 * [SigmaOS-llvm](Components/llvm.md) — Compilers
 * [SigmaOS-loader](Components/loader.md) — Utilities
 * [SigmaOS-local-packages](Components/local-packages.md) — Package Management
@@ -1849,6 +1853,7 @@
 * [SigmaOS-mirror](Components/mirror.md) — Network
 * [SigmaOS-misc-scripts](Components/misc-scripts.md) — Network
 * [SigmaOS-mit-editor](Components/mit-editor.md) — Utilities
+* [SigmaOS-mit-scratch](Components/mit-scratch.md) — Applications
 * [SigmaOS-mkinitcpio-archiso](Components/mkinitcpio-archiso.md) — System Services
 * [SigmaOS-ml](Components/ml.md) — Developer Tools
 * [SigmaOS-mm](Components/mm.md) — System Services
@@ -1866,6 +1871,7 @@
 * [SigmaOS-music](Components/music.md) — Developer Tools
 * [SigmaOS-mysql2](Components/mysql2.md) — Database
 * [SigmaOS-nano](Components/nano.md) — Text Editors
+* [SigmaOS-nasm](Components/nasm.md) — Compilers
 * [SigmaOS-nemo](Components/nemo.md) — System Services
 * [SigmaOS-nemo-extensions](Components/nemo-extensions.md) — Developer Tools
 * [SigmaOS-neoasknot](Components/neoasknot.md) — Unclassified

@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2840
+Total components: 2846
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -1335,7 +1335,9 @@ Total components: 2840
 - [SigmaOS-gmail2](Components/gmail2.md) — Collaboration (`Rust`)
 - [SigmaOS-gnome-desktop](Components/gnome-desktop.md) — Desktop/UI (`Rust`)
 - [SigmaOS-gnome-system-monitor](Components/gnome-system-monitor.md) — Desktop Environment (`desktop_env`)
+- [SigmaOS-gnu-as](Components/gnu-as.md) — Compilers (`compiler`)
 - [SigmaOS-gnu-binutils2](Components/gnu-binutils2.md) — GNU Tools (`Rust`)
+- [SigmaOS-gnu-ld](Components/gnu-ld.md) — Compilers (`compiler`)
 - [SigmaOS-gnu-shepherd](Components/gnu-shepherd.md) — Init System (`Rust`)
 - [SigmaOS-gnumeric](Components/gnumeric.md) — Office (`spreadsheet`)
 - [SigmaOS-gobject](Components/gobject.md) — Library (`Rust`)
@@ -1488,6 +1490,7 @@ Total components: 2840
 - [SigmaOS-ksysguard](Components/ksysguard.md) — System Utilities (`system_monitor`)
 - [SigmaOS-kwin](Components/kwin.md) — Desktop (`desktop`)
 - [SigmaOS-laboratory](Components/laboratory.md) — Developer Tools (`common_lib`)
+- [SigmaOS-lamp](Components/lamp.md) — System Services (`system_service`)
 - [SigmaOS-lang](Components/lang.md) — Network (`lan_share`)
 - [SigmaOS-langchain](Components/langchain.md) — AI Framework (`Rust`)
 - [SigmaOS-launch-ready](Components/launch-ready.md) — Developer Tools (`common_lib`)
@@ -1579,6 +1582,7 @@ Total components: 2840
 - [SigmaOS-live-installer](Components/live-installer.md) — Utilities (`installer`)
 - [SigmaOS-live-iso](Components/live-iso.md) — DevOps (`release_tool`)
 - [SigmaOS-live-session](Components/live-session.md) — System Services (`session_manager`)
+- [SigmaOS-lld](Components/lld.md) — Compilers (`compiler`)
 - [SigmaOS-llvm](Components/llvm.md) — Compilers (`compiler_toolchain`)
 - [SigmaOS-loader](Components/loader.md) — Utilities (`support`)
 - [SigmaOS-local-packages](Components/local-packages.md) — Package Management (`pkg_core`)
@@ -1851,6 +1855,7 @@ Total components: 2840
 - [SigmaOS-mirror](Components/mirror.md) — Network (`mirror`)
 - [SigmaOS-misc-scripts](Components/misc-scripts.md) — Network (`lan_share`)
 - [SigmaOS-mit-editor](Components/mit-editor.md) — Utilities (` text_editor`)
+- [SigmaOS-mit-scratch](Components/mit-scratch.md) — Applications (`application`)
 - [SigmaOS-mkinitcpio-archiso](Components/mkinitcpio-archiso.md) — System Services (`init_system`)
 - [SigmaOS-ml](Components/ml.md) — Developer Tools (`ml`)
 - [SigmaOS-mm](Components/mm.md) — System Services (`system_core`)
@@ -1868,6 +1873,7 @@ Total components: 2840
 - [SigmaOS-music](Components/music.md) — Developer Tools (`common_lib`)
 - [SigmaOS-mysql2](Components/mysql2.md) — Database (`Rust`)
 - [SigmaOS-nano](Components/nano.md) — Text Editors (`text_editor`)
+- [SigmaOS-nasm](Components/nasm.md) — Compilers (`compiler`)
 - [SigmaOS-nemo](Components/nemo.md) — System Services (`sysadmin`)
 - [SigmaOS-nemo-extensions](Components/nemo-extensions.md) — Developer Tools (`common_lib`)
 - [SigmaOS-neoasknot](Components/neoasknot.md) — Unclassified (`unknown`)
