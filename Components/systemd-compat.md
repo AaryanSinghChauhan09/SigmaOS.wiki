@@ -8,3 +8,16 @@ systemd compatibility layer with service management, unit file parsing, target m
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat
 
+## API surface
+
+- struct `Compat`
+- struct `Event`
+- struct `SystemdCompat`
+- enum `SystemdCompatError`
+- fn `add_compat()`
+- fn `add_event()`
+- fn `compat_count()`
+- fn `event_count()`
+- fn `get_compat()`
+- fn `get_event()`
+- fn `new()`

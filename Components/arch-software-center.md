@@ -8,3 +8,16 @@ Software Center for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-software-center
 
+## API surface
+
+- struct `Center`
+- struct `Event`
+- struct `ArchSoftwareCenter`
+- enum `ArchSoftwareCenterError`
+- fn `add_center()`
+- fn `add_event()`
+- fn `center_count()`
+- fn `event_count()`
+- fn `get_center()`
+- fn `get_event()`
+- fn `new()`

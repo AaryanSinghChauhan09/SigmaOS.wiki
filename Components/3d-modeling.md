@@ -8,3 +8,16 @@
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeling
 
+## API surface
+
+- struct `Modeling`
+- struct `Event`
+- struct `ThreeDModeling`
+- enum `ThreeDModelingError`
+- fn `add_event()`
+- fn `add_modeling()`
+- fn `event_count()`
+- fn `get_event()`
+- fn `get_modeling()`
+- fn `modeling_count()`
+- fn `new()`

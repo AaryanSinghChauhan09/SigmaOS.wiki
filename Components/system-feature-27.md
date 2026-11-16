@@ -8,3 +8,16 @@ System feature 27 component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-27
 
+## API surface
+
+- struct `Feature`
+- struct `Event`
+- struct `SystemFeatureTwoSeven`
+- enum `SystemFeatureTwoSevenError`
+- fn `add_event()`
+- fn `add_feature()`
+- fn `event_count()`
+- fn `feature_count()`
+- fn `get_event()`
+- fn `get_feature()`
+- fn `new()`

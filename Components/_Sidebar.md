@@ -24,6 +24,7 @@
 * [SigmaOS-abduco](Components/abduco.md) — Developer Tools
 * [SigmaOS-abiword](Components/abiword.md) — Developer Tools
 * [SigmaOS-abs](Components/abs.md) — Developer Tools
+* [SigmaOS-absvolume](Components/absvolume.md) — Components
 * [SigmaOS-ac](Components/ac.md) — Developer Tools
 * [SigmaOS-accelerate](Components/accelerate.md) — Developer Tools
 * [SigmaOS-acceleration](Components/acceleration.md) — Developer Tools
@@ -42,6 +43,8 @@
 * [SigmaOS-acct](Components/acct.md) — Developer Tools
 * [SigmaOS-achievement](Components/achievement.md) — Developer Tools
 * [SigmaOS-acpi](Components/acpi.md) — Developer Tools
+* [SigmaOS-acpi-call](Components/acpi-call.md) — Components
+* [SigmaOS-acpica](Components/acpica.md) — Components
 * [SigmaOS-acronis](Components/acronis.md) — Security
 * [SigmaOS-action-center](Components/action-center.md) — Desktop
 * [SigmaOS-actions](Components/actions.md) — Utilities
@@ -131,6 +134,7 @@
 * [SigmaOS-ambition](Components/ambition.md) — Documentation
 * [SigmaOS-amd](Components/amd.md) — Device Drivers
 * [SigmaOS-amd-psp](Components/amd-psp.md) — Device Drivers
+* [SigmaOS-amd-ucode](Components/amd-ucode.md) — Components
 * [SigmaOS-amd64-microcode](Components/amd64-microcode.md) — Text Editors
 * [SigmaOS-amdgpu](Components/amdgpu.md) — Device Drivers
 * [SigmaOS-amf](Components/amf.md) — Device Drivers
@@ -420,22 +424,52 @@
 * [SigmaOS-arch-llvm](Components/arch-llvm.md) — Compilers
 * [SigmaOS-arch-lm](Components/arch-lm.md) — Utilities
 * [SigmaOS-arch-load-balancer](Components/arch-load-balancer.md) — Utilities
+* [SigmaOS-arch-lock](Components/arch-lock.md) — Components
 * [SigmaOS-arch-log](Components/arch-log.md) — Utilities
 * [SigmaOS-arch-log-rotator](Components/arch-log-rotator.md) — Utilities
 * [SigmaOS-arch-log-viewer](Components/arch-log-viewer.md) — Utilities
+* [SigmaOS-arch-low-latency-kernel](Components/arch-low-latency-kernel.md) — Components
+* [SigmaOS-arch-lts](Components/arch-lts.md) — Components
+* [SigmaOS-arch-lts-kernel](Components/arch-lts-kernel.md) — Components
+* [SigmaOS-arch-lxc](Components/arch-lxc.md) — Components
+* [SigmaOS-arch-lxd](Components/arch-lxd.md) — Components
+* [SigmaOS-arch-make](Components/arch-make.md) — Components
 * [SigmaOS-arch-manual](Components/arch-manual.md) — Documentation
+* [SigmaOS-arch-meson](Components/arch-meson.md) — Components
+* [SigmaOS-arch-metal-kernel](Components/arch-metal-kernel.md) — Components
+* [SigmaOS-arch-metal-shader-kernel](Components/arch-metal-shader-kernel.md) — Components
+* [SigmaOS-arch-metaverse-kernel](Components/arch-metaverse-kernel.md) — Components
+* [SigmaOS-arch-mipmapping-kernel](Components/arch-mipmapping-kernel.md) — Components
+* [SigmaOS-arch-mirror](Components/arch-mirror.md) — Components
 * [SigmaOS-arch-mirrorlist](Components/arch-mirrorlist.md) — Utilities
 * [SigmaOS-arch-mirrors-maintenance](Components/arch-mirrors-maintenance.md) — Utilities
+* [SigmaOS-arch-mixed-reality-kernel](Components/arch-mixed-reality-kernel.md) — Components
+* [SigmaOS-arch-mkinitcpio](Components/arch-mkinitcpio.md) — Components
 * [SigmaOS-arch-ml](Components/arch-ml.md) — Utilities
+* [SigmaOS-arch-ml-kernel](Components/arch-ml-kernel.md) — Components
 * [SigmaOS-arch-mm](Components/arch-mm.md) — Utilities
 * [SigmaOS-arch-mm2](Components/arch-mm2.md) — Utilities
+* [SigmaOS-arch-mobile-kernel](Components/arch-mobile-kernel.md) — Components
 * [SigmaOS-arch-module-compiler](Components/arch-module-compiler.md) — Developer Tools
+* [SigmaOS-arch-msl-kernel](Components/arch-msl-kernel.md) — Components
+* [SigmaOS-arch-multilib](Components/arch-multilib.md) — Components
 * [SigmaOS-arch-net](Components/arch-net.md) — Network
 * [SigmaOS-arch-network](Components/arch-network.md) — Network
 * [SigmaOS-arch-network-configurator](Components/arch-network-configurator.md) — Network
 * [SigmaOS-arch-network-manager](Components/arch-network-manager.md) — Network
+* [SigmaOS-arch-nft-kernel](Components/arch-nft-kernel.md) — Components
+* [SigmaOS-arch-ninja](Components/arch-ninja.md) — Components
 * [SigmaOS-arch-nm](Components/arch-nm.md) — Network
+* [SigmaOS-arch-normal-mapping-kernel](Components/arch-normal-mapping-kernel.md) — Components
+* [SigmaOS-arch-nspawn](Components/arch-nspawn.md) — Components
+* [SigmaOS-arch-ocaml](Components/arch-ocaml.md) — Components
+* [SigmaOS-arch-opencl-kernel](Components/arch-opencl-kernel.md) — Components
+* [SigmaOS-arch-opengl-kernel](Components/arch-opengl-kernel.md) — Components
+* [SigmaOS-arch-opera-kernel](Components/arch-opera-kernel.md) — Components
+* [SigmaOS-arch-optimization](Components/arch-optimization.md) — Components
 * [SigmaOS-arch-optimization-tweaks](Components/arch-optimization-tweaks.md) — Utilities
+* [SigmaOS-arch-optimized-kernel](Components/arch-optimized-kernel.md) — Components
+* [SigmaOS-arch-owned](Components/arch-owned.md) — Components
 * [SigmaOS-arch-pa](Components/arch-pa.md) — Utilities
 * [SigmaOS-arch-package-lister](Components/arch-package-lister.md) — Package Management
 * [SigmaOS-arch-package-manager](Components/arch-package-manager.md) — Package Management
@@ -443,44 +477,81 @@
 * [SigmaOS-arch-package-verify](Components/arch-package-verify.md) — Package Management
 * [SigmaOS-arch-packages](Components/arch-packages.md) — Package Management
 * [SigmaOS-arch-packages-full](Components/arch-packages-full.md) — Package Management
+* [SigmaOS-arch-packaging](Components/arch-packaging.md) — Components
+* [SigmaOS-arch-pacman-mirrors](Components/arch-pacman-mirrors.md) — Components
+* [SigmaOS-arch-parallax-mapping-kernel](Components/arch-parallax-mapping-kernel.md) — Components
 * [SigmaOS-arch-password-manager](Components/arch-password-manager.md) — Utilities
+* [SigmaOS-arch-patched-kernel](Components/arch-patched-kernel.md) — Components
+* [SigmaOS-arch-path-tracing-kernel](Components/arch-path-tracing-kernel.md) — Components
 * [SigmaOS-arch-pdf-viewer](Components/arch-pdf-viewer.md) — Utilities
+* [SigmaOS-arch-peer-to-peer-kernel](Components/arch-peer-to-peer-kernel.md) — Components
+* [SigmaOS-arch-performance-kernel](Components/arch-performance-kernel.md) — Components
 * [SigmaOS-arch-performance-monitor](Components/arch-performance-monitor.md) — Utilities
+* [SigmaOS-arch-perl](Components/arch-perl.md) — Components
 * [SigmaOS-arch-permission-manager](Components/arch-permission-manager.md) — Utilities
 * [SigmaOS-arch-ph](Components/arch-ph.md) — Utilities
+* [SigmaOS-arch-photon-mapping-kernel](Components/arch-photon-mapping-kernel.md) — Components
+* [SigmaOS-arch-php](Components/arch-php.md) — Components
 * [SigmaOS-arch-player](Components/arch-player.md) — Utilities
 * [SigmaOS-arch-pm](Components/arch-pm.md) — Package Management
 * [SigmaOS-arch-pm2](Components/arch-pm2.md) — Utilities
 * [SigmaOS-arch-pm3](Components/arch-pm3.md) — Utilities
 * [SigmaOS-arch-pm4](Components/arch-pm4.md) — Utilities
+* [SigmaOS-arch-podman](Components/arch-podman.md) — Components
 * [SigmaOS-arch-power](Components/arch-power.md) — System Services
 * [SigmaOS-arch-power-profiles](Components/arch-power-profiles.md) — Utilities
+* [SigmaOS-arch-power-shell](Components/arch-power-shell.md) — Components
 * [SigmaOS-arch-pr](Components/arch-pr.md) — Utilities
 * [SigmaOS-arch-print](Components/arch-print.md) — Utilities
 * [SigmaOS-arch-printer-manager](Components/arch-printer-manager.md) — Utilities
+* [SigmaOS-arch-privacy-kernel](Components/arch-privacy-kernel.md) — Components
 * [SigmaOS-arch-process-manager](Components/arch-process-manager.md) — Utilities
+* [SigmaOS-arch-profile](Components/arch-profile.md) — Components
 * [SigmaOS-arch-profiler](Components/arch-profiler.md) — Utilities
+* [SigmaOS-arch-provides](Components/arch-provides.md) — Components
 * [SigmaOS-arch-ps](Components/arch-ps.md) — Utilities
+* [SigmaOS-arch-python](Components/arch-python.md) — Components
+* [SigmaOS-arch-quantum-kernel](Components/arch-quantum-kernel.md) — Components
+* [SigmaOS-arch-query](Components/arch-query.md) — Components
+* [SigmaOS-arch-rate-mirrors](Components/arch-rate-mirrors.md) — Components
+* [SigmaOS-arch-ray-tracing-kernel](Components/arch-ray-tracing-kernel.md) — Components
+* [SigmaOS-arch-react-native](Components/arch-react-native.md) — Components
+* [SigmaOS-arch-realtime-kernel](Components/arch-realtime-kernel.md) — Components
 * [SigmaOS-arch-rebuild-order](Components/arch-rebuild-order.md) — DevOps
 * [SigmaOS-arch-recovery-tool](Components/arch-recovery-tool.md) — Utilities
+* [SigmaOS-arch-reflections-kernel](Components/arch-reflections-kernel.md) — Components
+* [SigmaOS-arch-reflector](Components/arch-reflector.md) — Components
+* [SigmaOS-arch-refractions-kernel](Components/arch-refractions-kernel.md) — Components
+* [SigmaOS-arch-refresh](Components/arch-refresh.md) — Components
+* [SigmaOS-arch-release](Components/arch-release.md) — Components
 * [SigmaOS-arch-release-promotion](Components/arch-release-promotion.md) — DevOps
+* [SigmaOS-arch-rendering-kernel](Components/arch-rendering-kernel.md) — Components
+* [SigmaOS-arch-replaces](Components/arch-replaces.md) — Components
 * [SigmaOS-arch-repo-sync](Components/arch-repo-sync.md) — Utilities
 * [SigmaOS-arch-repos](Components/arch-repos.md) — Utilities
 * [SigmaOS-arch-repos-full](Components/arch-repos-full.md) — Utilities
+* [SigmaOS-arch-repository](Components/arch-repository.md) — Components
 * [SigmaOS-arch-repository-browser](Components/arch-repository-browser.md) — Utilities
 * [SigmaOS-arch-repro-status](Components/arch-repro-status.md) — Messaging
 * [SigmaOS-arch-resource-manager](Components/arch-resource-manager.md) — Utilities
 * [SigmaOS-arch-rm](Components/arch-rm.md) — Utilities
 * [SigmaOS-arch-rm2](Components/arch-rm2.md) — Utilities
 * [SigmaOS-arch-rm3](Components/arch-rm3.md) — Utilities
+* [SigmaOS-arch-rocm-kernel](Components/arch-rocm-kernel.md) — Components
+* [SigmaOS-arch-rolling](Components/arch-rolling.md) — Components
 * [SigmaOS-arch-rss](Components/arch-rss.md) — Utilities
+* [SigmaOS-arch-ruby](Components/arch-ruby.md) — Components
+* [SigmaOS-arch-rust](Components/arch-rust.md) — Components
 * [SigmaOS-arch-sa](Components/arch-sa.md) — Security
+* [SigmaOS-arch-safari-kernel](Components/arch-safari-kernel.md) — Components
 * [SigmaOS-arch-sc](Components/arch-sc.md) — Package Management
 * [SigmaOS-arch-scan](Components/arch-scan.md) — Utilities
 * [SigmaOS-arch-scheduler](Components/arch-scheduler.md) — Utilities
 * [SigmaOS-arch-search-index](Components/arch-search-index.md) — Utilities
 * [SigmaOS-arch-security](Components/arch-security.md) — Security
+* [SigmaOS-arch-security-kernel](Components/arch-security-kernel.md) — Components
 * [SigmaOS-arch-security-tracker](Components/arch-security-tracker.md) — Security
+* [SigmaOS-arch-server-kernel](Components/arch-server-kernel.md) — Components
 * [SigmaOS-arch-service](Components/arch-service.md) — Utilities
 * [SigmaOS-arch-service-deployer](Components/arch-service-deployer.md) — Utilities
 * [SigmaOS-arch-service-manager](Components/arch-service-manager.md) — Utilities
@@ -488,6 +559,36 @@
 * [SigmaOS-arch-session-manager](Components/arch-session-manager.md) — System Services
 * [SigmaOS-arch-sh](Components/arch-sh.md) — Utilities
 * [SigmaOS-arch-sh2](Components/arch-sh2.md) — Utilities
+* [SigmaOS-arch-shader-accountability-kernel](Components/arch-shader-accountability-kernel.md) — Components
+* [SigmaOS-arch-shader-accountable-learning-kernel](Components/arch-shader-accountable-learning-kernel.md) — Components
+* [SigmaOS-arch-shader-accreditation-kernel](Components/arch-shader-accreditation-kernel.md) — Components
+* [SigmaOS-arch-shader-accuracy-kernel](Components/arch-shader-accuracy-kernel.md) — Components
+* [SigmaOS-arch-shader-acquisitions-kernel](Components/arch-shader-acquisitions-kernel.md) — Components
+* [SigmaOS-arch-shader-active-learning-kernel](Components/arch-shader-active-learning-kernel.md) — Components
+* [SigmaOS-arch-shader-actuator-kernel](Components/arch-shader-actuator-kernel.md) — Components
+* [SigmaOS-arch-shader-adaptability-kernel](Components/arch-shader-adaptability-kernel.md) — Components
+* [SigmaOS-arch-shader-adaptation-inspired-kernel](Components/arch-shader-adaptation-inspired-kernel.md) — Components
+* [SigmaOS-arch-shader-administration-kernel](Components/arch-shader-administration-kernel.md) — Components
+* [SigmaOS-arch-shader-adversarial-learning-kernel](Components/arch-shader-adversarial-learning-kernel.md) — Components
+* [SigmaOS-arch-shader-agency-kernel](Components/arch-shader-agency-kernel.md) — Components
+* [SigmaOS-arch-shader-ai-kernel](Components/arch-shader-ai-kernel.md) — Components
+* [SigmaOS-arch-shader-allegory-inspired-kernel](Components/arch-shader-allegory-inspired-kernel.md) — Components
+* [SigmaOS-arch-shader-alliance-kernel](Components/arch-shader-alliance-kernel.md) — Components
+* [SigmaOS-arch-shader-alliances-kernel](Components/arch-shader-alliances-kernel.md) — Components
+* [SigmaOS-arch-shader-allusion-inspired-kernel](Components/arch-shader-allusion-inspired-kernel.md) — Components
+* [SigmaOS-arch-shader-analysis-kernel](Components/arch-shader-analysis-kernel.md) — Components
+* [SigmaOS-arch-shader-analytics-kernel](Components/arch-shader-analytics-kernel.md) — Components
+* [SigmaOS-arch-shader-analyzer-kernel](Components/arch-shader-analyzer-kernel.md) — Components
+* [SigmaOS-arch-shader-animal-behavior-kernel](Components/arch-shader-animal-behavior-kernel.md) — Components
+* [SigmaOS-arch-shader-anonymous-learning-kernel](Components/arch-shader-anonymous-learning-kernel.md) — Components
+* [SigmaOS-arch-shader-ant-colony-kernel](Components/arch-shader-ant-colony-kernel.md) — Components
+* [SigmaOS-arch-shader-anti-patterns-kernel](Components/arch-shader-anti-patterns-kernel.md) — Components
+* [SigmaOS-arch-shader-antithesis-kernel](Components/arch-shader-antithesis-kernel.md) — Components
+* [SigmaOS-arch-shader-api-kernel](Components/arch-shader-api-kernel.md) — Components
+* [SigmaOS-arch-shader-apprenticeships-kernel](Components/arch-shader-apprenticeships-kernel.md) — Components
+* [SigmaOS-arch-shader-architecture-kernel](Components/arch-shader-architecture-kernel.md) — Components
+* [SigmaOS-arch-shader-audit-kernel](Components/arch-shader-audit-kernel.md) — Components
+* [SigmaOS-arch-shader-auditability-kernel](Components/arch-shader-auditability-kernel.md) — Components
 * [SigmaOS-arch-shader-funding-kernel](Components/arch-shader-funding-kernel.md) — Kernel
 * [SigmaOS-arch-shader-futuristic-inspired-kernel](Components/arch-shader-futuristic-inspired-kernel.md) — Kernel
 * [SigmaOS-arch-shader-fuzzer-kernel](Components/arch-shader-fuzzer-kernel.md) — Kernel
@@ -549,6 +650,14 @@
 * [SigmaOS-architecture](Components/architecture.md) — Messaging
 * [SigmaOS-archive-manager2](Components/archive-manager2.md) — System
 * [SigmaOS-archivetools](Components/archivetools.md) — Storage
+* [SigmaOS-archlinux-aide](Components/archlinux-aide.md) — Components
+* [SigmaOS-archlinux-alsa](Components/archlinux-alsa.md) — Components
+* [SigmaOS-archlinux-apparmor](Components/archlinux-apparmor.md) — Components
+* [SigmaOS-archlinux-archiso](Components/archlinux-archiso.md) — Components
+* [SigmaOS-archlinux-artwork](Components/archlinux-artwork.md) — Components
+* [SigmaOS-archlinux-atril](Components/archlinux-atril.md) — Components
+* [SigmaOS-archlinux-audit](Components/archlinux-audit.md) — Components
+* [SigmaOS-archlinux-avast](Components/archlinux-avast.md) — Components
 * [SigmaOS-archlinux-backgrounds](Components/archlinux-backgrounds.md) — Messaging
 * [SigmaOS-archlinux-bashrc](Components/archlinux-bashrc.md) — Shell
 * [SigmaOS-archlinux-bitdefender](Components/archlinux-bitdefender.md) — Messaging
@@ -556,6 +665,7 @@
 * [SigmaOS-archlinux-bootstrap](Components/archlinux-bootstrap.md) — Boot
 * [SigmaOS-archlinux-branding](Components/archlinux-branding.md) — Messaging
 * [SigmaOS-archlinux-build](Components/archlinux-build.md) — DevOps
+* [SigmaOS-archlinux-build-scripts](Components/archlinux-build-scripts.md) — Components
 * [SigmaOS-archlinux-bzr](Components/archlinux-bzr.md) — Version Control
 * [SigmaOS-archlinux-cairo](Components/archlinux-cairo.md) — System Libraries
 * [SigmaOS-archlinux-cgit](Components/archlinux-cgit.md) — Messaging
@@ -569,7 +679,126 @@
 * [SigmaOS-archlinux-config](Components/archlinux-config.md) — Cloud
 * [SigmaOS-archlinux-configs](Components/archlinux-configs.md) — Cloud
 * [SigmaOS-archlinux-cryptsetup](Components/archlinux-cryptsetup.md) — Messaging
+* [SigmaOS-archlinux-cvs](Components/archlinux-cvs.md) — Components
+* [SigmaOS-archlinux-darcs](Components/archlinux-darcs.md) — Components
+* [SigmaOS-archlinux-denyhosts](Components/archlinux-denyhosts.md) — Components
+* [SigmaOS-archlinux-docker](Components/archlinux-docker.md) — Components
+* [SigmaOS-archlinux-dotfiles](Components/archlinux-dotfiles.md) — Components
+* [SigmaOS-archlinux-drone](Components/archlinux-drone.md) — Components
+* [SigmaOS-archlinux-ecryptfs](Components/archlinux-ecryptfs.md) — Components
+* [SigmaOS-archlinux-emacs](Components/archlinux-emacs.md) — Components
+* [SigmaOS-archlinux-enpass](Components/archlinux-enpass.md) — Components
+* [SigmaOS-archlinux-evince](Components/archlinux-evince.md) — Components
+* [SigmaOS-archlinux-evm](Components/archlinux-evm.md) — Components
+* [SigmaOS-archlinux-exiftool](Components/archlinux-exiftool.md) — Components
+* [SigmaOS-archlinux-fail2ban](Components/archlinux-fail2ban.md) — Components
+* [SigmaOS-archlinux-fossil](Components/archlinux-fossil.md) — Components
+* [SigmaOS-archlinux-freetype](Components/archlinux-freetype.md) — Components
+* [SigmaOS-archlinux-freshclam](Components/archlinux-freshclam.md) — Components
+* [SigmaOS-archlinux-fscrypt](Components/archlinux-fscrypt.md) — Components
+* [SigmaOS-archlinux-gcc](Components/archlinux-gcc.md) — Components
+* [SigmaOS-archlinux-gd](Components/archlinux-gd.md) — Components
+* [SigmaOS-archlinux-ghostscript](Components/archlinux-ghostscript.md) — Components
+* [SigmaOS-archlinux-git](Components/archlinux-git.md) — Components
+* [SigmaOS-archlinux-gitea](Components/archlinux-gitea.md) — Components
+* [SigmaOS-archlinux-github](Components/archlinux-github.md) — Components
+* [SigmaOS-archlinux-github-actions](Components/archlinux-github-actions.md) — Components
+* [SigmaOS-archlinux-gitlab](Components/archlinux-gitlab.md) — Components
+* [SigmaOS-archlinux-gitlab-runner](Components/archlinux-gitlab-runner.md) — Components
+* [SigmaOS-archlinux-gitolite](Components/archlinux-gitolite.md) — Components
+* [SigmaOS-archlinux-gnupg](Components/archlinux-gnupg.md) — Components
+* [SigmaOS-archlinux-go](Components/archlinux-go.md) — Components
+* [SigmaOS-archlinux-graphicsmagick](Components/archlinux-graphicsmagick.md) — Components
+* [SigmaOS-archlinux-grsec](Components/archlinux-grsec.md) — Components
+* [SigmaOS-archlinux-gst-rpi](Components/archlinux-gst-rpi.md) — Components
+* [SigmaOS-archlinux-gst-vaapi](Components/archlinux-gst-vaapi.md) — Components
+* [SigmaOS-archlinux-gst-vdpau](Components/archlinux-gst-vdpau.md) — Components
+* [SigmaOS-archlinux-gstreamer0.10](Components/archlinux-gstreamer0.10.md) — Components
+* [SigmaOS-archlinux-gstreamer1](Components/archlinux-gstreamer1.md) — Components
+* [SigmaOS-archlinux-hardening](Components/archlinux-hardening.md) — Components
+* [SigmaOS-archlinux-hardware](Components/archlinux-hardware.md) — Components
+* [SigmaOS-archlinux-harfbuzz](Components/archlinux-harfbuzz.md) — Components
+* [SigmaOS-archlinux-haskell](Components/archlinux-haskell.md) — Components
+* [SigmaOS-archlinux-hg](Components/archlinux-hg.md) — Components
+* [SigmaOS-archlinux-hsm-keyring](Components/archlinux-hsm-keyring.md) — Components
+* [SigmaOS-archlinux-icons](Components/archlinux-icons.md) — Components
+* [SigmaOS-archlinux-ima](Components/archlinux-ima.md) — Components
+* [SigmaOS-archlinux-imagemagick](Components/archlinux-imagemagick.md) — Components
+* [SigmaOS-archlinux-initialize](Components/archlinux-initialize.md) — Components
+* [SigmaOS-archlinux-initramfs](Components/archlinux-initramfs.md) — Components
+* [SigmaOS-archlinux-install](Components/archlinux-install.md) — Components
+* [SigmaOS-archlinux-install-scripts](Components/archlinux-install-scripts.md) — Components
+* [SigmaOS-archlinux-iptables](Components/archlinux-iptables.md) — Components
+* [SigmaOS-archlinux-keyring](Components/archlinux-keyring.md) — Components
+* [SigmaOS-archlinux-kvm](Components/archlinux-kvm.md) — Components
+* [SigmaOS-archlinux-landlock](Components/archlinux-landlock.md) — Components
+* [SigmaOS-archlinux-lastpass](Components/archlinux-lastpass.md) — Components
+* [SigmaOS-archlinux-libav](Components/archlinux-libav.md) — Components
+* [SigmaOS-archlinux-link](Components/archlinux-link.md) — Components
+* [SigmaOS-archlinux-llvm](Components/archlinux-llvm.md) — Components
+* [SigmaOS-archlinux-lockdown](Components/archlinux-lockdown.md) — Components
+* [SigmaOS-archlinux-logos](Components/archlinux-logos.md) — Components
+* [SigmaOS-archlinux-luks](Components/archlinux-luks.md) — Components
+* [SigmaOS-archlinux-lxc](Components/archlinux-lxc.md) — Components
+* [SigmaOS-archlinux-lxd](Components/archlinux-lxd.md) — Components
+* [SigmaOS-archlinux-m-codecs](Components/archlinux-m-codecs.md) — Components
+* [SigmaOS-archlinux-makepkg](Components/archlinux-makepkg.md) — Components
+* [SigmaOS-archlinux-mascot](Components/archlinux-mascot.md) — Components
+* [SigmaOS-archlinux-mcafee](Components/archlinux-mcafee.md) — Components
+* [SigmaOS-archlinux-mcomix](Components/archlinux-mcomix.md) — Components
+* [SigmaOS-archlinux-mediainfo](Components/archlinux-mediainfo.md) — Components
+* [SigmaOS-archlinux-mirrorlist](Components/archlinux-mirrorlist.md) — Components
+* [SigmaOS-archlinux-nftables](Components/archlinux-nftables.md) — Components
+* [SigmaOS-archlinux-node](Components/archlinux-node.md) — Components
+* [SigmaOS-archlinux-norton](Components/archlinux-norton.md) — Components
+* [SigmaOS-archlinux-nvimrc](Components/archlinux-nvimrc.md) — Components
+* [SigmaOS-archlinux-okular](Components/archlinux-okular.md) — Components
+* [SigmaOS-archlinux-opencv](Components/archlinux-opencv.md) — Components
+* [SigmaOS-archlinux-oss](Components/archlinux-oss.md) — Components
+* [SigmaOS-archlinux-pacman](Components/archlinux-pacman.md) — Components
+* [SigmaOS-archlinux-pass](Components/archlinux-pass.md) — Components
+* [SigmaOS-archlinux-patch](Components/archlinux-patch.md) — Components
+* [SigmaOS-archlinux-pax](Components/archlinux-pax.md) — Components
+* [SigmaOS-archlinux-php](Components/archlinux-php.md) — Components
+* [SigmaOS-archlinux-portsentry](Components/archlinux-portsentry.md) — Components
+* [SigmaOS-archlinux-profile](Components/archlinux-profile.md) — Components
 * [SigmaOS-archlinux-repro](Components/archlinux-repro.md) — Messaging
+* [SigmaOS-archlinux-rkhunter](Components/archlinux-rkhunter.md) — Components
+* [SigmaOS-archlinux-screen](Components/archlinux-screen.md) — Components
+* [SigmaOS-archlinux-selinux](Components/archlinux-selinux.md) — Components
+* [SigmaOS-archlinux-settings](Components/archlinux-settings.md) — Components
+* [SigmaOS-archlinux-snort](Components/archlinux-snort.md) — Components
+* [SigmaOS-archlinux-sophos](Components/archlinux-sophos.md) — Components
+* [SigmaOS-archlinux-svn](Components/archlinux-svn.md) — Components
+* [SigmaOS-archlinux-themes-gnome](Components/archlinux-themes-gnome.md) — Components
+* [SigmaOS-archlinux-themes-kde](Components/archlinux-themes-kde.md) — Components
+* [SigmaOS-archlinux-themes-lxde](Components/archlinux-themes-lxde.md) — Components
+* [SigmaOS-archlinux-themes-lxqt](Components/archlinux-themes-lxqt.md) — Components
+* [SigmaOS-archlinux-themes-mate](Components/archlinux-themes-mate.md) — Components
+* [SigmaOS-archlinux-themes-slim](Components/archlinux-themes-slim.md) — Components
+* [SigmaOS-archlinux-themes-xfce](Components/archlinux-themes-xfce.md) — Components
+* [SigmaOS-archlinux-thumbnailer](Components/archlinux-thumbnailer.md) — Components
+* [SigmaOS-archlinux-tmux](Components/archlinux-tmux.md) — Components
+* [SigmaOS-archlinux-tomoyo](Components/archlinux-tomoyo.md) — Components
+* [SigmaOS-archlinux-tpm](Components/archlinux-tpm.md) — Components
+* [SigmaOS-archlinux-tpm2-abrmd](Components/archlinux-tpm2-abrmd.md) — Components
+* [SigmaOS-archlinux-tpm2-pkcs11](Components/archlinux-tpm2-pkcs11.md) — Components
+* [SigmaOS-archlinux-tpm2-tools](Components/archlinux-tpm2-tools.md) — Components
+* [SigmaOS-archlinux-tripwire](Components/archlinux-tripwire.md) — Components
+* [SigmaOS-archlinux-truecrypt](Components/archlinux-truecrypt.md) — Components
+* [SigmaOS-archlinux-tss2](Components/archlinux-tss2.md) — Components
+* [SigmaOS-archlinux-tweak-tool](Components/archlinux-tweak-tool.md) — Components
+* [SigmaOS-archlinux-vagrant](Components/archlinux-vagrant.md) — Components
+* [SigmaOS-archlinux-veracrypt](Components/archlinux-veracrypt.md) — Components
+* [SigmaOS-archlinux-vimrc](Components/archlinux-vimrc.md) — Components
+* [SigmaOS-archlinux-vlc](Components/archlinux-vlc.md) — Components
+* [SigmaOS-archlinux-wallpaper](Components/archlinux-wallpaper.md) — Components
+* [SigmaOS-archlinux-workflows](Components/archlinux-workflows.md) — Components
+* [SigmaOS-archlinux-yama](Components/archlinux-yama.md) — Components
+* [SigmaOS-archlinux-zathura](Components/archlinux-zathura.md) — Components
+* [SigmaOS-archlinux-zshrc](Components/archlinux-zshrc.md) — Components
+* [SigmaOS-archlinux32-keyring](Components/archlinux32-keyring.md) — Components
+* [SigmaOS-archlinuxarm-keyring](Components/archlinuxarm-keyring.md) — Components
 * [SigmaOS-archmanweb](Components/archmanweb.md) — Messaging
 * [SigmaOS-archwiki](Components/archwiki.md) — Documentation
 * [SigmaOS-arctime](Components/arctime.md) — Multimedia
@@ -585,6 +814,7 @@
 * [SigmaOS-asana2](Components/asana2.md) — Collaboration
 * [SigmaOS-asdcontrol-git](Components/asdcontrol-git.md) — Developer Tools
 * [SigmaOS-ash2](Components/ash2.md) — Runtime
+* [SigmaOS-asp-rs](Components/asp-rs.md) — Components
 * [SigmaOS-astrodon](Components/astrodon.md) — Platform
 * [SigmaOS-astrovim](Components/astrovim.md) — Text Editors
 * [SigmaOS-at](Components/at.md) — System Utilities
@@ -613,8 +843,10 @@
 * [SigmaOS-automate](Components/automate.md) — Utilities
 * [SigmaOS-automation](Components/automation.md) — Developer Tools
 * [SigmaOS-autossh](Components/autossh.md) — Networking
+* [SigmaOS-avahi](Components/avahi.md) — Components
 * [SigmaOS-avalonia](Components/avalonia.md) — Platform
 * [SigmaOS-avernakis](Components/avernakis.md) — Platform
+* [SigmaOS-avfoundation](Components/avfoundation.md) — Components
 * [SigmaOS-avidemux](Components/avidemux.md) — Multimedia
 * [SigmaOS-awesome](Components/awesome.md) — Window Manager
 * [SigmaOS-awk](Components/awk.md) — System Utilities
@@ -629,11 +861,14 @@
 * [SigmaOS-bar-widgets](Components/bar-widgets.md) — Utilities
 * [SigmaOS-bar_widgets](Components/bar_widgets.md) — Utilities
 * [SigmaOS-base64](Components/base64.md) — System Utilities
+* [SigmaOS-bash-completion](Components/bash-completion.md) — Components
 * [SigmaOS-bash-shell](Components/bash-shell.md) — Shell
 * [SigmaOS-bash3](Components/bash3.md) — Shell
 * [SigmaOS-betteroffice](Components/betteroffice.md) — Office
 * [SigmaOS-betteroffice-diagrams](Components/betteroffice-diagrams.md) — Office
+* [SigmaOS-betteroffice-docs](Components/betteroffice-docs.md) — Components
 * [SigmaOS-betteroffice-documents](Components/betteroffice-documents.md) — Office
+* [SigmaOS-betteroffice-sheets](Components/betteroffice-sheets.md) — Components
 * [SigmaOS-betteroffice-slides](Components/betteroffice-slides.md) — Office
 * [SigmaOS-betteroffice-spreadsheets](Components/betteroffice-spreadsheets.md) — Office
 * [SigmaOS-bevy](Components/bevy.md) — Runtime
@@ -642,6 +877,7 @@
 * [SigmaOS-bin-packages](Components/bin-packages.md) — Package Management
 * [SigmaOS-binutils](Components/binutils.md) — Compilers
 * [SigmaOS-blender2](Components/blender2.md) — Application
+* [SigmaOS-block](Components/block.md) — Components
 * [SigmaOS-blockly](Components/blockly.md) — Platform
 * [SigmaOS-blueferry](Components/blueferry.md) — Developer Tools
 * [SigmaOS-blueman](Components/blueman.md) — Drivers & Hardware
@@ -650,7 +886,9 @@
 * [SigmaOS-bluetooth-protocol](Components/bluetooth-protocol.md) — Networking
 * [SigmaOS-bluetooth-tool](Components/bluetooth-tool.md) — Drivers & Hardware
 * [SigmaOS-bluez](Components/bluez.md) — Drivers & Hardware
+* [SigmaOS-bluez-tools](Components/bluez-tools.md) — Components
 * [SigmaOS-boat](Components/boat.md) — Developer Tools
+* [SigmaOS-bolt](Components/bolt.md) — Components
 * [SigmaOS-boot](Components/boot.md) — Developer Tools
 * [SigmaOS-boot-config](Components/boot-config.md) — System Services
 * [SigmaOS-boot-manager](Components/boot-manager.md) — System Services
@@ -664,14 +902,26 @@
 * [SigmaOS-branding](Components/branding.md) — Desktop/UI
 * [SigmaOS-brave-browser2](Components/brave-browser2.md) — Browser
 * [SigmaOS-brightness-control](Components/brightness-control.md) — System Utilities
+* [SigmaOS-brightnessctl](Components/brightnessctl.md) — Components
 * [SigmaOS-broot](Components/broot.md) — File Manager
 * [SigmaOS-browser](Components/browser.md) — Developer Tools
 * [SigmaOS-browser-handoff](Components/browser-handoff.md) — System Services
 * [SigmaOS-browser_handoff](Components/browser_handoff.md) — System Services
 * [SigmaOS-bsd-desktop](Components/bsd-desktop.md) — Desktop Environment
 * [SigmaOS-bsd-dragonfly](Components/bsd-dragonfly.md) — Messaging
+* [SigmaOS-bsd-free](Components/bsd-free.md) — Components
+* [SigmaOS-bsd-fury](Components/bsd-fury.md) — Components
+* [SigmaOS-bsd-ghost](Components/bsd-ghost.md) — Components
+* [SigmaOS-bsd-hardened](Components/bsd-hardened.md) — Components
+* [SigmaOS-bsd-karma](Components/bsd-karma.md) — Components
+* [SigmaOS-bsd-liberty](Components/bsd-liberty.md) — Components
+* [SigmaOS-bsd-midnight](Components/bsd-midnight.md) — Components
+* [SigmaOS-bsd-nomad](Components/bsd-nomad.md) — Components
+* [SigmaOS-bsd-open](Components/bsd-open.md) — Components
 * [SigmaOS-bsd-rc2](Components/bsd-rc2.md) — Init System
+* [SigmaOS-bsd-star](Components/bsd-star.md) — Components
 * [SigmaOS-bspwm](Components/bspwm.md) — Utilities
+* [SigmaOS-btop-gui](Components/btop-gui.md) — Components
 * [SigmaOS-btrfs](Components/btrfs.md) — System Services
 * [SigmaOS-btrfs-progs](Components/btrfs-progs.md) — Filesystems
 * [SigmaOS-bubble](Components/bubble.md) — Platform
@@ -699,7 +949,9 @@
 * [SigmaOS-capsicum-impl](Components/capsicum-impl.md) — Security
 * [SigmaOS-captain](Components/captain.md) — Package Management
 * [SigmaOS-car](Components/car.md) — Developer Tools
+* [SigmaOS-cava](Components/cava.md) — Components
 * [SigmaOS-celluloid](Components/celluloid.md) — Creative
+* [SigmaOS-char](Components/char.md) — Components
 * [SigmaOS-chatroom](Components/chatroom.md) — Network
 * [SigmaOS-chgrp](Components/chgrp.md) — System Utilities
 * [SigmaOS-chromium](Components/chromium.md) — Utilities
@@ -724,6 +976,7 @@
 * [SigmaOS-cli-router](Components/cli-router.md) — Developer Tools
 * [SigmaOS-cline2](Components/cline2.md) — AI Tool
 * [SigmaOS-clipboard](Components/clipboard.md) — System Services
+* [SigmaOS-cliphist](Components/cliphist.md) — Components
 * [SigmaOS-clock-global](Components/clock-global.md) — Utilities
 * [SigmaOS-clock2](Components/clock2.md) — Utilities
 * [SigmaOS-clone-manager](Components/clone-manager.md) — System Services
@@ -891,6 +1144,7 @@
 * [SigmaOS-cset](Components/cset.md) — Unclassified
 * [SigmaOS-csharp](Components/csharp.md) — Runtime
 * [SigmaOS-cuisine](Components/cuisine.md) — Developer Tools
+* [SigmaOS-cups-pk-helper](Components/cups-pk-helper.md) — Components
 * [SigmaOS-curl](Components/curl.md) — Networking
 * [SigmaOS-cursor-theme](Components/cursor-theme.md) — Desktop/UI
 * [SigmaOS-cursor-theme2](Components/cursor-theme2.md) — Customization
@@ -1039,6 +1293,7 @@
 * [SigmaOS-desktop-session](Components/desktop-session.md) — Desktop/UI
 * [SigmaOS-dev-tools](Components/dev-tools.md) — Developer Tools
 * [SigmaOS-device](Components/device.md) — Developer Tools
+* [SigmaOS-dhcp-client](Components/dhcp-client.md) — Components
 * [SigmaOS-diagnostic-tools](Components/diagnostic-tools.md) — Developer Tools
 * [SigmaOS-diagnostics](Components/diagnostics.md) — Developer Tools
 * [SigmaOS-dictionary2](Components/dictionary2.md) — Utilities
@@ -1057,6 +1312,7 @@
 * [SigmaOS-distro](Components/distro.md) — Developer Tools
 * [SigmaOS-distro-inspirations](Components/distro-inspirations.md) — Utilities
 * [SigmaOS-dma](Components/dma.md) — Kernel
+* [SigmaOS-dmi](Components/dmi.md) — Components
 * [SigmaOS-dnf-compat3](Components/dnf-compat3.md) — Package Management
 * [SigmaOS-doc-developer-guide](Components/doc-developer-guide.md) — Developer Tools
 * [SigmaOS-doc-installation-guide](Components/doc-installation-guide.md) — Documentation
@@ -1070,6 +1326,10 @@
 * [SigmaOS-documentation](Components/documentation.md) — Office
 * [SigmaOS-documentation-wiki](Components/documentation-wiki.md) — Documentation
 * [SigmaOS-domain-blocker](Components/domain-blocker.md) — Security
+* [SigmaOS-dos-basic](Components/dos-basic.md) — Components
+* [SigmaOS-dos-free](Components/dos-free.md) — Components
+* [SigmaOS-dos-ms](Components/dos-ms.md) — Components
+* [SigmaOS-dos-reactos](Components/dos-reactos.md) — Components
 * [SigmaOS-dotnet2](Components/dotnet2.md) — Runtime
 * [SigmaOS-dots-configuration](Components/dots-configuration.md) — Utilities
 * [SigmaOS-dpkg](Components/dpkg.md) — Package Management
@@ -1104,10 +1364,12 @@
 * [SigmaOS-editor](Components/editor.md) — Developer Tools
 * [SigmaOS-education](Components/education.md) — Developer Tools
 * [SigmaOS-efi-manager](Components/efi-manager.md) — Utilities
+* [SigmaOS-efivar](Components/efivar.md) — Components
 * [SigmaOS-electrino](Components/electrino.md) — Platform
 * [SigmaOS-electron2](Components/electron2.md) — Application Framework
 * [SigmaOS-elementaryos](Components/elementaryos.md) — Distribution
 * [SigmaOS-elf-loader](Components/elf-loader.md) — Kernel
+* [SigmaOS-elfutils](Components/elfutils.md) — Components
 * [SigmaOS-elm-ui](Components/elm-ui.md) — Platform
 * [SigmaOS-elsewhen](Components/elsewhen.md) — Developer Tools
 * [SigmaOS-emacs](Components/emacs.md) — Text Editors
@@ -1230,6 +1492,7 @@
 * [SigmaOS-epoch2](Components/epoch2.md) — Init System
 * [SigmaOS-etc-configs](Components/etc-configs.md) — Developer Tools
 * [SigmaOS-etcher](Components/etcher.md) — Developer Tools
+* [SigmaOS-ethereum-cex](Components/ethereum-cex.md) — Components
 * [SigmaOS-ethernet](Components/ethernet.md) — Network
 * [SigmaOS-event](Components/event.md) — Developer Tools
 * [SigmaOS-evolution2](Components/evolution2.md) — Collaboration
@@ -1238,6 +1501,8 @@
 * [SigmaOS-extended-distro](Components/extended-distro.md) — Developer Tools
 * [SigmaOS-extension-manager](Components/extension-manager.md) — System Services
 * [SigmaOS-extra-plugins](Components/extra-plugins.md) — Utilities
+* [SigmaOS-eza](Components/eza.md) — Components
+* [SigmaOS-fakeroot](Components/fakeroot.md) — Components
 * [SigmaOS-farming](Components/farming.md) — Developer Tools
 * [SigmaOS-fbs](Components/fbs.md) — Platform
 * [SigmaOS-fedora-log-rotator](Components/fedora-log-rotator.md) — Utilities
@@ -1251,6 +1516,7 @@
 * [SigmaOS-fetchmail](Components/fetchmail.md) — System Utilities
 * [SigmaOS-ffmpeg](Components/ffmpeg.md) — Multimedia
 * [SigmaOS-ffmpeg2](Components/ffmpeg2.md) — Creative
+* [SigmaOS-ffmpegthumbnailer](Components/ffmpegthumbnailer.md) — Components
 * [SigmaOS-fgui](Components/fgui.md) — Platform
 * [SigmaOS-fhs](Components/fhs.md) — Filesystem
 * [SigmaOS-fidget](Components/fidget.md) — Platform
@@ -1287,6 +1553,7 @@
 * [SigmaOS-forum-themes](Components/forum-themes.md) — Desktop/UI
 * [SigmaOS-forums-theme](Components/forums-theme.md) — Desktop/UI
 * [SigmaOS-foton](Components/foton.md) — Platform
+* [SigmaOS-fprintd](Components/fprintd.md) — Components
 * [SigmaOS-framework](Components/framework.md) — Developer Tools
 * [SigmaOS-framework-apis](Components/framework-apis.md) — Developer Tools
 * [SigmaOS-framework-apis-2](Components/framework-apis-2.md) — Developer Tools
@@ -1301,16 +1568,20 @@
 * [SigmaOS-fudgets](Components/fudgets.md) — Platform
 * [SigmaOS-functions](Components/functions.md) — Developer Tools
 * [SigmaOS-furybsd](Components/furybsd.md) — Distribution
+* [SigmaOS-fuse2](Components/fuse2.md) — Components
+* [SigmaOS-fuse3](Components/fuse3.md) — Components
 * [SigmaOS-futex](Components/futex.md) — Kernel
 * [SigmaOS-futuristic](Components/futuristic.md) — Developer Tools
 * [SigmaOS-fzf](Components/fzf.md) — Developer Tools
 * [SigmaOS-gadget](Components/gadget.md) — Developer Tools
 * [SigmaOS-game-development2](Components/game-development2.md) — Game Development
 * [SigmaOS-game-engine2](Components/game-engine2.md) — Game Development
+* [SigmaOS-gamemode](Components/gamemode.md) — Components
 * [SigmaOS-gaming](Components/gaming.md) — Developer Tools
 * [SigmaOS-gardening](Components/gardening.md) — Developer Tools
 * [SigmaOS-gathering](Components/gathering.md) — Developer Tools
 * [SigmaOS-gcc](Components/gcc.md) — Compilers
+* [SigmaOS-gdb-multiarch](Components/gdb-multiarch.md) — Components
 * [SigmaOS-gdebi](Components/gdebi.md) — Developer Tools
 * [SigmaOS-gedit](Components/gedit.md) — Text Editors
 * [SigmaOS-genode-kernel](Components/genode-kernel.md) — Kernel
@@ -1320,11 +1591,13 @@
 * [SigmaOS-genoffice-markdown](Components/genoffice-markdown.md) — Office
 * [SigmaOS-genoffice-pdf](Components/genoffice-pdf.md) — Office
 * [SigmaOS-genoffice-sheet](Components/genoffice-sheet.md) — Office
+* [SigmaOS-genoffice-sheets](Components/genoffice-sheets.md) — Components
 * [SigmaOS-genoffice-slides](Components/genoffice-slides.md) — Office
 * [SigmaOS-genoffice-tests](Components/genoffice-tests.md) — Office
 * [SigmaOS-genoffice2](Components/genoffice2.md) — Office
 * [SigmaOS-ggplotnim](Components/ggplotnim.md) — Platform
 * [SigmaOS-ghostbsd](Components/ghostbsd.md) — Distribution
+* [SigmaOS-ghostty](Components/ghostty.md) — Components
 * [SigmaOS-gimp](Components/gimp.md) — Graphics
 * [SigmaOS-gimp2](Components/gimp2.md) — Creative
 * [SigmaOS-gintro](Components/gintro.md) — Platform
@@ -1350,6 +1623,8 @@
 * [SigmaOS-godot-rust](Components/godot-rust.md) — Runtime
 * [SigmaOS-godot2](Components/godot2.md) — Game Development
 * [SigmaOS-governance](Components/governance.md) — Developer Tools
+* [SigmaOS-gpart](Components/gpart.md) — Components
+* [SigmaOS-gpm](Components/gpm.md) — Components
 * [SigmaOS-gpu](Components/gpu.md) — Drivers & Hardware
 * [SigmaOS-gpu-manager2](Components/gpu-manager2.md) — System
 * [SigmaOS-gpui-kit](Components/gpui-kit.md) — Platform
@@ -1363,6 +1638,7 @@
 * [SigmaOS-graphicsmagick](Components/graphicsmagick.md) — Graphics
 * [SigmaOS-greeter](Components/greeter.md) — Desktop/UI
 * [SigmaOS-grocery](Components/grocery.md) — Developer Tools
+* [SigmaOS-groff](Components/groff.md) — Components
 * [SigmaOS-grub](Components/grub.md) — System Services
 * [SigmaOS-grub-configurator](Components/grub-configurator.md) — System Services
 * [SigmaOS-grub-customizer](Components/grub-customizer.md) — System Services
@@ -1370,6 +1646,7 @@
 * [SigmaOS-grub-themes](Components/grub-themes.md) — System Services
 * [SigmaOS-grub-themes-arch](Components/grub-themes-arch.md) — System Services
 * [SigmaOS-grub2](Components/grub2.md) — Boot
+* [SigmaOS-gsettings-desktop-schemas](Components/gsettings-desktop-schemas.md) — Components
 * [SigmaOS-gtk-plus](Components/gtk-plus.md) — Utilities
 * [SigmaOS-gtk-themes](Components/gtk-themes.md) — Desktop/UI
 * [SigmaOS-guesthouse](Components/guesthouse.md) — Developer Tools
@@ -1400,12 +1677,17 @@
 * [SigmaOS-httpd](Components/httpd.md) — Web Services
 * [SigmaOS-https](Components/https.md) — Networking
 * [SigmaOS-hub](Components/hub.md) — Unclassified
+* [SigmaOS-hunspell](Components/hunspell.md) — Components
 * [SigmaOS-hurd-kernel](Components/hurd-kernel.md) — Kernel
+* [SigmaOS-hwdb](Components/hwdb.md) — Components
 * [SigmaOS-hydrogen](Components/hydrogen.md) — Multimedia
 * [SigmaOS-hype](Components/hype.md) — Developer Tools
 * [SigmaOS-hyprctl](Components/hyprctl.md) — Display Server
+* [SigmaOS-hypridle](Components/hypridle.md) — Components
 * [SigmaOS-hyprland-config](Components/hyprland-config.md) — Desktop Environment
+* [SigmaOS-hyprlock](Components/hyprlock.md) — Components
 * [SigmaOS-hyprpaper](Components/hyprpaper.md) — Desktop
+* [SigmaOS-hyprpicker](Components/hyprpicker.md) — Components
 * [SigmaOS-hyprshot](Components/hyprshot.md) — System Utilities
 * [SigmaOS-i18n](Components/i18n.md) — i18n
 * [SigmaOS-i3](Components/i3.md) — Window Manager
@@ -1444,6 +1726,7 @@
 * [SigmaOS-intellij-idea2](Components/intellij-idea2.md) — Dev Tools
 * [SigmaOS-interface](Components/interface.md) — Developer Tools
 * [SigmaOS-interrupt](Components/interrupt.md) — System Services
+* [SigmaOS-inxi](Components/inxi.md) — Components
 * [SigmaOS-io](Components/io.md) — System Services
 * [SigmaOS-io-uring](Components/io-uring.md) — Kernel
 * [SigmaOS-iommu](Components/iommu.md) — Device Drivers
@@ -1452,6 +1735,9 @@
 * [SigmaOS-ip](Components/ip.md) — Networking
 * [SigmaOS-ipc](Components/ipc.md) — Developer Tools
 * [SigmaOS-iptables](Components/iptables.md) — Networking
+* [SigmaOS-iputils](Components/iputils.md) — Components
+* [SigmaOS-ironbar](Components/ironbar.md) — Components
+* [SigmaOS-irqbalance](Components/irqbalance.md) — Components
 * [SigmaOS-irssi](Components/irssi.md) — Messaging
 * [SigmaOS-iso-root](Components/iso-root.md) — Utilities
 * [SigmaOS-iso-tests](Components/iso-tests.md) — Testing
@@ -1459,6 +1745,7 @@
 * [SigmaOS-iw](Components/iw.md) — Networking
 * [SigmaOS-iwconfig](Components/iwconfig.md) — Cloud
 * [SigmaOS-jaeger](Components/jaeger.md) — Debugging
+* [SigmaOS-jansson](Components/jansson.md) — Components
 * [SigmaOS-jargonaut](Components/jargonaut.md) — Developer Tools
 * [SigmaOS-java](Components/java.md) — Runtime
 * [SigmaOS-jenkins](Components/jenkins.md) — DevOps
@@ -1472,12 +1759,14 @@
 * [SigmaOS-job-runner](Components/job-runner.md) — Developer Tools
 * [SigmaOS-job-scheduler](Components/job-scheduler.md) — Developer Tools
 * [SigmaOS-job-stream](Components/job-stream.md) — Network
+* [SigmaOS-jq](Components/jq.md) — Components
 * [SigmaOS-jrubyfx](Components/jrubyfx.md) — Platform
 * [SigmaOS-jsework](Components/jsework.md) — Developer Tools
 * [SigmaOS-jupyter2](Components/jupyter2.md) — Data Tools
 * [SigmaOS-kali](Components/kali.md) — Distribution
 * [SigmaOS-karmabsd](Components/karmabsd.md) — Distribution
 * [SigmaOS-kate](Components/kate.md) — Text Editors
+* [SigmaOS-kbd](Components/kbd.md) — Components
 * [SigmaOS-kde-desktop2](Components/kde-desktop2.md) — Desktop/UI
 * [SigmaOS-kde-plasma](Components/kde-plasma.md) — Desktop/UI
 * [SigmaOS-kdenlive2](Components/kdenlive2.md) — Creative
@@ -1485,11 +1774,16 @@
 * [SigmaOS-kernel](Components/kernel.md) — System Services
 * [SigmaOS-kernel-apis](Components/kernel-apis.md) — System Services
 * [SigmaOS-kernel-call](Components/kernel-call.md) — System Services
+* [SigmaOS-kernel-gnu](Components/kernel-gnu.md) — Components
 * [SigmaOS-kernel-headers](Components/kernel-headers.md) — System Services
+* [SigmaOS-kernel-linux](Components/kernel-linux.md) — Components
 * [SigmaOS-kernel-manager2](Components/kernel-manager2.md) — System
+* [SigmaOS-kernel-minix](Components/kernel-minix.md) — Components
 * [SigmaOS-kernel-module](Components/kernel-module.md) — System Services
 * [SigmaOS-kernel-modules](Components/kernel-modules.md) — Kernel
 * [SigmaOS-kernel-optimization](Components/kernel-optimization.md) — System Services
+* [SigmaOS-kernel-reactos](Components/kernel-reactos.md) — Components
+* [SigmaOS-kernel-xnu](Components/kernel-xnu.md) — Components
 * [SigmaOS-keyring](Components/keyring.md) — User Management
 * [SigmaOS-keyserver](Components/keyserver.md) — Security
 * [SigmaOS-kivy](Components/kivy.md) — Platform
@@ -1499,6 +1793,7 @@
 * [SigmaOS-kodiular](Components/kodiular.md) — Platform
 * [SigmaOS-kotlin2](Components/kotlin2.md) — Runtime
 * [SigmaOS-kpatch](Components/kpatch.md) — Kernel
+* [SigmaOS-krb5](Components/krb5.md) — Components
 * [SigmaOS-krita2](Components/krita2.md) — Creative
 * [SigmaOS-ksysguard](Components/ksysguard.md) — System Utilities
 * [SigmaOS-kwin](Components/kwin.md) — Desktop
@@ -1529,6 +1824,7 @@
 * [SigmaOS-libinput](Components/libinput.md) — Display
 * [SigmaOS-libm](Components/libm.md) — System Libraries
 * [SigmaOS-libm2](Components/libm2.md) — GNU Tools
+* [SigmaOS-libnotify](Components/libnotify.md) — Components
 * [SigmaOS-libnss](Components/libnss.md) — System Libraries
 * [SigmaOS-libnss2](Components/libnss2.md) — GNU Tools
 * [SigmaOS-libpng](Components/libpng.md) — System Libraries
@@ -1548,17 +1844,26 @@
 * [SigmaOS-library-tools](Components/library-tools.md) — Developer Tools
 * [SigmaOS-librecad](Components/librecad.md) — Graphics
 * [SigmaOS-libreoffice](Components/libreoffice.md) — Office
+* [SigmaOS-libreoffice-base](Components/libreoffice-base.md) — Components
+* [SigmaOS-libreoffice-calc](Components/libreoffice-calc.md) — Components
+* [SigmaOS-libreoffice-draw](Components/libreoffice-draw.md) — Components
+* [SigmaOS-libreoffice-impress](Components/libreoffice-impress.md) — Components
+* [SigmaOS-libreoffice-math](Components/libreoffice-math.md) — Components
 * [SigmaOS-libreoffice-style-mint](Components/libreoffice-style-mint.md) — Creative
+* [SigmaOS-libreoffice-writer](Components/libreoffice-writer.md) — Components
 * [SigmaOS-libreoffice2](Components/libreoffice2.md) — Office
 * [SigmaOS-libreswan](Components/libreswan.md) — Networking
 * [SigmaOS-librewolf](Components/librewolf.md) — Browser
 * [SigmaOS-librt](Components/librt.md) — System Libraries
 * [SigmaOS-librt2](Components/librt2.md) — GNU Tools
+* [SigmaOS-libsecret](Components/libsecret.md) — Components
 * [SigmaOS-libstdc2](Components/libstdc2.md) — GNU Tools
 * [SigmaOS-libsystemd](Components/libsystemd.md) — System Libraries
 * [SigmaOS-libudev0-shim](Components/libudev0-shim.md) — System Libraries
+* [SigmaOS-libusb](Components/libusb.md) — Components
 * [SigmaOS-libva](Components/libva.md) — System Libraries
 * [SigmaOS-libvirt](Components/libvirt.md) — Virtualization
+* [SigmaOS-libxkbcommon](Components/libxkbcommon.md) — Components
 * [SigmaOS-liferea](Components/liferea.md) — Applications
 * [SigmaOS-lightdm](Components/lightdm.md) — Display Manager
 * [SigmaOS-lightdm-settings](Components/lightdm-settings.md) — System Services
@@ -1567,6 +1872,7 @@
 * [SigmaOS-limiting](Components/limiting.md) — Documentation
 * [SigmaOS-link](Components/link.md) — Developer Tools
 * [SigmaOS-linux](Components/linux.md) — Linux
+* [SigmaOS-linux-aether](Components/linux-aether.md) — Components
 * [SigmaOS-linux-arch](Components/linux-arch.md) — Messaging
 * [SigmaOS-linux-audit](Components/linux-audit.md) — Security
 * [SigmaOS-linux-aurora](Components/linux-aurora.md) — Developer Tools
@@ -1579,6 +1885,7 @@
 * [SigmaOS-linux-gentoo](Components/linux-gentoo.md) — Linux
 * [SigmaOS-linux-kali](Components/linux-kali.md) — Linux
 * [SigmaOS-linux-labs](Components/linux-labs.md) — System Services
+* [SigmaOS-linux-lfs](Components/linux-lfs.md) — Components
 * [SigmaOS-linux-libre-kernel](Components/linux-libre-kernel.md) — Kernel
 * [SigmaOS-linux-linux-from-scratch](Components/linux-linux-from-scratch.md) — Linux
 * [SigmaOS-linux-live](Components/linux-live.md) — System Services
@@ -1625,6 +1932,7 @@
 * [SigmaOS-makepkg-tmpl](Components/makepkg-tmpl.md) — Package Management
 * [SigmaOS-mall](Components/mall.md) — Developer Tools
 * [SigmaOS-man-pages](Components/man-pages.md) — Developer Tools
+* [SigmaOS-mangohud](Components/mangohud.md) — Components
 * [SigmaOS-marketplace](Components/marketplace.md) — Desktop/UI
 * [SigmaOS-mate](Components/mate.md) — Desktop/UI
 * [SigmaOS-mate-desktop](Components/mate-desktop.md) — Desktop/UI
@@ -1640,6 +1948,7 @@
 * [SigmaOS-mendeley2](Components/mendeley2.md) — Utilities
 * [SigmaOS-menu](Components/menu.md) — Desktop/UI
 * [SigmaOS-menus](Components/menus.md) — Desktop/UI
+* [SigmaOS-mesa-utils](Components/mesa-utils.md) — Components
 * [SigmaOS-mesa3D](Components/mesa3D.md) — Drivers & Hardware
 * [SigmaOS-metabase2](Components/metabase2.md) — Data Tools
 * [SigmaOS-metric-collector](Components/metric-collector.md) — Developer Tools
@@ -1846,6 +2155,7 @@
 * [SigmaOS-module-loader](Components/module-loader.md) — Kernel
 * [SigmaOS-module-manager](Components/module-manager.md) — System Services
 * [SigmaOS-module-manager2](Components/module-manager2.md) — System
+* [SigmaOS-modules-load](Components/modules-load.md) — Components
 * [SigmaOS-monitor](Components/monitor.md) — System Services
 * [SigmaOS-monitoring](Components/monitoring.md) — System Services
 * [SigmaOS-monitoring-tools](Components/monitoring-tools.md) — System Services
@@ -1858,6 +2168,7 @@
 * [SigmaOS-mysql2](Components/mysql2.md) — Database
 * [SigmaOS-nano](Components/nano.md) — Text Editors
 * [SigmaOS-nasm](Components/nasm.md) — Compilers
+* [SigmaOS-nat](Components/nat.md) — Components
 * [SigmaOS-nativegui](Components/nativegui.md) — Platform
 * [SigmaOS-neel](Components/neel.md) — Platform
 * [SigmaOS-nemo](Components/nemo.md) — System Services
@@ -1888,6 +2199,8 @@
 * [SigmaOS-network-utility](Components/network-utility.md) — Network
 * [SigmaOS-network-utility-2](Components/network-utility-2.md) — Network
 * [SigmaOS-networking](Components/networking.md) — Network
+* [SigmaOS-networkmanager-applet](Components/networkmanager-applet.md) — Components
+* [SigmaOS-networkmanager-openvpn](Components/networkmanager-openvpn.md) — Components
 * [SigmaOS-neutralinojs](Components/neutralinojs.md) — Platform
 * [SigmaOS-newgrp](Components/newgrp.md) — System Utilities
 * [SigmaOS-nidium](Components/nidium.md) — Platform
@@ -1899,17 +2212,21 @@
 * [SigmaOS-nimview](Components/nimview.md) — Platform
 * [SigmaOS-nimx](Components/nimx.md) — Platform
 * [SigmaOS-nmap2](Components/nmap2.md) — Data Tools
+* [SigmaOS-noctalia](Components/noctalia.md) — Components
 * [SigmaOS-nodejs-binary](Components/nodejs-binary.md) — Developer Tools
 * [SigmaOS-nomadbsd](Components/nomadbsd.md) — Distribution
 * [SigmaOS-notepad-plus-plus2](Components/notepad-plus-plus2.md) — Text Editor
 * [SigmaOS-notification](Components/notification.md) — Desktop/UI
 * [SigmaOS-notification-center-plugin](Components/notification-center-plugin.md) — Desktop/UI
 * [SigmaOS-notion2](Components/notion2.md) — Collaboration
+* [SigmaOS-nspr](Components/nspr.md) — Components
+* [SigmaOS-nss](Components/nss.md) — Components
 * [SigmaOS-nutrition](Components/nutrition.md) — Developer Tools
 * [SigmaOS-nuttx-kernel](Components/nuttx-kernel.md) — Kernel
 * [SigmaOS-nvidia-prime-applet](Components/nvidia-prime-applet.md) — Drivers & Hardware
 * [SigmaOS-nvim](Components/nvim.md) — Developer Tools
 * [SigmaOS-nvme](Components/nvme.md) — Drivers & Hardware
+* [SigmaOS-nvtop](Components/nvtop.md) — Components
 * [SigmaOS-obs-studio2](Components/obs-studio2.md) — Creative
 * [SigmaOS-office](Components/office.md) — Creative
 * [SigmaOS-office-integration](Components/office-integration.md) — Office
@@ -1922,6 +2239,7 @@
 * [SigmaOS-omadots](Components/omadots.md) — Utilities
 * [SigmaOS-omafind](Components/omafind.md) — Developer Tools
 * [SigmaOS-omamac](Components/omamac.md) — Developer Tools
+* [SigmaOS-omarchy](Components/omarchy.md) — Components
 * [SigmaOS-omarchy-am](Components/omarchy-am.md) — Utilities
 * [SigmaOS-omarchy-ar](Components/omarchy-ar.md) — Utilities
 * [SigmaOS-omarchy-architecture](Components/omarchy-architecture.md) — Utilities
@@ -2001,6 +2319,7 @@
 * [SigmaOS-omarchy-log-viewer](Components/omarchy-log-viewer.md) — Utilities
 * [SigmaOS-omarchy-mac-installer](Components/omarchy-mac-installer.md) — Utilities
 * [SigmaOS-omarchy-mac-pkgs](Components/omarchy-mac-pkgs.md) — Developer Tools
+* [SigmaOS-omarchy-menu](Components/omarchy-menu.md) — Components
 * [SigmaOS-omarchy-ml](Components/omarchy-ml.md) — Utilities
 * [SigmaOS-omarchy-mm](Components/omarchy-mm.md) — Utilities
 * [SigmaOS-omarchy-mm2](Components/omarchy-mm2.md) — Utilities
@@ -2112,11 +2431,18 @@
 * [SigmaOS-omasnap](Components/omasnap.md) — Developer Tools
 * [SigmaOS-on-screen-keyboard2](Components/on-screen-keyboard2.md) — Accessibility
 * [SigmaOS-oniguruma](Components/oniguruma.md) — Library
+* [SigmaOS-onlyoffice](Components/onlyoffice.md) — Components
+* [SigmaOS-onlyoffice-document](Components/onlyoffice-document.md) — Components
+* [SigmaOS-onlyoffice-forms](Components/onlyoffice-forms.md) — Components
+* [SigmaOS-onlyoffice-pdf](Components/onlyoffice-pdf.md) — Components
+* [SigmaOS-onlyoffice-presentation](Components/onlyoffice-presentation.md) — Components
+* [SigmaOS-onlyoffice-spreadsheet](Components/onlyoffice-spreadsheet.md) — Components
 * [SigmaOS-onlyoffice2](Components/onlyoffice2.md) — Office
 * [SigmaOS-opal](Components/opal.md) — Developer Tools
 * [SigmaOS-openbsd-kernel](Components/openbsd-kernel.md) — Kernel
 * [SigmaOS-openclaw](Components/openclaw.md) — AI Framework
 * [SigmaOS-openharmony-kernel](Components/openharmony-kernel.md) — Kernel
+* [SigmaOS-openjpeg2](Components/openjpeg2.md) — Components
 * [SigmaOS-openoffice-base](Components/openoffice-base.md) — Office
 * [SigmaOS-openoffice-calc](Components/openoffice-calc.md) — Office
 * [SigmaOS-openoffice-draw](Components/openoffice-draw.md) — Graphics
@@ -2135,6 +2461,7 @@
 * [SigmaOS-output-utility](Components/output-utility.md) — Developer Tools
 * [SigmaOS-output-utility-2](Components/output-utility-2.md) — Developer Tools
 * [SigmaOS-owlkettle](Components/owlkettle.md) — Platform
+* [SigmaOS-p11-kit](Components/p11-kit.md) — Components
 * [SigmaOS-package](Components/package.md) — Package Management
 * [SigmaOS-package-db](Components/package-db.md) — Package Management
 * [SigmaOS-package-manager](Components/package-manager.md) — Package Management
@@ -2154,6 +2481,7 @@
 * [SigmaOS-pam](Components/pam.md) — Security
 * [SigmaOS-pamac](Components/pamac.md) — Package Management
 * [SigmaOS-pamac-aur](Components/pamac-aur.md) — Package Management
+* [SigmaOS-pamixer](Components/pamixer.md) — Components
 * [SigmaOS-panel](Components/panel.md) — Desktop/UI
 * [SigmaOS-panel-manager](Components/panel-manager.md) — Desktop/UI
 * [SigmaOS-panels](Components/panels.md) — Desktop
@@ -2168,6 +2496,7 @@
 * [SigmaOS-pattern-generator](Components/pattern-generator.md) — Developer Tools
 * [SigmaOS-pci](Components/pci.md) — Device Drivers
 * [SigmaOS-pcie](Components/pcie.md) — Device Drivers
+* [SigmaOS-pciutils](Components/pciutils.md) — Components
 * [SigmaOS-pcre](Components/pcre.md) — Library
 * [SigmaOS-pdf](Components/pdf.md) — Developer Tools
 * [SigmaOS-penetration-testing](Components/penetration-testing.md) — Developer Tools
@@ -2191,6 +2520,8 @@
 * [SigmaOS-platformer](Components/platformer.md) — Developer Tools
 * [SigmaOS-player](Components/player.md) — Creative
 * [SigmaOS-player-library](Components/player-library.md) — Creative
+* [SigmaOS-playerctl](Components/playerctl.md) — Components
+* [SigmaOS-plocate](Components/plocate.md) — Components
 * [SigmaOS-plugin-loader](Components/plugin-loader.md) — Utilities
 * [SigmaOS-plugin-marketplace](Components/plugin-marketplace.md) — Desktop/UI
 * [SigmaOS-plugin-registry](Components/plugin-registry.md) — Utilities
@@ -2215,6 +2546,7 @@
 * [SigmaOS-power-integration](Components/power-integration.md) — System Services
 * [SigmaOS-power-manager](Components/power-manager.md) — System Services
 * [SigmaOS-power-manager2](Components/power-manager2.md) — System
+* [SigmaOS-power-profiles-daemon](Components/power-profiles-daemon.md) — Components
 * [SigmaOS-power-scripts](Components/power-scripts.md) — System Services
 * [SigmaOS-power-utility](Components/power-utility.md) — System Services
 * [SigmaOS-power-utility-2](Components/power-utility-2.md) — System Services
@@ -2241,6 +2573,7 @@
 * [SigmaOS-pytest-pacman](Components/pytest-pacman.md) — Package Management
 * [SigmaOS-qemu2](Components/qemu2.md) — Virtualization
 * [SigmaOS-qos](Components/qos.md) — Network
+* [SigmaOS-qrencode](Components/qrencode.md) — Components
 * [SigmaOS-qt3](Components/qt3.md) — GUI Framework
 * [SigmaOS-qtbindings](Components/qtbindings.md) — Platform
 * [SigmaOS-quickpanel](Components/quickpanel.md) — Desktop/UI
@@ -2251,7 +2584,12 @@
 * [SigmaOS-radio-stream](Components/radio-stream.md) — Network
 * [SigmaOS-rcu](Components/rcu.md) — Kernel
 * [SigmaOS-rdbms](Components/rdbms.md) — Database
+* [SigmaOS-rdbms-apache](Components/rdbms-apache.md) — Components
 * [SigmaOS-rdbms-dbearer](Components/rdbms-dbearer.md) — Databases
+* [SigmaOS-rdbms-duckdb](Components/rdbms-duckdb.md) — Components
+* [SigmaOS-rdbms-metabase](Components/rdbms-metabase.md) — Components
+* [SigmaOS-rdbms-postgresql](Components/rdbms-postgresql.md) — Components
+* [SigmaOS-rdbms-superset](Components/rdbms-superset.md) — Components
 * [SigmaOS-react-native-desktop](Components/react-native-desktop.md) — Platform
 * [SigmaOS-react-native2](Components/react-native2.md) — Application Framework
 * [SigmaOS-reactos-kernel](Components/reactos-kernel.md) — Kernel
@@ -2419,9 +2757,12 @@
 * [SigmaOS-svntogit-community](Components/svntogit-community.md) — GUI Frameworks
 * [SigmaOS-svntogit-packages](Components/svntogit-packages.md) — Package Management
 * [SigmaOS-sway](Components/sway.md) — Utilities
+* [SigmaOS-swaylock-effects](Components/swaylock-effects.md) — Components
+* [SigmaOS-swaync](Components/swaync.md) — Components
 * [SigmaOS-swift2](Components/swift2.md) — Runtime
 * [SigmaOS-sys](Components/sys.md) — Unclassified
 * [SigmaOS-syscall-dispatcher](Components/syscall-dispatcher.md) — Kernel
+* [SigmaOS-syslinux](Components/syslinux.md) — Components
 * [SigmaOS-sysroot](Components/sysroot.md) — Compilers
 * [SigmaOS-system](Components/system.md) — System Services
 * [SigmaOS-system-admin](Components/system-admin.md) — System Services
@@ -2577,6 +2918,7 @@
 * [SigmaOS-terminal-text-effects](Components/terminal-text-effects.md) — Developer Tools
 * [SigmaOS-terminal-themes](Components/terminal-themes.md) — Desktop/UI
 * [SigmaOS-terraform](Components/terraform.md) — Virtualization
+* [SigmaOS-test-probe](Components/test-probe.md) — Components
 * [SigmaOS-text-converter](Components/text-converter.md) — Developer Tools
 * [SigmaOS-text-editor](Components/text-editor.md) — Developer Tools
 * [SigmaOS-text-effects](Components/text-effects.md) — Developer Tools
@@ -2611,10 +2953,46 @@
 * [SigmaOS-tool-call](Components/tool-call.md) — Developer Tools
 * [SigmaOS-toolchain](Components/toolchain.md) — Compilers
 * [SigmaOS-tools](Components/tools.md) — Utilities
+* [SigmaOS-tools-airbyte](Components/tools-airbyte.md) — Components
+* [SigmaOS-tools-bigquery](Components/tools-bigquery.md) — Components
+* [SigmaOS-tools-codex-cli](Components/tools-codex-cli.md) — Components
 * [SigmaOS-tools-command-code](Components/tools-command-code.md) — Text Editors
+* [SigmaOS-tools-databricks](Components/tools-databricks.md) — Components
+* [SigmaOS-tools-dbt](Components/tools-dbt.md) — Components
 * [SigmaOS-tools-deepseek-coder](Components/tools-deepseek-coder.md) — Text Editors
+* [SigmaOS-tools-fivetran](Components/tools-fivetran.md) — Components
+* [SigmaOS-tools-folio](Components/tools-folio.md) — Components
+* [SigmaOS-tools-gliff](Components/tools-gliff.md) — Components
+* [SigmaOS-tools-hadoop](Components/tools-hadoop.md) — Components
+* [SigmaOS-tools-hermes](Components/tools-hermes.md) — Components
 * [SigmaOS-tools-hermes-agent](Components/tools-hermes-agent.md) — System Services
+* [SigmaOS-tools-hype](Components/tools-hype.md) — Components
+* [SigmaOS-tools-knime](Components/tools-knime.md) — Components
+* [SigmaOS-tools-looker](Components/tools-looker.md) — Components
+* [SigmaOS-tools-mongodb](Components/tools-mongodb.md) — Components
+* [SigmaOS-tools-monologue](Components/tools-monologue.md) — Components
+* [SigmaOS-tools-ms-powerbi](Components/tools-ms-powerbi.md) — Components
 * [SigmaOS-tools-notepadpp](Components/tools-notepadpp.md) — Text Editors
+* [SigmaOS-tools-omacalc](Components/tools-omacalc.md) — Components
+* [SigmaOS-tools-omacut](Components/tools-omacut.md) — Components
+* [SigmaOS-tools-omafind](Components/tools-omafind.md) — Components
+* [SigmaOS-tools-omareel](Components/tools-omareel.md) — Components
+* [SigmaOS-tools-omasnap](Components/tools-omasnap.md) — Components
+* [SigmaOS-tools-omawrite](Components/tools-omawrite.md) — Components
+* [SigmaOS-tools-owe](Components/tools-owe.md) — Components
+* [SigmaOS-tools-plain](Components/tools-plain.md) — Components
+* [SigmaOS-tools-python-ds](Components/tools-python-ds.md) — Components
+* [SigmaOS-tools-r-ds](Components/tools-r-ds.md) — Components
+* [SigmaOS-tools-sas](Components/tools-sas.md) — Components
+* [SigmaOS-tools-signed](Components/tools-signed.md) — Components
+* [SigmaOS-tools-skyvia](Components/tools-skyvia.md) — Components
+* [SigmaOS-tools-snowflake](Components/tools-snowflake.md) — Components
+* [SigmaOS-tools-spark](Components/tools-spark.md) — Components
+* [SigmaOS-tools-speedtest](Components/tools-speedtest.md) — Components
+* [SigmaOS-tools-sql-ds](Components/tools-sql-ds.md) — Components
+* [SigmaOS-tools-tableau](Components/tools-tableau.md) — Components
+* [SigmaOS-tools-tensorflow](Components/tools-tensorflow.md) — Components
+* [SigmaOS-tools-ttfx](Components/tools-ttfx.md) — Components
 * [SigmaOS-top](Components/top.md) — System Utilities
 * [SigmaOS-toqa](Components/toqa.md) — Platform
 * [SigmaOS-tor-browser](Components/tor-browser.md) — Browser
@@ -2637,6 +3015,7 @@
 * [SigmaOS-try-windows](Components/try-windows.md) — Utilities
 * [SigmaOS-tte-go](Components/tte-go.md) — Developer Tools
 * [SigmaOS-tu-bylaws](Components/tu-bylaws.md) — Documentation
+* [SigmaOS-udev-rules](Components/udev-rules.md) — Components
 * [SigmaOS-uefi-runtime](Components/uefi-runtime.md) — Boot
 * [SigmaOS-umask](Components/umask.md) — System Utilities
 * [SigmaOS-ungoogled-chromium](Components/ungoogled-chromium.md) — Browser
@@ -2826,6 +3205,7 @@
 * [SigmaOS-window-manager2](Components/window-manager2.md) — System
 * [SigmaOS-wine-installer](Components/wine-installer.md) — Utilities
 * [SigmaOS-wireshark2](Components/wireshark2.md) — Data Tools
+* [SigmaOS-wl-clipboard](Components/wl-clipboard.md) — Components
 * [SigmaOS-wnim](Components/wnim.md) — Platform
 * [SigmaOS-workqueues](Components/workqueues.md) — Kernel
 * [SigmaOS-workspace](Components/workspace.md) — Desktop
@@ -2836,12 +3216,17 @@
 * [SigmaOS-xapp](Components/xapp.md) — Developer Tools
 * [SigmaOS-xapp-python](Components/xapp-python.md) — Developer Tools
 * [SigmaOS-xapp-thumbnailers](Components/xapp-thumbnailers.md) — Developer Tools
+* [SigmaOS-xdotool](Components/xdotool.md) — Components
 * [SigmaOS-xdp](Components/xdp.md) — Networking
 * [SigmaOS-xfce-desktop2](Components/xfce-desktop2.md) — Desktop/UI
+* [SigmaOS-xfsprogs](Components/xfsprogs.md) — Components
 * [SigmaOS-xhci](Components/xhci.md) — Device Drivers
+* [SigmaOS-xkeyboard-config](Components/xkeyboard-config.md) — Components
 * [SigmaOS-xnu-kernel](Components/xnu-kernel.md) — Kernel
 * [SigmaOS-xorg-server](Components/xorg-server.md) — Drivers & Hardware
+* [SigmaOS-xorg-xauth](Components/xorg-xauth.md) — Components
 * [SigmaOS-xreader](Components/xreader.md) — Creative
+* [SigmaOS-yazi](Components/yazi.md) — Components
 * [SigmaOS-yum-compat3](Components/yum-compat3.md) — Package Management
 * [SigmaOS-zabbix](Components/zabbix.md) — Debugging
 * [SigmaOS-zathura](Components/zathura.md) — Printing
@@ -2855,9 +3240,11 @@
 * [SigmaOS-zfs-progs](Components/zfs-progs.md) — Filesystems
 * [SigmaOS-zipkin](Components/zipkin.md) — Debugging
 * [SigmaOS-zircon-kernel](Components/zircon-kernel.md) — Kernel
+* [SigmaOS-zlib](Components/zlib.md) — Components
 * [SigmaOS-zookeeper](Components/zookeeper.md) — System Services
 * [SigmaOS-zoom2](Components/zoom2.md) — Collaboration
 * [SigmaOS-zotero](Components/zotero.md) — Office
 * [SigmaOS-zotero2](Components/zotero2.md) — Utilities
+* [SigmaOS-zoxide](Components/zoxide.md) — Components
 * [SigmaOS-zsh](Components/zsh.md) — Utilities
 * [SigmaOS-zsh-shell](Components/zsh-shell.md) — Shell

@@ -8,3 +8,16 @@ Software center for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-software-center
 
+## API surface
+
+- struct `Center`
+- struct `Event`
+- struct `MintSoftwareCenter`
+- enum `MintSoftwareCenterError`
+- fn `add_center()`
+- fn `add_event()`
+- fn `center_count()`
+- fn `event_count()`
+- fn `get_center()`
+- fn `get_event()`
+- fn `new()`

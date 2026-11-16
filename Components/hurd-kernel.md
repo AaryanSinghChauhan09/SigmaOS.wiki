@@ -8,3 +8,16 @@ GNU Hurd kernel compatibility layer for SigmaOS with kernel abstractions and sys
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hurd-kernel
 
+## API surface
+
+- struct `Kernel`
+- struct `Event`
+- struct `HurdKernel`
+- enum `HurdKernelError`
+- fn `add_event()`
+- fn `add_kernel()`
+- fn `event_count()`
+- fn `get_event()`
+- fn `get_kernel()`
+- fn `kernel_count()`
+- fn `new()`

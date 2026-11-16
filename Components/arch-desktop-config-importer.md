@@ -8,3 +8,16 @@ Desktop Config Importer for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-desktop-config-importer
 
+## API surface
+
+- struct `Importer`
+- struct `Event`
+- struct `ArchDesktopConfigImporter`
+- enum `ArchDesktopConfigImporterError`
+- fn `add_event()`
+- fn `add_importer()`
+- fn `event_count()`
+- fn `get_event()`
+- fn `get_importer()`
+- fn `importer_count()`
+- fn `new()`

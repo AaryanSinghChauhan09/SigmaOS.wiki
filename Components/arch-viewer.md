@@ -8,3 +8,16 @@ Image viewer for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-viewer
 
+## API surface
+
+- struct `Viewer`
+- struct `Event`
+- struct `ArchViewer`
+- enum `ArchViewerError`
+- fn `add_event()`
+- fn `add_viewer()`
+- fn `event_count()`
+- fn `get_event()`
+- fn `get_viewer()`
+- fn `new()`
+- fn `viewer_count()`
