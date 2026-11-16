@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2810
+Total components: 2818
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -112,6 +112,7 @@ Total components: 2810
 - [SigmaOS-alerting-distributed](Components/alerting-distributed.md) — Messaging (`messaging`)
 - [SigmaOS-alertmanager](Components/alertmanager.md) — Debugging (`debugging`)
 - [SigmaOS-alias](Components/alias.md) — Shell (`shell_tool`)
+- [SigmaOS-aliases](Components/aliases.md) — Shell (`shell`)
 - [SigmaOS-allocation](Components/allocation.md) — Kernel (`memory_subsystem`)
 - [SigmaOS-allocators](Components/allocators.md) — Developer Tools (`common_lib`)
 - [SigmaOS-alpine](Components/alpine.md) — Linux (`distribution`)
@@ -707,6 +708,7 @@ Total components: 2810
 - [SigmaOS-car](Components/car.md) — Developer Tools (`common_lib`)
 - [SigmaOS-celluloid](Components/celluloid.md) — Creative (`media_player`)
 - [SigmaOS-chatroom](Components/chatroom.md) — Network (`chat_server`)
+- [SigmaOS-chgrp](Components/chgrp.md) — System Utilities (`cli`)
 - [SigmaOS-chromium](Components/chromium.md) — Utilities (`browser_runtime`)
 - [SigmaOS-chromium4](Components/chromium4.md) — Browser (`Rust`)
 - [SigmaOS-ci-release](Components/ci-release.md) — DevOps (`build_ci`)
@@ -1224,6 +1226,7 @@ Total components: 2810
 - [SigmaOS-endnote2](Components/endnote2.md) — Utilities (`Rust`)
 - [SigmaOS-engrampa](Components/engrampa.md) — Storage (`archive_tool`)
 - [SigmaOS-env](Components/env.md) — Messaging (`messaging`)
+- [SigmaOS-env-vars](Components/env-vars.md) — Shell (`shell`)
 - [SigmaOS-envoy](Components/envoy.md) — Web Services (`web_server`)
 - [SigmaOS-eog](Components/eog.md) — Graphics (`image_viewer`)
 - [SigmaOS-epoch2](Components/epoch2.md) — Init System (`Rust`)
@@ -2166,6 +2169,7 @@ Total components: 2810
 - [SigmaOS-permissions](Components/permissions.md) — Security (`access_control`)
 - [SigmaOS-pharmacy](Components/pharmacy.md) — Developer Tools (`common_lib`)
 - [SigmaOS-photo-viewer](Components/photo-viewer.md) — Creative (`media_player`)
+- [SigmaOS-pipes](Components/pipes.md) — Shell (`shell`)
 - [SigmaOS-pipewire](Components/pipewire.md) — Utilities (`audio_server`)
 - [SigmaOS-pitivi2](Components/pitivi2.md) — Creative (`Rust`)
 - [SigmaOS-pix](Components/pix.md) — Developer Tools (`common_lib`)
@@ -2239,6 +2243,7 @@ Total components: 2810
 - [SigmaOS-rebuilderd-website](Components/rebuilderd-website.md) — DevOps (`build_ci`)
 - [SigmaOS-recipe](Components/recipe.md) — Developer Tools (`common_lib`)
 - [SigmaOS-recovery](Components/recovery.md) — Documentation (`meta_concept`)
+- [SigmaOS-redirection](Components/redirection.md) — Shell (`shell`)
 - [SigmaOS-redis](Components/redis.md) — Databases (`database`)
 - [SigmaOS-redis-commander2](Components/redis-commander2.md) — Dev Tools (`Rust`)
 - [SigmaOS-redis2](Components/redis2.md) — Database (`Rust`)
@@ -2314,6 +2319,7 @@ Total components: 2810
 - [SigmaOS-shell](Components/shell.md) — Developer Tools (`shell_config`)
 - [SigmaOS-shell-core](Components/shell-core.md) — Developer Tools (`shell_config`)
 - [SigmaOS-shell-integration](Components/shell-integration.md) — Developer Tools (`shell_config`)
+- [SigmaOS-shell-script](Components/shell-script.md) — Shell (`shell`)
 - [SigmaOS-shell-scripts](Components/shell-scripts.md) — Developer Tools (`shell_config`)
 - [SigmaOS-shell-themes](Components/shell-themes.md) — Desktop/UI (`theme_engine`)
 - [SigmaOS-ship](Components/ship.md) — Developer Tools (`common_lib`)
@@ -2583,6 +2589,7 @@ Total components: 2810
 - [SigmaOS-tools-deepseek-coder](Components/tools-deepseek-coder.md) — Text Editors (`text_editor`)
 - [SigmaOS-tools-hermes-agent](Components/tools-hermes-agent.md) — System Services (`service_daemon`)
 - [SigmaOS-tools-notepadpp](Components/tools-notepadpp.md) — Text Editors (`text_editor`)
+- [SigmaOS-top](Components/top.md) — System Utilities (`cli`)
 - [SigmaOS-tor-browser](Components/tor-browser.md) — Browser (`Rust`)
 - [SigmaOS-tourism](Components/tourism.md) — Developer Tools (`common_lib`)
 - [SigmaOS-toybox](Components/toybox.md) — Shell (`Rust`)
@@ -2603,6 +2610,7 @@ Total components: 2810
 - [SigmaOS-tte-go](Components/tte-go.md) — Developer Tools (`tte`)
 - [SigmaOS-tu-bylaws](Components/tu-bylaws.md) — Documentation (`governance_doc`)
 - [SigmaOS-uefi-runtime](Components/uefi-runtime.md) — Boot (`boot`)
+- [SigmaOS-umask](Components/umask.md) — System Utilities (`cli`)
 - [SigmaOS-ungoogled-chromium](Components/ungoogled-chromium.md) — Browser (`Rust`)
 - [SigmaOS-uninstall-service](Components/uninstall-service.md) — Developer Tools (`common_lib`)
 - [SigmaOS-unity2](Components/unity2.md) — Game Development (`Rust`)

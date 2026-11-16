@@ -110,6 +110,7 @@
 * [SigmaOS-alerting-distributed](Components/alerting-distributed.md) — Messaging
 * [SigmaOS-alertmanager](Components/alertmanager.md) — Debugging
 * [SigmaOS-alias](Components/alias.md) — Shell
+* [SigmaOS-aliases](Components/aliases.md) — Shell
 * [SigmaOS-allocation](Components/allocation.md) — Kernel
 * [SigmaOS-allocators](Components/allocators.md) — Developer Tools
 * [SigmaOS-alpine](Components/alpine.md) — Linux
@@ -705,6 +706,7 @@
 * [SigmaOS-car](Components/car.md) — Developer Tools
 * [SigmaOS-celluloid](Components/celluloid.md) — Creative
 * [SigmaOS-chatroom](Components/chatroom.md) — Network
+* [SigmaOS-chgrp](Components/chgrp.md) — System Utilities
 * [SigmaOS-chromium](Components/chromium.md) — Utilities
 * [SigmaOS-chromium4](Components/chromium4.md) — Browser
 * [SigmaOS-ci-release](Components/ci-release.md) — DevOps
@@ -1222,6 +1224,7 @@
 * [SigmaOS-endnote2](Components/endnote2.md) — Utilities
 * [SigmaOS-engrampa](Components/engrampa.md) — Storage
 * [SigmaOS-env](Components/env.md) — Messaging
+* [SigmaOS-env-vars](Components/env-vars.md) — Shell
 * [SigmaOS-envoy](Components/envoy.md) — Web Services
 * [SigmaOS-eog](Components/eog.md) — Graphics
 * [SigmaOS-epoch2](Components/epoch2.md) — Init System
@@ -2164,6 +2167,7 @@
 * [SigmaOS-permissions](Components/permissions.md) — Security
 * [SigmaOS-pharmacy](Components/pharmacy.md) — Developer Tools
 * [SigmaOS-photo-viewer](Components/photo-viewer.md) — Creative
+* [SigmaOS-pipes](Components/pipes.md) — Shell
 * [SigmaOS-pipewire](Components/pipewire.md) — Utilities
 * [SigmaOS-pitivi2](Components/pitivi2.md) — Creative
 * [SigmaOS-pix](Components/pix.md) — Developer Tools
@@ -2237,6 +2241,7 @@
 * [SigmaOS-rebuilderd-website](Components/rebuilderd-website.md) — DevOps
 * [SigmaOS-recipe](Components/recipe.md) — Developer Tools
 * [SigmaOS-recovery](Components/recovery.md) — Documentation
+* [SigmaOS-redirection](Components/redirection.md) — Shell
 * [SigmaOS-redis](Components/redis.md) — Databases
 * [SigmaOS-redis-commander2](Components/redis-commander2.md) — Dev Tools
 * [SigmaOS-redis2](Components/redis2.md) — Database
@@ -2312,6 +2317,7 @@
 * [SigmaOS-shell](Components/shell.md) — Developer Tools
 * [SigmaOS-shell-core](Components/shell-core.md) — Developer Tools
 * [SigmaOS-shell-integration](Components/shell-integration.md) — Developer Tools
+* [SigmaOS-shell-script](Components/shell-script.md) — Shell
 * [SigmaOS-shell-scripts](Components/shell-scripts.md) — Developer Tools
 * [SigmaOS-shell-themes](Components/shell-themes.md) — Desktop/UI
 * [SigmaOS-ship](Components/ship.md) — Developer Tools
@@ -2581,6 +2587,7 @@
 * [SigmaOS-tools-deepseek-coder](Components/tools-deepseek-coder.md) — Text Editors
 * [SigmaOS-tools-hermes-agent](Components/tools-hermes-agent.md) — System Services
 * [SigmaOS-tools-notepadpp](Components/tools-notepadpp.md) — Text Editors
+* [SigmaOS-top](Components/top.md) — System Utilities
 * [SigmaOS-tor-browser](Components/tor-browser.md) — Browser
 * [SigmaOS-tourism](Components/tourism.md) — Developer Tools
 * [SigmaOS-toybox](Components/toybox.md) — Shell
@@ -2601,6 +2608,7 @@
 * [SigmaOS-tte-go](Components/tte-go.md) — Developer Tools
 * [SigmaOS-tu-bylaws](Components/tu-bylaws.md) — Documentation
 * [SigmaOS-uefi-runtime](Components/uefi-runtime.md) — Boot
+* [SigmaOS-umask](Components/umask.md) — System Utilities
 * [SigmaOS-ungoogled-chromium](Components/ungoogled-chromium.md) — Browser
 * [SigmaOS-uninstall-service](Components/uninstall-service.md) — Developer Tools
 * [SigmaOS-unity2](Components/unity2.md) — Game Development
