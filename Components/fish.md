@@ -8,6 +8,3 @@ Fish config & plugins
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fish
 
-## API surface
-
-- enum `ComponentError`

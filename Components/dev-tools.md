@@ -8,6 +8,3 @@ Developer toolchain helpers
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dev-tools
 
-## API surface
-
-- enum `ComponentError`

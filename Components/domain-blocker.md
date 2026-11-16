@@ -8,6 +8,3 @@ Block domains system-wide via /etc/hosts
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-domain-blocker
 
-## API surface
-
-- enum `ComponentError`
