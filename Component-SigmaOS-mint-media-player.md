@@ -7,16 +7,14 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-media-player](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-media-player)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player for SigmaOS inspired by Linux Mint<br>Media Player for SigmaOS inspired by Linux Mint |
+| `description` | Media player for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-media-player |
-| `engine` |  media_player<br>media_player |
-| `category` | Utilities<br>Creative |
+| `engine` |  media_player |
+| `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
 

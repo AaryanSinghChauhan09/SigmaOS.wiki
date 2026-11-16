@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-edit](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-edit)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor for SigmaOS inspired by Omarchy Linux<br>Text Editor for SigmaOS inspired by Omarchy Linux |
+| `description` | Text editor for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-edit |
-| `engine` |  text_editor<br>text_editor |
+| `engine` |  text_editor |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://omarchy.org](https://omarchy.org)
 - [https://github.com/omarchy/edit](https://github.com/omarchy/edit)
-- [https://github.com/omarchy/text-editor](https://github.com/omarchy/text-editor)
 
 ## Change and integration guidance
 

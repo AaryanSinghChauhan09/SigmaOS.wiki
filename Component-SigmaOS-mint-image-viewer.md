@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-image-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-image-viewer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Image viewer for SigmaOS inspired by Linux Mint<br>Image Viewer for SigmaOS inspired by Linux Mint |
+| `description` | Image viewer for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-image-viewer |
-| `engine` |  image_viewer<br>image_viewer |
+| `engine` |  image_viewer |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |

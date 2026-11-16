@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-rss](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-rss)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RSS reader for SigmaOS inspired by Omarchy Linux<br>RSS Reader for SigmaOS inspired by Omarchy Linux |
+| `description` | RSS reader for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-rss |
-| `engine` |  rss_reader<br>rss_reader |
+| `engine` |  rss_reader |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://omarchy.org](https://omarchy.org)
 - [https://github.com/omarchy/rss](https://github.com/omarchy/rss)
-- [https://github.com/omarchy/rss-reader](https://github.com/omarchy/rss-reader)
 
 ## Change and integration guidance
 

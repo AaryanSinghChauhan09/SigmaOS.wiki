@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GitHub repository has no published branch; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-system |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | sigmaos_component |
+| `category` | System Services |
 | `language` | unknown |
 | `visibility` | public |
 

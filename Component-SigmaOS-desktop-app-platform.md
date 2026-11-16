@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | app_framework |
+| `category` | Applications |
 | `language` | unknown |
 | `visibility` | public |
 

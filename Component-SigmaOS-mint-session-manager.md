@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-session-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-session-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Session manager for SigmaOS inspired by Linux Mint<br>Session Manager for SigmaOS inspired by Linux Mint |
+| `description` | Session manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-session-manager |
 | `engine` | session_manager |
 | `category` | System Services |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

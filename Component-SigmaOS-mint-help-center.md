@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-help-center](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-help-center)
 
-> The registry contains 3 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Help center for SigmaOS inspired by Linux Mint<br>Help Center for SigmaOS inspired by Linux Mint |
+| `description` | Help center for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-help-center |
-| `engine` | support_system<br>help_center |
-| `category` | System Services<br>Utilities |
-| `language` | shell<br>c |
+| `engine` | support_system |
+| `category` | System Services |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

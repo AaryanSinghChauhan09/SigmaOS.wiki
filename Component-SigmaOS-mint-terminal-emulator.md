@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal-emulator](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal-emulator)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal emulator for SigmaOS inspired by Linux Mint<br>Terminal Emulator for SigmaOS inspired by Linux Mint |
+| `description` | Terminal emulator for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal-emulator |
 | `engine` | terminal |
 | `category` | Utilities |

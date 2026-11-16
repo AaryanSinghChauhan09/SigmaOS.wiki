@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | App runtime model: sandboxed execution, resource limits, D-Bus activation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-runtime |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | app_framework |
+| `category` | Applications |
 | `language` | unknown |
 | `visibility` | public |
 

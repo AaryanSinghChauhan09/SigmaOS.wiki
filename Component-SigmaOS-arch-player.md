@@ -7,16 +7,14 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-player](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-player)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player for SigmaOS inspired by Arch Linux<br>Media Player for SigmaOS inspired by Arch Linux |
+| `description` | Media player for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-player |
-| `engine` |  media_player<br>media_player |
-| `category` | Utilities<br>Creative |
+| `engine` |  media_player |
+| `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
 
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/player](https://github.com/archlinux/player)
-- [https://github.com/archlinux/media-player](https://github.com/archlinux/media-player)
 
 ## Change and integration guidance
 

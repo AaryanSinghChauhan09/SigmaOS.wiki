@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigma-kernel - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | kernel_core |
+| `category` | Kernel |
 | `language` | makefile |
 | `visibility` | public |
 

@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-package-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-package-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package manager for SigmaOS inspired by Linux Mint<br>Package Manager for SigmaOS inspired by Linux Mint |
+| `description` | Package manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-package-manager |
 | `engine` | package_manager |
 | `category` | Package Management |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

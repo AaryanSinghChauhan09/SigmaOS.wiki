@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-installer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme installer for SigmaOS inspired by Linux Mint<br>Theme Installer for SigmaOS inspired by Linux Mint |
+| `description` | Theme installer for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-installer |
 | `engine` | theme_installer |
 | `category` | Desktop/UI |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

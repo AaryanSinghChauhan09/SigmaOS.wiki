@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-blueferry](https://github.com/AaryanSinghChauhan09/SigmaOS-blueferry)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Blueberry fork for SigmaOS<br>Blueberry fork component for SigmaOS |
+| `description` | Blueberry fork component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blueferry |
 | `engine` | common_lib |
 | `category` | Developer Tools |

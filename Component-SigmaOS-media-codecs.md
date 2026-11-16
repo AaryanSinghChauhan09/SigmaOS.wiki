@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-media-codecs |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | text_editor |
+| `category` | Text Editors |
 | `language` | unknown |
 | `visibility` | public |
 

@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-monitor)
 
-> The registry contains 3 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System monitor for SigmaOS inspired by Linux Mint<br>System Monitor for SigmaOS inspired by Linux Mint |
+| `description` | System monitor for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-monitor |
-| `engine` | monitor<br>system_monitor |
-| `category` | Utilities<br>System Services |
-| `language` | shell<br>c |
+| `engine` | monitor |
+| `category` | Utilities |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

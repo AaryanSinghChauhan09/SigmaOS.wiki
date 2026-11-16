@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-disk-utility](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-disk-utility)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk utility for SigmaOS inspired by Linux Mint<br>Disk Utility for SigmaOS inspired by Linux Mint |
+| `description` | Disk utility for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-disk-utility |
-| `engine` | disk_tool<br>disk_utility |
-| `category` | Developer Tools<br>Utilities |
-| `language` | shell<br>c |
+| `engine` | disk_tool |
+| `category` | Developer Tools |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

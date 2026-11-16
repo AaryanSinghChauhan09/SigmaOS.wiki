@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | network |
+| `category` | Networking |
 | `language` | unknown |
 | `visibility` | public |
 

@@ -7,16 +7,14 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-system-monitor)
 
-> The registry contains 3 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System monitor for SigmaOS inspired by Omarchy Linux<br>System Monitor for SigmaOS inspired by Omarchy Linux |
+| `description` | System monitor for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-system-monitor |
-| `engine` | monitor<br>system_monitor |
-| `category` | Utilities<br>System Services |
+| `engine` | monitor |
+| `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
 

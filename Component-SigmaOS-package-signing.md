@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Package signing infrastructure: Ed25519 signatures, GPG keys, repo metadata signing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | unknown |
 | `visibility` | public |
 

@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-configurator](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-configurator)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System configurator for SigmaOS inspired by Linux Mint<br>System Configurator for SigmaOS inspired by Linux Mint |
+| `description` | System configurator for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-configurator |
-| `engine` | configurator<br>system_configurator |
+| `engine` | configurator |
 | `category` | System Services |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

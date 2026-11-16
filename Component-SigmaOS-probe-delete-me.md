@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GitHub repository has no published branch; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-probe-delete-me |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | test_probe |
+| `category` | Testing |
 | `language` | unknown |
 | `visibility` | public |
 

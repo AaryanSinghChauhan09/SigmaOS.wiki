@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Office interoperability: ODF, OOXML, PDF import/export, font compatibility |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-interop |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | office |
+| `category` | Office |
 | `language` | unknown |
 | `visibility` | public |
 

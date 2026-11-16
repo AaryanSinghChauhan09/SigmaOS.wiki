@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth manager for SigmaOS inspired by Linux Mint<br>Bluetooth Manager for SigmaOS inspired by Linux Mint |
+| `description` | Bluetooth manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-manager |
 | `engine` | bluetooth_manager |
 | `category` | Drivers & Hardware |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

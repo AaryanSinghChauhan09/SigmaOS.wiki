@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | App permission model: network, filesystem, camera, microphone, notification access |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-permissions |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | access_control |
+| `category` | Security |
 | `language` | unknown |
 | `visibility` | public |
 

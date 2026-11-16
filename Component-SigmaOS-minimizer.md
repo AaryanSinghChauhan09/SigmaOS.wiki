@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer](https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Window minimizer for SigmaOS<br>Window Minimizer for SigmaOS |
+| `description` | Window minimizer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer |
 | `engine` | window_manager |
 | `category` | Utilities |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/window-minimizer](https://github.com/window-minimizer)
-- [https://github.com/archlinux/window-minimizer](https://github.com/archlinux/window-minimizer)
 
 ## Change and integration guidance
 

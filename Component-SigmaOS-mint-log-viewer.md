@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-log-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-log-viewer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log viewer for SigmaOS inspired by Linux Mint<br>Log Viewer for SigmaOS inspired by Linux Mint |
+| `description` | Log viewer for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-log-viewer |
 | `engine` | log_viewer |
 | `category` | Utilities |

@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-file-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-file-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File manager for SigmaOS inspired by Linux Mint<br>File Manager for SigmaOS inspired by Linux Mint |
+| `description` | File manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-file-manager |
-| `engine` |  file_manager<br>file_manager |
+| `engine` |  file_manager |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |

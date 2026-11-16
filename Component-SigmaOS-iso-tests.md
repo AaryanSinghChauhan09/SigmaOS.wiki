@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | ISO smoke tests: boot, install, desktop, app, and recovery test automation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iso-tests |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | testing |
+| `category` | Testing |
 | `language` | unknown |
 | `visibility` | public |
 

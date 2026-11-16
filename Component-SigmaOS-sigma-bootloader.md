@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigma-bootloader - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | boot |
+| `category` | Boot |
 | `language` | makefile |
 | `visibility` | public |
 

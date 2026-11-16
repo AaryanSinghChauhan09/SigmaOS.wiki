@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System migration: import from other distros, data transfer, dual-boot setup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-migration |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | meta_concept |
+| `category` | Documentation |
 | `language` | unknown |
 | `visibility` | public |
 

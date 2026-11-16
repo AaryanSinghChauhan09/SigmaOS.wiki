@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | MIME type registry and file association manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-associations |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | desktop_config |
+| `category` | Desktop |
 | `language` | unknown |
 | `visibility` | public |
 

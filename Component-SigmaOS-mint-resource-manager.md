@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-resource-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-resource-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Resource manager for SigmaOS inspired by Linux Mint<br>Resource Manager for SigmaOS inspired by Linux Mint |
+| `description` | Resource manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-resource-manager |
 | `engine` | resource_manager |
 | `category` | Utilities |

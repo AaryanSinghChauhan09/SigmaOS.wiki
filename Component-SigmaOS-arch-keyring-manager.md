@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Keyring manager for SigmaOS inspired by Arch Linux<br>Keyring Manager for SigmaOS inspired by Arch Linux |
+| `description` | Keyring manager for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring-manager |
 | `engine` | keyring_manager |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/keyring](https://github.com/archlinux/keyring)
-- [https://github.com/archlinux/keyring-manager](https://github.com/archlinux/keyring-manager)
 
 ## Change and integration guidance
 

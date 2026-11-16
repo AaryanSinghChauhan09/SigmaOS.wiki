@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigma-drivers - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-drivers |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | makefile |
 | `visibility` | public |
 

@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-calculator](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-calculator)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Calculator for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-calculator |
-| `engine` |  calculator<br>calculator |
+| `engine` |  calculator |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |

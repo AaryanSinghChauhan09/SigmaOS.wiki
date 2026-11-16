@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-firewall)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firewall for SigmaOS inspired by Linux Mint<br>Firewall Configuration for SigmaOS inspired by Linux Mint |
+| `description` | Firewall Configuration for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-firewall |
 | `engine` | firewall |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | c |
 | `visibility` | public |
 
 ## Dependencies

@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-manager)
 
-> The registry contains 3 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update manager component for SigmaOS inspired by Linux Mint Update Manager<br>Update manager for SigmaOS inspired by Linux Mint<br>Update Manager for SigmaOS inspired by Linux Mint |
+| `description` | Update manager component for SigmaOS inspired by Linux Mint Update Manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-manager |
 | `engine` | update_manager |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://linuxmint.com](https://linuxmint.com)
 - [https://github.com/linuxmint/mint-update](https://github.com/linuxmint/mint-update)
-- [https://github.com/linuxmint/update-manager](https://github.com/linuxmint/update-manager)
 
 ## Change and integration guidance
 

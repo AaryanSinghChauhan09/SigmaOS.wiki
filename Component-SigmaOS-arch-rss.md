@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-rss](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-rss)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RSS reader for SigmaOS inspired by Arch Linux<br>RSS Reader for SigmaOS inspired by Arch Linux |
+| `description` | RSS reader for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-rss |
-| `engine` |  rss_reader<br>rss_reader |
+| `engine` |  rss_reader |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/rss](https://github.com/archlinux/rss)
-- [https://github.com/archlinux/rss-reader](https://github.com/archlinux/rss-reader)
 
 ## Change and integration guidance
 

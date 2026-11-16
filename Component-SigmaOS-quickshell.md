@@ -11,20 +11,21 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Quick shell command runner |
+| `description` | Quickshell aesthetic bar for Omarchy persona with system monitoring, application launcher, and workspace management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-quickshell |
-| `engine` | quickshell |
-| `category` | Developer Tools |
-| `language` | shell |
+| `engine` | desktop_shell |
+| `category` | Desktop Environment |
+| `language` | qml |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- [https://github.com/omacom/quickshell](https://github.com/omacom/quickshell)
+- [https://github.com/omacom/omarchy](https://github.com/omacom/omarchy)
+- [https://github.com/lassekongo/quickshell](https://github.com/lassekongo/quickshell)
 
 ## Change and integration guidance
 

@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-reader](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-reader)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RSS reader for SigmaOS inspired by Linux Mint<br>RSS Reader for SigmaOS inspired by Linux Mint |
+| `description` | RSS reader for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-reader |
-| `engine` |  rss_reader<br>rss_reader |
+| `engine` |  rss_reader |
 | `category` | Utilities |
 | `language` | shell |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://linuxmint.com](https://linuxmint.com)
 - [https://github.com/linuxmint/reader](https://github.com/linuxmint/reader)
-- [https://github.com/linuxmint/rss-reader](https://github.com/linuxmint/rss-reader)
 
 ## Change and integration guidance
 

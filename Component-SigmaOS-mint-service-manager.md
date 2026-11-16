@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-service-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-service-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service manager for SigmaOS inspired by Linux Mint<br>Service Manager for SigmaOS inspired by Linux Mint |
+| `description` | Service manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-service-manager |
 | `engine` | service_manager |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-performance-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-performance-monitor)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Performance monitor for SigmaOS inspired by Linux Mint<br>Performance Monitor for SigmaOS inspired by Linux Mint |
+| `description` | Performance monitor for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-performance-monitor |
 | `engine` | performance_monitor |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

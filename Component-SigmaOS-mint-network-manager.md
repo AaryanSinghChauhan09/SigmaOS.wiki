@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-network-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-network-manager)
 
-> The registry contains 3 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network manager for SigmaOS inspired by Linux Mint<br>Network Manager for SigmaOS inspired by Linux Mint |
+| `description` | Network manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-network-manager |
 | `engine` | network_manager |
 | `category` | Network |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

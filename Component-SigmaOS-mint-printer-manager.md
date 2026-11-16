@@ -7,17 +7,15 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-mint-printer-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-mint-printer-manager)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printer manager for SigmaOS inspired by Linux Mint<br>Printer Manager for SigmaOS inspired by Linux Mint |
+| `description` | Printer manager for SigmaOS inspired by Linux Mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-printer-manager |
 | `engine` | printer_manager |
 | `category` | Utilities |
-| `language` | shell<br>c |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,20 +11,25 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scheduler component for SigmaOS |
+| `description` | CPU scheduling implementation for SigmaOS inspired by Linux kernel CFS and EEVDF |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-scheduler |
-| `engine` | common_lib |
-| `category` | Developer Tools |
-| `language` | unknown |
+| `engine` | rust |
+| `category` | Scheduler |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
+- CFS
+- EEVDF
+- SCHED_FIFO
+- SCHED_RR
+- SCHED_DEADLINE
 
 ## Change and integration guidance
 

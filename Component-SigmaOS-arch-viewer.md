@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-viewer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Image viewer for SigmaOS inspired by Arch Linux<br>Image Viewer for SigmaOS inspired by Arch Linux |
+| `description` | Image viewer for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-viewer |
-| `engine` |  image_viewer<br>image_viewer |
+| `engine` |  image_viewer |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/viewer](https://github.com/archlinux/viewer)
-- [https://github.com/archlinux/image-viewer](https://github.com/archlinux/image-viewer)
 
 ## Change and integration guidance
 

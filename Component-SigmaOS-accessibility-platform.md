@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | accessibility |
+| `category` | Accessibility |
 | `language` | unknown |
 | `visibility` | public |
 

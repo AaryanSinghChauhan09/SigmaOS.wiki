@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer](https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Window maximizer for SigmaOS<br>Window Maximizer for SigmaOS |
+| `description` | Window maximizer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer |
 | `engine` | window_manager |
 | `category` | Utilities |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/window-maximizer](https://github.com/window-maximizer)
-- [https://github.com/archlinux/window-maximizer](https://github.com/archlinux/window-maximizer)
 
 ## Change and integration guidance
 

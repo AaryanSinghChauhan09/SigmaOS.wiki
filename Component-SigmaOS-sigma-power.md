@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigma-power - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | sigmaos_component |
+| `category` | System Services |
 | `language` | makefile |
 | `visibility` | public |
 

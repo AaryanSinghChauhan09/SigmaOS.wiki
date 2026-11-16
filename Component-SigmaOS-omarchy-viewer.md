@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-viewer)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Image viewer for SigmaOS inspired by Omarchy Linux<br>Image Viewer for SigmaOS inspired by Omarchy Linux |
+| `description` | Image viewer for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-viewer |
-| `engine` |  image_viewer<br>image_viewer |
+| `engine` |  image_viewer |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://omarchy.org](https://omarchy.org)
 - [https://github.com/omarchy/viewer](https://github.com/omarchy/viewer)
-- [https://github.com/omarchy/image-viewer](https://github.com/omarchy/image-viewer)
 
 ## Change and integration guidance
 

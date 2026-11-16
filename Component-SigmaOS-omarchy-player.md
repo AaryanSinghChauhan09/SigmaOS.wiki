@@ -7,16 +7,14 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-player](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-player)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player for SigmaOS inspired by Omarchy Linux<br>Media Player for SigmaOS inspired by Omarchy Linux |
+| `description` | Media player for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-player |
-| `engine` |  media_player<br>media_player |
-| `category` | Utilities<br>Creative |
+| `engine` |  media_player |
+| `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
 
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://omarchy.org](https://omarchy.org)
 - [https://github.com/omarchy/player](https://github.com/omarchy/player)
-- [https://github.com/omarchy/media-player](https://github.com/omarchy/media-player)
 
 ## Change and integration guidance
 

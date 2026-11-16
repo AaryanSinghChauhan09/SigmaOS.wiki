@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-edit](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-edit)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor for SigmaOS inspired by Arch Linux<br>Text Editor for SigmaOS inspired by Arch Linux |
+| `description` | Text editor for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-edit |
-| `engine` |  text_editor<br>text_editor |
+| `engine` |  text_editor |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -28,7 +26,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/edit](https://github.com/archlinux/edit)
-- [https://github.com/archlinux/text-editor](https://github.com/archlinux/text-editor)
 
 ## Change and integration guidance
 

@@ -7,13 +7,11 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal-emulator](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal-emulator)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal emulator for SigmaOS inspired by Omarchy Linux<br>Terminal Emulator for SigmaOS inspired by Omarchy Linux |
+| `description` | Terminal emulator for SigmaOS inspired by Omarchy Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal-emulator |
 | `engine` | terminal |
 | `category` | Utilities |

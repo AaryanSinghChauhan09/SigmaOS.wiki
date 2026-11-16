@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System rollback: BTRFS snapshot management, pre-update snapshots, restore on failure |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rollback |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | meta_concept |
+| `category` | Documentation |
 | `language` | unknown |
 | `visibility` | public |
 

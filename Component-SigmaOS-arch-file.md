@@ -7,15 +7,13 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-file](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-file)
 
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
-
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File manager for SigmaOS inspired by Arch Linux<br>File Manager for SigmaOS inspired by Arch Linux |
+| `description` | File manager for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-file |
-| `engine` |  file_manager<br>file_manager |
+| `engine` |  file_manager |
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
@@ -29,7 +27,6 @@ The linked component repository owns implementation details; this page records i
 
 - [https://archlinux.org](https://archlinux.org)
 - [https://github.com/archlinux/file](https://github.com/archlinux/file)
-- [https://github.com/archlinux/file-manager](https://github.com/archlinux/file-manager)
 
 ## Change and integration guidance
 
