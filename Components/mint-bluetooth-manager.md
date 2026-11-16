@@ -2,9 +2,9 @@
 
 **Engine:** `bluetooth_manager`  
 **Category:** Drivers & Hardware  
-**Language:** c
+**Language:** shell
 
-Bluetooth Manager for SigmaOS inspired by Linux Mint
+Bluetooth manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-manager
 

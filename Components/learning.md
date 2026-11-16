@@ -8,10 +8,3 @@ Learning component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-learning
 
-## API surface
-
-- struct `Component`
-- enum `ParseError`
-- fn `new()`
-- fn `parse()`
-- fn `serialize()`

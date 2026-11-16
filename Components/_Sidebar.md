@@ -1,7 +1,7 @@
 ## Components
 
-* [Sigma](Components/.md) — System Services
-* [SigmaOS](Components/.md) — Utilities
+* [Sigma](Components/Sigma.md) — System Services
+* [SigmaOS](Components/SigmaOS.md) — Utilities
 * [SigmaOS--Dante](Components/-Dante.md) — Developer Tools
 * [SigmaOS-0ad](Components/0ad.md) — Games
 * [SigmaOS-2fa](Components/2fa.md) — User Management
@@ -340,7 +340,6 @@
 * [SigmaOS-arch-dt](Components/arch-dt.md) — Utilities
 * [SigmaOS-arch-edge-kernel](Components/arch-edge-kernel.md) — Kernel
 * [SigmaOS-arch-edit](Components/arch-edit.md) — Utilities
-* [SigmaOS-arch-edit](Components/arch-edit.md) — Utilities
 * [SigmaOS-arch-eh](Components/arch-eh.md) — Utilities
 * [SigmaOS-arch-electron](Components/arch-electron.md) — GUI Frameworks
 * [SigmaOS-arch-elixir](Components/arch-elixir.md) — Languages
@@ -358,7 +357,6 @@
 * [SigmaOS-arch-extra](Components/arch-extra.md) — Messaging
 * [SigmaOS-arch-fb](Components/arch-fb.md) — Utilities
 * [SigmaOS-arch-fi](Components/arch-fi.md) — Utilities
-* [SigmaOS-arch-file](Components/arch-file.md) — Utilities
 * [SigmaOS-arch-file](Components/arch-file.md) — Utilities
 * [SigmaOS-arch-file-indexer](Components/arch-file-indexer.md) — Utilities
 * [SigmaOS-arch-firefox-kernel](Components/arch-firefox-kernel.md) — Kernel
@@ -412,7 +410,6 @@
 * [SigmaOS-arch-kernel-headers](Components/arch-kernel-headers.md) — System Services
 * [SigmaOS-arch-keyring](Components/arch-keyring.md) — Utilities
 * [SigmaOS-arch-keyring-manager](Components/arch-keyring-manager.md) — Utilities
-* [SigmaOS-arch-keyring-manager](Components/arch-keyring-manager.md) — Utilities
 * [SigmaOS-arch-km](Components/arch-km.md) — System Services
 * [SigmaOS-arch-kotlin](Components/arch-kotlin.md) — Languages
 * [SigmaOS-arch-ksh](Components/arch-ksh.md) — Shell
@@ -451,7 +448,6 @@
 * [SigmaOS-arch-performance-monitor](Components/arch-performance-monitor.md) — Utilities
 * [SigmaOS-arch-permission-manager](Components/arch-permission-manager.md) — Utilities
 * [SigmaOS-arch-ph](Components/arch-ph.md) — Utilities
-* [SigmaOS-arch-player](Components/arch-player.md) — Creative
 * [SigmaOS-arch-player](Components/arch-player.md) — Utilities
 * [SigmaOS-arch-pm](Components/arch-pm.md) — Package Management
 * [SigmaOS-arch-pm2](Components/arch-pm2.md) — Utilities
@@ -477,7 +473,6 @@
 * [SigmaOS-arch-rm](Components/arch-rm.md) — Utilities
 * [SigmaOS-arch-rm2](Components/arch-rm2.md) — Utilities
 * [SigmaOS-arch-rm3](Components/arch-rm3.md) — Utilities
-* [SigmaOS-arch-rss](Components/arch-rss.md) — Utilities
 * [SigmaOS-arch-rss](Components/arch-rss.md) — Utilities
 * [SigmaOS-arch-sa](Components/arch-sa.md) — Security
 * [SigmaOS-arch-sc](Components/arch-sc.md) — Package Management
@@ -517,8 +512,6 @@
 * [SigmaOS-arch-system-configs-backup](Components/arch-system-configs-backup.md) — Utilities
 * [SigmaOS-arch-system-configurator](Components/arch-system-configurator.md) — System Services
 * [SigmaOS-arch-system-info](Components/arch-system-info.md) — System Services
-* [SigmaOS-arch-system-monitor](Components/arch-system-monitor.md) — System Services
-* [SigmaOS-arch-system-monitor](Components/arch-system-monitor.md) — System Services
 * [SigmaOS-arch-system-monitor](Components/arch-system-monitor.md) — Utilities
 * [SigmaOS-arch-system-optimizer](Components/arch-system-optimizer.md) — System Services
 * [SigmaOS-arch-system-security](Components/arch-system-security.md) — System Services
@@ -527,7 +520,6 @@
 * [SigmaOS-arch-systemd-units](Components/arch-systemd-units.md) — System Services
 * [SigmaOS-arch-task-manager](Components/arch-task-manager.md) — Utilities
 * [SigmaOS-arch-terminal](Components/arch-terminal.md) — Utilities
-* [SigmaOS-arch-terminal-emulator](Components/arch-terminal-emulator.md) — Utilities
 * [SigmaOS-arch-terminal-emulator](Components/arch-terminal-emulator.md) — Utilities
 * [SigmaOS-arch-terminal-text-effects](Components/arch-terminal-text-effects.md) — Utilities
 * [SigmaOS-arch-theme](Components/arch-theme.md) — Desktop/UI
@@ -545,7 +537,6 @@
 * [SigmaOS-arch-us](Components/arch-us.md) — Utilities
 * [SigmaOS-arch-vc](Components/arch-vc.md) — Utilities
 * [SigmaOS-arch-video](Components/arch-video.md) — Utilities
-* [SigmaOS-arch-viewer](Components/arch-viewer.md) — Utilities
 * [SigmaOS-arch-viewer](Components/arch-viewer.md) — Utilities
 * [SigmaOS-arch-vm](Components/arch-vm.md) — Utilities
 * [SigmaOS-arch-volume-controller](Components/arch-volume-controller.md) — Utilities
@@ -613,7 +604,6 @@
 * [SigmaOS-aufs](Components/aufs.md) — Filesystems
 * [SigmaOS-aur](Components/aur.md) — Utilities
 * [SigmaOS-aur-helper](Components/aur-helper.md) — Package Management
-* [SigmaOS-aur-helper](Components/aur-helper.md) — Package Management
 * [SigmaOS-auracle](Components/auracle.md) — Package Management
 * [SigmaOS-aursplit](Components/aursplit.md) — Cloud
 * [SigmaOS-aurvote](Components/aurvote.md) — Package Management
@@ -653,7 +643,6 @@
 * [SigmaOS-binutils](Components/binutils.md) — Compilers
 * [SigmaOS-blender2](Components/blender2.md) — Application
 * [SigmaOS-blockly](Components/blockly.md) — Platform
-* [SigmaOS-blueferry](Components/blueferry.md) — Developer Tools
 * [SigmaOS-blueferry](Components/blueferry.md) — Developer Tools
 * [SigmaOS-blueman](Components/blueman.md) — Drivers & Hardware
 * [SigmaOS-bluetooth](Components/bluetooth.md) — Drivers & Hardware
@@ -1641,7 +1630,6 @@
 * [SigmaOS-mate-desktop](Components/mate-desktop.md) — Desktop/UI
 * [SigmaOS-mate-packages-betsy](Components/mate-packages-betsy.md) — Package Management
 * [SigmaOS-maximizer](Components/maximizer.md) — Utilities
-* [SigmaOS-maximizer](Components/maximizer.md) — Utilities
 * [SigmaOS-media-codecs](Components/media-codecs.md) — Text Editors
 * [SigmaOS-media-player](Components/media-player.md) — Creative
 * [SigmaOS-meeting](Components/meeting.md) — Developer Tools
@@ -1659,7 +1647,6 @@
 * [SigmaOS-midnightbsd](Components/midnightbsd.md) — Distribution
 * [SigmaOS-migration](Components/migration.md) — Documentation
 * [SigmaOS-minimizer](Components/minimizer.md) — Utilities
-* [SigmaOS-minimizer](Components/minimizer.md) — Utilities
 * [SigmaOS-mining](Components/mining.md) — Developer Tools
 * [SigmaOS-minix-kernel](Components/minix-kernel.md) — Kernel
 * [SigmaOS-mint](Components/mint.md) — Distribution
@@ -1674,11 +1661,9 @@
 * [SigmaOS-mint-auto-mounter](Components/mint-auto-mounter.md) — Utilities
 * [SigmaOS-mint-bluetooth](Components/mint-bluetooth.md) — Drivers & Hardware
 * [SigmaOS-mint-bluetooth-manager](Components/mint-bluetooth-manager.md) — Drivers & Hardware
-* [SigmaOS-mint-bluetooth-manager](Components/mint-bluetooth-manager.md) — Drivers & Hardware
 * [SigmaOS-mint-bluetooth-setup](Components/mint-bluetooth-setup.md) — Drivers & Hardware
 * [SigmaOS-mint-boot-manager](Components/mint-boot-manager.md) — Utilities
 * [SigmaOS-mint-bugtracker](Components/mint-bugtracker.md) — Utilities
-* [SigmaOS-mint-calculator](Components/mint-calculator.md) — Utilities
 * [SigmaOS-mint-calculator](Components/mint-calculator.md) — Utilities
 * [SigmaOS-mint-calendar](Components/mint-calendar.md) — Utilities
 * [SigmaOS-mint-call-manager](Components/mint-call-manager.md) — Utilities
@@ -1692,7 +1677,6 @@
 * [SigmaOS-mint-date-time](Components/mint-date-time.md) — Utilities
 * [SigmaOS-mint-debugger](Components/mint-debugger.md) — Utilities
 * [SigmaOS-mint-dependency-resolver](Components/mint-dependency-resolver.md) — Utilities
-* [SigmaOS-mint-dependency-resolver](Components/mint-dependency-resolver.md) — Utilities
 * [SigmaOS-mint-dependency-tracker](Components/mint-dependency-tracker.md) — Utilities
 * [SigmaOS-mint-desktop-config-importer](Components/mint-desktop-config-importer.md) — Desktop/UI
 * [SigmaOS-mint-dev-pkg](Components/mint-dev-pkg.md) — Developer Tools
@@ -1702,7 +1686,6 @@
 * [SigmaOS-mint-directory-manager](Components/mint-directory-manager.md) — Utilities
 * [SigmaOS-mint-disk-cleanup](Components/mint-disk-cleanup.md) — Utilities
 * [SigmaOS-mint-disk-utility](Components/mint-disk-utility.md) — Developer Tools
-* [SigmaOS-mint-disk-utility](Components/mint-disk-utility.md) — Utilities
 * [SigmaOS-mint-display-manager](Components/mint-display-manager.md) — Utilities
 * [SigmaOS-mint-doc](Components/mint-doc.md) — Documentation
 * [SigmaOS-mint-drawing](Components/mint-drawing.md) — Utilities
@@ -1719,8 +1702,6 @@
 * [SigmaOS-mint-file-browser](Components/mint-file-browser.md) — Utilities
 * [SigmaOS-mint-file-indexer](Components/mint-file-indexer.md) — Utilities
 * [SigmaOS-mint-file-manager](Components/mint-file-manager.md) — Utilities
-* [SigmaOS-mint-file-manager](Components/mint-file-manager.md) — Utilities
-* [SigmaOS-mint-firewall](Components/mint-firewall.md) — Utilities
 * [SigmaOS-mint-firewall](Components/mint-firewall.md) — Utilities
 * [SigmaOS-mint-flatpak-manager](Components/mint-flatpak-manager.md) — Utilities
 * [SigmaOS-mint-font-installer](Components/mint-font-installer.md) — Utilities
@@ -1728,13 +1709,10 @@
 * [SigmaOS-mint-graphics-renderer](Components/mint-graphics-renderer.md) — Drivers & Hardware
 * [SigmaOS-mint-graphing-calculator](Components/mint-graphing-calculator.md) — Utilities
 * [SigmaOS-mint-help-center](Components/mint-help-center.md) — System Services
-* [SigmaOS-mint-help-center](Components/mint-help-center.md) — System Services
-* [SigmaOS-mint-help-center](Components/mint-help-center.md) — Utilities
 * [SigmaOS-mint-help-tips](Components/mint-help-tips.md) — Utilities
 * [SigmaOS-mint-helpdesk](Components/mint-helpdesk.md) — System Services
 * [SigmaOS-mint-icon-packer](Components/mint-icon-packer.md) — Utilities
 * [SigmaOS-mint-icon-set](Components/mint-icon-set.md) — Utilities
-* [SigmaOS-mint-image-viewer](Components/mint-image-viewer.md) — Utilities
 * [SigmaOS-mint-image-viewer](Components/mint-image-viewer.md) — Utilities
 * [SigmaOS-mint-installer](Components/mint-installer.md) — Utilities
 * [SigmaOS-mint-interrupt-handler](Components/mint-interrupt-handler.md) — Utilities
@@ -1751,8 +1729,6 @@
 * [SigmaOS-mint-load-balancer](Components/mint-load-balancer.md) — Utilities
 * [SigmaOS-mint-log-rotator](Components/mint-log-rotator.md) — Utilities
 * [SigmaOS-mint-log-viewer](Components/mint-log-viewer.md) — Utilities
-* [SigmaOS-mint-log-viewer](Components/mint-log-viewer.md) — Utilities
-* [SigmaOS-mint-media-player](Components/mint-media-player.md) — Creative
 * [SigmaOS-mint-media-player](Components/mint-media-player.md) — Utilities
 * [SigmaOS-mint-memory-manager](Components/mint-memory-manager.md) — Utilities
 * [SigmaOS-mint-mirrors](Components/mint-mirrors.md) — Utilities
@@ -1761,12 +1737,9 @@
 * [SigmaOS-mint-modules-loader](Components/mint-modules-loader.md) — Utilities
 * [SigmaOS-mint-network-configurator](Components/mint-network-configurator.md) — Network
 * [SigmaOS-mint-network-manager](Components/mint-network-manager.md) — Network
-* [SigmaOS-mint-network-manager](Components/mint-network-manager.md) — Network
-* [SigmaOS-mint-network-manager](Components/mint-network-manager.md) — Network
 * [SigmaOS-mint-network-tools](Components/mint-network-tools.md) — Network
 * [SigmaOS-mint-package-installer](Components/mint-package-installer.md) — Utilities
 * [SigmaOS-mint-package-lister](Components/mint-package-lister.md) — Package Management
-* [SigmaOS-mint-package-manager](Components/mint-package-manager.md) — Package Management
 * [SigmaOS-mint-package-manager](Components/mint-package-manager.md) — Package Management
 * [SigmaOS-mint-package-querier](Components/mint-package-querier.md) — Package Management
 * [SigmaOS-mint-package-verify](Components/mint-package-verify.md) — Package Management
@@ -1777,25 +1750,20 @@
 * [SigmaOS-mint-pdf-viewer](Components/mint-pdf-viewer.md) — Utilities
 * [SigmaOS-mint-performance-analyzer](Components/mint-performance-analyzer.md) — Utilities
 * [SigmaOS-mint-performance-monitor](Components/mint-performance-monitor.md) — Utilities
-* [SigmaOS-mint-performance-monitor](Components/mint-performance-monitor.md) — Utilities
-* [SigmaOS-mint-permission-manager](Components/mint-permission-manager.md) — Utilities
 * [SigmaOS-mint-permission-manager](Components/mint-permission-manager.md) — Utilities
 * [SigmaOS-mint-power-manager](Components/mint-power-manager.md) — System Services
 * [SigmaOS-mint-power-profiles](Components/mint-power-profiles.md) — Utilities
 * [SigmaOS-mint-power-supplier](Components/mint-power-supplier.md) — Utilities
 * [SigmaOS-mint-printer-manager](Components/mint-printer-manager.md) — Utilities
-* [SigmaOS-mint-printer-manager](Components/mint-printer-manager.md) — Utilities
 * [SigmaOS-mint-process-handler](Components/mint-process-handler.md) — Utilities
 * [SigmaOS-mint-process-manager](Components/mint-process-manager.md) — Utilities
 * [SigmaOS-mint-profiler](Components/mint-profiler.md) — Utilities
-* [SigmaOS-mint-reader](Components/mint-reader.md) — Utilities
 * [SigmaOS-mint-reader](Components/mint-reader.md) — Utilities
 * [SigmaOS-mint-recovery-tool](Components/mint-recovery-tool.md) — Utilities
 * [SigmaOS-mint-repo-manager](Components/mint-repo-manager.md) — Utilities
 * [SigmaOS-mint-repo-sync](Components/mint-repo-sync.md) — Utilities
 * [SigmaOS-mint-repositories](Components/mint-repositories.md) — Utilities
 * [SigmaOS-mint-repository-browser](Components/mint-repository-browser.md) — Utilities
-* [SigmaOS-mint-resource-manager](Components/mint-resource-manager.md) — Utilities
 * [SigmaOS-mint-resource-manager](Components/mint-resource-manager.md) — Utilities
 * [SigmaOS-mint-resource-monitor](Components/mint-resource-monitor.md) — Utilities
 * [SigmaOS-mint-scanner](Components/mint-scanner.md) — Utilities
@@ -1806,15 +1774,12 @@
 * [SigmaOS-mint-security-auditor](Components/mint-security-auditor.md) — Security
 * [SigmaOS-mint-service-deployer](Components/mint-service-deployer.md) — Utilities
 * [SigmaOS-mint-service-manager](Components/mint-service-manager.md) — Utilities
-* [SigmaOS-mint-service-manager](Components/mint-service-manager.md) — Utilities
 * [SigmaOS-mint-service-wrapper](Components/mint-service-wrapper.md) — Utilities
 * [SigmaOS-mint-session-logger](Components/mint-session-logger.md) — Utilities
-* [SigmaOS-mint-session-manager](Components/mint-session-manager.md) — System Services
 * [SigmaOS-mint-session-manager](Components/mint-session-manager.md) — System Services
 * [SigmaOS-mint-shell](Components/mint-shell.md) — Utilities
 * [SigmaOS-mint-signal-handler](Components/mint-signal-handler.md) — Utilities
 * [SigmaOS-mint-snap-store](Components/mint-snap-store.md) — Utilities
-* [SigmaOS-mint-software-center](Components/mint-software-center.md) — Package Management
 * [SigmaOS-mint-software-center](Components/mint-software-center.md) — Package Management
 * [SigmaOS-mint-software-manager](Components/mint-software-manager.md) — Package Management
 * [SigmaOS-mint-storage-manager](Components/mint-storage-manager.md) — Utilities
@@ -1822,11 +1787,8 @@
 * [SigmaOS-mint-system-adjustments](Components/mint-system-adjustments.md) — Utilities
 * [SigmaOS-mint-system-backup](Components/mint-system-backup.md) — Utilities
 * [SigmaOS-mint-system-configurator](Components/mint-system-configurator.md) — System Services
-* [SigmaOS-mint-system-configurator](Components/mint-system-configurator.md) — System Services
 * [SigmaOS-mint-system-info](Components/mint-system-info.md) — System Services
 * [SigmaOS-mint-system-look](Components/mint-system-look.md) — System Services
-* [SigmaOS-mint-system-monitor](Components/mint-system-monitor.md) — System Services
-* [SigmaOS-mint-system-monitor](Components/mint-system-monitor.md) — System Services
 * [SigmaOS-mint-system-monitor](Components/mint-system-monitor.md) — Utilities
 * [SigmaOS-mint-system-optimizer](Components/mint-system-optimizer.md) — System Services
 * [SigmaOS-mint-system-security](Components/mint-system-security.md) — System Services
@@ -1836,13 +1798,10 @@
 * [SigmaOS-mint-task-manager](Components/mint-task-manager.md) — Utilities
 * [SigmaOS-mint-task-scheduler](Components/mint-task-scheduler.md) — Utilities
 * [SigmaOS-mint-terminal](Components/mint-terminal.md) — Utilities
-* [SigmaOS-mint-terminal](Components/mint-terminal.md) — Utilities
-* [SigmaOS-mint-terminal-emulator](Components/mint-terminal-emulator.md) — Utilities
 * [SigmaOS-mint-terminal-emulator](Components/mint-terminal-emulator.md) — Utilities
 * [SigmaOS-mint-terminal-text-effects](Components/mint-terminal-text-effects.md) — Utilities
 * [SigmaOS-mint-theme](Components/mint-theme.md) — Desktop/UI
 * [SigmaOS-mint-theme-collection](Components/mint-theme-collection.md) — Desktop/UI
-* [SigmaOS-mint-theme-installer](Components/mint-theme-installer.md) — Desktop/UI
 * [SigmaOS-mint-theme-installer](Components/mint-theme-installer.md) — Desktop/UI
 * [SigmaOS-mint-theme-settings](Components/mint-theme-settings.md) — Desktop/UI
 * [SigmaOS-mint-themes-manager](Components/mint-themes-manager.md) — Desktop/UI
@@ -1851,10 +1810,7 @@
 * [SigmaOS-mint-translations](Components/mint-translations.md) — Documentation
 * [SigmaOS-mint-uninstaller](Components/mint-uninstaller.md) — Utilities
 * [SigmaOS-mint-update-manager](Components/mint-update-manager.md) — Utilities
-* [SigmaOS-mint-update-manager](Components/mint-update-manager.md) — Utilities
-* [SigmaOS-mint-update-manager](Components/mint-update-manager.md) — Utilities
 * [SigmaOS-mint-update-manager-v2](Components/mint-update-manager-v2.md) — Utilities
-* [SigmaOS-mint-update-notifier](Components/mint-update-notifier.md) — Utilities
 * [SigmaOS-mint-update-notifier](Components/mint-update-notifier.md) — Utilities
 * [SigmaOS-mint-updater-scheduler](Components/mint-updater-scheduler.md) — Utilities
 * [SigmaOS-mint-user-guide](Components/mint-user-guide.md) — Documentation
@@ -2009,13 +1965,11 @@
 * [SigmaOS-omarchy-driver](Components/omarchy-driver.md) — Drivers & Hardware
 * [SigmaOS-omarchy-dt](Components/omarchy-dt.md) — Utilities
 * [SigmaOS-omarchy-edit](Components/omarchy-edit.md) — Utilities
-* [SigmaOS-omarchy-edit](Components/omarchy-edit.md) — Utilities
 * [SigmaOS-omarchy-eh](Components/omarchy-eh.md) — Utilities
 * [SigmaOS-omarchy-et](Components/omarchy-et.md) — Developer Tools
 * [SigmaOS-omarchy-executor](Components/omarchy-executor.md) — Utilities
 * [SigmaOS-omarchy-fb](Components/omarchy-fb.md) — Utilities
 * [SigmaOS-omarchy-fi](Components/omarchy-fi.md) — Utilities
-* [SigmaOS-omarchy-file](Components/omarchy-file.md) — Utilities
 * [SigmaOS-omarchy-file](Components/omarchy-file.md) — Utilities
 * [SigmaOS-omarchy-file-indexer](Components/omarchy-file-indexer.md) — Utilities
 * [SigmaOS-omarchy-firewall](Components/omarchy-firewall.md) — Utilities
@@ -2072,7 +2026,6 @@
 * [SigmaOS-omarchy-philosophy](Components/omarchy-philosophy.md) — Documentation
 * [SigmaOS-omarchy-philosophy-docs](Components/omarchy-philosophy-docs.md) — Documentation
 * [SigmaOS-omarchy-pkgs](Components/omarchy-pkgs.md) — Developer Tools
-* [SigmaOS-omarchy-player](Components/omarchy-player.md) — Creative
 * [SigmaOS-omarchy-player](Components/omarchy-player.md) — Utilities
 * [SigmaOS-omarchy-plugin-marketplace](Components/omarchy-plugin-marketplace.md) — Desktop/UI
 * [SigmaOS-omarchy-plugin-registry](Components/omarchy-plugin-registry.md) — Utilities
@@ -2098,7 +2051,6 @@
 * [SigmaOS-omarchy-rm](Components/omarchy-rm.md) — Utilities
 * [SigmaOS-omarchy-rm2](Components/omarchy-rm2.md) — Utilities
 * [SigmaOS-omarchy-rm3](Components/omarchy-rm3.md) — Utilities
-* [SigmaOS-omarchy-rss](Components/omarchy-rss.md) — Utilities
 * [SigmaOS-omarchy-rss](Components/omarchy-rss.md) — Utilities
 * [SigmaOS-omarchy-sa](Components/omarchy-sa.md) — Security
 * [SigmaOS-omarchy-sc](Components/omarchy-sc.md) — Package Management
@@ -2128,15 +2080,12 @@
 * [SigmaOS-omarchy-sw](Components/omarchy-sw.md) — Utilities
 * [SigmaOS-omarchy-system-configurator](Components/omarchy-system-configurator.md) — System Services
 * [SigmaOS-omarchy-system-info](Components/omarchy-system-info.md) — System Services
-* [SigmaOS-omarchy-system-monitor](Components/omarchy-system-monitor.md) — System Services
-* [SigmaOS-omarchy-system-monitor](Components/omarchy-system-monitor.md) — System Services
 * [SigmaOS-omarchy-system-monitor](Components/omarchy-system-monitor.md) — Utilities
 * [SigmaOS-omarchy-system-optimizer](Components/omarchy-system-optimizer.md) — System Services
 * [SigmaOS-omarchy-system-security](Components/omarchy-system-security.md) — System Services
 * [SigmaOS-omarchy-system-updater-v2](Components/omarchy-system-updater-v2.md) — System Services
 * [SigmaOS-omarchy-task-manager](Components/omarchy-task-manager.md) — Utilities
 * [SigmaOS-omarchy-terminal](Components/omarchy-terminal.md) — Utilities
-* [SigmaOS-omarchy-terminal-emulator](Components/omarchy-terminal-emulator.md) — Utilities
 * [SigmaOS-omarchy-terminal-emulator](Components/omarchy-terminal-emulator.md) — Utilities
 * [SigmaOS-omarchy-terminal-text-effects](Components/omarchy-terminal-text-effects.md) — Utilities
 * [SigmaOS-omarchy-theme](Components/omarchy-theme.md) — Desktop/UI
@@ -2153,7 +2102,6 @@
 * [SigmaOS-omarchy-us](Components/omarchy-us.md) — Utilities
 * [SigmaOS-omarchy-vc](Components/omarchy-vc.md) — Utilities
 * [SigmaOS-omarchy-video](Components/omarchy-video.md) — Utilities
-* [SigmaOS-omarchy-viewer](Components/omarchy-viewer.md) — Utilities
 * [SigmaOS-omarchy-viewer](Components/omarchy-viewer.md) — Utilities
 * [SigmaOS-omarchy-vm](Components/omarchy-vm.md) — Utilities
 * [SigmaOS-omarchy-volume-controller](Components/omarchy-volume-controller.md) — Utilities
@@ -2196,7 +2144,6 @@
 * [SigmaOS-packages](Components/packages.md) — Package Management
 * [SigmaOS-packages-kit](Components/packages-kit.md) — Package Management
 * [SigmaOS-packages-tools](Components/packages-tools.md) — Package Management
-* [SigmaOS-pacman](Components/pacman.md) — Package Management
 * [SigmaOS-pacman](Components/pacman.md) — Package Management
 * [SigmaOS-pacman-alternatives](Components/pacman-alternatives.md) — Package Management
 * [SigmaOS-pacman-color](Components/pacman-color.md) — Package Management
@@ -2298,7 +2245,6 @@
 * [SigmaOS-qtbindings](Components/qtbindings.md) — Platform
 * [SigmaOS-quickpanel](Components/quickpanel.md) — Desktop/UI
 * [SigmaOS-quickshell](Components/quickshell.md) — Desktop Environment
-* [SigmaOS-quickshell](Components/quickshell.md) — Developer Tools
 * [SigmaOS-quile-pstk](Components/quile-pstk.md) — Platform
 * [SigmaOS-quile-webview](Components/quile-webview.md) — Platform
 * [SigmaOS-racing](Components/racing.md) — Developer Tools
@@ -2357,7 +2303,6 @@
 * [SigmaOS-safari-browser](Components/safari-browser.md) — Browser
 * [SigmaOS-sandcrawler](Components/sandcrawler.md) — Unclassified
 * [SigmaOS-sas2](Components/sas2.md) — Data Tools
-* [SigmaOS-scheduler](Components/scheduler.md) — Developer Tools
 * [SigmaOS-scheduler](Components/scheduler.md) — Scheduler
 * [SigmaOS-school](Components/school.md) — Developer Tools
 * [SigmaOS-screen-reader2](Components/screen-reader2.md) — Accessibility

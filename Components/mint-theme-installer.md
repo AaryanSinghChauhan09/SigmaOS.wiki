@@ -2,9 +2,9 @@
 
 **Engine:** `theme_installer`  
 **Category:** Desktop/UI  
-**Language:** c
+**Language:** shell
 
-Theme Installer for SigmaOS inspired by Linux Mint
+Theme installer for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-installer
 

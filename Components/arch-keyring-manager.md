@@ -2,9 +2,9 @@
 
 **Engine:** `keyring_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Keyring Manager for SigmaOS inspired by Arch Linux
+Keyring manager for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring-manager
 

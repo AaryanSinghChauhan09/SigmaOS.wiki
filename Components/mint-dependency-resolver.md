@@ -2,9 +2,9 @@
 
 **Engine:** `dependency_resolver`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Dependency Resolver for SigmaOS inspired by Linux Mint
+Dependency resolver for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-dependency-resolver
 

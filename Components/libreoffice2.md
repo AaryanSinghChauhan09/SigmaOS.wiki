@@ -8,7 +8,3 @@ LibreOffice compatibility layer for SigmaOS with document, spreadsheet, and pres
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice2
 
-## API surface
-
-- struct `Office`
-- fn `new()`

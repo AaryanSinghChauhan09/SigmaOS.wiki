@@ -8,7 +8,3 @@ Linux-libre kernel compatibility layer for SigmaOS with kernel abstractions and 
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-libre-kernel
 
-## API surface
-
-- struct `Kernel`
-- fn `new()`

@@ -8,7 +8,3 @@ SigmaOS Theming, Elementary/Omarchy Design Tokens & Color Palettes
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme
 
-## API surface
-
-- struct `ThemeComponent`
-- fn `new()`

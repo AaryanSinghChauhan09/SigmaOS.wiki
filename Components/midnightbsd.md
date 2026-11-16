@@ -8,7 +8,3 @@ MidnightBSD distribution compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-midnightbsd
 
-## API surface
-
-- struct `Distribution`
-- fn `new()`

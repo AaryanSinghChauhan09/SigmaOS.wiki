@@ -8,7 +8,3 @@ Epoch init system compatibility layer with service management and dependency tra
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-epoch2
 
-## API surface
-
-- struct `Component`
-- fn `new()`

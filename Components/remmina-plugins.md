@@ -8,15 +8,3 @@ No GitHub description is set; component scope remains unclassified.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins
 
-## API surface
-
-- struct `PluginRegistry`
-- struct `Component`
-- enum `PluginError`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
-- fn `names()`
-- fn `new()`
-- fn `register()`
-- fn `run()`

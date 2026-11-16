@@ -8,10 +8,3 @@ SigmaOS svntogit-community component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community
 
-## API surface
-
-- struct `SvntogitCommunity`
-- enum `SvntogitCommunityError`
-- fn `name()`
-- fn `new()`
-- fn `run()`

@@ -8,7 +8,3 @@ Data science tools compatibility layer for SigmaOS with data analysis, visualiza
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-science-tools
 
-## API surface
-
-- struct `DataScienceTools`
-- fn `new()`

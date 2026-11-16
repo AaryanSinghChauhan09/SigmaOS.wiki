@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Resource Manager for SigmaOS inspired by Linux Mint
+Resource manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-resource-manager
 

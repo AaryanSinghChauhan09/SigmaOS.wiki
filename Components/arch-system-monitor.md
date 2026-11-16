@@ -1,10 +1,10 @@
 # SigmaOS-arch-system-monitor
 
-**Engine:** `system_monitor`  
-**Category:** System Services  
+**Engine:** `monitor`  
+**Category:** Utilities  
 **Language:** c
 
-System Monitor for SigmaOS inspired by Arch Linux
+System monitor for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-monitor
 

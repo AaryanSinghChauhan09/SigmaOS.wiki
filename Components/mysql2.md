@@ -8,7 +8,3 @@ MySQL database compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mysql2
 
-## API surface
-
-- struct `Database`
-- fn `new()`

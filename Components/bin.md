@@ -8,11 +8,3 @@ This package contains Rust command-line entry points for SigmaOS and package-man
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bin
 
-## API surface
-
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`

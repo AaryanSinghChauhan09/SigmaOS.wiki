@@ -8,7 +8,3 @@ Krita digital painting compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-krita2
 
-## API surface
-
-- struct `DigitalPainting`
-- fn `new()`

@@ -2,9 +2,9 @@
 
 **Engine:** `update_notifier`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Update Notifier for SigmaOS inspired by Linux Mint
+Update notifier for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-notifier
 

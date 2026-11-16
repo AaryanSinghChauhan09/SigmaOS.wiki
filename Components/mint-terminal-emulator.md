@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Terminal Emulator for SigmaOS inspired by Linux Mint
+Terminal emulator for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal-emulator
 

@@ -8,10 +8,3 @@ File manager component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager
 
-## API surface
-
-- struct `Config`
-- struct `FileManager`
-- enum `ComponentStatus`
-- fn `from_config_file()`
-- fn `new()`

@@ -8,7 +8,3 @@ dinit init system compatibility layer with service management, supervision, and 
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dinit
 
-## API surface
-
-- struct `Dinit`
-- fn `new()`

@@ -1,10 +1,10 @@
 # SigmaOS-omarchy-player
 
-**Engine:** `media_player`  
-**Category:** Creative  
+**Engine:** ` media_player`  
+**Category:** Utilities  
 **Language:** c
 
-Media Player for SigmaOS inspired by Omarchy Linux
+Media player for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-player
 

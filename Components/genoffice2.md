@@ -8,7 +8,3 @@ GenOffice office suite compatibility layer for SigmaOS with document, spreadshee
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice2
 
-## API surface
-
-- struct `Office`
-- fn `new()`

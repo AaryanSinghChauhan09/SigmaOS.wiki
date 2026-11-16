@@ -8,6 +8,3 @@ System V init model
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sysvinit
 
-## API surface
-
-- struct `SysVinit`

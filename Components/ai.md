@@ -8,11 +8,3 @@ AI and machine learning experiments organized as a Rust library. The crate expos
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ai
 
-## API surface
-
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`

@@ -8,13 +8,3 @@ A Rust library for holding and editing branding metadata: distribution name, ver
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-branding
 
-## API surface
-
-- struct `AssetRegistry`
-- struct `Component`
-- enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
-- fn `new()`
-- fn `register()`
-- fn `resolve()`

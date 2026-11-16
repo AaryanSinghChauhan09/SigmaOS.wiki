@@ -8,7 +8,3 @@ GNU Shepherd init system compatibility layer with Guile-based configuration and 
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-shepherd
 
-## API surface
-
-- struct `Shepherd`
-- fn `new()`

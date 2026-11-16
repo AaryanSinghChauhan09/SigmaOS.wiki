@@ -2,9 +2,9 @@
 
 **Engine:** `service_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Service Manager for SigmaOS inspired by Linux Mint
+Service manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-service-manager
 

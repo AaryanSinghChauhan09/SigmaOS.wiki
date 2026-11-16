@@ -2,9 +2,9 @@
 
 **Engine:** `network_manager`  
 **Category:** Network  
-**Language:** c
+**Language:** shell
 
-Network Manager for SigmaOS inspired by Linux Mint
+Network manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-network-manager
 

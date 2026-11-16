@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Window Maximizer for SigmaOS
+Window maximizer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer
 

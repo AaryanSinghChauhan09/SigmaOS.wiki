@@ -8,7 +8,3 @@ Hermes Agent AI agent compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent
 
-## API surface
-
-- struct `AIFramework`
-- fn `new()`

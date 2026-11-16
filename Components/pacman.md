@@ -1,10 +1,10 @@
 # SigmaOS-pacman
 
-**Engine:** `rust`  
+**Engine:** `pkg_manager`  
 **Category:** Package Management  
-**Language:** rust
+**Language:** shell
 
-Package manager implementation for SigmaOS inspired by Arch Linux pacman
+Pacman compatible package tooling with makepkg source checksums and Arch PKGBUILD name/version/release validation
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman
 

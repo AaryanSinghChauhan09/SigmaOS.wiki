@@ -8,11 +8,3 @@ A Rust state model for browser selection and URL handoff. BrowserHandoff tracks 
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff
 
-## API surface
-
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`

@@ -2,9 +2,9 @@
 
 **Engine:** `session_manager`  
 **Category:** System Services  
-**Language:** c
+**Language:** shell
 
-Session Manager for SigmaOS inspired by Linux Mint
+Session manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-session-manager
 

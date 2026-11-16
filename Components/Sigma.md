@@ -7,3 +7,4 @@
 Sigma baseline system substrate bridging Linux Mint and Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/Sigma
+

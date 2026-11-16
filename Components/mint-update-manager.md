@@ -2,9 +2,9 @@
 
 **Engine:** `update_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Update Manager for SigmaOS inspired by Linux Mint
+Update manager component for SigmaOS inspired by Linux Mint Update Manager
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-manager
 

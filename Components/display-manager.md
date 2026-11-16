@@ -8,7 +8,3 @@ Display manager & login greeter launcher
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager
 
-## API surface
-
-- struct `DisplayManagerComponent`
-- fn `new()`

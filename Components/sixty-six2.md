@@ -8,7 +8,3 @@
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sixty-six2
 
-## API surface
-
-- struct `Component`
-- fn `new()`

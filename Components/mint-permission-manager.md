@@ -2,9 +2,9 @@
 
 **Engine:** `permission_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** shell
 
-Permission Manager for SigmaOS inspired by Linux Mint
+Permission manager for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-permission-manager
 

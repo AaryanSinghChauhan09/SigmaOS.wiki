@@ -8,7 +8,3 @@ Xfce desktop environment compatibility layer with session, windows, settings, an
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xfce-desktop2
 
-## API surface
-
-- struct `Component`
-- fn `new()`

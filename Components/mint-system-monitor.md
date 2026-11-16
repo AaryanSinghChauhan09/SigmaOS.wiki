@@ -1,10 +1,10 @@
 # SigmaOS-mint-system-monitor
 
-**Engine:** `system_monitor`  
-**Category:** System Services  
-**Language:** c
+**Engine:** `monitor`  
+**Category:** Utilities  
+**Language:** shell
 
-System Monitor for SigmaOS inspired by Linux Mint
+System monitor for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-monitor
 

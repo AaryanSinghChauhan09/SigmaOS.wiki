@@ -8,11 +8,3 @@ Mint-inspired update policy and backend-reported update lifecycle; no repository
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate
 
-## API surface
-
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
