@@ -1,7 +1,7 @@
 ## Components
 
-* [Sigma](Components/Sigma.md) — System Services
-* [SigmaOS](Components/SigmaOS.md) — Utilities
+* [Sigma](Components/.md) — System Services
+* [SigmaOS](Components/.md) — Utilities
 * [SigmaOS--Dante](Components/-Dante.md) — Developer Tools
 * [SigmaOS-0ad](Components/0ad.md) — Games
 * [SigmaOS-2fa](Components/2fa.md) — User Management
@@ -1363,6 +1363,7 @@
 * [SigmaOS-guide-user](Components/guide-user.md) — Documentation
 * [SigmaOS-haiku-kernel](Components/haiku-kernel.md) — Kernel
 * [SigmaOS-handbrake2](Components/handbrake2.md) — Creative
+* [SigmaOS-hardenedbsd](Components/hardenedbsd.md) — BSD
 * [SigmaOS-hardware](Components/hardware.md) — Developer Tools
 * [SigmaOS-hardware-matrix](Components/hardware-matrix.md) — Networking
 * [SigmaOS-hardware-utility](Components/hardware-utility.md) — Developer Tools
