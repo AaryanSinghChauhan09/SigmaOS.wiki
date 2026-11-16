@@ -1059,6 +1059,7 @@
 * [SigmaOS-display-utility-2](Components/display-utility-2.md) — Desktop/UI
 * [SigmaOS-distro](Components/distro.md) — Developer Tools
 * [SigmaOS-distro-inspirations](Components/distro-inspirations.md) — Utilities
+* [SigmaOS-dma](Components/dma.md) — Kernel
 * [SigmaOS-dnf-compat3](Components/dnf-compat3.md) — Package Management
 * [SigmaOS-doc-developer-guide](Components/doc-developer-guide.md) — Developer Tools
 * [SigmaOS-doc-installation-guide](Components/doc-installation-guide.md) — Documentation
@@ -1482,6 +1483,7 @@
 * [SigmaOS-kpatch](Components/kpatch.md) — Kernel
 * [SigmaOS-krita2](Components/krita2.md) — Creative
 * [SigmaOS-ksysguard](Components/ksysguard.md) — System Utilities
+* [SigmaOS-kwin](Components/kwin.md) — Desktop
 * [SigmaOS-laboratory](Components/laboratory.md) — Developer Tools
 * [SigmaOS-lang](Components/lang.md) — Network
 * [SigmaOS-langchain](Components/langchain.md) — AI Framework
@@ -1851,6 +1853,7 @@
 * [SigmaOS-mm](Components/mm.md) — System Services
 * [SigmaOS-mobile](Components/mobile.md) — Developer Tools
 * [SigmaOS-module](Components/module.md) — Developer Tools
+* [SigmaOS-module-loader](Components/module-loader.md) — Kernel
 * [SigmaOS-module-manager](Components/module-manager.md) — System Services
 * [SigmaOS-module-manager2](Components/module-manager2.md) — System
 * [SigmaOS-monitor](Components/monitor.md) — System Services
@@ -2240,6 +2243,7 @@
 * [SigmaOS-quickshell](Components/quickshell.md) — Developer Tools
 * [SigmaOS-racing](Components/racing.md) — Developer Tools
 * [SigmaOS-radio-stream](Components/radio-stream.md) — Network
+* [SigmaOS-rcu](Components/rcu.md) — Kernel
 * [SigmaOS-rdbms](Components/rdbms.md) — Database
 * [SigmaOS-rdbms-dbearer](Components/rdbms-dbearer.md) — Databases
 * [SigmaOS-react-native2](Components/react-native2.md) — Application Framework
@@ -2807,6 +2811,7 @@
 * [SigmaOS-xapp](Components/xapp.md) — Developer Tools
 * [SigmaOS-xapp-python](Components/xapp-python.md) — Developer Tools
 * [SigmaOS-xapp-thumbnailers](Components/xapp-thumbnailers.md) — Developer Tools
+* [SigmaOS-xdp](Components/xdp.md) — Networking
 * [SigmaOS-xfce-desktop2](Components/xfce-desktop2.md) — Desktop/UI
 * [SigmaOS-xhci](Components/xhci.md) — Device Drivers
 * [SigmaOS-xnu-kernel](Components/xnu-kernel.md) — Kernel

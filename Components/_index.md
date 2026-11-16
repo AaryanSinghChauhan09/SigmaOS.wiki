@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2830
+Total components: 2835
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -1061,6 +1061,7 @@ Total components: 2830
 - [SigmaOS-display-utility-2](Components/display-utility-2.md) — Desktop/UI (`greeter`)
 - [SigmaOS-distro](Components/distro.md) — Developer Tools (`common_lib`)
 - [SigmaOS-distro-inspirations](Components/distro-inspirations.md) — Utilities (`iso_builder`)
+- [SigmaOS-dma](Components/dma.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-dnf-compat3](Components/dnf-compat3.md) — Package Management (`Rust`)
 - [SigmaOS-doc-developer-guide](Components/doc-developer-guide.md) — Developer Tools (`dev_tools`)
 - [SigmaOS-doc-installation-guide](Components/doc-installation-guide.md) — Documentation (`docs_site`)
@@ -1484,6 +1485,7 @@ Total components: 2830
 - [SigmaOS-kpatch](Components/kpatch.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-krita2](Components/krita2.md) — Creative (`Rust`)
 - [SigmaOS-ksysguard](Components/ksysguard.md) — System Utilities (`system_monitor`)
+- [SigmaOS-kwin](Components/kwin.md) — Desktop (`desktop`)
 - [SigmaOS-laboratory](Components/laboratory.md) — Developer Tools (`common_lib`)
 - [SigmaOS-lang](Components/lang.md) — Network (`lan_share`)
 - [SigmaOS-langchain](Components/langchain.md) — AI Framework (`Rust`)
@@ -1853,6 +1855,7 @@ Total components: 2830
 - [SigmaOS-mm](Components/mm.md) — System Services (`system_core`)
 - [SigmaOS-mobile](Components/mobile.md) — Developer Tools (`common_lib`)
 - [SigmaOS-module](Components/module.md) — Developer Tools (`common_lib`)
+- [SigmaOS-module-loader](Components/module-loader.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-module-manager](Components/module-manager.md) — System Services (`sysadmin`)
 - [SigmaOS-module-manager2](Components/module-manager2.md) — System (`Rust`)
 - [SigmaOS-monitor](Components/monitor.md) — System Services (`monitoring`)
@@ -2242,6 +2245,7 @@ Total components: 2830
 - [SigmaOS-quickshell](Components/quickshell.md) — Developer Tools (`quickshell`)
 - [SigmaOS-racing](Components/racing.md) — Developer Tools (`common_lib`)
 - [SigmaOS-radio-stream](Components/radio-stream.md) — Network (`stream_player`)
+- [SigmaOS-rcu](Components/rcu.md) — Kernel (`kernel_subsystem`)
 - [SigmaOS-rdbms](Components/rdbms.md) — Database (`Rust`)
 - [SigmaOS-rdbms-dbearer](Components/rdbms-dbearer.md) — Databases (`database`)
 - [SigmaOS-react-native2](Components/react-native2.md) — Application Framework (`Rust`)
@@ -2809,6 +2813,7 @@ Total components: 2830
 - [SigmaOS-xapp](Components/xapp.md) — Developer Tools (`xapp_lib`)
 - [SigmaOS-xapp-python](Components/xapp-python.md) — Developer Tools (`xapp_lib`)
 - [SigmaOS-xapp-thumbnailers](Components/xapp-thumbnailers.md) — Developer Tools (`xapp_lib`)
+- [SigmaOS-xdp](Components/xdp.md) — Networking (`network`)
 - [SigmaOS-xfce-desktop2](Components/xfce-desktop2.md) — Desktop/UI (`Rust`)
 - [SigmaOS-xhci](Components/xhci.md) — Device Drivers (`hardware_driver`)
 - [SigmaOS-xnu-kernel](Components/xnu-kernel.md) — Kernel (`Rust`)
