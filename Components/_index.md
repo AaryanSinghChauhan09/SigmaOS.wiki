@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2827
+Total components: 2830
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -1869,6 +1869,7 @@ Total components: 2827
 - [SigmaOS-neoasknot](Components/neoasknot.md) — Unclassified (`unknown`)
 - [SigmaOS-nerdctl](Components/nerdctl.md) — Virtualization (`container_runtime`)
 - [SigmaOS-netbsd-kernel](Components/netbsd-kernel.md) — Kernel (`Rust`)
+- [SigmaOS-netfilter](Components/netfilter.md) — Networking (`network`)
 - [SigmaOS-netlink](Components/netlink.md) — Networking (`network`)
 - [SigmaOS-netstack](Components/netstack.md) — Networking (`rust`)
 - [SigmaOS-network](Components/network.md) — Network (`net_core`)
@@ -2168,6 +2169,7 @@ Total components: 2827
 - [SigmaOS-partitioning](Components/partitioning.md) — Filesystems (`filesystem`)
 - [SigmaOS-pattern-generator](Components/pattern-generator.md) — Developer Tools (`common_lib`)
 - [SigmaOS-pci](Components/pci.md) — Device Drivers (`hardware_driver`)
+- [SigmaOS-pcie](Components/pcie.md) — Device Drivers (`hardware_driver`)
 - [SigmaOS-pcre](Components/pcre.md) — Library (`Rust`)
 - [SigmaOS-pdf](Components/pdf.md) — Developer Tools (`common_lib`)
 - [SigmaOS-penetration-testing](Components/penetration-testing.md) — Developer Tools (`common_lib`)
@@ -2808,6 +2810,7 @@ Total components: 2827
 - [SigmaOS-xapp-python](Components/xapp-python.md) — Developer Tools (`xapp_lib`)
 - [SigmaOS-xapp-thumbnailers](Components/xapp-thumbnailers.md) — Developer Tools (`xapp_lib`)
 - [SigmaOS-xfce-desktop2](Components/xfce-desktop2.md) — Desktop/UI (`Rust`)
+- [SigmaOS-xhci](Components/xhci.md) — Device Drivers (`hardware_driver`)
 - [SigmaOS-xnu-kernel](Components/xnu-kernel.md) — Kernel (`Rust`)
 - [SigmaOS-xorg-server](Components/xorg-server.md) — Drivers & Hardware (`graphics`)
 - [SigmaOS-xreader](Components/xreader.md) — Creative (`xreader`)

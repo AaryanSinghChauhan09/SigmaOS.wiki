@@ -1867,6 +1867,7 @@
 * [SigmaOS-neoasknot](Components/neoasknot.md) — Unclassified
 * [SigmaOS-nerdctl](Components/nerdctl.md) — Virtualization
 * [SigmaOS-netbsd-kernel](Components/netbsd-kernel.md) — Kernel
+* [SigmaOS-netfilter](Components/netfilter.md) — Networking
 * [SigmaOS-netlink](Components/netlink.md) — Networking
 * [SigmaOS-netstack](Components/netstack.md) — Networking
 * [SigmaOS-network](Components/network.md) — Network
@@ -2166,6 +2167,7 @@
 * [SigmaOS-partitioning](Components/partitioning.md) — Filesystems
 * [SigmaOS-pattern-generator](Components/pattern-generator.md) — Developer Tools
 * [SigmaOS-pci](Components/pci.md) — Device Drivers
+* [SigmaOS-pcie](Components/pcie.md) — Device Drivers
 * [SigmaOS-pcre](Components/pcre.md) — Library
 * [SigmaOS-pdf](Components/pdf.md) — Developer Tools
 * [SigmaOS-penetration-testing](Components/penetration-testing.md) — Developer Tools
@@ -2806,6 +2808,7 @@
 * [SigmaOS-xapp-python](Components/xapp-python.md) — Developer Tools
 * [SigmaOS-xapp-thumbnailers](Components/xapp-thumbnailers.md) — Developer Tools
 * [SigmaOS-xfce-desktop2](Components/xfce-desktop2.md) — Desktop/UI
+* [SigmaOS-xhci](Components/xhci.md) — Device Drivers
 * [SigmaOS-xnu-kernel](Components/xnu-kernel.md) — Kernel
 * [SigmaOS-xorg-server](Components/xorg-server.md) — Drivers & Hardware
 * [SigmaOS-xreader](Components/xreader.md) — Creative
