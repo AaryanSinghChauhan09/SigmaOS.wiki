@@ -7,3 +7,4 @@
 Icon theme pack (mint-x/y/l)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-icon
+

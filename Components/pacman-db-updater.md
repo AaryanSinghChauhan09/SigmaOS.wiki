@@ -7,3 +7,4 @@
 Pacman database updater for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater
+

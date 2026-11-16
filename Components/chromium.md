@@ -7,3 +7,4 @@
 Optimized Chromium browser profile with hardware acceleration and privacy sandboxing
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-chromium
+

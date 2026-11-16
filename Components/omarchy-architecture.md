@@ -7,3 +7,4 @@
 Omarchy Linux architecture inspired component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-architecture
+

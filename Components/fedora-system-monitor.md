@@ -7,3 +7,4 @@
 System Monitor for SigmaOS inspired by Fedora Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fedora-system-monitor
+

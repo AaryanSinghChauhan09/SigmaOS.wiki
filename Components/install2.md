@@ -7,3 +7,8 @@
 Alternate installer (ubiquity-style)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-install2
+
+## API surface
+
+- struct `Config`
+- fn `init()`

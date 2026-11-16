@@ -7,3 +7,4 @@
 Mirrors maintenance tool for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-mirrors-maintenance
+

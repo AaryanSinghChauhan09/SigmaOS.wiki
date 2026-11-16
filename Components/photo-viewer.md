@@ -7,3 +7,4 @@
 Image viewer with fullscreen & EXIF
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-photo-viewer
+

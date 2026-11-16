@@ -7,3 +7,4 @@
 Search Index for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-search-index
+

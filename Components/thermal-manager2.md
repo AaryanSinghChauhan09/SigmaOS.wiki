@@ -7,3 +7,8 @@
 Thermal Manager thermal manager compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager2
+
+## API surface
+
+- struct `HardwareManager`
+- fn `new()`

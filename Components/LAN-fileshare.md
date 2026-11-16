@@ -7,3 +7,4 @@
 Warpinator-style LAN send/receive
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-LAN-fileshare
+

@@ -7,3 +7,4 @@
 Process handler for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-process-handler
+

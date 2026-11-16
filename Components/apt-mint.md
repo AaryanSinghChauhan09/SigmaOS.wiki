@@ -7,3 +7,4 @@
 APT integration for Linux Mint repos in SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint
+

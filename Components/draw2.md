@@ -7,3 +7,8 @@
 Vector drawing app
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-draw2
+
+## API surface
+
+- struct `Config`
+- fn `init()`

@@ -7,3 +7,4 @@
 Desktop Config Importer for SigmaOS inspired by Arch Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-desktop-config-importer
+

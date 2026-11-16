@@ -7,3 +7,4 @@
 Mint-Y GTK theme
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-y
+

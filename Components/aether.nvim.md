@@ -7,3 +7,4 @@
 Neovim aether plugin for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aether.nvim
+

@@ -7,3 +7,4 @@
 Desktop-shell theme (Cinnamon-style)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-environment
+

@@ -7,3 +7,8 @@
 Android Emulator emulator compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-emulator2
+
+## API surface
+
+- struct `Emulator`
+- fn `new()`

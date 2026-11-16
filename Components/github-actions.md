@@ -7,3 +7,8 @@
 GitHub Actions component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action
+
+## API surface
+
+- struct `Component`
+- fn `new()`

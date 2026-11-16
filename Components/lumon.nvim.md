@@ -7,3 +7,4 @@
 Lumon Neovim component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lumon.nvim
+

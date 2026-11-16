@@ -7,3 +7,4 @@
 Mint live session component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-live-session
+

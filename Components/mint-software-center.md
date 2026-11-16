@@ -7,3 +7,4 @@
 Software Center for SigmaOS inspired by Linux Mint
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-software-center
+

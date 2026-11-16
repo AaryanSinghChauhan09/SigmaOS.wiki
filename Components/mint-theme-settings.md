@@ -7,3 +7,4 @@
 Mint theme settings port for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-settings
+

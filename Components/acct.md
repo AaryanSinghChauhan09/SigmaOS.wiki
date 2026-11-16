@@ -7,3 +7,25 @@
 This crate is currently an empty no_std library scaffold. It contains no account database, user/group management, or acct command implementation. The existing test module only checks basic Rust arithmetic and does not validate account functionality.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-acct
+
+## API surface
+
+- struct `ProcessRecord`
+- struct `AccountingStatistics`
+- struct `AccountingManager`
+- fn `clean_old_records()`
+- fn `end_process()`
+- fn `export_data()`
+- fn `get_all_processes()`
+- fn `get_process()`
+- fn `get_process_duration()`
+- fn `get_processes_by_command()`
+- fn `get_processes_by_group()`
+- fn `get_processes_by_user()`
+- fn `get_statistics()`
+- fn `get_top_processes_by_cpu()`
+- fn `get_top_processes_by_memory()`
+- fn `import_data()`
+- fn `new()`
+- fn `start_process()`
+- fn `update_process()`

@@ -7,3 +7,4 @@
 NVIDIA prime / offload GPU management
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-NVIDIA
+

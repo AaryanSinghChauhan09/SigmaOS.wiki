@@ -7,3 +7,4 @@
 File manager (nemo-style, tabs, extensions)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system
+

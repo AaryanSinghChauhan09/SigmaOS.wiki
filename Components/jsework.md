@@ -7,3 +7,4 @@
 Jewelry working component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jsework
+

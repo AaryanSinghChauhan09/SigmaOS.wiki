@@ -7,3 +7,4 @@
 Documentation installation guide component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-doc-installation-guide
+

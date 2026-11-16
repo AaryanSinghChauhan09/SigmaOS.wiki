@@ -7,3 +7,4 @@
 Visual identity, logos, themes, screenshots, and product assets
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-brand
+

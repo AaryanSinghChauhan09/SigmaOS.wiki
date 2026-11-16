@@ -7,3 +7,4 @@
 Documentation wiki component for SigmaOS inspired by Arch Wiki
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-documentation-wiki
+

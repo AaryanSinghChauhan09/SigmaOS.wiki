@@ -7,3 +7,12 @@
 Reusable GitHub Actions workflows for SigmaOS repositories
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-github-action
+
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

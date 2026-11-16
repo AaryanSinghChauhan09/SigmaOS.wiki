@@ -7,3 +7,4 @@
 Desktop core component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-core
+

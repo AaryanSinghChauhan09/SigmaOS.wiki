@@ -7,3 +7,4 @@
 Arch Linux icon set for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-icon-set
+

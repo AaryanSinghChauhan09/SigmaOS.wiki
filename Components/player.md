@@ -7,3 +7,4 @@
 Video player (mpv-backed)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-player
+

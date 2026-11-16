@@ -7,3 +7,4 @@
 Arch packages compatibility component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-packages
+

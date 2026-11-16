@@ -7,3 +7,4 @@
 Application APIs 2 component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2
+

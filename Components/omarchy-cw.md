@@ -7,3 +7,4 @@
 Crypto wallet for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-crypto-wallet
+

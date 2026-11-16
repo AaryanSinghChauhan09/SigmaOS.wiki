@@ -7,3 +7,8 @@
 Airbyte data integration compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-airbyte2
+
+## API surface
+
+- struct `DataIntegration`
+- fn `new()`

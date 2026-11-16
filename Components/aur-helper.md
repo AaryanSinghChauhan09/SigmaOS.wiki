@@ -7,3 +7,4 @@
 AUR helper for Arch Linux package management with yay/parcli equivalent functionality
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aur-helper
+

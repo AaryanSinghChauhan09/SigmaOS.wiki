@@ -7,3 +7,11 @@
 SigmaOS archbbs component (Arch Linux inspired)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs
+
+## API surface
+
+- struct `Archbbs`
+- enum `ArchbbsError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

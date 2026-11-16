@@ -7,3 +7,4 @@
 Job scheduler for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-job-scheduler
+

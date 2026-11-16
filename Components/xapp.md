@@ -7,3 +7,4 @@
 XApp shared library (GTK widgets & helpers)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xapp
+

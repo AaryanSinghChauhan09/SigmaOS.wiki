@@ -7,3 +7,8 @@
 ToyBox shell compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-toybox
+
+## API surface
+
+- struct `Shell`
+- fn `new()`

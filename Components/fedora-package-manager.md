@@ -7,3 +7,4 @@
 Package Manager for SigmaOS inspired by Fedora Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fedora-package-manager
+

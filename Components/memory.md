@@ -7,3 +7,10 @@
 Memory component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-memory
+
+## API surface
+
+- struct `FrameAllocator`
+- fn `allocate_frame()`
+- fn `free_frames_count()`
+- fn `new()`

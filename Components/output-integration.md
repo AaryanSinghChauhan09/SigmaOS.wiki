@@ -7,3 +7,4 @@
 Output integration component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-output-integration
+

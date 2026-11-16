@@ -7,3 +7,8 @@
 SSH Server ssh server compatibility layer for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server2
+
+## API surface
+
+- struct `NetworkServer`
+- fn `new()`

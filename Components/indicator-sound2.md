@@ -7,3 +7,8 @@
 Sound indicator alt
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2
+
+## API surface
+
+- struct `Config`
+- fn `init()`

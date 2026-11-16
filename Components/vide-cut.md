@@ -7,3 +7,4 @@
 Video cut component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vide-cut
+

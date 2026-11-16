@@ -7,3 +7,12 @@
 A Rust state model for browser selection and URL handoff. BrowserHandoff tracks a default or custom browser, records deferred URLs when no browser is configured, exposes handoff outcomes, and includes URL-host extraction helpers.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff
+
+## API surface
+
+- struct `Tool`
+- struct `Component`
+- enum `ToolError`
+- fn `name()`
+- fn `new()`
+- fn `run()`

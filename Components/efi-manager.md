@@ -7,3 +7,4 @@
 EFI manager component for SigmaOS inspired by Arch Linux EFI setup
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager
+

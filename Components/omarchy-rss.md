@@ -7,3 +7,4 @@
 RSS Reader for SigmaOS inspired by Omarchy Linux
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-rss
+
