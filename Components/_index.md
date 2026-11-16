@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Total components: 2835
+Total components: 2840
 
 - [Sigma](Components/.md) — System Services (`substrate_core`)
 - [SigmaOS](Components/.md) — Utilities (`os_root`)
@@ -1253,6 +1253,7 @@ Total components: 2835
 - [SigmaOS-fetchmail](Components/fetchmail.md) — System Utilities (`mail_agent`)
 - [SigmaOS-ffmpeg](Components/ffmpeg.md) — Multimedia (`media_player`)
 - [SigmaOS-ffmpeg2](Components/ffmpeg2.md) — Creative (`Rust`)
+- [SigmaOS-fhs](Components/fhs.md) — Filesystem (`filesystem`)
 - [SigmaOS-file-associations](Components/file-associations.md) — Desktop (`desktop_config`)
 - [SigmaOS-file-compressor](Components/file-compressor.md) — Developer Tools (`common_lib`)
 - [SigmaOS-file-decompressor](Components/file-decompressor.md) — Developer Tools (`common_lib`)
@@ -1895,6 +1896,7 @@ Total components: 2835
 - [SigmaOS-network-utility](Components/network-utility.md) — Network (`net_core`)
 - [SigmaOS-network-utility-2](Components/network-utility-2.md) — Network (`net_core`)
 - [SigmaOS-networking](Components/networking.md) — Network (`net_core`)
+- [SigmaOS-newgrp](Components/newgrp.md) — System Utilities (`cli`)
 - [SigmaOS-nightlight](Components/nightlight.md) — Desktop/UI (`nightlight`)
 - [SigmaOS-nmap2](Components/nmap2.md) — Data Tools (`Rust`)
 - [SigmaOS-nodejs-binary](Components/nodejs-binary.md) — Developer Tools (`unknown`)
@@ -2141,6 +2143,7 @@ Total components: 2835
 - [SigmaOS-output-utility](Components/output-utility.md) — Developer Tools (`common_lib`)
 - [SigmaOS-output-utility-2](Components/output-utility-2.md) — Developer Tools (`common_lib`)
 - [SigmaOS-package](Components/package.md) — Package Management (`sources_manager`)
+- [SigmaOS-package-db](Components/package-db.md) — Package Management (`package_manager`)
 - [SigmaOS-package-manager](Components/package-manager.md) — Package Management (`sources_manager`)
 - [SigmaOS-package-manager2](Components/package-manager2.md) — System (`Rust`)
 - [SigmaOS-package-signing](Components/package-signing.md) — Package Management (`package_manager`)
@@ -2290,6 +2293,7 @@ Total components: 2835
 - [SigmaOS-runit](Components/runit.md) — Init System (`Rust`)
 - [SigmaOS-runlevel](Components/runlevel.md) — System (`common_lib`)
 - [SigmaOS-runtime](Components/runtime.md) — Developer Tools (`common_lib`)
+- [SigmaOS-runuser](Components/runuser.md) — System Utilities (`cli`)
 - [SigmaOS-s6](Components/s6.md) — Init System (`Rust`)
 - [SigmaOS-safari-browser](Components/safari-browser.md) — Browser (`Rust`)
 - [SigmaOS-sandcrawler](Components/sandcrawler.md) — Unclassified (`unknown`)
@@ -2350,6 +2354,7 @@ Total components: 2835
 - [SigmaOS-sigma-power](Components/sigma-power.md) — System Services (`sigmaos_component`)
 - [SigmaOS-sigma-system](Components/sigma-system.md) — System Services (`sigmaos_component`)
 - [SigmaOS-sign](Components/sign.md) — Utilities (`signer`)
+- [SigmaOS-signature-verification](Components/signature-verification.md) — Security (`security`)
 - [SigmaOS-signed](Components/signed.md) — Developer Tools (`common_lib`)
 - [SigmaOS-signstar](Components/signstar.md) — Unclassified (`unknown`)
 - [SigmaOS-simple-scan](Components/simple-scan.md) — Drivers & Hardware (`scanner`)

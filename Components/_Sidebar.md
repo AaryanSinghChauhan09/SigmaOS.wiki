@@ -1251,6 +1251,7 @@
 * [SigmaOS-fetchmail](Components/fetchmail.md) — System Utilities
 * [SigmaOS-ffmpeg](Components/ffmpeg.md) — Multimedia
 * [SigmaOS-ffmpeg2](Components/ffmpeg2.md) — Creative
+* [SigmaOS-fhs](Components/fhs.md) — Filesystem
 * [SigmaOS-file-associations](Components/file-associations.md) — Desktop
 * [SigmaOS-file-compressor](Components/file-compressor.md) — Developer Tools
 * [SigmaOS-file-decompressor](Components/file-decompressor.md) — Developer Tools
@@ -1893,6 +1894,7 @@
 * [SigmaOS-network-utility](Components/network-utility.md) — Network
 * [SigmaOS-network-utility-2](Components/network-utility-2.md) — Network
 * [SigmaOS-networking](Components/networking.md) — Network
+* [SigmaOS-newgrp](Components/newgrp.md) — System Utilities
 * [SigmaOS-nightlight](Components/nightlight.md) — Desktop/UI
 * [SigmaOS-nmap2](Components/nmap2.md) — Data Tools
 * [SigmaOS-nodejs-binary](Components/nodejs-binary.md) — Developer Tools
@@ -2139,6 +2141,7 @@
 * [SigmaOS-output-utility](Components/output-utility.md) — Developer Tools
 * [SigmaOS-output-utility-2](Components/output-utility-2.md) — Developer Tools
 * [SigmaOS-package](Components/package.md) — Package Management
+* [SigmaOS-package-db](Components/package-db.md) — Package Management
 * [SigmaOS-package-manager](Components/package-manager.md) — Package Management
 * [SigmaOS-package-manager2](Components/package-manager2.md) — System
 * [SigmaOS-package-signing](Components/package-signing.md) — Package Management
@@ -2288,6 +2291,7 @@
 * [SigmaOS-runit](Components/runit.md) — Init System
 * [SigmaOS-runlevel](Components/runlevel.md) — System
 * [SigmaOS-runtime](Components/runtime.md) — Developer Tools
+* [SigmaOS-runuser](Components/runuser.md) — System Utilities
 * [SigmaOS-s6](Components/s6.md) — Init System
 * [SigmaOS-safari-browser](Components/safari-browser.md) — Browser
 * [SigmaOS-sandcrawler](Components/sandcrawler.md) — Unclassified
@@ -2348,6 +2352,7 @@
 * [SigmaOS-sigma-power](Components/sigma-power.md) — System Services
 * [SigmaOS-sigma-system](Components/sigma-system.md) — System Services
 * [SigmaOS-sign](Components/sign.md) — Utilities
+* [SigmaOS-signature-verification](Components/signature-verification.md) — Security
 * [SigmaOS-signed](Components/signed.md) — Developer Tools
 * [SigmaOS-signstar](Components/signstar.md) — Unclassified
 * [SigmaOS-simple-scan](Components/simple-scan.md) — Drivers & Hardware
