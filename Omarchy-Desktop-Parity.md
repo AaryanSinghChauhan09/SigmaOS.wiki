@@ -34,8 +34,9 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 | `SigmaOS-omarchy-network` | **Real** — nmcli-style manager + CLI (devices, wifi scan, connect/disconnect, profiles+autoconnect). 9 tests |
 | `SigmaOS-omarchy-theme` | **Real** — Wallust-style engine + CLI (Color model, 5 presets, palette→CSS/hyprland/ANSI, cycle). 7 tests |
 | `SigmaOS-omarchy-power` | **Real** — logind/wlogout-style manager + CLI (actions+confirm, inhibit locks, battery, idle). 7 tests |
+| `SigmaOS-omarchy-installer` | **Real** — Omarchy-style install engine + CLI (disk select, btrfs plan, 10-step machine). 5 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~182 tools | Scaffold → in conversion |
+| Remaining ~181 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
