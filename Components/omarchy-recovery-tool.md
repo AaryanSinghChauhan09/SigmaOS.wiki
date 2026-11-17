@@ -2,7 +2,7 @@
 
 **Engine:** `recovery`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Recovery Tool for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,36 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-recovery-too
 
 ## API surface
 
-- struct `Tool`
-- struct `Event`
+- struct `Step`
+- struct `ConfigSnapshot`
+- struct `HostBackend`
+- struct `MemBackend`
 - struct `OmarchyRecoveryTool`
-- enum `OmarchyRecoveryToolError`
-- fn `add_event()`
-- fn `add_tool()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_tool()`
+- enum `Profile`
+- enum `StepStatus`
+- enum `RecoveryError`
+- trait `RecoveryBackend`
+- fn `as_str()`
+- fn `parse()`
+- fn `capabilities()`
 - fn `new()`
-- fn `tool_count()`
+- fn `put()`
+- fn `get()`
+- fn `set_profile()`
+- fn `profile()`
+- fn `add_step()`
+- fn `step()`
+- fn `steps()`
+- fn `mark_step()`
+- fn `checklist()`
+- fn `progress()`
+- fn `snapshot()`
+- fn `restore()`
+- fn `restore_all()`
+- fn `snapshots()`
+- fn `enter_recovery()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
+- fn `default_store()`
