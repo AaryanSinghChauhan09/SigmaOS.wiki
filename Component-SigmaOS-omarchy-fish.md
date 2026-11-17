@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy fish component for SigmaOS |
+| `description` | Fish shell integration manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-fish |
 | `engine` | shell_config |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log Rotator for SigmaOS inspired by Omarchy Linux |
+| `description` | Log rotation engine (size/time policies, generations) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-log-rotator |
 | `engine` | log_rotator |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

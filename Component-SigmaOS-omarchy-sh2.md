@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Signal handler for SigmaOS inspired by Omarchy Linux |
+| `description` | POSIX signal handler framework |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-signal-handler |
 | `engine` | signal_handler |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

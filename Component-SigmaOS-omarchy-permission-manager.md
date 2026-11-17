@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Permission Manager for SigmaOS inspired by Omarchy Linux |
+| `description` | File permission policy engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-permission-manager |
 | `engine` | permission_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

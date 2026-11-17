@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System Optimizer for SigmaOS inspired by Omarchy Linux |
+| `description` | sysctl tuning profile manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-system-optimizer |
 | `engine` | system_optimizer |
 | `category` | System Services |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

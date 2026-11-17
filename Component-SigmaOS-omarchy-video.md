@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Video manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Video library manager (collections, watch progress) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-video |
 | `engine` | video_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

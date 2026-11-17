@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ISO Builder for SigmaOS inspired by Omarchy Linux |
+| `description` | Bootable ISO builder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-iso-builder |
 | `engine` | iso_builder |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

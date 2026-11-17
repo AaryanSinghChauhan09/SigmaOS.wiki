@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Date and time manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Date and time manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-dt |
 | `engine` | date_time |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

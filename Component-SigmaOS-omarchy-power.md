@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Power management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-power |
 | `engine` | power_manager |
 | `category` | System Services |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

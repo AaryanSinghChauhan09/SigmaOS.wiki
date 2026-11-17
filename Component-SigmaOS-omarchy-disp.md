@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Display/output manager (DRM connectors, modes, brightness) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-display-manager |
 | `engine` | display_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

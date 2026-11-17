@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security auditor for SigmaOS inspired by Omarchy Linux |
+| `description` | Security auditor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-security-auditor |
 | `engine` | security_auditor |
 | `category` | Security |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

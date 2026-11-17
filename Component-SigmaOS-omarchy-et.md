@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Encryption tool for SigmaOS inspired by Omarchy Linux |
+| `description` | Encryption tool (file encrypt/decrypt/sign via openssl/gpg) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-encryption-tool |
 | `engine` | encryption_tool |
 | `category` | Developer Tools |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

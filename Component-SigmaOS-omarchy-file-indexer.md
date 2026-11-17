@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File Indexer for SigmaOS inspired by Omarchy Linux |
+| `description` | File indexing and search |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-file-indexer |
 | `engine` | file_indexer |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

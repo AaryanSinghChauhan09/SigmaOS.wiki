@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log Viewer for SigmaOS inspired by Omarchy Linux |
+| `description` | Structured log parser, filter, and viewer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-log-viewer |
 | `engine` | log_viewer |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

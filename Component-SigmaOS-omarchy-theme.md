@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme for SigmaOS inspired by Omarchy Linux |
+| `description` | Theme manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-theme |
 | `engine` | theme_manager |
 | `category` | Desktop/UI |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Load Balancer for SigmaOS inspired by Omarchy Linux |
+| `description` | Backend pool load balancer with health checks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-load-balancer |
 | `engine` | load_balancer |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

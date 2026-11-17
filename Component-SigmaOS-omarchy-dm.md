@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Device manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Device manager (sysfs device tree, drivers, uaccess) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-device-manager |
 | `engine` | device_manager |
 | `category` | Developer Tools |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Bluetooth device manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-bluetooth |
 | `engine` | bluetooth_manager |
 | `category` | Drivers & Hardware |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wallpaper setter for SigmaOS inspired by Omarchy Linux |
+| `description` | Wallpaper manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-wallpaper |
 | `engine` | wallpaper |
 | `category` | Desktop/UI |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

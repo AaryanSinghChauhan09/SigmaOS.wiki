@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Recovery Tool for SigmaOS inspired by Omarchy Linux |
+| `description` | Recovery profiles and diagnostics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-recovery-tool |
 | `engine` | recovery |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

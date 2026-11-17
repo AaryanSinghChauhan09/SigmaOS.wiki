@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service Manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Service lifecycle manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-service-manager |
 | `engine` | service_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

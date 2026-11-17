@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Icon Packer for SigmaOS inspired by Omarchy Linux |
+| `description` | Icon theme packer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-icon-packer |
 | `engine` | icon_packer |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
