@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package signing infrastructure: Ed25519 signatures, GPG keys, repo metadata signing |
+| `description` | Package signature generation and verification with key management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing |
 | `engine` | package_manager |
 | `category` | Package Management |
