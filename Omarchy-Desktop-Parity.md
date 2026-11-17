@@ -37,8 +37,9 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 | `SigmaOS-omarchy-installer` | **Real** — Omarchy-style install engine + CLI (disk select, btrfs plan, 10-step machine). 5 tests |
 | `SigmaOS-omarchy-wallpaper` | **Real** — wallpaper manager + CLI (registry, per-output, cycle/random, wallpaper→theme hint). 5 tests |
 | `SigmaOS-omarchy-launcher` | **Real** — rofi/walker-style launcher + CLI (.desktop parser, fuzzy search, recents/favorites; scans real /usr/share/applications). 7 tests |
+| `SigmaOS-omarchy-update` | **Real** — Omarchy updater + CLI (channels, pkg/migration/fw kinds, snapshot+rollback, reboot detect). 6 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~179 tools | Scaffold → in conversion |
+| Remaining ~178 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
