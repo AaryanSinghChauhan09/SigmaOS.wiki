@@ -30,8 +30,10 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 |---|---|
 | `SigmaOS-omarchy` (canonical) | Real — `doctor` health checks + first-boot setup wizard (~673 LOC) |
 | `SigmaOS-omarchy-audio` | **Real** — PipeWire-style manager + CLI (volume/mute/default/cycle). 8 tests |
+| `SigmaOS-omarchy-bluetooth` | **Real** — bluetoothctl-style manager + CLI (adapter power, pair/bond/connect/trust state machine). 8 tests |
+| `SigmaOS-omarchy-network` | **Real** — nmcli-style manager + CLI (devices, wifi scan, connect/disconnect, profiles+autoconnect). 9 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~185 tools | Scaffold → in conversion |
+| Remaining ~184 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
