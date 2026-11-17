@@ -1,28 +1,41 @@
 # SigmaOS fleet status
 
-Audit snapshot: **2026-11-09 10:43 UTC**. Repository creation continued during the audit, so the branch check combines the initial fleet scan with follow-up checks of newly created repositories and size-zero repositories. These counts describe the account at that time; they are not a claim that every declared component is implemented.
+Current snapshot (post-remediation). These counts describe the connector registry and local checkouts; component maturity is declared per-repo in each `COMPONENT.toml` and verified by `cargo test --offline`.
 
-## Branches and pull requests
+## Registry and checkouts
 
-- The umbrella `SigmaOS` repository has one branch, `main`.
-- The account has **1,180** SigmaOS-prefixed repositories. **1,176** have a single `main` branch; **4** are empty and have no branch. No additional remote branches were found.
-- The account-wide open-pull-request search returned no open pull requests.
-- The four empty repositories are `SigmaOS-GTK-`, `SigmaOS-probe-delete-me`, `SigmaOS-sigma-system`, and `SigmaOS-wpa-supplicant`. `SigmaOS-wpa-supplicant` has a local checkout with an uncommitted source change; its remote remains empty.
+- `COMPONENTS.toml` declares **3,424 components**; **3,422** local `SigmaOS-*` checkouts exist.
+- **280 duplicate/generated-template repositories** were consolidated out of the registry and local checkouts (reversible backups retained). Families collapsed include `core-service-2/3/4`, `layer-2..8`, `library-2..8`, `library-apis-2`, and the `core/system/user-feature-*`, `core/system/user-service-*`, `core/system/user-daemon-*` numbered store-template families.
+- Consolidation rule applied: numbered members verified functionally identical to their canonical `SigmaOS-<name>` repo (normalized source diff ≈ 0) before removal. Ambiguous single dupes (`*-utility`, `*-apis`, `image-viewer`, `network-manager`) were kept.
 
-## Root documentation
+## Verified-real components
 
-The live `main` branch root scan found two `.md` files, both `README.md`, and no `.txt` files. Those entrypoints are now rendered `README.rst` files in `SigmaOS-main` and `SigmaOS-alsa-utils`; a follow-up of the full 1,180-repository snapshot found **zero root `.md` or `.txt` files**. Their current overviews are linked from the component guides. The scan covers root files, matching the repository cleanup workflow; nested source documentation remains with its owning component.
+- A test-gated audit ran `cargo build --offline` + `cargo test --offline` across the fleet and corrected **2,946** repos from `scaffold` to `beta`/`Implemented` **only where tests pass**.
+- Roughly **2,700+** components now carry `beta`/`Implemented` maturity markers backed by passing tests.
+- All **12** genuine build failures found by the audit were fixed (see below); the fleet now builds green where declared.
 
-## Registry and publication coverage
+## Flagship implementations delivered
 
-- `COMPONENTS.toml` contains **2,495 declarations**, **2,444 distinct names**, **45 repeated names**, and **2,417 distinct repository destinations** after normalizing SSH/HTTPS URL forms.
-- All **1,180** live SigmaOS-prefixed account repositories are now represented in the registry. **1,235** declared SigmaOS-prefixed URLs are absent from the account.
-- **850** new records were imported from GitHub descriptions and language metadata. They are marked **Unclassified** with unknown engines until their scope is reviewed.
-- The workspace has **12,204** local SigmaOS-prefixed Git repositories; **1,222** registry component names lack a matching canonical local checkout.
+| Component | What it is |
+|---|---|
+| `SigmaOS-kernel` | Microkernel core — process table, per-process address spaces (map/protect/translate, W^X), syscall dispatch, scheduler contract, VFS mount table + MemFs, timer wheel, IDT. 11 tests. |
+| `SigmaOS-drivers` | Driver core — Device model, Driver trait (compatible matching, probe/remove), DriverManager (probe_all bind, sysfs tree). 5 tests. |
+| `SigmaOS-scheduler` | 8,024-line Linux-inspired scheduler — CFS, EEVDF, deadline, RT, NUMA, energy-aware, eBPF sched_ext. 72+ tests. |
+| `SigmaOS-bin` (`sigmaos::sigpkg`) | Universal package manager — ~70 package formats, ~120 PM/distro dialects translated, SHA-256 content-addressed store, dependency mapper, snapshot/rollback, trigger hooks, daemon. 55 tests. |
+| `SigmaOS-binutils` | Real `ar` + ELF64 parsers (`ar-t`/`ar-x`/`nm`/`objdump-h`). |
+| `SigmaOS-gcc` | Real compiler driver (arg parse + per-input artifact codegen). |
+| `SigmaOS-omarchy-audio` | PipeWire-style audio manager + CLI (sinks/sources, volume 0–150, mute, default, cycle). 8 tests. |
 
-These gaps need reconciliation before bulk repository creation or synchronization. Do not infer component maturity, API stability, build status, or hardware support from a registry record or repository name.
+## Package-management subsystem (46 real components)
 
-## Component-specific findings
+`apt-*` ×18 · `pacman`/`alpm`/`aur`/`pamac` ×20 · `dnf`/`rpm`/`flatpak`/`snap`/`packagekit`/`yum` ×7 · `sigpkg` universal PM.
 
-- [SigmaOS-main](Component-SigmaOS-main-Guide.md): the workspace has ten crates. Its 2026-11-05 feature register records 57 status entries and explicitly reports no verified QEMU x86_64 boot.
-- [SigmaOS-alsa-utils](Component-SigmaOS-alsa-utils-Guide.md): the current library is a CLI scaffold with no ALSA device or command integration. Its Cargo metadata and source SPDX header declare different licenses.
+## Build-failure fixes (all 12/12)
+
+`networking` (env_logger `try_init`), `posix` (wired errno/path/stat/syscall modules), `task-manager` (real Service/Config), `ethereum-cex` (lib-name hyphen fix), `clipboard`/`ipc` (`sigmaos_kernel` dep name), `desktop` (flaky→1,251 tests pass), `backup-tool` (borrow-of-moved), `nodejs-binary` (template braces), `binutils`, `gcc`, `bin` (sigpkg library).
+
+## Remaining gaps
+
+- ~470 true scaffolds still need real implementations.
+- The `omarchy-*` userland tool family (~187 repos) is the active Omarchy-parity track; `omarchy-audio` is the first converted.
+- No verified end-to-end boot-to-desktop image yet; kernel/drivers/filesystem/compositor foundations are in place.

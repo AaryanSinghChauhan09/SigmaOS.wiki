@@ -1,33 +1,48 @@
-# Omarchy Desktop Parity Guide
+# Omarchy Desktop Parity — Status
 
-SigmaOS achieves complete parity with Omarchy Linux aesthetic styling, Wayland compositor workflow, dynamic color harmony, and terminal experience.
+Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linux — an Arch-based, Hyprland/Wayland desktop with a curated CLI toolset and opinionated dotfiles.
 
-## Subsystems
+> **Status: in progress.** The config/dotfile layer below is real and deployed by scripts, but the underlying OS components are being implemented incrementally. Do not read "parity" as "bootable Omarchy clone" — see [Fleet-Status](Fleet-Status.md) for verified component maturity.
 
-1. **Hyprland Compositor:**
-   - Window tiling rules, active border gradients, blur shaders, and workspace dispatchers located at `config/omarchy/hyprland/hyprland.conf`.
-   - Hypridle listener daemon with DPMS power saving and screen blanking at `config/omarchy/hyprland/hypridle.conf`.
-   - Hyprlock secure session locker with avatar, blur, and pam integration at `config/omarchy/hyprland/hyprlock.conf`.
+## What exists today
 
-2. **Waybar Status Bar:**
-   - Floating glassmorphic top status bar with Wallust CSS variable imports at `config/omarchy/waybar/config.jsonc` and `style.css`.
-   - Modules: Workspaces, Window title, CPU, Memory, Disk, Temperature, Pulseaudio volume, Network, Clock, and Power.
+### Compositor & session stack (code present, tests passing where noted)
+- `SigmaOS-compositor` (~2,484 LOC) — Hyprland-equivalent Wayland compositor foundation.
+- `SigmaOS-display-manager`, `SigmaOS-session-manager`, `SigmaOS-plymouth` — session/boot UX.
+- `SigmaOS-systemd` (~1,096 LOC), `SigmaOS-init` — init/service management.
+- `SigmaOS-kernel` — microkernel core (process table, address spaces, syscalls, VFS, timer). *Newly implemented.*
+- `SigmaOS-filesystem` (~29k LOC) — full VFS/dentry/inode/mount.
+- `SigmaOS-drivers` — device/driver manager. *Newly implemented.*
+- `SigmaOS-networking`, `SigmaOS-scheduler` (8k LOC) — network + Linux-inspired scheduler.
 
-3. **Wallust Dynamic Color Harmonizer:**
-   - 16-color ANSI dynamic palette extraction and theme preset engine at `config/omarchy/wallust/wallust.toml`.
-   - Presets: Catppuccin Mocha, Tokyo Night, Nordic Frost, Gruvbox Dark, Cyber Slate.
-   - Live theme orchestrator: `config/omarchy/scripts/apply_theme.py`.
+### Omarchy dotfiles & theming (config layer — real files)
+- Hyprland: `config/omarchy/hyprland/hyprland.conf`, `hypridle.conf`, `hyprlock.conf`.
+- Waybar: `config/omarchy/waybar/config.jsonc` + `style.css` (glassmorphic top bar).
+- Wallust dynamic color harmonizer: `config/omarchy/wallust/wallust.toml` + `scripts/apply_theme.py`.
+- Terminals: foot / alacritty / kitty configs; starship prompt; Neovim `init.lua`.
+- Launcher/notifications: rofi theme, mako + dunst, wlogout power menu.
+- Deploy: `scripts/setup_omarchy_dotfiles.sh`; `omarchy-shell` CLI for themes/keybinds/reloads.
 
-4. **Terminal Suite & Modern Editor:**
-   - Foot (`config/omarchy/foot/foot.ini`), Alacritty (`config/omarchy/alacritty/alacritty.toml`), and Kitty (`config/omarchy/kitty/kitty.conf`).
-   - Starship prompt (`config/omarchy/starship/starship.toml`).
-   - Neovim configuration (`config/omarchy/nvim/init.lua`) with LSP, diagnostic keybinds, and clipboard bridges.
+### Omarchy userland tools (`omarchy-*` component repos)
+~187 `SigmaOS-omarchy-*` repos exist as the curated-tool layer. Most are still generated scaffolds being converted to real CLIs.
 
-5. **Application Launcher & Notifications:**
-   - Rofi application launcher and window switcher theme at `config/omarchy/rofi/sigmaos.rasi`.
-   - Mako notification daemon at `config/omarchy/mako/config` and Dunst fallback at `config/omarchy/dunst/dunstrc`.
-   - Wlogout power menu at `config/omarchy/wlogout/layout` and `style.css`.
+| Tool | Status |
+|---|---|
+| `SigmaOS-omarchy` (canonical) | Real — `doctor` health checks + first-boot setup wizard (~673 LOC) |
+| `SigmaOS-omarchy-audio` | **Real** — PipeWire-style manager + CLI (volume/mute/default/cycle). 8 tests |
+| `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
+| Remaining ~185 tools | Scaffold → in conversion |
 
-6. **Deployment & Orchestration CLI:**
-   - `scripts/setup_omarchy_dotfiles.sh`: Automated deployment of all Omarchy dotfiles into `~/.config/`.
-   - `omarchy-shell` (`~/.local/bin/omarchy-shell`): Real CLI tool managing themes, keybindings, and service reloads.
+## Parity checklist (honest)
+
+- [x] Wayland compositor foundation (code)
+- [x] Dotfiles/theme/launcher configs (files)
+- [x] Audio control tool (`omarchy-audio`)
+- [ ] Bluetooth, network, theme-switch, install tools as real CLIs
+- [ ] Verified bootable ISO → desktop session
+- [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
+
+## Next milestones
+1. Convert high-value `omarchy-*` tools (bluetooth, network, theme, install, session).
+2. Assemble + boot-test an ISO (`scripts/build_iso.sh`, `build_archiso.sh`).
+3. Wire `sigpkg` to a live repository for real install/remove.
