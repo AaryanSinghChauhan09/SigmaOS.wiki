@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Docker-like container management interface with lifecycle and image operations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-docker |
 | `engine` | virtualization |
 | `category` | Virtualization |

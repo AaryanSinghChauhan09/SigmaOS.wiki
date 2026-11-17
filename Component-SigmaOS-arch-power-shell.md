@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-power-shell component |
+| `description` | PowerShell-like command interpreter with cmdlets and pipeline execution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-power-shell |
 | `engine` | component |
 | `category` | Components |
