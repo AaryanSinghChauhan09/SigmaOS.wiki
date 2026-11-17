@@ -2,7 +2,7 @@
 
 **Engine:** `voice_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Voice manager for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,31 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-voice-manage
 
 ## API surface
 
-- struct `Vm`
-- struct `Event`
+- struct `Voice`
+- struct `Utterance`
+- struct `VoiceSettings`
+- struct `FakeSpeech`
 - struct `OmarchyVm`
-- enum `OmarchyVmError`
-- fn `add_event()`
-- fn `add_vm()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_vm()`
+- enum `SpeechDir`
+- enum `EngineKind`
+- enum `VmError`
+- trait `SpeechBackend`
+- fn `label()`
+- fn `parse()`
 - fn `new()`
-- fn `vm_count()`
+- fn `add_voice()`
+- fn `remove_voice()`
+- fn `voice()`
+- fn `voices()`
+- fn `voices_in()`
+- fn `set_default()`
+- fn `set_rate()`
+- fn `set_volume()`
+- fn `speak()`
+- fn `listen()`
+- fn `utterance()`
+- fn `recent_utterances()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
