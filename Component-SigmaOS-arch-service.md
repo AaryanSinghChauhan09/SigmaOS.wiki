@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service manager for SigmaOS inspired by Arch Linux |
+| `description` | Service manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-service |
 | `engine` | service_manager |
 | `category` | Utilities |

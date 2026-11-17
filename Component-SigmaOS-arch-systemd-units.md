@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Custom systemd units for SigmaOS inspired by Arch Linux |
+| `description` | Custom systemd units for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-systemd-units |
 | `engine` | systemd_units |
 | `category` | System Services |

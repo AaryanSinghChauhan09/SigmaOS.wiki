@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Calculator for SigmaOS inspired by Arch Linux |
+| `description` | Calculator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-calculator |
 | `engine` | calculator |
 | `category` | Utilities |

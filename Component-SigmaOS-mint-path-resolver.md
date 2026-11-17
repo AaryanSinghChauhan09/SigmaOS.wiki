@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Path resolver for SigmaOS inspired by Linux Mint |
+| `description` | Path resolver for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-path-resolver |
 | `engine` | path_resolver |
 | `category` | Utilities |

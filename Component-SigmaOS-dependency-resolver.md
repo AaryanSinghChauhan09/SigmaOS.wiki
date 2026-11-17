@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency resolution component for SigmaOS inspired by Pacman |
+| `description` | Dependency resolution component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-resolver |
 | `engine` | resolver |
 | `category` | Utilities |

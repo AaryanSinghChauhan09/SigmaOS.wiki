@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Repository Browser for SigmaOS inspired by Linux Mint |
+| `description` | Repository Browser for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-repository-browser |
 | `engine` | repository_browser |
 | `category` | Utilities |

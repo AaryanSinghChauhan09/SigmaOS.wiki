@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player for SigmaOS inspired by Arch Linux |
+| `description` | Media player for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-player |
 | `engine` |  media_player |
 | `category` | Utilities |

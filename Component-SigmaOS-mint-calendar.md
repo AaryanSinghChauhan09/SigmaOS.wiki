@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Calendar for SigmaOS inspired by Linux Mint |
+| `description` | Calendar for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-calendar |
 | `engine` | calendar |
 | `category` | Utilities |

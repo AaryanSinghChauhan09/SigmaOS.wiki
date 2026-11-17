@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Module Compiler for SigmaOS inspired by Arch Linux |
+| `description` | Module Compiler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-module-compiler |
 | `engine` | module_compiler |
 | `category` | Developer Tools |

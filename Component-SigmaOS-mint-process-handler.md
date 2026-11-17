@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Process handler for SigmaOS inspired by Linux Mint |
+| `description` | Process handler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-process-handler |
 | `engine` | process_handler |
 | `category` | Utilities |

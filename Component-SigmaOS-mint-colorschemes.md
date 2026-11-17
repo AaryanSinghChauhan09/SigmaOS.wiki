@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Color schemes component for SigmaOS inspired by Linux Mint |
+| `description` | Color schemes component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-colorschemes |
 | `engine` | theme_manager |
 | `category` | Desktop/UI |

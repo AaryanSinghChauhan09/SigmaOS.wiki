@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power Profiles for SigmaOS inspired by Arch Linux |
+| `description` | Power Profiles for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-power-profiles |
 | `engine` | power_profiles |
 | `category` | Utilities |

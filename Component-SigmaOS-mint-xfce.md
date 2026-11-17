@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Xfce desktop variant for SigmaOS inspired by Linux Mint Xfce |
+| `description` | Xfce desktop variant for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-xfce |
 | `engine` | desktop_env |
 | `category` | Desktop/UI |

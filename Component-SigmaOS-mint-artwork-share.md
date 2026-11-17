@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Artwork sharing for SigmaOS inspired by Linux Mint |
+| `description` | Artwork sharing for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-artwork-share |
 | `engine` | artwork_sharer |
 | `category` | Utilities |

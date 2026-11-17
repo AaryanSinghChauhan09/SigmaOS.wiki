@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Optimization tweaks for SigmaOS inspired by Arch Linux |
+| `description` | Optimization tweaks for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-optimization-tweaks |
 | `engine` | optimization |
 | `category` | Utilities |

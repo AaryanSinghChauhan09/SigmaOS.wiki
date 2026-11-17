@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Customize component for SigmaOS inspired by Linux Mint |
+| `description` | Customize component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-customize |
 | `engine` | customizer |
 | `category` | Utilities |

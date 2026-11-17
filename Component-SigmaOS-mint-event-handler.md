@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Event handler for SigmaOS inspired by Linux Mint |
+| `description` | Event handler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-event-handler |
 | `engine` | event_handler |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Job scheduler for SigmaOS inspired by Linux Mint |
+| `description` | Job scheduler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-job-scheduler |
 | `engine` | job_scheduler |
 | `category` | Utilities |

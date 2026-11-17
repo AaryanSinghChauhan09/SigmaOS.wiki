@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Performance analyzer for SigmaOS inspired by Arch Linux |
+| `description` | Performance analyzer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-performance-analyzer |
 | `engine` | performance_analyzer |
 | `category` | Utilities |

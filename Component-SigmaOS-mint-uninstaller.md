@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Uninstaller for SigmaOS inspired by Linux Mint |
+| `description` | Uninstaller for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-uninstaller |
 | `engine` | uninstaller |
 | `category` | Utilities |

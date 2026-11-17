@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel optimization component for SigmaOS inspired by Arch Linux kernel configs |
+| `description` | Kernel optimization component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization |
 | `engine` | kernel_optimization |
 | `category` | System Services |

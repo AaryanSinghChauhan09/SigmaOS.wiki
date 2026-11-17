@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd integration component for SigmaOS inspired by Arch Linux systemd setup |
+| `description` | Systemd integration component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-integration |
 | `engine` | systemd_integration |
 | `category` | System Services |

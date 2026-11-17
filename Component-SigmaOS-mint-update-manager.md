@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update manager component for SigmaOS inspired by Linux Mint Update Manager |
+| `description` | Update manager component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-manager |
 | `engine` | update_manager |
 | `category` | Utilities |

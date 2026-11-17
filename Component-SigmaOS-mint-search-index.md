@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Search Index for SigmaOS inspired by Linux Mint |
+| `description` | Search Index for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-search-index |
 | `engine` | search_index |
 | `category` | Utilities |

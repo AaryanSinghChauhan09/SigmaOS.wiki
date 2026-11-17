@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot Manager for SigmaOS inspired by Linux Mint |
+| `description` | Boot Manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-boot-manager |
 | `engine` | boot_manager |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package Querier for SigmaOS inspired by Linux Mint |
+| `description` | Package Querier for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-package-querier |
 | `engine` | package_querier |
 | `category` | Package Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | KDE Plasma component for SigmaOS inspired by Arch Linux |
+| `description` | KDE Plasma component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma |
 | `engine` | desktop_env |
 | `category` | Desktop/UI |

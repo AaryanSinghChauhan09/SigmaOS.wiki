@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firewall Configuration for SigmaOS inspired by Linux Mint |
+| `description` | Firewall Configuration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-firewall |
 | `engine` | firewall |
 | `category` | Utilities |

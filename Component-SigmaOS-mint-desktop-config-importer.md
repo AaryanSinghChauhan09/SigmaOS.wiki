@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Desktop Config Importer for SigmaOS inspired by Linux Mint |
+| `description` | Desktop Config Importer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-desktop-config-importer |
 | `engine` | desktop_config_importer |
 | `category` | Desktop/UI |

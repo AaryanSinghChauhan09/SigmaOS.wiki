@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File manager for SigmaOS inspired by Linux Mint |
+| `description` | File manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-file-manager |
 | `engine` |  file_manager |
 | `category` | Utilities |

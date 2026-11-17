@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Updater scheduler for SigmaOS inspired by Linux Mint |
+| `description` | Updater scheduler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-updater-scheduler |
 | `engine` | updater_scheduler |
 | `category` | Utilities |

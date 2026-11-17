@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Recovery Tool for SigmaOS inspired by Linux Mint |
+| `description` | Recovery Tool for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-recovery-tool |
 | `engine` | recovery |
 | `category` | Utilities |

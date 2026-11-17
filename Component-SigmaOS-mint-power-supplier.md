@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power supplier manager for SigmaOS inspired by Linux Mint |
+| `description` | Power supplier manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-power-supplier |
 | `engine` | power_supplier |
 | `category` | Utilities |

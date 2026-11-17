@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ISO Builder for SigmaOS inspired by Arch Linux |
+| `description` | ISO Builder for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-iso-builder |
 | `engine` | iso_builder |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Drawing Tool for SigmaOS inspired by Linux Mint |
+| `description` | Drawing Tool for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing |
 | `engine` | drawing |
 | `category` | Utilities |

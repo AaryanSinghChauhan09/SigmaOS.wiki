@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk Utility for SigmaOS inspired by Arch Linux |
+| `description` | Disk Utility for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-disk-utility |
 | `engine` | disk_utility |
 | `category` | Utilities |

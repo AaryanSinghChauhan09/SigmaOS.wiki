@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Module Compiler for SigmaOS inspired by Linux Mint |
+| `description` | Module Compiler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-module-compiler |
 | `engine` | module_compiler |
 | `category` | Developer Tools |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Snap store for SigmaOS inspired by Arch Linux |
+| `description` | Snap store for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-snap-store |
 | `engine` | snap_store |
 | `category` | Utilities |

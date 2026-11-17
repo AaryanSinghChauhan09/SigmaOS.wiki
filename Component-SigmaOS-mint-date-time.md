@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Date and time manager for SigmaOS inspired by Linux Mint |
+| `description` | Date and time manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-date-time |
 | `engine` | date_time |
 | `category` | Utilities |

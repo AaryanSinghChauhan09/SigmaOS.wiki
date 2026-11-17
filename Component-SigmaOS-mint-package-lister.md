@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package Lister for SigmaOS inspired by Linux Mint |
+| `description` | Package Lister for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-package-lister |
 | `engine` | package_lister |
 | `category` | Package Management |

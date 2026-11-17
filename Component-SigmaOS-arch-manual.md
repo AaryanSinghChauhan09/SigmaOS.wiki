@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Manual for SigmaOS inspired by Arch Linux |
+| `description` | Manual for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-manual |
 | `engine` | doc_generator |
 | `category` | Documentation |

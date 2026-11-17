@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Performance monitor for SigmaOS inspired by Linux Mint |
+| `description` | Performance monitor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-performance-monitor |
 | `engine` | performance_monitor |
 | `category` | Utilities |

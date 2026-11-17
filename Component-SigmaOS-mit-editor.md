@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor for SigmaOS inspired by Linux Mint |
+| `description` | Text editor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mit-editor |
 | `engine` |  text_editor |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AppStream for SigmaOS inspired by Arch Linux |
+| `description` | AppStream for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-appstream |
 | `engine` | appstream |
 | `category` | Utilities |

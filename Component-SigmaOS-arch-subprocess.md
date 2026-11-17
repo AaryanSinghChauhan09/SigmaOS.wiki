@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Subprocess manager for SigmaOS inspired by Arch Linux |
+| `description` | Subprocess manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-subprocess |
 | `engine` | subprocess_manager |
 | `category` | Utilities |

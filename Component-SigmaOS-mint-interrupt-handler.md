@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Interrupt handler for SigmaOS inspired by Linux Mint |
+| `description` | Interrupt handler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-interrupt-handler |
 | `engine` | interrupt_handler |
 | `category` | Utilities |

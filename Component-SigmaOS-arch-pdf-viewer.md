@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PDF Viewer for SigmaOS inspired by Arch Linux |
+| `description` | PDF Viewer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-pdf-viewer |
 | `engine` | pdf_viewer |
 | `category` | Utilities |

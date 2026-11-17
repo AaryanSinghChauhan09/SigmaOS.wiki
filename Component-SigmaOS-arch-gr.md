@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Graphics renderer for SigmaOS inspired by Arch Linux |
+| `description` | Graphics renderer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-graphics-renderer |
 | `engine` | graphics_renderer |
 | `category` | Drivers & Hardware |

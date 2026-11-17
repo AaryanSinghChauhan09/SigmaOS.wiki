@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Code Editor for SigmaOS inspired by Linux Mint |
+| `description` | Code Editor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-code-editor |
 | `engine` | code_editor |
 | `category` | Utilities |

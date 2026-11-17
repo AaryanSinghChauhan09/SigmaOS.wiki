@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Shell themes for SigmaOS inspired by Arch Linux |
+| `description` | Shell themes for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-shell-themes |
 | `engine` | theme_manager |
 | `category` | Desktop/UI |

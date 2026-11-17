@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network manager for SigmaOS inspired by Arch Linux |
+| `description` | Network manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-network |
 | `engine` | network_manager |
 | `category` | Network |

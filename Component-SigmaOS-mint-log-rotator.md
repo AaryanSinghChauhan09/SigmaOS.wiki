@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log Rotator for SigmaOS inspired by Linux Mint |
+| `description` | Log Rotator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-log-rotator |
 | `engine` | log_rotator |
 | `category` | Utilities |

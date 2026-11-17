@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Customize component for SigmaOS inspired by Arch Linux |
+| `description` | Customize component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-customize |
 | `engine` | customizer |
 | `category` | Utilities |

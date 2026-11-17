@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Help Tips for SigmaOS inspired by Arch Linux |
+| `description` | Help Tips for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-help-tips |
 | `engine` | help_tips |
 | `category` | Utilities |

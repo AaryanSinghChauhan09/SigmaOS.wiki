@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux live component for SigmaOS inspired by Arch Live USB |
+| `description` | Linux live component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-live |
 | `engine` | live_system |
 | `category` | System Services |

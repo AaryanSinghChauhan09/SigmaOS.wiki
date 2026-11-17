@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Video manager for SigmaOS inspired by Arch Linux |
+| `description` | Video manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-video |
 | `engine` | video_manager |
 | `category` | Utilities |

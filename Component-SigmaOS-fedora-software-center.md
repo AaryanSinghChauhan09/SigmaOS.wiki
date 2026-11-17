@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Software Center for SigmaOS inspired by Fedora Linux |
+| `description` | Software Center for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fedora-software-center |
 | `engine` | software_center |
 | `category` | Package Management |

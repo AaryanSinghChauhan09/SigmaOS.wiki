@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Console utilities component for SigmaOS inspired by Arch Linux tools |
+| `description` | Console utilities component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-console-utilities |
 | `engine` | utilities |
 | `category` | Utilities |

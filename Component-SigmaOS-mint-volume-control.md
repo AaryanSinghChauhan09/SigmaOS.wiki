@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Volume control for SigmaOS inspired by Linux Mint |
+| `description` | Volume control for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-volume-control |
 | `engine` | volume_control |
 | `category` | Utilities |

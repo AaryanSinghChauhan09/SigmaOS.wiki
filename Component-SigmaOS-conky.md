@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Conky system monitor for SigmaOS inspired by Arch Linux |
+| `description` | Conky system monitor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-conky |
 | `engine` | system_monitor |
 | `category` | System Services |

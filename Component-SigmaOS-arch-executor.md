@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Command Executor for SigmaOS inspired by Arch Linux |
+| `description` | Command Executor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-executor |
 | `engine` | executor |
 | `category` | Utilities |

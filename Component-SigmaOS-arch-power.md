@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power manager for SigmaOS inspired by Arch Linux |
+| `description` | Power manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-power |
 | `engine` | power_manager |
 | `category` | System Services |

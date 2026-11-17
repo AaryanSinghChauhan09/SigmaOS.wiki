@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Task scheduler for SigmaOS inspired by Linux Mint |
+| `description` | Task scheduler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-task-scheduler |
 | `engine` | task_scheduler |
 | `category` | Utilities |

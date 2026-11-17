@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | WiFi manager for SigmaOS inspired by Linux Mint |
+| `description` | WiFi manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-wifi-manager |
 | `engine` | wifi_manager |
 | `category` | Utilities |

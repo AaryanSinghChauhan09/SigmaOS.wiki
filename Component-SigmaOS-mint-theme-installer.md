@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme installer for SigmaOS inspired by Linux Mint |
+| `description` | Theme installer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-theme-installer |
 | `engine` | theme_installer |
 | `category` | Desktop/UI |

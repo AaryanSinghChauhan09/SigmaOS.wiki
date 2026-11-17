@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal emulator for SigmaOS inspired by Arch Linux |
+| `description` | Terminal emulator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-terminal-emulator |
 | `engine` | terminal |
 | `category` | Utilities |

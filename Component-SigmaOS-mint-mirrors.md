@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Repository mirrors component for SigmaOS inspired by Linux Mint mirrors |
+| `description` | Repository mirrors component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-mirrors |
 | `engine` | mirror_manager |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log Viewer for SigmaOS inspired by Arch Linux |
+| `description` | Log Viewer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-log-viewer |
 | `engine` | log_viewer |
 | `category` | Utilities |

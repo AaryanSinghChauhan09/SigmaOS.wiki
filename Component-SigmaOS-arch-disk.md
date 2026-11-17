@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk manager for SigmaOS inspired by Arch Linux |
+| `description` | Disk manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-disk |
 | `engine` | disk_manager |
 | `category` | Utilities |

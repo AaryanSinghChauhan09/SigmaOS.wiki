@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Resource Manager for SigmaOS inspired by Arch Linux |
+| `description` | Resource Manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-resource-manager |
 | `engine` | resource_manager |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display manager for SigmaOS inspired by Linux Mint |
+| `description` | Display manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-display-manager |
 | `engine` | display_manager |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency resolver for SigmaOS inspired by Arch Linux |
+| `description` | Dependency resolver for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-dependency-resolver |
 | `engine` | dependency_resolver |
 | `category` | Utilities |

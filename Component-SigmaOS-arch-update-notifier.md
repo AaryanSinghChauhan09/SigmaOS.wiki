@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update Notifier for SigmaOS inspired by Arch Linux |
+| `description` | Update Notifier for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update-notifier |
 | `engine` | update_notifier |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Keyring manager for SigmaOS inspired by Arch Linux |
+| `description` | Keyring manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring-manager |
 | `engine` | keyring_manager |
 | `category` | Utilities |

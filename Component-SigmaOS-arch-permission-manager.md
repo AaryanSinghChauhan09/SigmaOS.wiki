@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Permission Manager for SigmaOS inspired by Arch Linux |
+| `description` | Permission Manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-permission-manager |
 | `engine` | permission_manager |
 | `category` | Utilities |

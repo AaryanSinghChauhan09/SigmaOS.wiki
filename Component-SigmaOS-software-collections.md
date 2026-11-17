@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Software collections component for SigmaOS inspired by Arch Linux repos |
+| `description` | Software collections component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-software-collections |
 | `engine` | repo_manager |
 | `category` | Utilities |

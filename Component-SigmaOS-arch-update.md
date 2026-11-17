@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update manager for SigmaOS inspired by Arch Linux |
+| `description` | Update manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update |
 | `engine` | update_manager |
 | `category` | Utilities |

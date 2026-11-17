@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Icon themes component for SigmaOS inspired by Arch Linux |
+| `description` | Icon themes component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes |
 | `engine` | theme_manager |
 | `category` | Desktop/UI |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth manager for SigmaOS inspired by Linux Mint |
+| `description` | Bluetooth manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-manager |
 | `engine` | bluetooth_manager |
 | `category` | Drivers & Hardware |

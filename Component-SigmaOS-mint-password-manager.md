@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Password manager for SigmaOS inspired by Linux Mint |
+| `description` | Password manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-password-manager |
 | `engine` | password_manager |
 | `category` | Utilities |

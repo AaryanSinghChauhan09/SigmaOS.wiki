@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Volume Controller for SigmaOS inspired by Arch Linux |
+| `description` | Volume Controller for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-volume-controller |
 | `engine` | volume_controller |
 | `category` | Utilities |

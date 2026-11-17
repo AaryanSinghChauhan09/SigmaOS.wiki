@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System security for SigmaOS inspired by Linux Mint |
+| `description` | System security for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-security |
 | `engine` | system_security |
 | `category` | System Services |

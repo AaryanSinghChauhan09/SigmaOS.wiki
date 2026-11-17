@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal Text Effects for SigmaOS inspired by Linux Mint |
+| `description` | Terminal Text Effects for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-terminal-text-effects |
 | `engine` | text_effects |
 | `category` | Utilities |

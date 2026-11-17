@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RSS reader for SigmaOS inspired by Linux Mint |
+| `description` | RSS reader for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-reader |
 | `engine` |  rss_reader |
 | `category` | Utilities |

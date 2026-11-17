@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service Deployer for SigmaOS inspired by Linux Mint |
+| `description` | Service Deployer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-service-deployer |
 | `engine` | service_deployer |
 | `category` | Utilities |

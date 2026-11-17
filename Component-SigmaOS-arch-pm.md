@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package manager for SigmaOS inspired by Arch Linux |
+| `description` | Package manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-package-manager |
 | `engine` | package_manager |
 | `category` | Package Management |

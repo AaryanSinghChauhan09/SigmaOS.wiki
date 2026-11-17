@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Diagnostic Tool for SigmaOS inspired by Arch Linux |
+| `description` | Diagnostic Tool for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-diagnostic-tool |
 | `engine` | diagnostic |
 | `category` | Utilities |

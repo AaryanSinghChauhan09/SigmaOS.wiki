@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Font installer for SigmaOS inspired by Linux Mint |
+| `description` | Font installer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-font-installer |
 | `engine` | font_installer |
 | `category` | Utilities |

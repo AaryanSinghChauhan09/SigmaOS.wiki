@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | EFI manager component for SigmaOS inspired by Arch Linux EFI setup |
+| `description` | EFI manager component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager |
 | `engine` | efi_manager |
 | `category` | Utilities |

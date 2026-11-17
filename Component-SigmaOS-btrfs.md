@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Btrfs filesystem component for SigmaOS inspired by Arch Linux Btrfs setup |
+| `description` | Btrfs filesystem component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs |
 | `engine` | filesystem |
 | `category` | System Services |

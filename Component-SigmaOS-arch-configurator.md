@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System configurator for SigmaOS inspired by Arch Linux |
+| `description` | System configurator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-configurator |
 | `engine` | configurator |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency Tracker for SigmaOS inspired by Arch Linux |
+| `description` | Dependency Tracker for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-dependency-tracker |
 | `engine` | dependency_tracker |
 | `category` | Utilities |

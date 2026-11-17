@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update notifier for SigmaOS inspired by Linux Mint |
+| `description` | Update notifier for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-update-notifier |
 | `engine` | update_notifier |
 | `category` | Utilities |

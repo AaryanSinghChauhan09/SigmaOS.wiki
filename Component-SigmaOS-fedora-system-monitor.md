@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System Monitor for SigmaOS inspired by Fedora Linux |
+| `description` | System Monitor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fedora-system-monitor |
 | `engine` | system_monitor |
 | `category` | System Services |

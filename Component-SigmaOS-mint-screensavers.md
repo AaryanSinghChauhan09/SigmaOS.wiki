@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Screensavers component for SigmaOS inspired by Linux Mint |
+| `description` | Screensavers component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-screensavers |
 | `engine` | screensaver |
 | `category` | Desktop/UI |

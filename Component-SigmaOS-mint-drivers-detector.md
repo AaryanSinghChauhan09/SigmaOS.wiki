@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Driver detector for SigmaOS inspired by Linux Mint |
+| `description` | Driver detector for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers-detector |
 | `engine` | driver_detector |
 | `category` | Drivers & Hardware |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Help center for SigmaOS inspired by Linux Mint |
+| `description` | Help center for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-help-center |
 | `engine` | support_system |
 | `category` | System Services |

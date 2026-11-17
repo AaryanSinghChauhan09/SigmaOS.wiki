@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Repository mirror component for SigmaOS inspired by Arch Linux mirrors |
+| `description` | Repository mirror component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror |
 | `engine` | mirror_manager |
 | `category` | Utilities |

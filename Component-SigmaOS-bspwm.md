@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSPWM window manager for SigmaOS inspired by Arch Linux |
+| `description` | BSPWM window manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bspwm |
 | `engine` | window_manager |
 | `category` | Utilities |

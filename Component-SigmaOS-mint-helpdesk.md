@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Helpdesk component for SigmaOS inspired by Linux Mint |
+| `description` | Helpdesk component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-helpdesk |
 | `engine` | support_system |
 | `category` | System Services |

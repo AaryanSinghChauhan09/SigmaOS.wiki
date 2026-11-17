@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System look and feel for SigmaOS inspired by Linux Mint |
+| `description` | System look and feel for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-look |
 | `engine` | system_config |
 | `category` | System Services |

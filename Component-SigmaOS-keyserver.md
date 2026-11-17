@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GPG keyserver component for SigmaOS inspired by Arch Linux keyring |
+| `description` | GPG keyserver component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyserver |
 | `engine` | security |
 | `category` | Security |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Icon Packer for SigmaOS inspired by Arch Linux |
+| `description` | Icon Packer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-icon-packer |
 | `engine` | icon_packer |
 | `category` | Utilities |

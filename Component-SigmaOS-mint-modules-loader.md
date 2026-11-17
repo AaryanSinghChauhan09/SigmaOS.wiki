@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Modules loader for SigmaOS inspired by Linux Mint |
+| `description` | Modules loader for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-modules-loader |
 | `engine` | modules_loader |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | WiFi manager for SigmaOS inspired by Arch Linux |
+| `description` | WiFi manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-wifi-manager |
 | `engine` | wifi_manager |
 | `category` | Utilities |

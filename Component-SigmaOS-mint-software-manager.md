@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Software manager for SigmaOS inspired by Linux Mint |
+| `description` | Software manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-software-manager |
 | `engine` | software_manager |
 | `category` | Package Management |

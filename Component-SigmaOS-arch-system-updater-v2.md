@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System Updater v2 for SigmaOS inspired by Arch Linux |
+| `description` | System Updater v2 for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-updater-v2 |
 | `engine` | system_updater |
 | `category` | System Services |

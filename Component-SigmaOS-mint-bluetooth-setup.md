@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth setup for SigmaOS inspired by Linux Mint |
+| `description` | Bluetooth setup for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-bluetooth-setup |
 | `engine` | bluetooth_setup |
 | `category` | Drivers & Hardware |

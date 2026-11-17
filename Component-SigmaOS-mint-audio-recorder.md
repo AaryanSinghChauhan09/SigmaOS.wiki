@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio recorder for SigmaOS inspired by Linux Mint |
+| `description` | Audio recorder for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-audio-recorder |
 | `engine` | audio_recorder |
 | `category` | Utilities |

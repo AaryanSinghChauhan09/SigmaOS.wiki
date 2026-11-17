@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System configs backup for SigmaOS inspired by Arch Linux |
+| `description` | System configs backup for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-configs-backup |
 | `engine` | config_backup |
 | `category` | Utilities |

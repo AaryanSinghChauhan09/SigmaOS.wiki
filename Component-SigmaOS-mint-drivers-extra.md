@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Extra drivers for SigmaOS inspired by Linux Mint |
+| `description` | Extra drivers for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers-extra |
 | `engine` | driver_manager |
 | `category` | Drivers & Hardware |

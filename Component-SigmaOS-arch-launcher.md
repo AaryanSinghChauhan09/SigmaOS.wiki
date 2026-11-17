@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application Launcher for SigmaOS inspired by Arch Linux |
+| `description` | Application Launcher for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-launcher |
 | `engine` | launcher |
 | `category` | Utilities |

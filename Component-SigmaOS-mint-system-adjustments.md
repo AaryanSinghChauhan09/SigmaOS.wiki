@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System adjustments component for SigmaOS inspired by Linux Mint |
+| `description` | System adjustments component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-system-adjustments |
 | `engine` | config_manager |
 | `category` | Utilities |

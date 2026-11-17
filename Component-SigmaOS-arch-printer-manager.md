@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printer Manager for SigmaOS inspired by Arch Linux |
+| `description` | Printer Manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-printer-manager |
 | `engine` | printer_manager |
 | `category` | Utilities |

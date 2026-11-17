@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk cleanup for SigmaOS inspired by Linux Mint |
+| `description` | Disk cleanup for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-disk-cleanup |
 | `engine` | cleanup |
 | `category` | Utilities |

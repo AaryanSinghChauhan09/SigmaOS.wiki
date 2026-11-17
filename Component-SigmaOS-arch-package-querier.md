@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package Querier for SigmaOS inspired by Arch Linux |
+| `description` | Package Querier for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-package-querier |
 | `engine` | package_querier |
 | `category` | Package Management |
