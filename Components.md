@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **3322 declarations**, **3322 distinct component names**, **0 names with repeated declarations**, and **3307 distinct repository URLs**.
+Registry snapshot: **3320 declarations**, **3320 distinct component names**, **0 names with repeated declarations**, and **3305 distinct repository URLs**.
 
 ## Accessibility
 
@@ -450,8 +450,6 @@ Registry snapshot: **3322 declarations**, **3322 distinct component names**, **0
 - [SigmaOS-avahi](Component-SigmaOS-avahi.md)
 - [SigmaOS-avfoundation](Component-SigmaOS-avfoundation.md)
 - [SigmaOS-bash-completion](Component-SigmaOS-bash-completion.md)
-- [SigmaOS-betteroffice-docs](Component-SigmaOS-betteroffice-docs.md)
-- [SigmaOS-betteroffice-sheets](Component-SigmaOS-betteroffice-sheets.md)
 - [SigmaOS-block](Component-SigmaOS-block.md)
 - [SigmaOS-bluez-tools](Component-SigmaOS-bluez-tools.md)
 - [SigmaOS-bolt](Component-SigmaOS-bolt.md)
