@@ -42,16 +42,20 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 | `SigmaOS-omarchy-chromium` | **Real** — browser manager + CLI (PATH detect, profiles, launch flags, default). 7 tests |
 | `SigmaOS-omarchy-system-monitor` | **Real** — htop/btop-style monitor + CLI (real /proc+/sys collect: cpu/mem/swap/load/uptime/disk/net-rates/temp/battery, delta engine). 6 tests |
 | `SigmaOS-omarchy-keyring-manager` | **Real** — Secret-Service-style keyring + CLI (keyrings, lock/unlock, attribute-indexed secrets, search; **JSON persistence across invocations**). 7 tests |
+| `SigmaOS-omarchy-service-manager` | **Real** — systemctl-style unit manager + CLI (service/target/socket/timer, lifecycle, enablement, dep graph + cycle detect, targets; persistent). 7 tests |
+| `SigmaOS-omarchy-printer-manager` | **Real** — CUPS-style queue manager + CLI (usb/network/bt queues, job lifecycle, cancel/hold/release, enable/pause/default; persistent). 7 tests |
+| `SigmaOS-omarchy-session-manager` | **Real** — logind-style session manager + CLI (seats, opening→active→locked lifecycle, one-active-per-seat, switch-user, who; persistent). 7 tests |
+| `SigmaOS-omarchy-firewall` | **Real** — ufw/nftables-style firewall + CLI (enable/disable, default policies, allow/deny/reject/limit rules, packet eval, rate-limit; persistent). 8 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~174 tools | Scaffold → in conversion |
+| Remaining ~168 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
 - [x] Wayland compositor foundation (code)
 - [x] Dotfiles/theme/launcher configs (files)
 - [x] Audio control tool (`omarchy-audio`)
-- [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring — all real CLIs
-- [x] Cross-process persistence — **8 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets). Remaining tools keep state in the tested library.
+- [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring, service-manager, printer-manager, session-manager, firewall — all real CLIs
+- [x] Cross-process persistence — **11 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets), service-manager (unit state+enablement), printer-manager (queues+jobs), session-manager (sessions+locks), firewall (rules+policies). Remaining tools keep state in the tested library.
 - [ ] Verified bootable ISO → desktop session
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
