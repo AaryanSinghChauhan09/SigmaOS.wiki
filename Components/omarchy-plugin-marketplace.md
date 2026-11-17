@@ -10,14 +10,25 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-plugin-marke
 
 ## API surface
 
-- struct `Plugin`
-- struct `Event`
+- struct `CatalogEntry`
+- struct `InstalledEntry`
+- struct `HostBackend`
+- struct `FakeBackend`
 - struct `OmarchyPluginMarketplace`
-- enum `OmarchyPluginMarketplaceError`
-- fn `add_event()`
-- fn `add_plugin()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_plugin()`
+- enum `MarketError`
+- trait `MarketBackend`
 - fn `new()`
-- fn `plugin_count()`
+- fn `add_entry()`
+- fn `search()`
+- fn `browse()`
+- fn `entry()`
+- fn `install()`
+- fn `uninstall()`
+- fn `updates_available()`
+- fn `update_all()`
+- fn `installed()`
+- fn `stats()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
