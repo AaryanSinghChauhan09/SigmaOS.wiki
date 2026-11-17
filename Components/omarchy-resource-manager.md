@@ -2,7 +2,7 @@
 
 **Engine:** `resource_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Resource Manager for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,32 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-resource-man
 
 ## API surface
 
-- struct `Manager`
-- struct `Event`
+- struct `CpuQuota`
+- struct `IoWeight`
+- struct `ResGroup`
+- struct `Usage`
+- struct `HostBackend`
+- struct `FakeBackend`
 - struct `OmarchyResourceManager`
-- enum `OmarchyResourceManagerError`
-- fn `add_event()`
-- fn `add_manager()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_manager()`
-- fn `manager_count()`
+- enum `MemLimit`
+- enum `ResError`
+- trait `ResBackend`
+- fn `percent()`
+- fn `from_percent()`
+- fn `resolve()`
 - fn `new()`
+- fn `add_group()`
+- fn `remove_group()`
+- fn `group()`
+- fn `groups()`
+- fn `provision()`
+- fn `apply_limits()`
+- fn `assign()`
+- fn `unassign()`
+- fn `usage()`
+- fn `deprovision()`
+- fn `over_limit()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
