@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-lxc component |
+| `description` | LXC container management interface with lifecycle and configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-lxc |
-| `engine` | component |
-| `category` | Components |
+| `engine` | container_runtime |
+| `category` | Containers |
 | `language` | rust |
 | `visibility` | public |
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Electron-like desktop application framework with window and process management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-electron |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

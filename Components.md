@@ -225,7 +225,6 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-arch-low-latency-kernel](Component-SigmaOS-arch-low-latency-kernel.md)
 - [SigmaOS-arch-lts](Component-SigmaOS-arch-lts.md)
 - [SigmaOS-arch-lts-kernel](Component-SigmaOS-arch-lts-kernel.md)
-- [SigmaOS-arch-lxc](Component-SigmaOS-arch-lxc.md)
 - [SigmaOS-arch-lxd](Component-SigmaOS-arch-lxd.md)
 - [SigmaOS-arch-make](Component-SigmaOS-arch-make.md)
 - [SigmaOS-arch-meson](Component-SigmaOS-arch-meson.md)
@@ -601,6 +600,10 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-yazi](Component-SigmaOS-yazi.md)
 - [SigmaOS-zlib](Component-SigmaOS-zlib.md)
 - [SigmaOS-zoxide](Component-SigmaOS-zoxide.md)
+
+## Containers
+
+- [SigmaOS-arch-lxc](Component-SigmaOS-arch-lxc.md)
 
 ## Creative
 
