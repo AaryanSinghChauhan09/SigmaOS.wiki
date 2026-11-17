@@ -40,15 +40,18 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 | `SigmaOS-omarchy-update` | **Real** — Omarchy updater + CLI (channels, pkg/migration/fw kinds, snapshot+rollback, reboot detect). 6 tests |
 | `SigmaOS-omarchy-calc` | **Real** — expression calculator + CLI/REPL (parser, 11 funcs, ans/mem/history). 6 tests |
 | `SigmaOS-omarchy-chromium` | **Real** — browser manager + CLI (PATH detect, profiles, launch flags, default). 7 tests |
+| `SigmaOS-omarchy-system-monitor` | **Real** — htop/btop-style monitor + CLI (real /proc+/sys collect: cpu/mem/swap/load/uptime/disk/net-rates/temp/battery, delta engine). 6 tests |
+| `SigmaOS-omarchy-keyring-manager` | **Real** — Secret-Service-style keyring + CLI (keyrings, lock/unlock, attribute-indexed secrets, search; **JSON persistence across invocations**). 7 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~176 tools | Scaffold → in conversion |
+| Remaining ~174 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
 - [x] Wayland compositor foundation (code)
 - [x] Dotfiles/theme/launcher configs (files)
 - [x] Audio control tool (`omarchy-audio`)
-- [ ] Bluetooth, network, theme-switch, install tools as real CLIs
+- [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring — all real CLIs
+- [ ] Cross-process persistence for the remaining tools (keyring-manager already persists state to JSON; others keep state in the tested library)
 - [ ] Verified bootable ISO → desktop session
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
