@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-accelerate. |
+| `description` | Hardware acceleration framework with GPU/CPU/NPU detection, compute capability, and memory management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accelerate |
 | `engine` | common_lib |
 | `category` | Developer Tools |

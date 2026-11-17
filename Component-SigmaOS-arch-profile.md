@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-profile component |
+| `description` | System profiling tool collecting CPU, memory, disk, OS, and hardware information |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-profile |
 | `engine` | component |
 | `category` | Components |
