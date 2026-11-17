@@ -10,14 +10,28 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-fish
 
 ## API surface
 
-- struct `Fish`
-- struct `Event`
+- struct `Snippet`
+- struct `Preset`
 - struct `OmarchyFish`
-- enum `OmarchyFishError`
-- fn `add_event()`
-- fn `add_fish()`
-- fn `event_count()`
-- fn `fish_count()`
-- fn `get_event()`
-- fn `get_fish()`
+- enum `SnippetKind`
+- enum `FishError`
+- fn `label()`
 - fn `new()`
+- fn `snippet()`
+- fn `snippets()`
+- fn `count()`
+- fn `presets()`
+- fn `active_preset()`
+- fn `add()`
+- fn `remove()`
+- fn `get_mut()`
+- fn `set_enabled()`
+- fn `apply_preset()`
+- fn `minimal()`
+- fn `render_config()`
+- fn `companion_tools()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `state_path()`
+- fn `write_config()`
+- fn `status_line()`

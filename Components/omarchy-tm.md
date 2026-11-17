@@ -10,14 +10,27 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal
 
 ## API surface
 
-- struct `OmarchyTmItem`
-- struct `Event`
-- struct `OmarchyTm`
-- enum `OmarchyTmError`
-- fn `add_event()`
-- fn `add_omarchy_tm_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_tm_item()`
+- struct `TermProfile`
+- struct `OmarchyTerminal`
+- enum `Emulator`
+- enum `CursorStyle`
+- enum `TermError`
+- fn `label()`
+- fn `parse()`
+- fn `config_name()`
+- fn `theme_colors()`
 - fn `new()`
-- fn `omarchy_tm_item_count()`
+- fn `profile()`
+- fn `profiles()`
+- fn `default_profile()`
+- fn `add()`
+- fn `remove()`
+- fn `set_default()`
+- fn `update()`
+- fn `render_profile()`
+- fn `render_all()`
+- fn `write_configs()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `state_path()`
+- fn `status_line()`

@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-diagnostic-t
 
 ## API surface
 
-- struct `Tool`
-- struct `Event`
-- struct `OmarchyDiagnosticTool`
-- enum `OmarchyDiagnosticToolError`
-- fn `add_event()`
-- fn `add_tool()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_tool()`
-- fn `new()`
-- fn `tool_count()`
+- struct `CheckResult`
+- struct `DiagContext`
+- struct `Check`
+- struct `DiagnosticReport`
+- enum `Severity`
+- fn `label()`
+- fn `rank()`
+- fn `pass()`
+- fn `warn()`
+- fn `fail()`
+- fn `read_host()`
+- fn `all_checks()`
+- fn `run()`
+- fn `worst()`
+- fn `failures()`
+- fn `render()`

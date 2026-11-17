@@ -10,14 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-file-indexer
 
 ## API surface
 
-- struct `Indexer`
-- struct `Event`
-- struct `OmarchyFileIndexer`
-- enum `OmarchyFileIndexerError`
-- fn `add_event()`
-- fn `add_indexer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_indexer()`
-- fn `indexer_count()`
+- struct `IndexedNode`
+- struct `Query`
+- struct `FileIndexer`
+- enum `NodeKind`
+- enum `IndexError`
 - fn `new()`
+- fn `ext()`
+- fn `kind()`
+- fn `size_range()`
+- fn `limit()`
+- fn `root()`
+- fn `len()`
+- fn `is_empty()`
+- fn `built_at()`
+- fn `build()`
+- fn `query()`
+- fn `find_exact()`
+- fn `stats()`
+- fn `export()`
+- fn `import()`
+- fn `abs_path()`
+- fn `status_line()`
+- fn `x()`

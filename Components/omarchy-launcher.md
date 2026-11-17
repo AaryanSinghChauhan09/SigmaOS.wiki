@@ -10,14 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-launcher
 
 ## API surface
 
-- struct `Launcher`
-- struct `Event`
+- struct `DesktopEntry`
 - struct `OmarchyLauncher`
-- enum `OmarchyLauncherError`
-- fn `add_event()`
-- fn `add_launcher()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_launcher()`
-- fn `launcher_count()`
+- enum `LaunchError`
+- fn `parse()`
 - fn `new()`
+- fn `register()`
+- fn `get()`
+- fn `apps()`
+- fn `count()`
+- fn `search()`
+- fn `launch()`
+- fn `toggle_favorite()`
+- fn `is_favorite()`
+- fn `favorites()`
+- fn `recent()`
+- fn `in_category()`
+- fn `save_state()`
+- fn `load_state()`
+- fn `state_path()`
+- fn `status_line()`

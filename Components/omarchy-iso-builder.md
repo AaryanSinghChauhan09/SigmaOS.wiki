@@ -10,14 +10,24 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-iso-builder
 
 ## API surface
 
-- struct `Builder`
-- struct `Event`
+- struct `BootEntrySpec`
+- struct `IsoPackage`
+- struct `IsoProfile`
+- struct `BuildPlan`
 - struct `OmarchyIsoBuilder`
-- enum `OmarchyIsoBuilderError`
-- fn `add_builder()`
-- fn `add_event()`
-- fn `builder_count()`
-- fn `event_count()`
-- fn `get_builder()`
-- fn `get_event()`
+- enum `FsKind`
+- enum `Compression`
+- enum `IsoError`
+- fn `label()`
 - fn `new()`
+- fn `profile()`
+- fn `profiles()`
+- fn `count()`
+- fn `add_profile()`
+- fn `plan()`
+- fn `render_entries_conf()`
+- fn `render_package_list()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `state_path()`
+- fn `status_line()`

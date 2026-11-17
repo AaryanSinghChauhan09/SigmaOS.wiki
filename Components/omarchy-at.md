@@ -10,14 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-accessibilit
 
 ## API surface
 
-- struct `OmarchyAtItem`
-- struct `Event`
-- struct `OmarchyAt`
-- enum `OmarchyAtError`
-- fn `add_event()`
-- fn `add_omarchy_at_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_at_item()`
+- struct `AccessibilitySettings`
+- struct `AtProfile`
+- struct `OmarchyAccessibility`
+- enum `ColorblindFilter`
+- enum `AtError`
+- fn `label()`
+- fn `parse()`
 - fn `new()`
-- fn `omarchy_at_item_count()`
+- fn `profile()`
+- fn `profiles()`
+- fn `apply_profile()`
+- fn `set()`
+- fn `toggle()`
+- fn `active_count()`
+- fn `render_config()`
+- fn `render_env()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `state_path()`
+- fn `status_line()`

@@ -10,14 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-security-aud
 
 ## API surface
 
-- struct `OmarchySaItem`
-- struct `Event`
-- struct `OmarchySa`
-- enum `OmarchySaError`
-- fn `add_event()`
-- fn `add_omarchy_sa_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_sa_item()`
+- struct `Finding`
+- struct `HostFs`
+- struct `SecurityAuditor`
+- enum `Severity`
+- enum `AuditError`
+- trait `AuditFs`
+- fn `label()`
 - fn `new()`
-- fn `omarchy_sa_item_count()`
+- fn `run_all()`
+- fn `check_world_writable()`
+- fn `check_setuid()`
+- fn `check_ssh()`
+- fn `check_sudoers()`
+- fn `check_secret_files()`
+- fn `check_sysctl()`
+- fn `listening_ports()`
+- fn `check_ports()`
+- fn `summary()`
+- fn `host_auditor()`

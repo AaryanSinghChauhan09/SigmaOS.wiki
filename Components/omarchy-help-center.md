@@ -10,14 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-help-center
 
 ## API surface
 
-- struct `Center`
-- struct `Event`
+- struct `Article`
 - struct `OmarchyHelpCenter`
-- enum `OmarchyHelpCenterError`
-- fn `add_center()`
-- fn `add_event()`
-- fn `center_count()`
-- fn `event_count()`
-- fn `get_center()`
-- fn `get_event()`
+- enum `HelpError`
 - fn `new()`
+- fn `add()`
+- fn `get()`
+- fn `articles()`
+- fn `count()`
+- fn `sections()`
+- fn `search()`
+- fn `section()`
+- fn `related()`
+- fn `favorite()`
+- fn `unfavorite()`
+- fn `is_favorite()`
+- fn `favorites()`
+- fn `record_view()`
+- fn `recents()`
+- fn `render_article()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `state_path()`
+- fn `status_line()`
