@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **3320 declarations**, **3320 distinct component names**, **0 names with repeated declarations**, and **3305 distinct repository URLs**.
+Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0 names with repeated declarations**, and **3302 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1024,7 +1024,6 @@ Registry snapshot: **3320 declarations**, **3320 distinct component names**, **0
 
 ## Dev Tools
 
-- [SigmaOS-android-studio2](Component-SigmaOS-android-studio2.md)
 - [SigmaOS-atom-editor2](Component-SigmaOS-atom-editor2.md)
 - [SigmaOS-datagrip2](Component-SigmaOS-datagrip2.md)
 - [SigmaOS-dbeaver2](Component-SigmaOS-dbeaver2.md)
@@ -1773,7 +1772,6 @@ Registry snapshot: **3320 declarations**, **3320 distinct component names**, **0
 - [SigmaOS-systemd-tmpfiles](Component-SigmaOS-systemd-tmpfiles.md)
 - [SigmaOS-systemd-transient](Component-SigmaOS-systemd-transient.md)
 - [SigmaOS-systemd-watchdog](Component-SigmaOS-systemd-watchdog.md)
-- [SigmaOS-sysvinit2](Component-SigmaOS-sysvinit2.md)
 - [SigmaOS-upstart2](Component-SigmaOS-upstart2.md)
 
 ## Input
@@ -2642,7 +2640,6 @@ Registry snapshot: **3320 declarations**, **3320 distinct component names**, **0
 
 ## System
 
-- [SigmaOS-app-store2](Component-SigmaOS-app-store2.md)
 - [SigmaOS-archive-manager2](Component-SigmaOS-archive-manager2.md)
 - [SigmaOS-bluetooth-manager2](Component-SigmaOS-bluetooth-manager2.md)
 - [SigmaOS-disk-manager2](Component-SigmaOS-disk-manager2.md)
