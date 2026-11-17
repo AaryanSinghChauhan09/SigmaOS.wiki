@@ -10,14 +10,24 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-log-viewer
 
 ## API surface
 
-- struct `Log`
-- struct `Event`
-- struct `OmarchyLogViewer`
-- enum `OmarchyLogViewerError`
-- fn `add_event()`
-- fn `add_log()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_log()`
-- fn `log_count()`
+- struct `LogEntry`
+- struct `LogFilter`
+- struct `LogViewer`
+- struct `ViewerState`
+- enum `LogLevel`
+- fn `from_syslog_pri()`
+- fn `name()`
+- fn `severity()`
+- fn `matches()`
+- fn `glob_match()`
+- fn `parse_syslog()`
 - fn `new()`
+- fn `ingest_lines()`
+- fn `load_file()`
+- fn `query()`
+- fn `count()`
+- fn `sorted()`
+- fn `stats()`
+- fn `time_range()`
+- fn `since()`
+- fn `render()`

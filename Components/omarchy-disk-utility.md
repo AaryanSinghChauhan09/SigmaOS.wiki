@@ -10,14 +10,24 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-disk-utility
 
 ## API surface
 
-- struct `Disk`
-- struct `Event`
-- struct `OmarchyDiskUtility`
-- enum `OmarchyDiskUtilityError`
-- fn `add_disk()`
-- fn `add_event()`
-- fn `disk_count()`
-- fn `event_count()`
-- fn `get_disk()`
-- fn `get_event()`
+- struct `MountInfo`
+- struct `DirUsage`
+- struct `DiskHealth`
+- struct `HostBackend`
+- struct `FakeBackend`
+- struct `DiskUtility`
+- enum `HealthStatus`
+- trait `DiskBackend`
+- fn `usage_pct()`
+- fn `is_readonly()`
+- fn `is_system()`
+- fn `name()`
 - fn `new()`
+- fn `mounts()`
+- fn `du()`
+- fn `largest()`
+- fn `over_threshold()`
+- fn `health_report()`
+- fn `cleanup_old()`
+- fn `render_mounts()`
+- fn `human()`

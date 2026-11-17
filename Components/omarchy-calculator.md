@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-calculator
 
 ## API surface
 
-- struct `Calculator`
-- struct `Event`
+- struct `CalcRecord`
 - struct `OmarchyCalculator`
-- enum `OmarchyCalculatorError`
-- fn `add_calculator()`
-- fn `add_event()`
-- fn `calculator_count()`
-- fn `event_count()`
-- fn `get_calculator()`
-- fn `get_event()`
+- enum `CalcError`
+- fn `tokenize()`
+- fn `to_rpn()`
+- fn `eval()`
+- fn `fmt_result()`
 - fn `new()`
+- fn `calculate()`
+- fn `evaluate()`
+- fn `history()`
+- fn `search_history()`
+- fn `clear_history()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`

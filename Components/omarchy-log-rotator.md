@@ -10,14 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-log-rotator
 
 ## API surface
 
-- struct `Log`
-- struct `Event`
-- struct `OmarchyLogRotator`
-- enum `OmarchyLogRotatorError`
-- fn `add_event()`
-- fn `add_log()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_log()`
-- fn `log_count()`
+- struct `RotatePolicy`
+- struct `HostFs`
+- struct `FakeFs`
+- struct `LogRotator`
+- struct `RotateReport`
+- enum `RotateWhen`
+- enum `RotateMode`
+- enum `RotateError`
+- trait `LogFs`
 - fn `new()`
+- fn `validate()`
+- fn `add_policy()`
+- fn `remove_policy()`
+- fn `should_rotate()`
+- fn `run()`
+- fn `prune_old()`
+- fn `render_config()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
