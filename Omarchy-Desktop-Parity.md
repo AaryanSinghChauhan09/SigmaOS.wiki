@@ -51,7 +51,7 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 - [x] Dotfiles/theme/launcher configs (files)
 - [x] Audio control tool (`omarchy-audio`)
 - [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring — all real CLIs
-- [ ] Cross-process persistence for the remaining tools (keyring-manager already persists state to JSON; others keep state in the tested library)
+- [x] Cross-process persistence — **8 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets). Remaining tools keep state in the tested library.
 - [ ] Verified bootable ISO → desktop session
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
