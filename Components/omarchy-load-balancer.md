@@ -2,7 +2,7 @@
 
 **Engine:** `load_balancer`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Load Balancer for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,34 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-load-balance
 
 ## API surface
 
-- struct `Balancer`
-- struct `Event`
+- struct `Backend`
+- struct `HostBackend`
+- struct `FakeBackend`
 - struct `OmarchyLoadBalancer`
-- enum `OmarchyLoadBalancerError`
-- fn `add_balancer()`
-- fn `add_event()`
-- fn `balancer_count()`
-- fn `event_count()`
-- fn `get_balancer()`
-- fn `get_event()`
+- struct `PoolStats`
+- enum `Health`
+- enum `Policy`
+- enum `LbError`
+- trait `LbBackend`
+- fn `as_str()`
+- fn `parse()`
 - fn `new()`
+- fn `eligible()`
+- fn `set_probe()`
+- fn `add_backend()`
+- fn `remove_backend()`
+- fn `backend()`
+- fn `backends()`
+- fn `drain()`
+- fn `probe_all()`
+- fn `next()`
+- fn `conn_open()`
+- fn `conn_close()`
+- fn `report_result()`
+- fn `reset_circuit()`
+- fn `stats()`
+- fn `set_policy()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
