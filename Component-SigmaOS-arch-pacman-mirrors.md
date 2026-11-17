@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-pacman-mirrors component |
+| `description` | Package mirror management with ranking, speed testing, and sync |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-pacman-mirrors |
 | `engine` | component |
 | `category` | Components |

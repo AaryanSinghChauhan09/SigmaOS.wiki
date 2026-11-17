@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | Package repository management with sync operations and package queries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-repository |
 | `engine` | component |
 | `category` | Components |
