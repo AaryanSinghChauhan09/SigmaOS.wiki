@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Android Emulator emulator compatibility layer for SigmaOS |
+| `description` | Android emulator profile manager with device specs and CPU architecture options |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-emulator2 |
 | `engine` | Rust |
 | `category` | Virtualization |

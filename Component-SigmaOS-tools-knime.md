@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools knime component |
+| `description` | KNIME-style workflow pipeline engine with normalization and filter nodes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-knime |
 | `engine` | component |
 | `category` | Components |

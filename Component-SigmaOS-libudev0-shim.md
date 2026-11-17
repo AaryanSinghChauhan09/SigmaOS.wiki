@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS libudev0-shim component (Arch Linux inspired) |
+| `description` | libudev.so.0 compatibility shim for SigmaOS with symbol mapping |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libudev0-shim |
 | `engine` | system_library |
 | `category` | System Libraries |
