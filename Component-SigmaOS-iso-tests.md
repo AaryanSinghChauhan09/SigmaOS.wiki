@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ISO smoke tests: boot, install, desktop, app, and recovery test automation |
+| `description` | ISO image validation and boot testing framework with integrity checks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iso-tests |
 | `engine` | testing |
 | `category` | Testing |
