@@ -2,7 +2,7 @@
 
 **Engine:** `profiler`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Profiler for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-profiler
 
 ## API surface
 
-- struct `Profiler`
-- struct `Event`
+- struct `ProcSample`
+- struct `ProcStats`
+- struct `Profile`
+- struct `HostBackend`
+- struct `FakeBackend`
 - struct `OmarchyProfiler`
-- enum `OmarchyProfilerError`
-- fn `add_event()`
-- fn `add_profiler()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_profiler()`
+- enum `ProfError`
+- trait `ProcBackend`
+- fn `top_cpu()`
+- fn `hot()`
+- fn `uninterruptible()`
 - fn `new()`
-- fn `profiler_count()`
+- fn `push_sample()`
+- fn `profile_live()`
+- fn `profile_samples()`
+- fn `report()`
