@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **3312 declarations**, **3312 distinct component names**, **0 names with repeated declarations**, and **3297 distinct repository URLs**.
+Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0 names with repeated declarations**, and **3296 distinct repository URLs**.
 
 ## Accessibility
 
@@ -483,7 +483,6 @@ Registry snapshot: **3312 declarations**, **3312 distinct component names**, **0
 - [SigmaOS-ffmpegthumbnailer](Component-SigmaOS-ffmpegthumbnailer.md)
 - [SigmaOS-fprintd](Component-SigmaOS-fprintd.md)
 - [SigmaOS-fuse2](Component-SigmaOS-fuse2.md)
-- [SigmaOS-fuse3](Component-SigmaOS-fuse3.md)
 - [SigmaOS-gamemode](Component-SigmaOS-gamemode.md)
 - [SigmaOS-gdb-multiarch](Component-SigmaOS-gdb-multiarch.md)
 - [SigmaOS-genoffice-sheets](Component-SigmaOS-genoffice-sheets.md)
