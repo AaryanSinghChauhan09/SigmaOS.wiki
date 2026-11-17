@@ -55,16 +55,17 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 | `SigmaOS-omarchy-fish` | **Real** — fish-shell config manager + CLI (snippets, presets, enable/disable, config.fish renderer, starship/zoxide/fzf detection; JSON persistence). 7 tests |
 | `SigmaOS-omarchy-file-indexer` | **Real** — fd/locate-style file index + CLI (recursive walk, substring/ext/kind/size queries, exact lookup, export/import, persisted index). 8 tests |
 | `SigmaOS-omarchy-audio-tuner` | **Real** — parametric EQ/preamp/loudness tuner + CLI (validated bands, 4 presets + custom, per-device states; JSON persistence). 7 tests |
+| `SigmaOS-omarchy-icon-packer` | **Real** — icon theme manager + CLI (app/cursor kinds, inheritance chains w/ cycle detect, icon resolution, size negotiation, index.theme render; JSON persistence). 7 tests |
 | `SigmaOS-linux-omarchy` | ~1,432 LOC reference implementation |
-| Remaining ~159 tools | Scaffold → in conversion |
+| Remaining ~158 tools | Scaffold → in conversion |
 
 ## Parity checklist (honest)
 
 - [x] Wayland compositor foundation (code)
 - [x] Dotfiles/theme/launcher configs (files)
 - [x] Audio control tool (`omarchy-audio`)
-- [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring, service-manager, printer-manager, session-manager, firewall, storage-manager, process-manager, player, boot-manager, diagnostic-tool, fm, fish, file-indexer, audio-tuner — all real CLIs
-- [x] Cross-process persistence — **19 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets), service-manager (unit state+enablement), printer-manager (queues+jobs), session-manager (sessions+locks), firewall (rules+policies), storage-manager (mounts/fstab), player (players+transport state), boot-manager (boot entries+config), fm (cwd/bookmarks/prefs), fish (snippet enable-state), file-indexer (index file), audio-tuner (EQ state). system-monitor and process-manager read live `/proc`/`/sys` instead. Remaining tools keep state in the tested library.
+- [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring, service-manager, printer-manager, session-manager, firewall, storage-manager, process-manager, player, boot-manager, diagnostic-tool, fm, fish, file-indexer, audio-tuner, icon-packer — all real CLIs
+- [x] Cross-process persistence — **20 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets), service-manager (unit state+enablement), printer-manager (queues+jobs), session-manager (sessions+locks), firewall (rules+policies), storage-manager (mounts/fstab), player (players+transport state), boot-manager (boot entries+config), fm (cwd/bookmarks/prefs), fish (snippet enable-state), file-indexer (index file), audio-tuner (EQ state), icon-packer (theme selection). system-monitor and process-manager read live `/proc`/`/sys` instead. Remaining tools keep state in the tested library.
 - [ ] Verified bootable ISO → desktop session
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
