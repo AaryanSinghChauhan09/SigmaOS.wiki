@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Data processing engine with jobs, tasks, dependencies, and validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-processing |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

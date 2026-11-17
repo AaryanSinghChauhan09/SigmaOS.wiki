@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Comprehensive monitoring and alerting with rules, channels, incidents, escalation, and monitors |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alerting |
 | `engine` | observability |
 | `category` | Debugging |
