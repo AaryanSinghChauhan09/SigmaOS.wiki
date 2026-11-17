@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Docker-compatible container platform with image, container, build, compose, and volume management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-docker |
 | `engine` | virtualization |
 | `category` | Virtualization |

@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0 names with repeated declarations**, and **3302 distinct repository URLs**.
+Registry snapshot: **3312 declarations**, **3312 distinct component names**, **0 names with repeated declarations**, and **3297 distinct repository URLs**.
 
 ## Accessibility
 
@@ -602,10 +602,6 @@ Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0
 - [SigmaOS-yazi](Component-SigmaOS-yazi.md)
 - [SigmaOS-zlib](Component-SigmaOS-zlib.md)
 - [SigmaOS-zoxide](Component-SigmaOS-zoxide.md)
-
-## Container
-
-- [SigmaOS-docker3](Component-SigmaOS-docker3.md)
 
 ## Creative
 
@@ -2257,7 +2253,6 @@ Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0
 - [SigmaOS-genoffice-sheet](Component-SigmaOS-genoffice-sheet.md)
 - [SigmaOS-genoffice-slides](Component-SigmaOS-genoffice-slides.md)
 - [SigmaOS-genoffice-tests](Component-SigmaOS-genoffice-tests.md)
-- [SigmaOS-genoffice2](Component-SigmaOS-genoffice2.md)
 - [SigmaOS-gnumeric](Component-SigmaOS-gnumeric.md)
 - [SigmaOS-libreoffice](Component-SigmaOS-libreoffice.md)
 - [SigmaOS-libreoffice2](Component-SigmaOS-libreoffice2.md)
@@ -2644,7 +2639,6 @@ Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0
 - [SigmaOS-bluetooth-manager2](Component-SigmaOS-bluetooth-manager2.md)
 - [SigmaOS-disk-manager2](Component-SigmaOS-disk-manager2.md)
 - [SigmaOS-display-manager2](Component-SigmaOS-display-manager2.md)
-- [SigmaOS-driver-manager2](Component-SigmaOS-driver-manager2.md)
 - [SigmaOS-file-manager2](Component-SigmaOS-file-manager2.md)
 - [SigmaOS-firmware-manager2](Component-SigmaOS-firmware-manager2.md)
 - [SigmaOS-flatpak-manager2](Component-SigmaOS-flatpak-manager2.md)
@@ -2655,12 +2649,10 @@ Registry snapshot: **3317 declarations**, **3317 distinct component names**, **0
 - [SigmaOS-module-manager2](Component-SigmaOS-module-manager2.md)
 - [SigmaOS-network-manager2](Component-SigmaOS-network-manager2.md)
 - [SigmaOS-package-manager2](Component-SigmaOS-package-manager2.md)
-- [SigmaOS-power-manager2](Component-SigmaOS-power-manager2.md)
 - [SigmaOS-printer-manager2](Component-SigmaOS-printer-manager2.md)
 - [SigmaOS-process-manager2](Component-SigmaOS-process-manager2.md)
 - [SigmaOS-runlevel](Component-SigmaOS-runlevel.md)
 - [SigmaOS-session-manager3](Component-SigmaOS-session-manager3.md)
-- [SigmaOS-software-center2](Component-SigmaOS-software-center2.md)
 - [SigmaOS-software-updater2](Component-SigmaOS-software-updater2.md)
 - [SigmaOS-system-monitor2](Component-SigmaOS-system-monitor2.md)
 - [SigmaOS-task-manager2](Component-SigmaOS-task-manager2.md)
