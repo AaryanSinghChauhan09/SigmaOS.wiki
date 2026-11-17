@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS LibreOffice Draw - Vector drawing and spatial geometry engine |
+| `description` | Vector drawing document engine with layers, styles, and SVG export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-draw |
 | `engine` | component |
 | `category` | Components |
