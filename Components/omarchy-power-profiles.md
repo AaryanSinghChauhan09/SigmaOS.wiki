@@ -2,7 +2,7 @@
 
 **Engine:** `power_profiles`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Power Profiles for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-power-profil
 
 ## API surface
 
-- struct `Profiles`
-- struct `Event`
+- struct `Profile`
+- struct `HostBackend`
+- struct `FakeBackend`
 - struct `OmarchyPowerProfiles`
-- enum `OmarchyPowerProfilesError`
-- fn `add_event()`
-- fn `add_profiles()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_profiles()`
+- enum `Governor`
+- enum `Trigger`
+- enum `PowerSource`
+- enum `PowerError`
+- trait `PowerBackend`
+- fn `as_str()`
+- fn `parse()`
 - fn `new()`
-- fn `profiles_count()`
+- fn `add_profile()`
+- fn `remove_profile()`
+- fn `profiles()`
+- fn `profile()`
+- fn `apply()`
+- fn `evaluate_triggers()`
+- fn `set_trigger()`
+- fn `status()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
