@@ -2,7 +2,7 @@
 
 **Engine:** `crypto_wallet`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Crypto wallet for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,29 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-crypto-walle
 
 ## API surface
 
-- struct `OmarchyCwItem`
-- struct `Event`
+- struct `Transaction`
+- struct `Address`
+- struct `Wallet`
 - struct `OmarchyCw`
-- enum `OmarchyCwError`
-- fn `add_event()`
-- fn `add_omarchy_cw_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_cw_item()`
+- enum `Chain`
+- enum `TxKind`
+- enum `CwError`
+- fn `label()`
+- fn `parse()`
+- fn `valid_address()`
 - fn `new()`
-- fn `omarchy_cw_item_count()`
+- fn `add_wallet()`
+- fn `check_no_key_material()`
+- fn `wallet()`
+- fn `add_address()`
+- fn `addresses_of()`
+- fn `record_tx()`
+- fn `confirm_tx()`
+- fn `balance()`
+- fn `wallet_balance()`
+- fn `txs_of()`
+- fn `render_wallet()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
