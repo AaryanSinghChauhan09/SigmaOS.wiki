@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | Audio volume manager with channels, levels, and mixer control |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-absvolume |
 | `engine` | component |
 | `category` | Components |

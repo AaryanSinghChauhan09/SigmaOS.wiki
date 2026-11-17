@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS pyalpm component (Arch Linux inspired) |
+| `description` | ALPM package management interface with database sync, install, remove, and query |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyalpm |
 | `engine` | package_manager |
 | `category` | Package Management |
