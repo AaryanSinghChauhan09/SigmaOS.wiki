@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-fuse2 component |
+| `description` | Userspace virtual filesystem namespace and mount table |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fuse2 |
 | `engine` | component |
 | `category` | Components |
