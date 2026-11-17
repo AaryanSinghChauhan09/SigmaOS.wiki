@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenClaw
-- AI agent
-- autonomous systems
+- None declared.
 
 ## Change and integration guidance
 

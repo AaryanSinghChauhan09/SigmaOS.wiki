@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- s6
-- skarnet init system
-- service supervision
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,15 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
-- VFS
-- ext4
-- Btrfs
-- XFS
-- FAT32
-- sysfs
-- procfs
-- tmpfs
+- None declared.
 
 ## Change and integration guidance
 

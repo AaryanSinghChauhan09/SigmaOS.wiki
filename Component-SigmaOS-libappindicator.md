@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/libappindicator](https://github.com/linuxmint/libappindicator)
+- None declared.
 
 ## Change and integration guidance
 

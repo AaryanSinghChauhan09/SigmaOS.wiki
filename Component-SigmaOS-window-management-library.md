@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/muffin](https://github.com/linuxmint/muffin)
-- [https://github.com/omacom/omarchy-hyprland-titlebars](https://github.com/omacom/omarchy-hyprland-titlebars)
+- None declared.
 
 ## Change and integration guidance
 

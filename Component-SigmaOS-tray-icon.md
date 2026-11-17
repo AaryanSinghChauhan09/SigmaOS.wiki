@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/rhythmbox-tray-icon](https://github.com/linuxmint/rhythmbox-tray-icon)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Network Manager
-- network manager
-- network configuration
+- None declared.
 
 ## Change and integration guidance
 

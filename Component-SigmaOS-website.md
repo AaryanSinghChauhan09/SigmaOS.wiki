@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy-site](https://github.com/omacom/omarchy-site)
-- [https://github.com/omacom/omakub-site](https://github.com/omacom/omakub-site)
+- None declared.
 
 ## Change and integration guidance
 

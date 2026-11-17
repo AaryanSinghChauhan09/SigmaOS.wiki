@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Blender
-- 3D software
-- creative tools
+- None declared.
 
 ## Change and integration guidance
 

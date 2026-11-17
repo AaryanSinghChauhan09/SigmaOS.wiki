@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/hypnotix](https://github.com/linuxmint/hypnotix)
-- [https://github.com/sam-blakeman/OmarchyIPTV](https://github.com/sam-blakeman/OmarchyIPTV)
+- None declared.
 
 ## Change and integration guidance
 

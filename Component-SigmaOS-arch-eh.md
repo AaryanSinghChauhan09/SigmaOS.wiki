@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/event-handler](https://github.com/archlinux/event-handler)
+- None declared.
 
 ## Change and integration guidance
 

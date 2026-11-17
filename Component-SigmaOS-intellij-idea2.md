@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- IntelliJ IDEA
-- IDE
-- JetBrains
+- None declared.
 
 ## Change and integration guidance
 

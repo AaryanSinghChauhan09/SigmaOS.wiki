@@ -26,8 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/captain](https://github.com/linuxmint/captain)
-- [https://github.com/linuxmint/gdebi](https://github.com/linuxmint/gdebi)
+- None declared.
 
 ## Change and integration guidance
 

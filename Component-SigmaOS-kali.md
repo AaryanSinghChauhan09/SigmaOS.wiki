@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Kali
-- penetration testing
-- security
+- None declared.
 
 ## Change and integration guidance
 

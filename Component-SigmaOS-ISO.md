@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy-iso](https://github.com/omacom/omarchy-iso)
+- None declared.
 
 ## Change and integration guidance
 

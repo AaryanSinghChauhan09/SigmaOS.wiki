@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Process Manager
-- process manager
-- process monitoring
+- None declared.
 
 ## Change and integration guidance
 

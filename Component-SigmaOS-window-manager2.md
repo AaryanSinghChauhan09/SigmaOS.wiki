@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Window Manager
-- window manager
-- tiling
+- None declared.
 
 ## Change and integration guidance
 

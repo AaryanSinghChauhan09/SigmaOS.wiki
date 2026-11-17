@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy/security](https://github.com/omacom/omarchy/security)
+- None declared.
 
 ## Change and integration guidance
 

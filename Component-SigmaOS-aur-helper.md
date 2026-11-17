@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/Jguer/yay](https://github.com/Jguer/yay)
-- [https://github.com/Morganamilo/paru](https://github.com/Morganamilo/paru)
+- None declared.
 
 ## Change and integration guidance
 

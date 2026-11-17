@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/warpinator](https://github.com/linuxmint/warpinator)
-- [https://github.com/t4t5/owly](https://github.com/t4t5/owly)
+- None declared.
 
 ## Change and integration guidance
 

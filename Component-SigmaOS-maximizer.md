@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/window-maximizer](https://github.com/window-maximizer)
+- None declared.
 
 ## Change and integration guidance
 

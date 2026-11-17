@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Sublime Text
-- text editor
-- commercial
+- None declared.
 
 ## Change and integration guidance
 

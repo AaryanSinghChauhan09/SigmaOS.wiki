@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Screen Reader
-- screen reader
-- accessibility
+- None declared.
 
 ## Change and integration guidance
 

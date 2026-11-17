@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dinit
-- service supervision
-- dependency-based init
+- None declared.
 
 ## Change and integration guidance
 

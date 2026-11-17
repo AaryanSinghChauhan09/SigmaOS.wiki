@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- X11
-- display server
-- windowing system
+- None declared.
 
 ## Change and integration guidance
 

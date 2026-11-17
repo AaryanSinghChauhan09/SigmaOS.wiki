@@ -28,8 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintsources](https://github.com/linuxmint/mintsources)
-- [https://github.com/linuxmint/repolib](https://github.com/linuxmint/repolib)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://linuxmint.com](https://linuxmint.com)
-- [https://github.com/linuxmint/drivers-detector](https://github.com/linuxmint/drivers-detector)
+- None declared.
 
 ## Change and integration guidance
 

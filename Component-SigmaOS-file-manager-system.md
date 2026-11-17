@@ -25,8 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/nemo](https://github.com/linuxmint/nemo)
-- [https://github.com/omacom/omafind](https://github.com/omacom/omafind)
+- None declared.
 
 ## Change and integration guidance
 

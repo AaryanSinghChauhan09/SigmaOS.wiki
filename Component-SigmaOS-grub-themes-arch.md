@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/grub-themes](https://github.com/archlinux/grub-themes)
+- None declared.
 
 ## Change and integration guidance
 

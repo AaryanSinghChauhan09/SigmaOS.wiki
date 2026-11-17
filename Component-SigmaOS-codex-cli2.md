@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- CodexCLI
-- AI coding tool
-- development tool
+- None declared.
 
 ## Change and integration guidance
 

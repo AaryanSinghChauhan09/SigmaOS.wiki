@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- KNIME
-- data analytics
-- machine learning
+- None declared.
 
 ## Change and integration guidance
 

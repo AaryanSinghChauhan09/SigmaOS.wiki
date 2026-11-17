@@ -24,12 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
-- CFS
-- EEVDF
-- SCHED_FIFO
-- SCHED_RR
-- SCHED_DEADLINE
+- None declared.
 
 ## Change and integration guidance
 

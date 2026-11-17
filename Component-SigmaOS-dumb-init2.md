@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dumb-init
-- minimal init
-- PID 1 reaping
+- None declared.
 
 ## Change and integration guidance
 

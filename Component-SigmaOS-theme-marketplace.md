@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon-spices-themes](https://github.com/linuxmint/cinnamon-spices-themes)
-- [https://github.com/omacom/omarchy-theme-marketplace](https://github.com/omacom/omarchy-theme-marketplace)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Discord
-- team communication
-- voice chat
+- None declared.
 
 ## Change and integration guidance
 

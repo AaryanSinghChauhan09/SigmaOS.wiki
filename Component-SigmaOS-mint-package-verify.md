@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://linuxmint.com](https://linuxmint.com)
-- [https://github.com/linuxmint/package-verify](https://github.com/linuxmint/package-verify)
+- None declared.
 
 ## Change and integration guidance
 

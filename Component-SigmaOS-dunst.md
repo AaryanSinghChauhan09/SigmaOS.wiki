@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/dunst-project/dunst](https://github.com/dunst-project/dunst)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Asana
-- project management
-- task tracking
+- None declared.
 
 ## Change and integration guidance
 

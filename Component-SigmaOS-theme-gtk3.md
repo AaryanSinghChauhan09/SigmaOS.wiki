@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mint-themes-gtk3](https://github.com/linuxmint/mint-themes-gtk3)
+- None declared.
 
 ## Change and integration guidance
 

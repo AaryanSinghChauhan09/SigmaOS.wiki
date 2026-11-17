@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mint4win](https://github.com/linuxmint/mint4win)
-- [https://github.com/omacom/try-omarchy-windows](https://github.com/omacom/try-omarchy-windows)
+- None declared.
 
 ## Change and integration guidance
 

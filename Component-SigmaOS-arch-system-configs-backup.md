@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/system-configs](https://github.com/archlinux/system-configs)
+- None declared.
 
 ## Change and integration guidance
 

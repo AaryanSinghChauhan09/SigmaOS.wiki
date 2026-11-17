@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeRTOS
-- real-time OS
-- operating system kernel
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/KDE/plasma](https://github.com/KDE/plasma)
+- None declared.
 
 ## Change and integration guidance
 

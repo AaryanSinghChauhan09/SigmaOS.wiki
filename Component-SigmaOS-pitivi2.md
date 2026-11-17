@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Pitivi
-- video editor
-- GNOME video editor
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Power Manager
-- power manager
-- power management
+- None declared.
 
 ## Change and integration guidance
 

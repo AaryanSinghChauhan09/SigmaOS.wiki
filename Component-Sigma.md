@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sigma baseline system substrate bridging Linux Mint and Omarchy Linux |
+| `description` | Sovereign baseline substrate for the SigmaOS ecosystem |
 | `repo` | https://github.com/AaryanSinghChauhan09/Sigma |
 | `engine` | substrate_core |
 | `category` | System Services |
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintsystem](https://github.com/linuxmint/mintsystem)
-- [https://github.com/omacom/omarchy](https://github.com/omacom/omarchy)
+- None declared.
 
 ## Change and integration guidance
 

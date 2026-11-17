@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Unreal Engine
-- game engine
-- Epic Games
+- None declared.
 
 ## Change and integration guidance
 

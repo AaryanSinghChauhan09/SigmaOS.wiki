@@ -25,8 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon-menus](https://github.com/linuxmint/cinnamon-menus)
-- [https://github.com/linuxmint/mintmenu](https://github.com/linuxmint/mintmenu)
+- None declared.
 
 ## Change and integration guidance
 

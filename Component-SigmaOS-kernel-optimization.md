@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/torvalds/linux](https://github.com/torvalds/linux)
+- None declared.
 
 ## Change and integration guidance
 

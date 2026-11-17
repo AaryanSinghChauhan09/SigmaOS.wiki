@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintdrivers](https://github.com/linuxmint/mintdrivers)
-- [https://github.com/linuxmint/ubuntu-drivers-common](https://github.com/linuxmint/ubuntu-drivers-common)
+- None declared.
 
 ## Change and integration guidance
 

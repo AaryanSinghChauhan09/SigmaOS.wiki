@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Apache Spark
-- big data processing
-- distributed computing
+- None declared.
 
 ## Change and integration guidance
 

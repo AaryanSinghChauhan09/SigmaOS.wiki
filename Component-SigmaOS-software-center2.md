@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Software Center
-- software center
-- software discovery
+- None declared.
 
 ## Change and integration guidance
 

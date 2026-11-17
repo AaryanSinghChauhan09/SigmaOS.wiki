@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Display Manager
-- display manager
-- session management
+- None declared.
 
 ## Change and integration guidance
 

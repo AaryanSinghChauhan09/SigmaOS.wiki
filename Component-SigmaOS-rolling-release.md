@@ -24,10 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux](https://github.com/archlinux)
-- [https://wiki.archlinux.org/title/System_maintenance](https://wiki.archlinux.org/title/System_maintenance)
-- [https://wiki.archlinux.org/title/pacman/Pacnew_and_Pacsave](https://wiki.archlinux.org/title/pacman/Pacnew_and_Pacsave)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- HandBrake
-- media converter
-- video transcoding
+- None declared.
 
 ## Change and integration guidance
 

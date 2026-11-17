@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://linuxmint.com](https://linuxmint.com)
-- [https://github.com/linuxmint/file-browser](https://github.com/linuxmint/file-browser)
+- None declared.
 
 ## Change and integration guidance
 

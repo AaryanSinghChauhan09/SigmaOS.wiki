@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- MS Access
-- database
-- Microsoft
+- None declared.
 
 ## Change and integration guidance
 

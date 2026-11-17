@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon](https://github.com/linuxmint/cinnamon)
-- [https://archlinux.org](https://archlinux.org)
-- [https://wiki.archlinux.org](https://wiki.archlinux.org)
+- None declared.
 
 ## Change and integration guidance
 

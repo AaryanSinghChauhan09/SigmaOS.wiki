@@ -24,16 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
-- TCP/IP
-- IPv4
-- IPv6
-- TCP
-- UDP
-- ICMP
-- ARP
-- netfilter
-- network namespaces
+- None declared.
 
 ## Change and integration guidance
 

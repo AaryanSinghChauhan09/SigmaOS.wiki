@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon-translations](https://github.com/linuxmint/cinnamon-translations)
+- None declared.
 
 ## Change and integration guidance
 

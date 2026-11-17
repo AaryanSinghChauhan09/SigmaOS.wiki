@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/sddm](https://github.com/omacom/sddm)
-- [https://github.com/linuxmint/mdm](https://github.com/linuxmint/mdm)
+- None declared.
 
 ## Change and integration guidance
 

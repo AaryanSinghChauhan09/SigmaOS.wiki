@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/kernel-headers](https://github.com/archlinux/kernel-headers)
+- None declared.
 
 ## Change and integration guidance
 

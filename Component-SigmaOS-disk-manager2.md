@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Disk Manager
-- disk manager
-- partitioning
+- None declared.
 
 ## Change and integration guidance
 

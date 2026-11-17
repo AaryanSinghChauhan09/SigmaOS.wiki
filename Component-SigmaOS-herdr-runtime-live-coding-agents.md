@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/herdr](https://github.com/omacom/herdr)
+- None declared.
 
 ## Change and integration guidance
 

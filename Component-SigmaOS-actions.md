@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon-spices-actions](https://github.com/linuxmint/cinnamon-spices-actions)
-- [https://github.com/linuxmint/github-actions](https://github.com/linuxmint/github-actions)
+- None declared.
 
 ## Change and integration guidance
 

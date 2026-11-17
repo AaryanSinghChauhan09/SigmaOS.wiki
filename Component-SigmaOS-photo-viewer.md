@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xviewer](https://github.com/linuxmint/xviewer)
-- [https://github.com/linuxmint/pix](https://github.com/linuxmint/pix)
+- None declared.
 
 ## Change and integration guidance
 

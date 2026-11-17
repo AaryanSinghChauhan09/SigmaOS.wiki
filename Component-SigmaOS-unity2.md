@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Unity
-- game engine
-- Unity Technologies
+- None declared.
 
 ## Change and integration guidance
 

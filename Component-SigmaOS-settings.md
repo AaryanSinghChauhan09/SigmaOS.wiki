@@ -25,8 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center)
-- [https://github.com/linuxmint/cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon)
+- None declared.
 
 ## Change and integration guidance
 

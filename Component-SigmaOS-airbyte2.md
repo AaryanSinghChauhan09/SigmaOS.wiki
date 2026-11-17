@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Airbyte
-- data integration
-- ETL
+- None declared.
 
 ## Change and integration guidance
 

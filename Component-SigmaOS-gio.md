@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GIO
-- I/O library
-- file operations
+- None declared.
 
 ## Change and integration guidance
 

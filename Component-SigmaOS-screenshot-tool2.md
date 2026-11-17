@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Screenshot Tool
-- screenshot tool
-- screen capture
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/Debian/dpkg](https://github.com/Debian/dpkg)
-- [https://github.com/Debian/apt](https://github.com/Debian/apt)
+- None declared.
 
 ## Change and integration guidance
 

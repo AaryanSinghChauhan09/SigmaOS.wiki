@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy](https://github.com/omacom/omarchy)
-- [https://github.com/lassekongo/quickshell](https://github.com/lassekongo/quickshell)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OBS Studio
-- screen recorder
-- live streaming
+- None declared.
 
 ## Change and integration guidance
 

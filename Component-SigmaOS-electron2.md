@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Electron
-- desktop application framework
-- web technologies
+- None declared.
 
 ## Change and integration guidance
 

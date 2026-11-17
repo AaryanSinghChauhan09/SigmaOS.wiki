@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Color Picker
-- color picker
-- customization
+- None declared.
 
 ## Change and integration guidance
 

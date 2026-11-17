@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintlocale](https://github.com/linuxmint/mintlocale)
+- None declared.
 
 ## Change and integration guidance
 

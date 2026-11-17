@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Zircon
-- Fuchsia OS kernel
-- operating system kernel
+- None declared.
 
 ## Change and integration guidance
 

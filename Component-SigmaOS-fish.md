@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy-fish](https://github.com/omacom/omarchy-fish)
+- None declared.
 
 ## Change and integration guidance
 

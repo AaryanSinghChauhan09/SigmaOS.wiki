@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://mate.desktop](https://mate.desktop)
-- [https://github.com/mate-desktop](https://github.com/mate-desktop)
+- None declared.
 
 ## Change and integration guidance
 

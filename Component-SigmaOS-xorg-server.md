@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xorg-server-lts-vivid](https://github.com/linuxmint/xorg-server-lts-vivid)
+- None declared.
 
 ## Change and integration guidance
 

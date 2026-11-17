@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Flatpak Manager
-- flatpak manager
-- flatpak packages
+- None declared.
 
 ## Change and integration guidance
 

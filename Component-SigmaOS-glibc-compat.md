@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNU libc
-- POSIX
-- C standard library
+- None declared.
 
 ## Change and integration guidance
 

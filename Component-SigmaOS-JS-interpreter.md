@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/cjs](https://github.com/linuxmint/cjs)
-- [https://github.com/hr1ddh0/omarchy-mullion](https://github.com/hr1ddh0/omarchy-mullion)
+- None declared.
 
 ## Change and integration guidance
 

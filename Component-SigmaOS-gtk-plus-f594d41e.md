@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/blueman](https://github.com/linuxmint/blueman)
-- [https://github.com/linuxmint/celluloid](https://github.com/linuxmint/celluloid)
+- None declared.
 
 ## Change and integration guidance
 

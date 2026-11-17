@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- RedoxOS
-- Rust-based OS
-- operating system kernel
+- None declared.
 
 ## Change and integration guidance
 

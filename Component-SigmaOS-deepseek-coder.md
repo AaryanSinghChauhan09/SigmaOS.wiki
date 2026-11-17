@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- DeepSeek Coder
-- AI model
-- code generation
+- None declared.
 
 ## Change and integration guidance
 

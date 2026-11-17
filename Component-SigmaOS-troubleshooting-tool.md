@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintreport](https://github.com/linuxmint/mintreport)
+- None declared.
 
 ## Change and integration guidance
 

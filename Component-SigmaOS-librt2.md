@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- librt
-- real-time extensions
-- POSIX real-time
+- None declared.
 
 ## Change and integration guidance
 

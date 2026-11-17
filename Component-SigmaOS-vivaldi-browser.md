@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Vivaldi
-- power user browser
-- web browser
+- None declared.
 
 ## Change and integration guidance
 

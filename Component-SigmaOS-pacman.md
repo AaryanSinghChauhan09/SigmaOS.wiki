@@ -24,10 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/pacman](https://github.com/archlinux/pacman)
-- [https://man.archlinux.org/man/makepkg.8](https://man.archlinux.org/man/makepkg.8)
-- [https://man.archlinux.org/man/PKGBUILD.5.en.html](https://man.archlinux.org/man/PKGBUILD.5.en.html)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Tor Browser
-- anonymous browsing
-- web browser
+- None declared.
 
 ## Change and integration guidance
 

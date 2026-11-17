@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/dylanaraps/wallust](https://github.com/dylanaraps/wallust)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SerenityOS
-- Unix-like OS
-- operating system kernel
+- None declared.
 
 ## Change and integration guidance
 

@@ -26,8 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/systemd/systemd](https://github.com/systemd/systemd)
-- [https://github.com/rfjakob/earlyoom](https://github.com/rfjakob/earlyoom)
+- None declared.
 
 ## Change and integration guidance
 

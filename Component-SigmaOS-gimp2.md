@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GIMP
-- image editor
-- GNU Image Manipulation Program
+- None declared.
 
 ## Change and integration guidance
 

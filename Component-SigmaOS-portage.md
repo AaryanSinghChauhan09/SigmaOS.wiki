@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/gentoo/gentoo](https://github.com/gentoo/gentoo)
-- [https://github.com/pdscurses/sys-apps_portage](https://github.com/pdscurses/sys-apps_portage)
+- None declared.
 
 ## Change and integration guidance
 

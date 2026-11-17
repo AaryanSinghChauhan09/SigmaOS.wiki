@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/state-of-omarchy](https://github.com/omacom/state-of-omarchy)
+- None declared.
 
 ## Change and integration guidance
 

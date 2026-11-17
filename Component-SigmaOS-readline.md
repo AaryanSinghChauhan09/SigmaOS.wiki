@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Readline
-- line editing
-- command history
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Security Scanner
-- security scanner
-- vulnerability scanning
+- None declared.
 
 ## Change and integration guidance
 

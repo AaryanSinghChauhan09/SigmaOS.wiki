@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Redis Commander
-- redis client
-- database GUI
+- None declared.
 
 ## Change and integration guidance
 

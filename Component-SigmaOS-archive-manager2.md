@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Archive Manager
-- archive manager
-- compression
+- None declared.
 
 ## Change and integration guidance
 

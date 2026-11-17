@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME
-- Arch Linux
-- [https://wiki.gnome.org](https://wiki.gnome.org)
+- None declared.
 
 ## Change and integration guidance
 

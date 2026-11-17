@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- File Manager
-- file manager
-- file browsing
+- None declared.
 
 ## Change and integration guidance
 

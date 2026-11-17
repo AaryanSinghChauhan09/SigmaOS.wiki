@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xplayer](https://github.com/linuxmint/xplayer)
-- [https://github.com/debpalash/Opal](https://github.com/debpalash/Opal)
+- None declared.
 
 ## Change and integration guidance
 

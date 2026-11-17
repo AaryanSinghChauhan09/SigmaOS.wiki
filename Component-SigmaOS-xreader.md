@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xreader](https://github.com/linuxmint/xreader)
-- [https://github.com/dlpwaters/omarchy-ebook-reader](https://github.com/dlpwaters/omarchy-ebook-reader)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/resource-monitor](https://github.com/archlinux/resource-monitor)
+- None declared.
 
 ## Change and integration guidance
 

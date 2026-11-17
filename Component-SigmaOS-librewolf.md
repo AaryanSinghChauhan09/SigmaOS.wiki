@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreWolf
-- privacy-focused Firefox
-- web browser
+- None declared.
 
 ## Change and integration guidance
 

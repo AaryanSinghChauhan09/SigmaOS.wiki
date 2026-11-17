@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mint-themes](https://github.com/linuxmint/mint-themes)
-- [https://github.com/omacom/omarchy-theme-sync](https://github.com/omacom/omarchy-theme-sync)
+- None declared.
 
 ## Change and integration guidance
 

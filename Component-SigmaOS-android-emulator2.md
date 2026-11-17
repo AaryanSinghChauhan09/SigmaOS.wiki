@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Android Emulator
-- emulator
-- Android development
+- None declared.
 
 ## Change and integration guidance
 

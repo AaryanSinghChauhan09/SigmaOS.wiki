@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- EndeavourOS
-- Arch derivative
-- user-friendly
+- None declared.
 
 ## Change and integration guidance
 

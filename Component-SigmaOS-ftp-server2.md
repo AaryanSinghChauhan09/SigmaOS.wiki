@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FTP Server
-- ftp server
-- file transfer
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Kernel Manager
-- kernel manager
-- kernel management
+- None declared.
 
 ## Change and integration guidance
 

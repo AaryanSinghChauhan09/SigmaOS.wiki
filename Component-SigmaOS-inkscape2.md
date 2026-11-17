@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Inkscape
-- vector graphics editor
-- SVG editor
+- None declared.
 
 ## Change and integration guidance
 

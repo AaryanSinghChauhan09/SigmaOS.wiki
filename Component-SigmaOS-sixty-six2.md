@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- 66 init
-- s6-66
-- service supervision
+- None declared.
 
 ## Change and integration guidance
 

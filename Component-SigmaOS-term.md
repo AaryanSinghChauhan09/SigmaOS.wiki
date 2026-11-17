@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/ptyxis-minted](https://github.com/linuxmint/ptyxis-minted)
-- [https://github.com/omacom/omaterm](https://github.com/omacom/omaterm)
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintdoc](https://github.com/linuxmint/mintdoc)
+- None declared.
 
 ## Change and integration guidance
 

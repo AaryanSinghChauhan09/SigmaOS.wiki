@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Minix
-- microkernel
-- operating system kernel
+- None declared.
 
 ## Change and integration guidance
 

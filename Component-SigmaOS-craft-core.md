@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/drawing](https://github.com/linuxmint/drawing)
-- [https://github.com/omacom/aether](https://github.com/omacom/aether)
+- None declared.
 
 ## Change and integration guidance
 

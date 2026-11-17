@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/mesa](https://github.com/omacom/mesa)
-- [https://github.com/omacom/libva-v4l2_request](https://github.com/omacom/libva-v4l2_request)
+- None declared.
 
 ## Change and integration guidance
 

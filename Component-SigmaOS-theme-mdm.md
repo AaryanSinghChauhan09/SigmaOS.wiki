@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mdm-themes](https://github.com/linuxmint/mdm-themes)
+- None declared.
 
 ## Change and integration guidance
 

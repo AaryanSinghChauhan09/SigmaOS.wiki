@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xed](https://github.com/linuxmint/xed)
-- [https://github.com/omacom/omarchy-lazyvim](https://github.com/omacom/omarchy-lazyvim)
+- None declared.
 
 ## Change and integration guidance
 

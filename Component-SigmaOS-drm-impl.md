@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/torvalds/linux](https://github.com/torvalds/linux)
-- [https://www.kernel.org/doc/html/latest/gpu/drm-uapi.html](https://www.kernel.org/doc/html/latest/gpu/drm-uapi.html)
+- None declared.
 
 ## Change and integration guidance
 

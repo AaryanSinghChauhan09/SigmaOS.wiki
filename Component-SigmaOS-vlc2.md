@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- VLC
-- media player
-- multimedia
+- None declared.
 
 ## Change and integration guidance
 

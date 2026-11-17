@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Waydroid
-- Android container
-- virtualization
+- None declared.
 
 ## Change and integration guidance
 

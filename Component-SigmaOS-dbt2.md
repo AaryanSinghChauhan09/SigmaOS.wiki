@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dbt
-- data transformation
-- data modeling
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/libreoffice-style-mint](https://github.com/linuxmint/libreoffice-style-mint)
-- [https://github.com/LibreOffice/core](https://github.com/LibreOffice/core)
-- [https://github.com/ONLYOFFICE/DocumentServer](https://github.com/ONLYOFFICE/DocumentServer)
+- None declared.
 
 ## Change and integration guidance
 

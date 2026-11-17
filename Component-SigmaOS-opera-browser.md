@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Opera
-- web browser
-- browser with built-in VPN
+- None declared.
 
 ## Change and integration guidance
 

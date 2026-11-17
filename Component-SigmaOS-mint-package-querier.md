@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://linuxmint.com](https://linuxmint.com)
-- [https://github.com/linuxmint/package-querier](https://github.com/linuxmint/package-querier)
+- None declared.
 
 ## Change and integration guidance
 

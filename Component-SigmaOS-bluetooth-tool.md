@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/blueberry](https://github.com/linuxmint/blueberry)
-- [https://github.com/erikkb/blueferry](https://github.com/erikkb/blueferry)
+- None declared.
 
 ## Change and integration guidance
 

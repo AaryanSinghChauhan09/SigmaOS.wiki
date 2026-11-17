@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Shotcut
-- video editor
-- open source video editor
+- None declared.
 
 ## Change and integration guidance
 

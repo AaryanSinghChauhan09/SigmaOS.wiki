@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/swaywm/sway](https://github.com/swaywm/sway)
-- [https://github.com/i3/i3](https://github.com/i3/i3)
+- None declared.
 
 ## Change and integration guidance
 

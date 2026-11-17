@@ -24,11 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/pacman-contrib](https://github.com/archlinux/pacman-contrib)
-- [https://man.archlinux.org/man/core/pacman/vercmp.8.en](https://man.archlinux.org/man/core/pacman/vercmp.8.en)
-- [https://man.archlinux.org/man/paccache.8](https://man.archlinux.org/man/paccache.8)
-- [https://man.archlinux.org/man/updpkgsums.8.en](https://man.archlinux.org/man/updpkgsums.8.en)
+- None declared.
 
 ## Change and integration guidance
 

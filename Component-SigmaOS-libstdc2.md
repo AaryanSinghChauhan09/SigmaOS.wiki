@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libstdc++
-- C++ standard library
-- GNU C++
+- None declared.
 
 ## Change and integration guidance
 

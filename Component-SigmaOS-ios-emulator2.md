@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- iOS Emulator
-- emulator
-- iOS development
+- None declared.
 
 ## Change and integration guidance
 

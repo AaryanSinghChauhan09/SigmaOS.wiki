@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Firmware Manager
-- firmware manager
-- firmware management
+- None declared.
 
 ## Change and integration guidance
 

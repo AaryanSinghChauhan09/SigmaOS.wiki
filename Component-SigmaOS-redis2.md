@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Redis
-- in-memory data store
-- cache
+- None declared.
 
 ## Change and integration guidance
 

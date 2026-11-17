@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintinstall](https://github.com/linuxmint/mintinstall)
+- None declared.
 
 ## Change and integration guidance
 

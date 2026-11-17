@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://fedoraproject.org](https://fedoraproject.org)
-- [https://github.com/fedora/log-rotator](https://github.com/fedora/log-rotator)
+- None declared.
 
 ## Change and integration guidance
 

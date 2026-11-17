@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- CrewAI
-- AI agent framework
-- multi-agent systems
+- None declared.
 
 ## Change and integration guidance
 

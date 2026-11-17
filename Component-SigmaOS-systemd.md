@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/systemd-betsy](https://github.com/linuxmint/systemd-betsy)
+- None declared.
 
 ## Change and integration guidance
 

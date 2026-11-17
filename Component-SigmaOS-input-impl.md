@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/torvalds/linux](https://github.com/torvalds/linux)
-- [https://www.freedesktop.org/wiki/Software/libinput/](https://www.freedesktop.org/wiki/Software/libinput/)
+- None declared.
 
 ## Change and integration guidance
 

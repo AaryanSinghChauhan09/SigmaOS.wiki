@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omapager](https://github.com/omacom/omapager)
+- None declared.
 
 ## Change and integration guidance
 

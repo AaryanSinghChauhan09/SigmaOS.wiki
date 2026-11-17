@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintbackup](https://github.com/linuxmint/mintbackup)
+- None declared.
 
 ## Change and integration guidance
 

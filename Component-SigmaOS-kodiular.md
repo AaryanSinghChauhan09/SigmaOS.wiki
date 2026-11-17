@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Kodiular
-- platform
-- GUI
+- None declared.
 
 ## Change and integration guidance
 

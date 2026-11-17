@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Apache Hadoop
-- distributed storage
-- HDFS
+- None declared.
 
 ## Change and integration guidance
 

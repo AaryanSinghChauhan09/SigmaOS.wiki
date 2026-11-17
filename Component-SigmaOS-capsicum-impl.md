@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/freebsd/freebsd](https://github.com/freebsd/freebsd)
-- [https://www.freebsd.org/cgi/man.cgi?query=capsicum&sektion=2](https://www.freebsd.org/cgi/man.cgi?query=capsicum&sektion=2)
+- None declared.
 
 ## Change and integration guidance
 

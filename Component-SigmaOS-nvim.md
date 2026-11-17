@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/aether.nvim](https://github.com/omacom/aether.nvim)
-- [https://github.com/omacom/lumon.nvim](https://github.com/omacom/lumon.nvim)
+- None declared.
 
 ## Change and integration guidance
 

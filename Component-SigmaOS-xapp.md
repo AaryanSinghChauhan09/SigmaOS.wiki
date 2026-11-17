@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/xapp](https://github.com/linuxmint/xapp)
-- [https://github.com/xapp-project](https://github.com/xapp-project)
+- None declared.
 
 ## Change and integration guidance
 

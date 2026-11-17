@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- System Monitor
-- system monitor
-- system metrics
+- None declared.
 
 ## Change and integration guidance
 

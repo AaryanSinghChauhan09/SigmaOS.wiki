@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SysVinit
-- runlevels
-- init scripts
+- None declared.
 
 ## Change and integration guidance
 

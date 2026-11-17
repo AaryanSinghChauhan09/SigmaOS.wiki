@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://linuxmint.com](https://linuxmint.com)
-- [https://github.com/linuxmint/help-center](https://github.com/linuxmint/help-center)
+- None declared.
 
 ## Change and integration guidance
 

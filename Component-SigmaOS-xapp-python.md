@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/python3-xapp](https://github.com/linuxmint/python3-xapp)
+- None declared.
 
 ## Change and integration guidance
 

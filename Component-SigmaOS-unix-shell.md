@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Unix Shell
-- shell
-- command line
+- None declared.
 
 ## Change and integration guidance
 

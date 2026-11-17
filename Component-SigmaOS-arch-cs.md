@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/context-switcher](https://github.com/archlinux/context-switcher)
+- None declared.
 
 ## Change and integration guidance
 

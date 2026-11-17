@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/GNOME/accerciser](https://github.com/GNOME/accerciser)
-- [https://github.com/linuxmint/orca](https://github.com/linuxmint/orca)
+- None declared.
 
 ## Change and integration guidance
 

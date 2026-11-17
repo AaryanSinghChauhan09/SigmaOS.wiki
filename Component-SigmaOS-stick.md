@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mintstick](https://github.com/linuxmint/mintstick)
-- [https://github.com/balena-io/etcher](https://github.com/balena-io/etcher)
+- None declared.
 
 ## Change and integration guidance
 

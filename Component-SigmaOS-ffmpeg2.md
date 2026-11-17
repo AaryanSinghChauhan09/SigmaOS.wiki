@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FFmpeg
-- media converter
-- audio/video processing
+- None declared.
 
 ## Change and integration guidance
 

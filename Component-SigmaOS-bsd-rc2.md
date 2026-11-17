@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- BSD rc.d
-- FreeBSD init
-- service management
+- None declared.
 
 ## Change and integration guidance
 

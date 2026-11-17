@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenRC
-- Gentoo init system
-- service management
+- None declared.
 
 ## Change and integration guidance
 

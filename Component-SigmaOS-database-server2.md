@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Database Server
-- database server
-- data storage
+- None declared.
 
 ## Change and integration guidance
 

@@ -25,8 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/gtk](https://github.com/linuxmint/gtk)
-- [https://github.com/linuxmint/cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop)
+- None declared.
 
 ## Change and integration guidance
 

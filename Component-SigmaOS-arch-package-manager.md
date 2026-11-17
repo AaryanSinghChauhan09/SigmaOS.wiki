@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/package-manager](https://github.com/archlinux/package-manager)
+- None declared.
 
 ## Change and integration guidance
 

@@ -26,8 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/archlinux/iso-builder](https://github.com/archlinux/iso-builder)
+- None declared.
 
 ## Change and integration guidance
 

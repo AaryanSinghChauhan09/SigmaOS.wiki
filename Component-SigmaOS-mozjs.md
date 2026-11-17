@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/mozjs102](https://github.com/linuxmint/mozjs102)
+- None declared.
 
 ## Change and integration guidance
 

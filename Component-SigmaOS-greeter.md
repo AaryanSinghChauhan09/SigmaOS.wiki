@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/linuxmint/slick-greeter](https://github.com/linuxmint/slick-greeter)
+- None declared.
 
 ## Change and integration guidance
 

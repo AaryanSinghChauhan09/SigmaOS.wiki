@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Godot
-- game engine
-- open source
+- None declared.
 
 ## Change and integration guidance
 

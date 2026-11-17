@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SAS
-- statistical software
-- data analysis
+- None declared.
 
 ## Change and integration guidance
 

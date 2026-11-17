@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy-zsh](https://github.com/omacom/omarchy-zsh)
-- [https://archlinux.org](https://archlinux.org)
-- [https://github.com/zsh/zsh](https://github.com/zsh/zsh)
+- None declared.
 
 ## Change and integration guidance
 

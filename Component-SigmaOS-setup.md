@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omamac](https://github.com/omacom/omamac)
+- None declared.
 
 ## Change and integration guidance
 

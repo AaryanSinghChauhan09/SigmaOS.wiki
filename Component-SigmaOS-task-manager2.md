@@ -24,9 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Task Manager
-- task manager
-- task scheduling
+- None declared.
 
 ## Change and integration guidance
 

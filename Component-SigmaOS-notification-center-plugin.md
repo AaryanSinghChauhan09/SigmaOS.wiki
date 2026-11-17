@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/omarchy-notification-center-plugin](https://github.com/omacom/omarchy-notification-center-plugin)
+- None declared.
 
 ## Change and integration guidance
 

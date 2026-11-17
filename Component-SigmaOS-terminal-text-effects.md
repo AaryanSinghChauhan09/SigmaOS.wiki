@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://github.com/omacom/ttfx](https://github.com/omacom/ttfx)
-- [https://github.com/omacom/tte-go](https://github.com/omacom/tte-go)
+- None declared.
 
 ## Change and integration guidance
 
