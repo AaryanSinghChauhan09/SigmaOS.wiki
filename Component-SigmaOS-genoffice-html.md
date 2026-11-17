@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | HTML parser, sanitizer, validator, and text extractor with CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html |
 | `engine` | office |
 | `category` | Office |
