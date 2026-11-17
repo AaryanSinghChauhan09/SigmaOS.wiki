@@ -2,7 +2,7 @@
 
 **Engine:** `antivirus`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Antivirus for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,27 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-antivirus
 
 ## API surface
 
-- struct `OmarchyAvItem`
-- struct `Event`
+- struct `Signature`
+- struct `ScanHit`
+- struct `ScanReport`
+- struct `HostFs`
+- struct `MemFsMut`
 - struct `OmarchyAv`
-- enum `OmarchyAvError`
-- fn `add_event()`
-- fn `add_omarchy_av_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_av_item()`
+- enum `SigKind`
+- enum `AvError`
+- trait `AvFs`
+- fn `label()`
+- fn `parse()`
+- fn `infected()`
+- fn `max_severity()`
 - fn `new()`
-- fn `omarchy_av_item_count()`
+- fn `add()`
+- fn `add_signature()`
+- fn `remove_signature()`
+- fn `set_signature_enabled()`
+- fn `signatures()`
+- fn `scan()`
+- fn `quarantine_hits()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`

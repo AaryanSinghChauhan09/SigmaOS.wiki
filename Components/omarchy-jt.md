@@ -2,7 +2,7 @@
 
 **Engine:** `job_tracker`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Job tracker for SigmaOS inspired by Omarchy Linux
 
@@ -10,14 +10,38 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-job-tracker
 
 ## API surface
 
-- struct `OmarchyJtItem`
-- struct `Event`
+- struct `Job`
 - struct `OmarchyJt`
-- enum `OmarchyJtError`
-- fn `add_event()`
-- fn `add_omarchy_jt_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_omarchy_jt_item()`
+- enum `JobState`
+- enum `Priority`
+- enum `JtError`
+- enum `JobFilter`
+- fn `label()`
+- fn `parse()`
+- fn `transitions()`
+- fn `is_terminal()`
+- fn `rank()`
+- fn `is_overdue()`
+- fn `can_transition()`
 - fn `new()`
-- fn `omarchy_jt_item_count()`
+- fn `add_job()`
+- fn `get()`
+- fn `get_mut()`
+- fn `describe()`
+- fn `set_due()`
+- fn `set_priority()`
+- fn `add_tag()`
+- fn `remove_tag()`
+- fn `add_dependency()`
+- fn `deps_satisfied()`
+- fn `transition()`
+- fn `fail()`
+- fn `retry()`
+- fn `list()`
+- fn `next_runnable()`
+- fn `stats()`
+- fn `render_list()`
+- fn `status_line()`
+- fn `save()`
+- fn `load()`
+- fn `default_path()`
