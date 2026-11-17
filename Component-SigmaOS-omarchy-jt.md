@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Job tracker for SigmaOS inspired by Omarchy Linux |
+| `description` | Job/task tracker |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-job-tracker |
 | `engine` | job_tracker |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/job-tracker](https://github.com/omarchy/job-tracker)
+- None declared.
 
 ## Change and integration guidance
 

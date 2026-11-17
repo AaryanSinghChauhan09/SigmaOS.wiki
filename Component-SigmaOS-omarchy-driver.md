@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Driver component for SigmaOS inspired by Omarchy Linux |
+| `description` | Driver and device registry with modalias matching |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-driver |
 | `engine` | driver |
 | `category` | Drivers & Hardware |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/driver](https://github.com/omarchy/driver)
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Crypto wallet for SigmaOS inspired by Omarchy Linux |
+| `description` | Watch-only crypto wallet manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-crypto-wallet |
 | `engine` | crypto_wallet |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/crypto-wallet](https://github.com/omarchy/crypto-wallet)
+- None declared.
 
 ## Change and integration guidance
 

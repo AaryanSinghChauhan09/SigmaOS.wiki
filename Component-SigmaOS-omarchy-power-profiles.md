@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power Profiles for SigmaOS inspired by Omarchy Linux |
+| `description` | Power profile manager (governors, boost, triggers) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-power-profiles |
 | `engine` | power_profiles |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/power-profiles](https://github.com/omarchy/power-profiles)
+- None declared.
 
 ## Change and integration guidance
 

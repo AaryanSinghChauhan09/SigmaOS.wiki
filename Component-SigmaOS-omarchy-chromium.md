@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy chromium component for SigmaOS |
+| `description` | Chromium browser integration manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-chromium |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

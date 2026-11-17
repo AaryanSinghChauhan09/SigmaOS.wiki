@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy plugin registry component for SigmaOS |
+| `description` | Plugin metadata and dependency resolver |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-plugin-registry |
 | `engine` | try_live |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

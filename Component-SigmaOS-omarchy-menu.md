@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-omarchy-menu component |
+| `description` | Menu/panel system manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-menu |
 | `engine` | component |
 | `category` | Components |

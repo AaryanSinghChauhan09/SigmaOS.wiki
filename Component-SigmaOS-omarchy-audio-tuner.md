@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy audio tuner component for SigmaOS |
+| `description` | Audio tuning and equalizer profiles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-audio-tuner |
 | `engine` | audio_tuner |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

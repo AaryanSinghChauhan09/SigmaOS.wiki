@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Voice manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Voice/speech manager (TTS/STT) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-voice-manager |
 | `engine` | voice_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/voice-manager](https://github.com/omarchy/voice-manager)
+- None declared.
 
 ## Change and integration guidance
 

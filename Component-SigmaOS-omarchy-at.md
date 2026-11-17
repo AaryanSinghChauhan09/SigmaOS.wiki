@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility tools for SigmaOS inspired by Omarchy Linux |
+| `description` | Accessibility settings manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-accessibility |
 | `engine` | accessibility |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/accessibility](https://github.com/omarchy/accessibility)
+- None declared.
 
 ## Change and integration guidance
 

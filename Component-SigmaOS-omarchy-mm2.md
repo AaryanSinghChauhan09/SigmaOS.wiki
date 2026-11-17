@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Modem manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Modem manager with AT profiles and SMS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-modem-manager |
 | `engine` | modem_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/modem-manager](https://github.com/omarchy/modem-manager)
+- None declared.
 
 ## Change and integration guidance
 

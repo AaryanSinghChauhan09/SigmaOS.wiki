@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Resource Manager for SigmaOS inspired by Omarchy Linux |
+| `description` | cgroup v2 resource limits manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-resource-manager |
 | `engine` | resource_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/resource-manager](https://github.com/omarchy/resource-manager)
+- None declared.
 
 ## Change and integration guidance
 

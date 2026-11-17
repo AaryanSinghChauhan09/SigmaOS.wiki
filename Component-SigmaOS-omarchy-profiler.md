@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Profiler for SigmaOS inspired by Omarchy Linux |
+| `description` | Process sampling profiler (/proc) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-profiler |
 | `engine` | profiler |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/profiler](https://github.com/omarchy/profiler)
+- None declared.
 
 ## Change and integration guidance
 

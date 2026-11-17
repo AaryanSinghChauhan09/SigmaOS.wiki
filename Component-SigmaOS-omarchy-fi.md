@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Font installer for SigmaOS inspired by Omarchy Linux |
+| `description` | Font manager (fontconfig) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-fi |
 | `engine` | font_installer |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/font-installer](https://github.com/omarchy/font-installer)
+- None declared.
 
 ## Change and integration guidance
 

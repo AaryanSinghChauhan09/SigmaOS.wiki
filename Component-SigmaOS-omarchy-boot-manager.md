@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot Manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Boot entry and bootloader manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-boot-manager |
 | `engine` | boot_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/boot-manager](https://github.com/omarchy/boot-manager)
+- None declared.
 
 ## Change and integration guidance
 

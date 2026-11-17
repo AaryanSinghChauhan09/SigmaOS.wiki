@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal Text Effects for SigmaOS inspired by Omarchy Linux |
+| `description` | Terminal ASCII art and text effects |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-terminal-text-effects |
 | `engine` | text_effects |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/terminal-text-effects](https://github.com/omarchy/terminal-text-effects)
+- None declared.
 
 ## Change and integration guidance
 

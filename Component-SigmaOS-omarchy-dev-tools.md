@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Development tools for SigmaOS inspired by Omarchy Linux |
+| `description` | Development toolchain manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-dev-tools |
 | `engine` | dev_tools |
 | `category` | Developer Tools |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/dev-tools](https://github.com/omarchy/dev-tools)
+- None declared.
 
 ## Change and integration guidance
 

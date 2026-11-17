@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Task scheduler for SigmaOS inspired by Omarchy Linux |
+| `description` | Task scheduler (cron/at jobs) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-task-scheduler |
 | `engine` | task_scheduler |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/task-scheduler](https://github.com/omarchy/task-scheduler)
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy plugin marketplace component for SigmaOS |
+| `description` | Plugin catalog, install, and update |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-plugin-marketplace |
 | `engine` | theme_marketplace |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

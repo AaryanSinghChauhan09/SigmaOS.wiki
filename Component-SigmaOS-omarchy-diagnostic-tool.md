@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Diagnostic Tool for SigmaOS inspired by Omarchy Linux |
+| `description` | System diagnostic collector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-diagnostic-tool |
 | `engine` | diagnostic |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/diagnostic-tool](https://github.com/omarchy/diagnostic-tool)
+- None declared.
 
 ## Change and integration guidance
 

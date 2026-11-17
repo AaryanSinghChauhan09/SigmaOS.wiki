@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Transaction Manager for SigmaOS inspired by Omarchy Linux |
+| `description` | Journaled transaction engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-transaction-manager |
 | `engine` | transaction_manager |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/transaction-manager](https://github.com/omarchy/transaction-manager)
+- None declared.
 
 ## Change and integration guidance
 

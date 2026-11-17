@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player for SigmaOS inspired by Omarchy Linux |
+| `description` | MPRIS media player controller |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-player |
 | `engine` |  media_player |
 | `category` | Utilities |
-| `language` | c |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- [https://omarchy.org](https://omarchy.org)
-- [https://github.com/omarchy/player](https://github.com/omarchy/player)
+- None declared.
 
 ## Change and integration guidance
 

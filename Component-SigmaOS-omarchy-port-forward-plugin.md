@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy port forward plugin component for SigmaOS |
+| `description` | TCP/UDP port forwarding rule manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-omarchy-port-forward-plugin |
 | `engine` | plugin_registry |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
