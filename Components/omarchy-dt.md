@@ -2,7 +2,7 @@
 
 **Engine:** `date_time`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Date and time manager for SigmaOS inspired by Omarchy Linux
 

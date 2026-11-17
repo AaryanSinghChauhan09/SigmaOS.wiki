@@ -2,7 +2,7 @@
 
 **Engine:** `terminal`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Terminal for SigmaOS inspired by Omarchy Linux
 

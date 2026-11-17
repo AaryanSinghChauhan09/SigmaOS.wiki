@@ -2,7 +2,7 @@
 
 **Engine:** `audio_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Audio manager for SigmaOS inspired by Omarchy Linux
 

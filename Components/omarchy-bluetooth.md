@@ -2,7 +2,7 @@
 
 **Engine:** `bluetooth_manager`  
 **Category:** Drivers & Hardware  
-**Language:** c
+**Language:** `rust`
 
 Bluetooth manager for SigmaOS inspired by Omarchy Linux
 

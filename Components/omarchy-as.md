@@ -2,7 +2,7 @@
 
 **Engine:** `appstream`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 AppStream for SigmaOS inspired by Omarchy Linux
 

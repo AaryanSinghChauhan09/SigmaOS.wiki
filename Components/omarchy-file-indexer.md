@@ -2,7 +2,7 @@
 
 **Engine:** `file_indexer`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 File Indexer for SigmaOS inspired by Omarchy Linux
 

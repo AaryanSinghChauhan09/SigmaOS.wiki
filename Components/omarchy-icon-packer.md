@@ -2,7 +2,7 @@
 
 **Engine:** `icon_packer`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Icon Packer for SigmaOS inspired by Omarchy Linux
 

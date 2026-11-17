@@ -2,7 +2,7 @@
 
 **Engine:** `service_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Service Manager for SigmaOS inspired by Omarchy Linux
 

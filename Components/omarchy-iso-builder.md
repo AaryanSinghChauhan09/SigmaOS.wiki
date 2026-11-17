@@ -2,7 +2,7 @@
 
 **Engine:** `iso_builder`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 ISO Builder for SigmaOS inspired by Omarchy Linux
 

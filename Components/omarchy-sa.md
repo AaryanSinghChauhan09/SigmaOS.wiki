@@ -2,7 +2,7 @@
 
 **Engine:** `security_auditor`  
 **Category:** Security  
-**Language:** c
+**Language:** `rust`
 
 Security auditor for SigmaOS inspired by Omarchy Linux
 

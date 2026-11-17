@@ -2,7 +2,7 @@
 
 **Engine:** `help_center`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Help Center for SigmaOS inspired by Omarchy Linux
 

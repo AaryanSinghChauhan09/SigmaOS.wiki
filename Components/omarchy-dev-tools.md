@@ -2,7 +2,7 @@
 
 **Engine:** `dev_tools`  
 **Category:** Developer Tools  
-**Language:** c
+**Language:** `rust`
 
 Development tools for SigmaOS inspired by Omarchy Linux
 

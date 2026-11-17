@@ -2,7 +2,7 @@
 
 **Engine:** `process_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Process Manager for SigmaOS inspired by Omarchy Linux
 

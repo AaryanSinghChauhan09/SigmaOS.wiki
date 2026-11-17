@@ -2,7 +2,7 @@
 
 **Engine:** `firewall`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Firewall Configuration for SigmaOS inspired by Omarchy Linux
 

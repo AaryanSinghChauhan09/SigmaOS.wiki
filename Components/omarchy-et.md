@@ -2,7 +2,7 @@
 
 **Engine:** `encryption_tool`  
 **Category:** Developer Tools  
-**Language:** c
+**Language:** `rust`
 
 Encryption tool for SigmaOS inspired by Omarchy Linux
 

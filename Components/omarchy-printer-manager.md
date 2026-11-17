@@ -2,7 +2,7 @@
 
 **Engine:** `printer_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Printer Manager for SigmaOS inspired by Omarchy Linux
 

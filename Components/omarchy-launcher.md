@@ -2,7 +2,7 @@
 
 **Engine:** `launcher`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Application Launcher for SigmaOS inspired by Omarchy Linux
 

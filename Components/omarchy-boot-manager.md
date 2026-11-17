@@ -2,7 +2,7 @@
 
 **Engine:** `boot_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Boot Manager for SigmaOS inspired by Omarchy Linux
 

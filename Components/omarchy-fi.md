@@ -2,7 +2,7 @@
 
 **Engine:** `font_installer`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Font installer for SigmaOS inspired by Omarchy Linux
 

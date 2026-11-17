@@ -2,7 +2,7 @@
 
 **Engine:** `accessibility`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Accessibility tools for SigmaOS inspired by Omarchy Linux
 

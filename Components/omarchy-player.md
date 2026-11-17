@@ -2,7 +2,7 @@
 
 **Engine:** ` media_player`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Media player for SigmaOS inspired by Omarchy Linux
 

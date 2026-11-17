@@ -2,7 +2,7 @@
 
 **Engine:** `session_manager`  
 **Category:** System Services  
-**Language:** c
+**Language:** `rust`
 
 Session Manager for SigmaOS inspired by Omarchy Linux
 

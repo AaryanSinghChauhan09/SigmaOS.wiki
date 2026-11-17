@@ -2,7 +2,7 @@
 
 **Engine:** `diagnostic`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Diagnostic Tool for SigmaOS inspired by Omarchy Linux
 

@@ -2,7 +2,7 @@
 
 **Engine:** `flatpak_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Flatpak manager for SigmaOS inspired by Omarchy Linux
 

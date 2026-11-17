@@ -2,7 +2,7 @@
 
 **Engine:** `keyring_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Keyring Manager for SigmaOS inspired by Omarchy Linux
 

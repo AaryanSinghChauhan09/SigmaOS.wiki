@@ -2,7 +2,7 @@
 
 **Engine:** `network_manager`  
 **Category:** Network  
-**Language:** c
+**Language:** `rust`
 
 Network manager for SigmaOS inspired by Omarchy Linux
 

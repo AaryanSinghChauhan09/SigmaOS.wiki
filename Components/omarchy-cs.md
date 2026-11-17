@@ -2,7 +2,7 @@
 
 **Engine:** `context_switcher`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Context switcher for SigmaOS inspired by Omarchy Linux
 

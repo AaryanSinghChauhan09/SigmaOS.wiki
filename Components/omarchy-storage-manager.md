@@ -2,7 +2,7 @@
 
 **Engine:** `storage_manager`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Storage Manager for SigmaOS inspired by Omarchy Linux
 

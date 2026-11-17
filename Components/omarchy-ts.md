@@ -2,7 +2,7 @@
 
 **Engine:** `task_scheduler`  
 **Category:** Utilities  
-**Language:** c
+**Language:** `rust`
 
 Task scheduler for SigmaOS inspired by Omarchy Linux
 
