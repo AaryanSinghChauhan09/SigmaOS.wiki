@@ -91,14 +91,18 @@ The terminal auto-opens on startup via a `DOMContentLoaded` handler. If it does 
 
 ### "Unicode boxes / squares instead of icons"
 
-**Cause:** Nerd Fonts (specifically JetBrains Mono Nerd Font) are not installed. The GUI uses Unicode PUA glyph codepoints for icons.
+**Cause:** Nerd Fonts or JetBrains Mono fonts are not installed.
 
-**Fix:**
+**Fix (Zero-Root / User-Space):**
 ```bash
-make fonts
+mkdir -p ~/.local/share/fonts
+# Download JetBrains Mono & Symbols Nerd Font
+curl -Lfs "https://github.com/JetBrains/JetBrainsMono/raw/master/fonts/ttf/JetBrainsMono-Regular.ttf" -o ~/.local/share/fonts/JetBrainsMono-Regular.ttf
+curl -Lfs "https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/NerdFontsSymbolsOnly/SymbolsNerdFont-Regular.ttf" -o ~/.local/share/fonts/SymbolsNerdFont-Regular.ttf
+fc-cache -f ~/.local/share/fonts/
 ```
 
-Or manually:
+Or via distro package manager:
 ```bash
 sudo apt install fonts-jetbrains-mono
 ```
