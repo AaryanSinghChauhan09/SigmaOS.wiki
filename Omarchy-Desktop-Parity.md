@@ -21,7 +21,8 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 - Wallust dynamic color harmonizer: `config/omarchy/wallust/wallust.toml` + `scripts/apply_theme.py`.
 - Terminals: foot / alacritty / kitty configs; starship prompt; Neovim `init.lua`.
 - Launcher/notifications: rofi theme, mako + dunst, wlogout power menu.
-- Deploy: `scripts/setup_omarchy_dotfiles.sh`; `omarchy-shell` CLI for themes/keybinds/reloads.
+- Deploy: `scripts/setup_omarchy_dotfiles.sh`; `omarchy` CLI (`doctor`, `theme`, `gui`, `native`, `settings`, `version`); `sigmaos-settings` with CLI & GUI Zenity dialog; automated font caching in `make fonts`.
+- Health Doctor: 39-point Omarchy diagnostics doctor (`sigmaos-doctor` or `omarchy doctor`) verifying display servers, GPU drivers, fonts, GTK/WebKit2, binaries, toolchains, and UI files (31 PASS, 8 WARN, 0 FAIL).
 
 ### Omarchy userland tools (`omarchy-*` component repos)
 ~187 `SigmaOS-omarchy-*` repos exist as the curated-tool layer. Most are still generated scaffolds being converted to real CLIs.
