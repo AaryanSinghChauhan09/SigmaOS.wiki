@@ -16,8 +16,8 @@ Current snapshot (post-remediation, 2026-11-18). These counts describe the compo
 | Total declared | **3,311** |
 | Local checkouts | **3,311** |
 | COMPONENT.toml coverage | **100%** |
-| Implemented (`beta`/`Implemented`) | **2,901** |
-| Scaffold (placeholder, needs real impl) | **410** |
+| Implemented (`beta`/`Implemented`) | **2,904** |
+| Scaffold (placeholder, needs real impl) | **407** |
 
 - A test-gated audit ran `cargo build --offline` + `cargo test --offline` across the fleet and corrected **2,946** repos from `scaffold` to `beta`/`Implemented` **only where tests pass**.
 - All **12** genuine build failures found by the audit were fixed (see below); the fleet now builds green where declared.
@@ -33,6 +33,13 @@ Current snapshot (post-remediation, 2026-11-18). These counts describe the compo
 | `SigmaOS-binutils` | Real `ar` + ELF64 parsers (`ar-t`/`ar-x`/`nm`/`objdump-h`). |
 | `SigmaOS-gcc` | Real compiler driver (arg parse + per-input artifact codegen). |
 | `SigmaOS-omarchy-audio` | PipeWire-style audio manager + CLI (sinks/sources, volume 0–150, mute, default, cycle). 8 tests. |
+| `SigmaOS-services` | Unified system service supervisor with dependency DAG, lifecycle state tracking, restart policies, and topo-sort startup order. 8 tests. |
+| `SigmaOS-nvme` | NVMe 1.4 MMIO controller, queue pairs (Admin & I/O SQ/CQ), 64-byte SQE / 16-byte CQE, block read/write/flush engine. 8 tests. |
+| `SigmaOS-brand` | BrandAssetManager, Catppuccin Mocha / Sovereign Dark / Mint-Y / Arch Minimal palettes, hex/RGB color parser, and dynamic SVG badge generator. 7 tests. |
+| `SigmaOS-terminal-emulator` | VT/ANSI streaming escape parser (CSI/OSC), styled cell grid model, SGR color/attribute engine, and cursor positioning. 17 tests. |
+| `SigmaOS-shell` | Desktop shell process coordinating Wayland status panel, fuzzy app launcher widget (rofi-style), and notification center. 11 tests. |
+| `SigmaOS-security` | Privilege separation, capability bits, mandatory access control (MAC) policy engine, and CVE vulnerability auditor with CVSS classification. 10 tests. |
+| `SigmaOS-wifi` | Wi-Fi device discovery, scan result evaluation, signal quality calculation, and interface connection lifecycle. 10 tests. |
 
 ## Omarchy-Track Progress (86 / ~187 repos)
 
@@ -94,7 +101,7 @@ Doctor audit: **31 pass / 8 warn / 0 fail**
 
 ## Remaining Gaps
 
-- **~410 true scaffolds** still need real implementations (down from ~470).
+- **~407 true scaffolds** still need real implementations (down from ~470).
 - The `omarchy-*` userland tool family (~187 repos) is the active Omarchy-parity track; 86 are confirmed implemented.
 - No verified end-to-end boot-to-desktop image yet; kernel/drivers/filesystem/compositor foundations are in place.
 - Wayland stack (hyprland/waybar/rofi/kitty/wallust) not installed on host — SigmaOS currently runs on X11.
