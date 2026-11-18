@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Build system with configuration, dependency resolution, and compilation pipeline |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-build |
-| `engine` | build_ci |
-| `category` | DevOps |
+| `engine` | build |
+| `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
 

@@ -313,7 +313,6 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-arch-shader-anti-patterns-kernel](Component-SigmaOS-arch-shader-anti-patterns-kernel.md)
 - [SigmaOS-arch-shader-antithesis-kernel](Component-SigmaOS-arch-shader-antithesis-kernel.md)
 - [SigmaOS-arch-shader-api-kernel](Component-SigmaOS-arch-shader-api-kernel.md)
-- [SigmaOS-arch-shader-apprenticeships-kernel](Component-SigmaOS-arch-shader-apprenticeships-kernel.md)
 - [SigmaOS-arch-shader-architecture-kernel](Component-SigmaOS-arch-shader-architecture-kernel.md)
 - [SigmaOS-arch-shader-audit-kernel](Component-SigmaOS-arch-shader-audit-kernel.md)
 - [SigmaOS-arch-shader-auditability-kernel](Component-SigmaOS-arch-shader-auditability-kernel.md)
@@ -1079,6 +1078,7 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-application-apis](Component-SigmaOS-application-apis.md)
 - [SigmaOS-application-apis-2](Component-SigmaOS-application-apis-2.md)
 - [SigmaOS-application-call](Component-SigmaOS-application-call.md)
+- [SigmaOS-arch-build](Component-SigmaOS-arch-build.md)
 - [SigmaOS-arch-dev-tools](Component-SigmaOS-arch-dev-tools.md)
 - [SigmaOS-arch-dm](Component-SigmaOS-arch-dm.md)
 - [SigmaOS-arch-et](Component-SigmaOS-arch-et.md)
@@ -1437,7 +1437,6 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 ## DevOps
 
 - [SigmaOS-ant](Component-SigmaOS-ant.md)
-- [SigmaOS-arch-build](Component-SigmaOS-arch-build.md)
 - [SigmaOS-arch-build-scripts](Component-SigmaOS-arch-build-scripts.md)
 - [SigmaOS-arch-build-system](Component-SigmaOS-arch-build-system.md)
 - [SigmaOS-arch-rebuild-order](Component-SigmaOS-arch-rebuild-order.md)
@@ -1654,6 +1653,7 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-appimage-tools](Component-SigmaOS-appimage-tools.md)
 - [SigmaOS-appimaged](Component-SigmaOS-appimaged.md)
 - [SigmaOS-arch-appimage](Component-SigmaOS-arch-appimage.md)
+- [SigmaOS-arch-shader-apprenticeships-kernel](Component-SigmaOS-arch-shader-apprenticeships-kernel.md)
 - [SigmaOS-arch-shader-government-kernel](Component-SigmaOS-arch-shader-government-kernel.md)
 - [SigmaOS-craft-3d](Component-SigmaOS-craft-3d.md)
 - [SigmaOS-craft-cad](Component-SigmaOS-craft-cad.md)
