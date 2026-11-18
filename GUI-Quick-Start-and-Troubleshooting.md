@@ -150,13 +150,21 @@ Report the working version so the import can be pinned.
 
 ## Running the System Doctor
 
-The doctor script checks for all required dependencies and reports what is missing:
+The Omarchy-style doctor script runs a comprehensive 39-point system health inspection:
 
 ```bash
-python3 scripts/sigmaos_startup_diagnostics.py
-# or via make:
+# Direct standalone binary:
+sigmaos-doctor
+# Or via omarchy CLI:
+omarchy doctor
+# Or inside the bubblewrap sandbox:
+sigmaos-sandbox sigmaos-doctor
+# Or via make:
 make doctor
 ```
+
+**Inside the Graphical Desktop:**
+Open the **Doctor** window (`🩺`) from the icon grid or dock, and click the **`⚡ Run Live 39-Point Doctor Audit`** button to view real-time diagnostics streaming directly inside the GUI.
 
 Doctor checks include:
 - Python version (`>= 3.9`)
