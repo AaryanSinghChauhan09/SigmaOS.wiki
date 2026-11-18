@@ -40,7 +40,15 @@ sigmaos-interactive
 
 ### 3. Direct Persona Launchers
 ```bash
-./run.sh --omarchy   # Activate Omarchy Wayland aesthetic layer
-./run.sh --arch      # Activate Arch minimalist rolling release layer
+./run.sh --omarchy   # Activate Omarchy Wayland aesthetic layer & interactive shell
+./run.sh --arch      # Activate Arch minimalist rolling release layer & interactive shell
 ./run.sh --doctor    # Run 14-point system diagnostics
+./run.sh --gui       # Launch graphical desktop environment window
 ```
+
+---
+
+## 4. Architecture Reference
+For deep technical architecture of the interactive runtime, transparent command dispatcher, ALPM bridge, and persona shells, see:
+- [Interactive Arch & Omarchy Live Runtime Architecture](Interactive-Arch-Omarchy-Live-Runtime-Architecture.md)
+
