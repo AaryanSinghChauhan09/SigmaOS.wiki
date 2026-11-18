@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Gagan shader kernel with compilation and rendering pipeline |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-shader-gagan-kernel |
-| `engine` | kernel_core |
-| `category` | Kernel |
+| `engine` | graphics |
+| `category` | Graphics |
 | `language` | rust |
 | `visibility` | public |
 
