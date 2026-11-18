@@ -11,8 +11,9 @@ Users running SigmaOS on host Linux systems (Debian, Ubuntu, Linux Mint, CachyOS
 ├────────────────────────────────────────────────────────────────────────┤
 │ 1. Turnkey CLI REPL     │ `sigmaos`          - Unified Shell & Commands│
 │ 2. Terminal Launcher    │ `sigmaos-launch`   - Archinstall / TUI Menu  │
-│ 3. Live Persona Shells  │ `omarchy` / `arch` - Subshell Environments   │
-│ 4. Desktop GUI Window   │ `sigmaos gui`      - Catppuccin / Omarchy UI │
+│ 3. Build Interface      │ `make launch`      - Turnkey Makefile Target │
+│ 4. Live Persona Shells  │ `omarchy` / `arch` - Subshell Environments   │
+│ 5. Desktop GUI Window   │ `sigmaos gui`      - Catppuccin / Omarchy UI │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
