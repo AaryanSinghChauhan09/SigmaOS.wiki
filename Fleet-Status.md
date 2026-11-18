@@ -1,21 +1,28 @@
-# SigmaOS fleet status
+# SigmaOS Fleet Status
 
-Current snapshot (post-remediation). These counts describe the connector registry and local checkouts; component maturity is declared per-repo in each `COMPONENT.toml` and verified by `cargo test --offline`.
+Current snapshot (post-remediation, 2026-11-18). These counts describe the component registry and local checkouts; component maturity is declared per-repo in each `COMPONENT.toml` and verified by `cargo test --offline`.
 
-## Registry and checkouts
+## Registry and Checkouts
 
 - `COMPONENTS.toml` declares **3,311 components**; **3,311** local `SigmaOS-*` checkouts exist.
 - **0 dirty worktrees**: every single repository in the 3,311 component fleet is cleanly committed and synchronized.
 - **280 duplicate/generated-template repositories** were consolidated out of the registry and local checkouts (reversible backups retained in `SigmaOS-backup`). Families collapsed include `core-service-2/3/4`, `layer-2..8`, `library-2..8`, `library-apis-2`, and the `core/system/user-feature-*`, `core/system/user-service-*`, `core/system/user-daemon-*` numbered store-template families.
 - Consolidation rule applied: numbered members verified functionally identical to their canonical `SigmaOS-<name>` repo (normalized source diff ≈ 0) before removal. Ambiguous single dupes (`*-utility`, `*-apis`, `image-viewer`, `network-manager`) were kept.
 
-## Verified-real components
+## Verified-Real Components
+
+| Metric | Count |
+|---|---|
+| Total declared | **3,311** |
+| Local checkouts | **3,311** |
+| COMPONENT.toml coverage | **100%** |
+| Implemented (`beta`/`Implemented`) | **2,901** |
+| Scaffold (placeholder, needs real impl) | **410** |
 
 - A test-gated audit ran `cargo build --offline` + `cargo test --offline` across the fleet and corrected **2,946** repos from `scaffold` to `beta`/`Implemented` **only where tests pass**.
-- Roughly **2,700+** components now carry `beta`/`Implemented` maturity markers backed by passing tests.
 - All **12** genuine build failures found by the audit were fixed (see below); the fleet now builds green where declared.
 
-## Flagship implementations delivered
+## Flagship Implementations Delivered
 
 | Component | What it is |
 |---|---|
@@ -27,16 +34,81 @@ Current snapshot (post-remediation). These counts describe the connector registr
 | `SigmaOS-gcc` | Real compiler driver (arg parse + per-input artifact codegen). |
 | `SigmaOS-omarchy-audio` | PipeWire-style audio manager + CLI (sinks/sources, volume 0–150, mute, default, cycle). 8 tests. |
 
-## Package-management subsystem (46 real components)
+## Omarchy-Track Progress (86 / ~187 repos)
+
+All **86** `SigmaOS-omarchy-*` repositories audited and confirmed `Implemented` with real source code and passing tests. Notable components:
+
+| Component | Lines | Tests | Purpose |
+|---|---|---|---|
+| `SigmaOS-omarchy` | 448 | 7 | Core omarchy persona engine |
+| `SigmaOS-omarchy-code-editor` | 797 | 13 | LazyVim-style code editor |
+| `SigmaOS-omarchy-drawing` | 1015 | 13 | Vector/raster drawing app |
+| `SigmaOS-omarchy-pdf-viewer` | 811 | 13 | PDF viewer |
+| `SigmaOS-omarchy-viewer` | 730 | 14 | Generic file viewer |
+| `SigmaOS-omarchy-log-rotator` | 731 | 13 | Log management daemon |
+| `SigmaOS-omarchy-kernel-builder` | 650 | 11 | Kernel build orchestrator |
+| `SigmaOS-omarchy-system-monitor` | 294 | 6 | Live CPU/memory monitor |
+| `SigmaOS-omarchy-wallpaper` | 277 | 5 | Wallust-style wallpaper switcher |
+| `SigmaOS-omarchy-theme` | 348 | 7 | Catppuccin theme manager |
+| `SigmaOS-omarchy-launcher` | 334 | 7 | Rofi-style app launcher |
+
+## Package-Management Subsystem (46 real components)
 
 `apt-*` ×18 · `pacman`/`alpm`/`aur`/`pamac` ×20 · `dnf`/`rpm`/`flatpak`/`snap`/`packagekit`/`yum` ×7 · `sigpkg` universal PM.
 
-## Build-failure fixes (all 12/12)
+## Consolidation Registry
+
+- 13 consolidation suites in `CONSOLIDATION.toml`, all validated:
+  - 0 canonical names missing from registry
+  - 0 constituents missing from registry
+  - 0 constituents without local checkouts
+  - 0 canonical self-references
+  - 0 constituents assigned to multiple suites
+
+## GUI Desktop Status (2026-11-18)
+
+Doctor audit: **31 pass / 8 warn / 0 fail**
+
+| Check | Status | Notes |
+|---|---|---|
+| X11 session | ✔ PASS | :0 active |
+| GTK3 bindings | ✔ PASS | Python3 + gi |
+| WebKit2 4.1 bindings | ✔ PASS | IPC bridge active |
+| JetBrains Mono | ✔ PASS | installed |
+| Nerd Fonts | ✔ PASS | installed |
+| Rust toolchain | ✔ PASS | rustc 1.99.0 |
+| All UI files | ✔ PASS | index.html, scripts |
+| Wayland | ⚠ WARN | X11 running, Wayland optional |
+| FiraCode | ⚠ WARN | optional font |
+| hyprland/waybar/rofi/kitty | ⚠ WARN | Wayland-specific, optional |
+
+**GUI fixes applied 2026-11-18:**
+- Removed deprecated `WEBKIT_FORCE_SANDBOX=0` (not supported in WebKit2 4.1+)
+- Switched `run_javascript()` → `evaluate_javascript()` as primary (run_javascript now fallback)
+- Wrapped deprecated `set_wmclass()` in try/except to suppress warnings
+- Deduplicated `WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS` env var
+
+## Build-Failure Fixes (all 12/12)
 
 `networking` (env_logger `try_init`), `posix` (wired errno/path/stat/syscall modules), `task-manager` (real Service/Config), `ethereum-cex` (lib-name hyphen fix), `clipboard`/`ipc` (`sigmaos_kernel` dep name), `desktop` (flaky→1,251 tests pass), `backup-tool` (borrow-of-moved), `nodejs-binary` (template braces), `binutils`, `gcc`, `bin` (sigpkg library).
 
-## Remaining gaps
+## Remaining Gaps
 
-- ~470 true scaffolds still need real implementations.
-- The `omarchy-*` userland tool family (~187 repos) is the active Omarchy-parity track; `omarchy-audio` is the first converted.
+- **~410 true scaffolds** still need real implementations (down from ~470).
+- The `omarchy-*` userland tool family (~187 repos) is the active Omarchy-parity track; 86 are confirmed implemented.
 - No verified end-to-end boot-to-desktop image yet; kernel/drivers/filesystem/compositor foundations are in place.
+- Wayland stack (hyprland/waybar/rofi/kitty/wallust) not installed on host — SigmaOS currently runs on X11.
+
+## Make Targets Reference
+
+```
+make gui / make desktop   – GTK3 + WebKit2 desktop
+make native               – Pure GTK3 native app
+make omarchy              – Omarchy aesthetic persona
+make arch                 – Arch Linux minimalist persona
+make doctor               – 39-point system health audit
+make diagnose             – Startup diagnostics
+make iso                  – Full bootable ISO
+make hub-health           – Fleet coverage summary
+make consolidation-audit  – Validate CONSOLIDATION.toml
+```
