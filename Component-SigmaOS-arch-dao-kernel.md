@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | DAO kernel with data access abstraction, CRUD operations, and transactions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-dao-kernel |
-| `engine` | kernel_core |
-| `category` | Kernel |
+| `engine` | data_layer |
+| `category` | Data |
 | `language` | rust |
 | `visibility` | public |
 

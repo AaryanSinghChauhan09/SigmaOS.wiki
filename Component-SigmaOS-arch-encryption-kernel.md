@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Kernel-level encryption framework with key management and cipher operations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-encryption-kernel |
-| `engine` | kernel_core |
-| `category` | Kernel |
+| `engine` | crypto |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 

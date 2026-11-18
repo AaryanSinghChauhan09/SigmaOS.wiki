@@ -656,6 +656,10 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-icon-theme2](Component-SigmaOS-icon-theme2.md)
 - [SigmaOS-wallpaper-manager2](Component-SigmaOS-wallpaper-manager2.md)
 
+## Data
+
+- [SigmaOS-arch-dao-kernel](Component-SigmaOS-arch-dao-kernel.md)
+
 ## Data Engineering
 
 - [SigmaOS-airflow](Component-SigmaOS-airflow.md)
@@ -1816,7 +1820,6 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-arch-cryptocurrency-kernel](Component-SigmaOS-arch-cryptocurrency-kernel.md)
 - [SigmaOS-arch-cuda-kernel](Component-SigmaOS-arch-cuda-kernel.md)
 - [SigmaOS-arch-custom-kernel](Component-SigmaOS-arch-custom-kernel.md)
-- [SigmaOS-arch-dao-kernel](Component-SigmaOS-arch-dao-kernel.md)
 - [SigmaOS-arch-decentralization-kernel](Component-SigmaOS-arch-decentralization-kernel.md)
 - [SigmaOS-arch-default-kernel](Component-SigmaOS-arch-default-kernel.md)
 - [SigmaOS-arch-defi-kernel](Component-SigmaOS-arch-defi-kernel.md)
@@ -1828,7 +1831,6 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-arch-dl-kernel](Component-SigmaOS-arch-dl-kernel.md)
 - [SigmaOS-arch-edge-kernel](Component-SigmaOS-arch-edge-kernel.md)
 - [SigmaOS-arch-embedded-kernel](Component-SigmaOS-arch-embedded-kernel.md)
-- [SigmaOS-arch-encryption-kernel](Component-SigmaOS-arch-encryption-kernel.md)
 - [SigmaOS-arch-ethereum-kernel](Component-SigmaOS-arch-ethereum-kernel.md)
 - [SigmaOS-arch-extended-reality-kernel](Component-SigmaOS-arch-extended-reality-kernel.md)
 - [SigmaOS-arch-firefox-kernel](Component-SigmaOS-arch-firefox-kernel.md)
@@ -2549,6 +2551,7 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-apparmor](Component-SigmaOS-apparmor.md)
 - [SigmaOS-appsec](Component-SigmaOS-appsec.md)
 - [SigmaOS-arch-audit](Component-SigmaOS-arch-audit.md)
+- [SigmaOS-arch-encryption-kernel](Component-SigmaOS-arch-encryption-kernel.md)
 - [SigmaOS-arch-sa](Component-SigmaOS-arch-sa.md)
 - [SigmaOS-arch-security](Component-SigmaOS-arch-security.md)
 - [SigmaOS-arch-security-tracker](Component-SigmaOS-arch-security-tracker.md)
