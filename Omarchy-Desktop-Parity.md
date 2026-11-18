@@ -125,6 +125,17 @@ make fonts
 ```
 Installs JetBrains Mono Nerd Font — matching Omarchy's default monospace font choice — enabling all icon glyphs in the terminal and GUI.
 
+### Dynamic Wallpaper Switcher & Theme Hot-Reload
+SigmaOS features an Omarchy-inspired dynamic wallpaper switching pipeline (`bin/sigmaos-theme-bg-switcher` and `bin/sigmaos-theme-reload`):
+- Multi-compositor support: `swww` / `hyprpaper` on Wayland, Cinnamon/GNOME `gsettings`, and `feh` on X11.
+- Automatically triggers `sigmaos-theme-reload` to propagate palette colors across Foot, Kitty, Waybar, and the desktop.
+- Commands:
+  ```bash
+  sigmaos-theme-bg-switcher list
+  sigmaos-theme-bg-switcher next
+  sigmaos-theme-bg-switcher set /path/to/wallpaper.jpg
+  ```
+
 ---
 
 ## Next milestones
