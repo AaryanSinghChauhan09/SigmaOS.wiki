@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | Allegory inspired shader kernel with compilation and rendering pipeline |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-shader-allegory-inspired-kernel |
-| `engine` | component |
-| `category` | Components |
+| `engine` | graphics |
+| `category` | Graphics |
 | `language` | rust |
 | `visibility` | public |
 
