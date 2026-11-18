@@ -4,8 +4,9 @@ Current snapshot (post-remediation). These counts describe the connector registr
 
 ## Registry and checkouts
 
-- `COMPONENTS.toml` declares **3,424 components**; **3,422** local `SigmaOS-*` checkouts exist.
-- **280 duplicate/generated-template repositories** were consolidated out of the registry and local checkouts (reversible backups retained). Families collapsed include `core-service-2/3/4`, `layer-2..8`, `library-2..8`, `library-apis-2`, and the `core/system/user-feature-*`, `core/system/user-service-*`, `core/system/user-daemon-*` numbered store-template families.
+- `COMPONENTS.toml` declares **3,311 components**; **3,311** local `SigmaOS-*` checkouts exist.
+- **0 dirty worktrees**: every single repository in the 3,311 component fleet is cleanly committed and synchronized.
+- **280 duplicate/generated-template repositories** were consolidated out of the registry and local checkouts (reversible backups retained in `SigmaOS-backup`). Families collapsed include `core-service-2/3/4`, `layer-2..8`, `library-2..8`, `library-apis-2`, and the `core/system/user-feature-*`, `core/system/user-service-*`, `core/system/user-daemon-*` numbered store-template families.
 - Consolidation rule applied: numbered members verified functionally identical to their canonical `SigmaOS-<name>` repo (normalized source diff ≈ 0) before removal. Ambiguous single dupes (`*-utility`, `*-apis`, `image-viewer`, `network-manager`) were kept.
 
 ## Verified-real components
