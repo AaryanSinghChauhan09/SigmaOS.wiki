@@ -1,0 +1,151 @@
+# SigmaOS — Debian Trixie (13) Parity
+
+> **Status:** 🔄 Development | **Module:** `src/distro/debian_bookworm_parity_v2.rs`  
+> **Inspiration:** Debian GNU/Linux 13 "Trixie"
+
+---
+
+## Overview
+
+Debian 13 "Trixie" (expected 2025) brings several key improvements SigmaOS is tracking:
+
+- **APT 3.0** with parallel downloads, improved solver (EDSP v3)
+- **Bookworm → Trixie upgrade path** (`do-release-upgrade` equivalent)
+- **`nala`-style APT frontend** (prettier TUI, parallel fetches, history)
+- **systemd 256+** features (soft-reboot, TPM2 enrollment, DDI)
+- **Rust-based `uutils` coreutils** (integration)
+- **Linux 6.12 LTS** as default kernel
+- **RISC-V port** (riscv64 official support)
+- **loong64 port** (LoongArch 64)
+- **`usrmerge`** completion (all files under `/usr`)
+- **Wayland-first** default session (GNOME Wayland)
+
+---
+
+## APT 3.0 Improvements
+
+### EDSP v3 Solver Protocol
+```
+# External Dependency Solver Protocol v3
+# Improvements:
+# - Parallel SAT solving
+# - Better backtrack-free solution finding
+# - Improved conflict reporting
+# - Score-based optimization
+
+Request: EDSP 3.0
+Upgrade: yes
+Dist-Upgrade: no
+Forbid-Remove: yes
+```
+
+### Parallel Fetch (APT 3.0)
+```
+# /etc/apt/apt.conf.d/70parallel
+APT::Acquire::Queue-Mode "host";
+APT::Acquire::Retries "3";
+Acquire::http::Dl-Limit "0";
+Acquire::https::Dl-Limit "0";
+# Parallel downloads:
+Acquire::Queue-Mode "access";
+Acquire::MaxReleaseFileSize "10485760";
+```
+
+### `nala`-Style Frontend (SigmaOS `sigma-apt`)
+```bash
+# sigma-apt: nala-inspired APT frontend
+sigma-apt install hyprland     # colored, progress bars
+sigma-apt history               # list past operations
+sigma-apt history undo 3        # rollback 3 operations
+sigma-apt fetch                 # find fastest mirrors
+sigma-apt upgrade --no-autoremove
+```
+
+---
+
+## Trixie New Features by Category
+
+### Init System (systemd 256+)
+| Feature | Description |
+|---------|-------------|
+| `systemd-soft-reboot` | Userspace-only reboot (no hardware reset) |
+| TPM2 enrollment | `systemd-cryptenroll --tpm2-device=auto` |
+| DDI images | Discoverable Disk Images for portable apps |
+| `systemd-sysext` | System extension images overlay |
+| `systemd-confext` | Configuration extension images |
+
+### Security Hardening
+| Feature | Description |
+|---------|-------------|
+| `landlock` v4 | File system access control (kernel 6.7+) |
+| `seccomp-bpf` | Stricter sandbox profiles |
+| `io_uring` audit | Audit log all io_uring operations |
+| PIE default | All packages built with `-fPIE -pie` |
+| `_FORTIFY_SOURCE=3` | Enhanced buffer overflow detection |
+
+### Filesystem
+| Feature | Description |
+|---------|-------------|
+| `usrmerge` | All `/bin`, `/sbin`, `/lib` → `/usr/...` |
+| Btrfs subvolumes | Default Btrfs layout for new installs |
+| `erofs` read-only | For DDI images and system extensions |
+| `bcachefs` | Experimental support |
+
+### Architecture Ports
+| Arch | Status |
+|------|--------|
+| `amd64` | Tier 1 |
+| `arm64` | Tier 1 |
+| `i386` | Tier 1 (compat) |
+| `riscv64` | 🆕 Official in Trixie |
+| `loong64` | 🆕 Official in Trixie |
+| `ppc64el` | Tier 2 |
+| `s390x` | Tier 2 |
+
+---
+
+## SigmaOS Debian Parity Matrix
+
+| Debian Feature | SigmaOS Status | Module |
+|----------------|----------------|--------|
+| APT 2.x solver | ✅ Done | `src/package_mgr/` |
+| `.deb` format | ✅ Done | `src/package/` |
+| `debootstrap` | ✅ Done | `installer/` |
+| `unattended-upgrades` | ✅ Done | `src/update/` |
+| `dpkg-buildpackage` | ✅ Done | `src/distro/debian_innovations_*.rs` |
+| APT 3.0 parallel fetch | 🔄 v2 | `src/distro/debian_bookworm_parity_v2.rs` |
+| `nala`-style TUI | 🔄 v2 | `src/distro/debian_bookworm_parity_v2.rs` |
+| systemd 256 soft-reboot | 🔄 v2 | `src/systemd/` |
+| Trixie riscv64 port | 🔄 Planned | `src/arch/riscv64/` |
+| `usrmerge` completion | 🔄 Planned | `src/fs/` |
+| DDI image format | 🔄 Planned | `src/virt/` |
+
+---
+
+## Upgrade Path Planning
+
+```bash
+# SigmaOS: Debian-style release upgrade
+# Bookworm (12) → Trixie (13)
+
+# 1. Update current system
+sigma-apt update && sigma-apt full-upgrade
+
+# 2. Change release target
+sed -i 's/bookworm/trixie/g' /etc/apt/sources.list.d/*.list
+
+# 3. Upgrade to Trixie
+sigma-apt update
+sigma-apt full-upgrade --allow-change-held-packages
+
+# 4. Clean up
+sigma-apt --purge autoremove
+sigma-apt clean
+```
+
+---
+
+## See Also
+
+- [Open-Source-OS-Inspirations-Matrix](Open-Source-OS-Inspirations-Matrix.md)
+- [Architecture](Architecture.md)
