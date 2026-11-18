@@ -4,6 +4,9 @@ SigmaOS is a free and open-source operating-system project organized around inde
 
 ## Start here
 
+- [Running SigmaOS Like Arch and Omarchy](Running-SigmaOS-Like-Arch-and-Omarchy.md) — runtime guide, personas, and GUI modes.
+- [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
+- [Omarchy Desktop Parity](Omarchy-Desktop-Parity.md) — desktop parity, Wallust dynamic themes, and system doctor.
 - [Architecture](Architecture.md) — component boundaries and how integrations are described.
 - [Engineering principles](Principles.md) — decision guidance for design and implementation.
 - [90-Day Launch Roadmap](SigmaOS-90-Day-Launch-Roadmap.md) — 6-phase plan from consolidation to 1.0 General Availability.

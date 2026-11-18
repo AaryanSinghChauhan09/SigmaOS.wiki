@@ -1,0 +1,179 @@
+# SigmaOS GUI — Quick Start & Troubleshooting
+
+## Launch Methods
+
+| Method | Command |
+|--------|---------|
+| Full WebKit2 desktop | `./run.sh --gui` |
+| Native GTK3 | `./run.sh --native` or `python3 scripts/sigmaos_native_app.py` |
+| Direct GUI script | `python3 scripts/sigmaos_gui.py` |
+| Terminal REPL | `./run.sh` or `./bin/sigmaos` |
+
+### 1. Full WebKit2 Desktop
+
+```bash
+cd ~/SigmaOS
+./run.sh --gui
+```
+
+The WebKit2 desktop renders a full HTML/CSS/JS desktop environment inside a GTK window. Features:
+- Icon grid with clickable application launchers
+- Windowed terminal with real shell IPC bridge
+- Dynamic theming (Catppuccin Mocha, Tokyo Night, Nord, Gruvbox)
+- Hyprland keybinding reference overlay
+
+### 2. Native GTK3 Fallback
+
+```bash
+python3 scripts/sigmaos_native_app.py
+```
+
+A lightweight GTK3 app that does not require WebKit2. Includes:
+- Startup diagnostics panel
+- Native icon buttons (no Nerd Font dependency)
+- Terminal output view
+
+### 3. Chrome App Mode
+
+If WebKit2 is unavailable, SigmaOS attempts an auto-fallback to Chrome/Chromium in `--app` mode (if installed).
+
+### 4. Terminal REPL
+
+```bash
+./run.sh
+# or
+./bin/sigmaos
+```
+
+Drops into the SigmaOS CLI REPL with Arch and Omarchy personas available.
+
+---
+
+## Common Issues & Fixes
+
+### "GUI launches but shows blank/broken content"
+
+**Cause:** Missing WebKit2 packages, or the sandbox is blocking resource loads.
+
+**Fix 1 — Install dependencies:**
+```bash
+make install-deps
+# or manually:
+sudo apt install python3-gi gir1.2-webkit2-4.1
+```
+
+**Fix 2 — Disable WebKit2 sandbox:**
+```bash
+WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1 python3 scripts/sigmaos_gui.py
+```
+
+**Fix 3 — Use native mode:**
+```bash
+./run.sh --native
+```
+
+---
+
+### "Terminal window not visible on launch"
+
+The terminal auto-opens on startup via a `DOMContentLoaded` handler. If it does not appear:
+
+1. Click the **Terminal** icon on the desktop.
+2. Check the browser console for JS errors (if running debug mode).
+3. Verify the IPC bridge injected correctly — the window title should read **"SigmaOS — Sovereign Desktop"**.
+
+---
+
+### "Unicode boxes / squares instead of icons"
+
+**Cause:** Nerd Fonts (specifically JetBrains Mono Nerd Font) are not installed. The GUI uses Unicode PUA glyph codepoints for icons.
+
+**Fix:**
+```bash
+make fonts
+```
+
+Or manually:
+```bash
+sudo apt install fonts-jetbrains-mono
+```
+
+After installation, restart the GUI for fonts to take effect.
+
+---
+
+### "WebKit2 error on import" / `ModuleNotFoundError`
+
+```bash
+sudo apt install python3-gi gir1.2-webkit2-4.1
+```
+
+If `gir1.2-webkit2-4.1` is not available on your distro, try `gir1.2-webkit2-4.0`:
+```bash
+sudo apt install gir1.2-webkit2-4.0
+```
+
+---
+
+### "GPU / hardware rendering warnings in console"
+
+These are non-fatal. To suppress and force software rendering:
+```bash
+LIBGL_ALWAYS_SOFTWARE=1 WEBKIT_FORCE_SANDBOX=0 ./run.sh --gui
+```
+
+---
+
+### "evaluate_javascript / run_javascript error"
+
+This occurs when the WebKit2 version installed does not match the API expected by `sigmaos_gui.py`. The GUI automatically falls back to `run_javascript` when `evaluate_javascript` fails. If you still see this:
+
+```bash
+# Check WebKit2 version
+python3 -c "import gi; gi.require_version('WebKit2','4.1'); from gi.repository import WebKit2; print('WebKit2 4.1 OK')"
+# If that fails, try 4.0:
+python3 -c "import gi; gi.require_version('WebKit2','4.0'); from gi.repository import WebKit2; print('WebKit2 4.0 OK')"
+```
+
+Report the working version so the import can be pinned.
+
+---
+
+## Running the System Doctor
+
+The doctor script checks for all required dependencies and reports what is missing:
+
+```bash
+python3 scripts/sigmaos_startup_diagnostics.py
+# or via make:
+make doctor
+```
+
+Doctor checks include:
+- Python version (`>= 3.9`)
+- GTK3 / GI bindings
+- WebKit2 availability (4.1 → 4.0 fallback)
+- Nerd Font installation
+- Required Python packages
+- Display server (X11 / Wayland) detection
+- `DISPLAY` / `WAYLAND_DISPLAY` environment
+
+---
+
+## Environment Variables Reference
+
+| Variable | Effect |
+|----------|--------|
+| `WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS=1` | Disables WebKit2 process sandbox (fixes blank window) |
+| `WEBKIT_FORCE_SANDBOX=0` | Alternative sandbox disable flag |
+| `LIBGL_ALWAYS_SOFTWARE=1` | Forces software rendering (no GPU required) |
+| `GDK_BACKEND=x11` | Forces GTK to use X11 (useful on XWayland) |
+| `GSK_RENDERER=cairo` | Forces Cairo renderer for GTK4 compatibility |
+
+---
+
+## See Also
+
+- [[Running-SigmaOS-Like-Arch-and-Omarchy]] — Full setup and launch guide
+- [[Omarchy-Desktop-Parity]] — Omarchy-inspired features now in SigmaOS
+- [[Zero-Friction-Execution-and-Runtime-Guide]] — Runtime architecture deep-dive

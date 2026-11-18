@@ -81,6 +81,52 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 - [ ] Verified bootable ISO → desktop session
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
+## GUI Desktop — Omarchy-Inspired Features (newly implemented)
+
+The SigmaOS WebKit2 desktop now implements the following features directly inspired by Omarchy:
+
+### Dynamic Theme System (Wallust-inspired)
+SigmaOS ships a palette switcher built into the GUI (`scripts/apply_theme.py`) that works like Omarchy's Wallust integration:
+- **Catppuccin Mocha** (default dark theme)
+- **Tokyo Night**
+- **Nord**
+- **Gruvbox**
+
+Switch themes via the GUI settings panel or:
+```bash
+sigmaos omarchy theme set catppuccin-mocha
+```
+
+### Doctor Health Checks (Omarchy `doctor`-inspired)
+```bash
+make doctor
+# or:
+python3 scripts/sigmaos_startup_diagnostics.py
+```
+Checks system health across: Python, GTK3, WebKit2, fonts, display server, and runtime dependencies — modeled after Omarchy's `doctor` command.
+
+### Hyprland Keybinding Reference Overlay
+The GUI desktop includes a keybinding overlay panel (press `Super+?`) showing the full Hyprland-inspired keybinding reference — identical in spirit to Omarchy's built-in quickref.
+
+### Omarchy Persona
+```bash
+sigmaos omarchy
+# or simply:
+omarchy
+```
+Activates the full Omarchy CLI persona with dotfile management, theme switching, and workspace configuration.
+
+### Real Shell IPC Bridge in WebKit2 Terminal
+The in-GUI terminal window uses a bidirectional IPC bridge between the WebKit2 JS runtime and a real PTY subprocess — giving genuine shell interaction inside the desktop, similar to Omarchy's kitty-integrated terminal workflow.
+
+### Font Management (`make fonts`)
+```bash
+make fonts
+```
+Installs JetBrains Mono Nerd Font — matching Omarchy's default monospace font choice — enabling all icon glyphs in the terminal and GUI.
+
+---
+
 ## Next milestones
 1. Convert high-value `omarchy-*` tools (bluetooth, network, theme, install, session).
 2. Assemble + boot-test an ISO (`scripts/build_iso.sh`, `build_archiso.sh`).
