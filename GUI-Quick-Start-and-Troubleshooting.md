@@ -4,12 +4,14 @@
 
 | Method | Command | Description |
 |--------|---------|-------------|
-| Turnkey Auto-Launch | `./run.sh` | Automatically opens GUI if DISPLAY/WAYLAND active, else TUI |
-| Full WebKit2 Desktop | `./run.sh --gui` or `make gui` | Full sovereign desktop with IPC bridge and window manager |
-| Native GTK3 App | `./run.sh --native` or `make native` | Pure GTK3 dashboard with Neofetch, Doctor, and ALPM controls |
+| Turnkey Auto-Launch | `./run.sh` or `sigmaos` | Automatically opens GUI if DISPLAY/WAYLAND active, else TUI |
+| Full WebKit2 Desktop | `./run.sh --gui` or `sigmaos-gui` | Full sovereign desktop with IPC bridge and window manager |
+| Native GTK3 App | `./run.sh --native` or `sigmaos-native` | Pure GTK3 dashboard with Neofetch, Doctor, and ALPM controls |
+| Isolated Sandbox Desktop | `sigmaos-sandbox sigmaos-gui` | Runs full GUI inside unprivileged bwrap sandbox container |
 | Direct Desktop Symlink | `sigmaos-desktop` or `sigmaos-desktop --native` | Fast launcher installed directly in `~/.local/bin/` |
 | Direct Script | `python3 scripts/sigmaos_gui.py` | Direct GTK3+WebKit2 engine execution |
-| System Health Doctor | `make doctor` or `./run.sh --doctor` | 39-point Omarchy-inspired health audit |
+| System Health Doctor | `sigmaos-doctor` or `./run.sh --doctor` | 39-point Omarchy-inspired health audit |
+| Interactive Shell | `sigmaos-interactive` | Interactive shell with ALPM aliases (pacman, yay, aur) |
 | Terminal REPL / TUI | `./run.sh --cli` or `bin/sigmaos-launch` | Interactive terminal shell & persona switcher |
 
 ### 1. Full WebKit2 Desktop
