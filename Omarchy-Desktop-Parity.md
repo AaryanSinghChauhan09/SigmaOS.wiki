@@ -97,6 +97,11 @@ Switch themes via the GUI settings panel or:
 sigmaos omarchy theme set catppuccin-mocha
 ```
 
+### Live Kernel Telemetry (Waybar / Quickshell-inspired)
+Real-time system telemetry streaming directly from Linux `/proc/stat` and `/proc/meminfo`:
+- **WebKit2 Top Bar**: Dynamic `#cpu-stat` and `#mem-stat` widgets continuously refreshed via Python↔JS IPC.
+- **Native GTK3 App**: Real-time RAM utilization ticker in the header status badge (`GLib.timeout_add_seconds`).
+
 ### Doctor Health Checks (Omarchy `doctor`-inspired)
 ```bash
 make doctor
