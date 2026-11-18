@@ -51,4 +51,23 @@ sigmaos-interactive
 ## 4. Architecture Reference
 For deep technical architecture of the interactive runtime, transparent command dispatcher, ALPM bridge, and persona shells, see:
 - [Interactive Arch & Omarchy Live Runtime Architecture](Interactive-Arch-Omarchy-Live-Runtime-Architecture.md)
+- [GUI Desktop Architecture](GUI-Desktop-Architecture.md)
+
+---
+
+## 5. Quick Reference — All Make Targets
+
+| Target | Description |
+|--------|-------------|
+| `make launch` | Interactive TUI dashboard (sigmaos-launch) |
+| `make gui` | GTK3 + WebKit2 graphical desktop |
+| `make desktop` | Alias for `make gui` |
+| `make tray` | System tray indicator (background) |
+| `make install` | Install .desktop entry + icon to `~/.local` |
+| `make diagnose` | Run 14-point startup health diagnostics |
+| `make arch` | Arch minimalist persona shell |
+| `make omarchy` | Omarchy aesthetic persona shell |
+| `make mint` | Linux Mint ergonomic persona shell |
+| `make launch-check` | Full launch readiness validation |
+| `make check` | Cargo compilation check |
 
