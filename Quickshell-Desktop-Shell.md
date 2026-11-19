@@ -35,6 +35,7 @@ config/omarchy/quickshell/shell.qml
 It binds directly with native SigmaOS shell utilities:
 - ⚡ **Launcher (`launcher.qml`)**: Full-screen QML application grid overlay with live search filtering.
 - 🔔 **Notifications (`notifications.qml`)**: High-performance toast notification popups on Wayland top-right layer.
+- 📊 **Desktop Widgets (`widgets.qml`)**: Ambient desktop canvas widgets on Wayland bottom layer displaying live system telemetry (CPU, RAM, Swap), active AI coding agent status, and quick-action launchers.
 - 🤖 **AI Metrics**: Displays output from `sigmaos-agent-usage --json`.
 - ⏻ **Session**: Dispatches to `wlogout`.
 

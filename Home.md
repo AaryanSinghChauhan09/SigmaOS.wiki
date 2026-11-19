@@ -14,6 +14,9 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [SigmaOS vs Arch & Omarchy Feature Matrix](SigmaOS-vs-Omarchy-Feature-Matrix.md) — Side-by-side capability comparison across all dimensions.
 - [Post-Installation Setup](Post-Installation-Setup.md) — Enable systemd services, deploy dotfiles, set Fish shell, Wayland session entry.
 - [Hyprland Desktop Environment](Hyprland-Desktop-Environment.md) — Ergonomic keybindings, multi-monitor HiDPI scaling, gestures, and dynamic theming.
+- [Theming and Customization](Theming-and-Customization.md) — 8 curated themes, community theme installer, Wallust palette engine, dynamic wallpapers.
+- [Developer Stacks and Toolchain](Developer-Stacks-and-Toolchain.md) — Mise polyglot runtimes, Docker containerization, Tmux, Lazygit, Node.js, Rails, Laravel.
+- [Security and Encryption](Security-and-Encryption.md) — TPM2 hardware binding, PCR sealing, LUKS2 auto-unlock (`systemd-cryptenroll`), Secure Boot.
 - [Quickshell Desktop Shell](Quickshell-Desktop-Shell.md) — Reactive QML status bar, widget framework, and Waybar orchestrator.
 - [Omarchy CLI Compatibility](Omarchy-CLI-Compatibility.md) — Universal `omarchy` command set providing 100% drop-in parity.
 - [Omarchy 4+ Parity & AI Agentic Architecture](Omarchy-4-Parity-and-Agentic-Features.md) — Coding agent launchers, AI subscription tracking, and crash diagnostics.
