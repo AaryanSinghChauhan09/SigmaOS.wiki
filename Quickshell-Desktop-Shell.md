@@ -33,9 +33,29 @@ config/omarchy/quickshell/shell.qml
 ```
 
 It binds directly with native SigmaOS shell utilities:
-- ⚡ **Launcher**: Triggers `sigmaos-keybinds` or Rofi.
+- ⚡ **Launcher (`launcher.qml`)**: Full-screen QML application grid overlay with live search filtering.
+- 🔔 **Notifications (`notifications.qml`)**: High-performance toast notification popups on Wayland top-right layer.
 - 🤖 **AI Metrics**: Displays output from `sigmaos-agent-usage --json`.
 - ⏻ **Session**: Dispatches to `wlogout`.
+
+---
+
+## 3. Developer Stacks Integration
+
+SigmaOS includes automated provisioners for modern runtime stacks:
+```bash
+# Provision Mise, Docker, Tmux, Lazygit
+./run.sh --dev-stacks core
+
+# Provision Node.js LTS stack
+./run.sh --dev-stacks node
+
+# Provision Ruby on Rails stack
+./run.sh --dev-stacks rails
+
+# Provision PHP & Laravel stack
+./run.sh --dev-stacks laravel
+```
 
 ## See Also
 - [Hyprland Desktop Environment](Hyprland-Desktop-Environment)
