@@ -71,6 +71,7 @@ Current snapshot (post-remediation, 2026-11-19). These counts describe the compo
 | `SigmaOS-genoffice-pdf` | PDF preflight inspection engine with annotations, bookmarks, and PDF/A conformance. 6 tests. |
 | `SigmaOS-genoffice-sheet` | Reactive spreadsheet engine with dynamic A1 coordinates, column summation, and CSV export. 6 tests. |
 | `SigmaOS-deskland` | Web browser-based desktop environment clone — window manager, taskbar, surface themes, app launcher. 12 tests. |
+| `SigmaOS-skills` | Universal agent skill registry & execution engine with capability resolution and event auditing. 9 tests. |
 
 ## Tools Suite (All 29 Implemented & Pushed)
 
