@@ -13,6 +13,7 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [Launch Desktop Persona](Launch-Desktop-Persona.md) — `sigmaos-desktop` subcommand reference and architecture.
 - [SigmaOS vs Arch & Omarchy Feature Matrix](SigmaOS-vs-Omarchy-Feature-Matrix.md) — Side-by-side capability comparison across all dimensions.
 - [Post-Installation Setup](Post-Installation-Setup.md) — Enable systemd services, deploy dotfiles, set Fish shell, Wayland session entry.
+- [System CLI Tooling](System-CLI-Tooling.md) — Native shell utilities for updates, theming, wallpaper, package management, networking, and system diagnostics.
 - [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
 - [Architecture](Architecture.md) — Component boundaries, IPC, and subsystem integration specifications.
 - [Engineering Principles](Principles.md) — 100+ software engineering principles (Gall's Law, Defensive Programming, Zero Stubs).
