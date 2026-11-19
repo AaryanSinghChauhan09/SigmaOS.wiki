@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0 names with repeated declarations**, and **3296 distinct repository URLs**.
+Registry snapshot: **3312 declarations**, **3312 distinct component names**, **0 names with repeated declarations**, and **3297 distinct repository URLs**.
 
 ## Accessibility
 
@@ -929,6 +929,7 @@ Registry snapshot: **3311 declarations**, **3311 distinct component names**, **0
 - [SigmaOS-config](Component-SigmaOS-config.md)
 - [SigmaOS-cursor-theme](Component-SigmaOS-cursor-theme.md)
 - [SigmaOS-cursor-themes](Component-SigmaOS-cursor-themes.md)
+- [SigmaOS-deskland](Component-SigmaOS-deskland.md)
 - [SigmaOS-desklet-manager](Component-SigmaOS-desklet-manager.md)
 - [SigmaOS-desktop](Component-SigmaOS-desktop.md)
 - [SigmaOS-desktop-core](Component-SigmaOS-desktop-core.md)
