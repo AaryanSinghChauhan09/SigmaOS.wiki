@@ -19,13 +19,23 @@
 |---------|-----------|---------|------------|
 | Window manager | Any | Hyprland | **Hyprland** |
 | Display protocol | Any | Wayland | **Wayland** |
-| Status bar | Any | Waybar | **Waybar** |
+| Desktop shell / status bar | Any | Quickshell / Waybar | **Quickshell QML & Waybar (`sigmaos-quickshell`)** |
 | Dynamic wallpaper theming | Manual | Wallust | **Wallust** |
-| Application launcher | Any | Rofi | **Rofi** |
-| Notifications | Any | Dunst | **Dunst/Mako** |
+| Application launcher | Any | Rofi / Quickshell | **Rofi & Quickshell** |
+| Notifications | Any | Dunst / Quickshell | **Dunst, Mako & Quickshell** |
 | Screen lock | Any | hyprlock | **hyprlock** |
 | Session logout | Any | wlogout | **wlogout** |
 | Clipboard manager | Any | cliphist | **cliphist** |
+
+## AI & Agentic Architecture (Omarchy 4+ Parity)
+
+| Feature | Arch Linux | Omarchy 4+ | **SigmaOS** |
+|---------|-----------|------------|------------|
+| Universal Agent Switcher | ❌ | ✅ | **✅ (`sigmaos-agent`)** |
+| Supported coding agents | Manual | 10 agents | **10 agents (claude, codex, opencode, agy, copilot, etc.)** |
+| Top-bar AI limit panel | ❌ | ✅ | **✅ (`sigmaos-agent-usage`)** |
+| Crash-to-agent diagnostics | ❌ | ✅ | **✅ (`sigmaos-crash-diagnostics`)** |
+| Local LLM GPU inference | Manual | ✅ | **✅ (`sigmaos-local-ai` - Ollama/LM Studio)** |
 
 ## Keyboard-First Navigation
 
