@@ -58,6 +58,16 @@ Current snapshot (post-remediation, 2026-11-18). These counts describe the compo
 | `SigmaOS-theme-marketplace` | Community theme marketplace registry with rating, search, and semantic version resolution. 11 tests. |
 | `SigmaOS-common` | Shared helpers and policy kit primitives used by all desktop applets. 5 tests. |
 | `SigmaOS-linux-omarchy` | Omarchy reference distribution integration engine with fail-fast validation. 22 tests. |
+| `SigmaOS-libreoffice-calc` | Spreadsheet engine with cell formulas, column aggregation, and A1 notation. 7 tests. |
+| `SigmaOS-libreoffice-draw` | Vector drawing and shape layer engine with SVG export. 6 tests. |
+| `SigmaOS-libreoffice-writer` | Word processing document model with paragraph styles, word count, and Markdown export. 7 tests. |
+| `SigmaOS-dos-free` | FreeDOS-compatible 16/32-bit execution environment with BIOS interrupt vector table. 3 tests. |
+| `SigmaOS-dos-ms` | MS-DOS compatibility layer with INT 21h file I/O dispatch and memory control blocks. 3 tests. |
+| `SigmaOS-dos-basic` | GW-BASIC / QBasic interactive interpreter and program tokenization engine. 3 tests. |
+| `SigmaOS-dos-reactos` | ReactOS Win32/DOS subsystem bridge with module loader and handle table. 3 tests. |
+| `SigmaOS-genoffice-docs` | Rich document processor with TOC indexing, typography styling, and Markdown export. 6 tests. |
+| `SigmaOS-genoffice-pdf` | PDF preflight inspection engine with annotations, bookmarks, and PDF/A conformance. 6 tests. |
+| `SigmaOS-genoffice-sheet` | Reactive spreadsheet engine with dynamic A1 coordinates, column summation, and CSV export. 6 tests. |
 
 ## Omarchy-Track Progress (86 / ~187 repos)
 
