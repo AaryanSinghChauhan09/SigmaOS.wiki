@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Skills component for SigmaOS |
+| `description` | Universal Agent Skill Registry and Execution Engine for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-skills |
-| `engine` | common_lib |
+| `engine` | skills_registry |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
