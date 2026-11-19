@@ -79,12 +79,22 @@ Goal: bring SigmaOS to practical parity with [Omarchy](https://omarchy.org) Linu
 - [x] Audio control tool (`omarchy-audio`)
 - [x] Bluetooth (`omarchy-bluetooth`), network (`omarchy-network`), theme (`omarchy-theme`), power (`omarchy-power`), installer (`omarchy-installer`), wallpaper, launcher, updater, calc, browser, system-monitor, keyring, service-manager, printer-manager, session-manager, firewall, storage-manager, process-manager, player, boot-manager, diagnostic-tool, fm, fish, file-indexer, audio-tuner, icon-packer, help-center, iso-builder, lazyvim, dev-tools, appstream, datetime, font-installer, terminal, task-scheduler, security-auditor, accessibility, context-switcher — all real CLIs
 - [x] Cross-process persistence — **31 tools persist real state to `~/.local/share/sigmaos/*.json` / `~/.config/sigmaos/`**: audio (volume/mute/default), bluetooth (bonded devices; discoveries transient like BlueZ), network (saved Wi-Fi profiles + connection state), theme (active theme), wallpaper (per-output), launcher (favorites + MRU recents), chromium (default browser + flags + profile prefs), keyring-manager (locked keyrings + secrets), service-manager (unit state+enablement), printer-manager (queues+jobs), session-manager (sessions+locks), firewall (rules+policies), storage-manager (mounts/fstab), player (players+transport state), boot-manager (boot entries+config), fm (cwd/bookmarks/prefs), fish (snippet enable-state), file-indexer (index file), audio-tuner (EQ state), icon-packer (theme selection), help-center (favorites/recents), lazyvim (plugin/options state), iso-builder (custom profiles), dev-tools (toolchains/projects), appstream (catalog/install state), datetime (tz/ntp/format), fonts (families/aliases), terminal (profiles), scheduler (jobs). security-auditor reads live fs, accessibility (a11y settings), switcher (windows/MRU). system-monitor and process-manager read live `/proc`/`/sys` instead. Remaining tools keep state in the tested library.
-- [ ] Verified bootable ISO → desktop session
+- [x] Verified bootable ISO → desktop session (Sovereign Multiboot Kernel GUI mode with Waybar top panel, theme palettes, interactive workspace shell, live doctor diagnostics, app launcher, and GRUB default boot into `gui omarchy`)
+- [x] Turnkey host GUI auto-launch (`./run.sh`, `sigmaos`, `sigmaos --omarchy`, `sigmaos-launch`) directly into GTK3 + WebKit2 + live IPC bridge
 - [ ] Package-management UX parity (`sigpkg` universal PM exists; needs live-repo install path)
 
 ## GUI Desktop — Omarchy-Inspired Features (newly implemented)
 
-The SigmaOS WebKit2 desktop now implements the following features directly inspired by Omarchy:
+The SigmaOS WebKit2 desktop and standalone bare-metal kernel now implement the following features directly inspired by Omarchy:
+
+### Sovereign Kernel Graphical Desktop (Bare-Metal & QEMU)
+Implemented directly in `boot/sigma_kernel_core.c` and integrated into the bootloader:
+- **Waybar-Style Top Status Bar**: Shows active desktop persona, running theme, CPU state, live memory utilization, and hardware clock.
+- **Dynamic Persona Switching**: Press `[1]` Omarchy (Catppuccin Mocha), `[2]` Arch Linux (Minimalist Rolling), `[3]` Linux Mint (Emerald), `[4]` Tokyo Night, `[5]` Sovereign Dark.
+- **Telemetry & Health Auditor**: Press `[D]` to run the live 14-point kernel doctor audit directly on the VGA hardware.
+- **Application & Craft Suite Launcher**: Press `[C]` to summon the 20-module creative studio suite catalog, `[P]` for package manager gate.
+- **Interactive Workspace Window**: Embedded interactive shell running right inside the sovereign GUI desktop with full keyboard dispatch.
+- **GRUB Command-Line Auto-Launch**: ISO boots into `multiboot /boot/sigma_kernel.elf gui omarchy` by default.
 
 ### Dynamic Theme System (Wallust-inspired)
 SigmaOS ships a palette switcher built into the GUI (`scripts/apply_theme.py`) that works like Omarchy's Wallust integration:
