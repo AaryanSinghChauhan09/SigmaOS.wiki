@@ -85,6 +85,28 @@ sigmaos-local-ai pull deepseek-r1:8b
 sigmaos-local-ai list
 ```
 
+---
+
+## 5. Self-Tailoring Agent Skill (`skills/sigmaos/SKILL.md`)
+
+SigmaOS ships a built-in skill specification for coding agents that instructs them how to inspect system metrics, execute safe package upgrades, trigger Btrfs snapshots, and diagnose application core dumps.
+
+---
+
+## 6. Default Editor & Terminal Switchers
+
+```bash
+# Switch system-wide default editor (nvim, code, cursor, zed, subl, helix, vim, emacs)
+sigmaos-default-editor set cursor
+sigmaos-default-editor list
+sigmaos-default-editor menu
+
+# Switch default terminal emulator (foot, alacritty, ghostty, kitty)
+sigmaos-default-terminal set ghostty
+sigmaos-default-terminal list
+```
+```
+
 ## See Also
 - [Quickshell Desktop Shell](Quickshell-Desktop-Shell)
 - [Hyprland Desktop Environment](Hyprland-Desktop-Environment)

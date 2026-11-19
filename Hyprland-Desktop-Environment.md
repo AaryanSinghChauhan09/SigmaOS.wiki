@@ -30,7 +30,9 @@ Press **`SUPER + /`** or run `sigmaos-keybinds` anytime to open a searchable sho
 | `SUPER + Shift + U` | System package & dotfile update (`sigmaos-update`) |
 | `SUPER + T` | Cycle active Wallust color themes |
 | `SUPER + D` | Multi-monitor & display configuration (`sigmaos-display`) |
-| `SUPER + /` or `?` | Interactive keybinding cheatsheet |
+| `SUPER + K` or `/` | Interactive keybinding cheatsheet |
+| `SUPER + A` | Coding Agent Switcher & Launcher (`sigmaos-agent`) |
+| `SUPER + Shift + R` | Screen recording toggle with audio capture |
 | `Print` | Capture full screen screenshot |
 | `Shift + Print` | Capture selected screen region |
 
@@ -58,7 +60,7 @@ sigmaos-display reload
 
 ## 3. Dynamic Theming & Wallpaper Integration
 
-- Built-in palettes: `catppuccin-mocha`, `tokyo-night`, `nord`, `gruvbox-dark`, `cyber`, `zenith`.
+- Built-in palettes: `catppuccin-mocha`, `tokyo-night`, `gruvbox-dark`, `nord`, `everforest`, `matte-black`, `cyber`, `zenith`.
 - Run `sigmaos-theme next` or `SUPER + T` to hot-reload Waybar and Hyprland border colors instantaneously.
 - Set wallpapers via `sigmaos-wallpaper-set <path-or-url>` to generate synchronized 16-color schemes across terminal emulators and status panels.
 
