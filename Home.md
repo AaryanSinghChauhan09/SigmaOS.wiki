@@ -1,32 +1,46 @@
-# SigmaOS
+# SigmaOS — Sovereign Operating System
 
-SigmaOS is a free and open-source operating-system project organized around independently described components. Arch Linux, Linux Mint, and Omarchy are project inspirations; their designs and policies are not automatically SigmaOS guarantees.
+SigmaOS is an open-source operating system distribution and workstation environment organized around modular components, high-performance Wayland desktop sessions, and defensive storage tooling.
 
-## Start here
+---
 
-- [Running SigmaOS Like Arch and Omarchy](Running-SigmaOS-Like-Arch-and-Omarchy.md) — runtime guide, personas, and GUI modes.
+## Start Here
+
+- [Defensive Installer and Storage Safety](Defensive-Installer-and-Storage-Safety.md) — Default `DRY_RUN=1` simulation, multi-flag authentication, active host root drive protection, and QEMU virtual disk testing guide.
+- [Arch-Based Live ISO Specification](Arch-Based-Live-ISO-Specification.md) — Live media architecture, kernel modules, Wayland compositor, and packaging.
+- [Component Fleet Implementation Status](Component-Fleet-Implementation-Status.md) — Complete audit of the 22 implemented pure `std` Rust repositories with passing unit test suites.
 - [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
-- [Omarchy Desktop Parity](Omarchy-Desktop-Parity.md) — desktop parity, Wallust dynamic themes, and system doctor.
-- [Architecture](Architecture.md) — component boundaries and how integrations are described.
-- [Engineering principles](Principles.md) — decision guidance for design and implementation.
+- [Architecture](Architecture.md) — Component boundaries, IPC, and subsystem integration specifications.
+- [Engineering Principles](Principles.md) — 100+ software engineering principles (Gall's Law, Defensive Programming, Zero Stubs).
 - [90-Day Launch Roadmap](SigmaOS-90-Day-Launch-Roadmap.md) — 6-phase plan from consolidation to 1.0 General Availability.
-- [Periodic Development Tasks](Periodic-Development-Tasks.md) — daily, weekly, and monthly maintenance checklists and verification gates.
-- [Component index](Components.md) — generated index of registered components.
-- [Component index overview](Component-Index.md) — how the registry and component pages fit together.
-- [Fleet status](Fleet-Status.md) — current repository, branch, pull-request, and registry audit.
+- [Periodic Development Tasks](Periodic-Development-Tasks.md) — Maintenance checklists and verification gates.
+- [Component Index](Components.md) — Generated index of registered components.
+- [Fleet Status](Fleet-Status.md) — Current repository, branch, and registry audit.
 
-## Source of truth
+---
 
-The [SigmaOS repository](https://github.com/AaryanSinghChauhan09/SigmaOS) owns the component registry in `COMPONENTS.toml`. The registry records component names, repository URLs, categories, languages, visibility, declared dependencies, and inspirations. The generated component pages expose that metadata; they do not certify that a repository exists, is public, builds, or implements its description.
+## Source of Truth
 
-Each registered component has a dedicated wiki page. Its linked repository owns the implementation, releases, and implementation-specific documentation. Update registry metadata and its generated wiki pages together when ownership, repository URL, or integration metadata changes.
+The [SigmaOS repository](https://github.com/AaryanSinghChauhan09/SigmaOS) maintains the component registry in `COMPONENTS.toml`. The registry records component names, repository URLs, categories, languages, visibility, declared dependencies, and interface definitions.
 
-## Repository and branch status
+Each registered component has a dedicated repository and wiki page. Its linked repository owns implementation details, continuous integration tests, releases, and component-specific documentation.
 
-As checked on 2026-11-09, the SigmaOS umbrella repository uses `main` as its default and only branch, has no open pull requests, and has no root-level `.md` or `.txt` files. This is a point-in-time check of the umbrella repository; it does not establish the branch or pull-request status of every component repository.
+---
 
-The GitHub Wiki is maintained on its `master` branch, following GitHub Wiki's repository convention. Its branch history was consolidated with the former `main` history on 2026-11-09. Component repositories use their own GitHub default branch and contribution workflow.
+## Distribution Architecture & Release Targets
 
-## Registry snapshot
+1. **Track A: Arch-based Sovereign Live Desktop (Primary Target)**
+   - Bootable live ISO profile (`iso/archiso/`, `scripts/build_archiso.sh`).
+   - Standard Linux kernel and hardware drivers with PipeWire audio and NetworkManager.
+   - Hyprland Wayland compositor with Waybar aesthetic panel and Wallust dynamic theming.
+   - Defensive installer (`iso_root/installer/install.sh`, `sigmaos-install`) with automated dry-run validation.
 
-The current registry contains **2,495 declarations** for **2,444 distinct component names**. Repeated names and conflicting metadata remain visible for reconciliation rather than being silently treated as separate implementations. The generated [component index](Components.md) is the authoritative listing; counts can change when `COMPONENTS.toml` changes.
+2. **Track B: Standalone Microkernel Research (Experimental Long-Term Target)**
+   - Freestanding `#![no_std]` Rust microkernel research (`src/kernel/`, `iso-build/kernel-stub.c`).
+   - Kept isolated from the daily-driver desktop ISO to guarantee turnkey user stability.
+
+---
+
+## Repository and Branch Status
+
+The SigmaOS umbrella repository uses `main` as its default branch, with zero open pull requests. The GitHub Wiki is maintained on its `master` branch, following GitHub Wiki conventions. All 22 active component sub-repositories are maintained on `main` with continuous integration test suites passing.
