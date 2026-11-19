@@ -8,8 +8,10 @@
 | Omarchy Persona Desktop | `./run.sh --omarchy` or `sigmaos --omarchy` | Launches GUI with Catppuccin Mocha theme & Hyprland bindings |
 | Arch Linux Persona | `./run.sh --arch` or `sigmaos --arch` | Launches GUI with Minimalist Arch rolling-release theme |
 | Linux Mint Persona | `./run.sh --mint` or `sigmaos --mint` | Launches GUI with Mint-Y Emerald ergonomic layout |
-| Full WebKit2 Desktop | `./run.sh --gui` or `sigmaos-gui` | Full sovereign desktop with IPC bridge and window manager |
-| Native GTK3 App | `./run.sh --native` or `sigmaos-native` | Pure GTK3 dashboard with Neofetch, Doctor, and ALPM controls |
+| Full WebKit2 Desktop | `./run.sh --gui`, `make gui`, or `sigmaos-gui` | Full sovereign desktop with IPC bridge and window manager |
+| Native GTK3 App | `./run.sh --native`, `make gui-native`, or `sigmaos-native` | Pure GTK3 dashboard with Neofetch, Doctor, and ALPM controls |
+| Sovereign Web Desktop | `./run.sh --web`, `make gui-web`, or `sigmaos-gui --web` | Starts local HTTP REST server + opens in any browser |
+| Browser App Window | `./run.sh --browser` or `make gui-browser` | Opens dedicated Chrome/Chromium application window |
 | Isolated Sandbox Desktop | `sigmaos-sandbox sigmaos-gui` | Runs full GUI inside unprivileged bwrap sandbox container |
 | Direct Desktop Symlink | `sigmaos-desktop` or `sigmaos-desktop --native` | Fast launcher installed directly in `~/.local/bin/` |
 | Direct Script | `python3 scripts/sigmaos_gui.py` | Direct GTK3+WebKit2 engine execution |
@@ -31,22 +33,43 @@ The WebKit2 desktop renders a full HTML/CSS/JS desktop environment inside a GTK 
 - Dynamic theming (Catppuccin Mocha, Tokyo Night, Nord, Gruvbox)
 - Hyprland keybinding reference overlay
 
-### 2. Native GTK3 Fallback
+### 2. Native GTK3 Desktop App
 
 ```bash
-python3 scripts/sigmaos_native_app.py
+./run.sh --native
+# or:
+make gui-native
 ```
 
-A lightweight GTK3 app that does not require WebKit2. Includes:
-- Startup diagnostics panel
-- Native icon buttons (no Nerd Font dependency)
-- Terminal output view
+A lightweight pure GTK3 app that does not require WebKit2. Ideal for low-memory, embedded, or software-rasterized environments. Includes:
+- Real-time CPU, RAM, and system telemetry tickers
+- Diagnostic health panel and 39-point doctor audit
+- Terminal command output view and package management triggers
 
-### 3. Chrome App Mode
+### 3. Sovereign Web Desktop (Universal Browser Mode)
 
-If WebKit2 is unavailable, SigmaOS attempts an auto-fallback to Chrome/Chromium in `--app` mode (if installed).
+```bash
+./run.sh --web
+# or:
+make gui-web
+```
 
-### 4. Terminal REPL
+Starts an asynchronous local HTTP REST server (`http://127.0.0.1:8888`) serving the entire SigmaOS GUI desktop and opens it in your default web browser:
+- **Universal REST IPC**: Executes all terminal and shell commands via `POST /api/exec` with real process execution.
+- **Live Telemetry Stream**: Polls `/api/telemetry` for live CPU and RAM stats.
+- **Zero Dependencies**: Requires only Python 3 stdlib (`http.server`, `socketserver`, `json`). Works on any OS, headless servers with SSH port forwarding, WSL2, or Docker containers.
+
+### 4. Dedicated Browser Application Window
+
+```bash
+./run.sh --browser
+# or:
+make gui-browser
+```
+
+Launches Google Chrome or Chromium in dedicated `--app` mode, giving a borderless, full-screen desktop window powered by hardware-accelerated Blink/V8.
+
+### 5. Terminal REPL Fallback
 
 ```bash
 ./run.sh
