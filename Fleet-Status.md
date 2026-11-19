@@ -40,6 +40,24 @@ Current snapshot (post-remediation, 2026-11-18). These counts describe the compo
 | `SigmaOS-shell` | Desktop shell process coordinating Wayland status panel, fuzzy app launcher widget (rofi-style), and notification center. 11 tests. |
 | `SigmaOS-security` | Privilege separation, capability bits, mandatory access control (MAC) policy engine, and CVE vulnerability auditor with CVSS classification. 10 tests. |
 | `SigmaOS-wifi` | Wi-Fi device discovery, scan result evaluation, signal quality calculation, and interface connection lifecycle. 10 tests. |
+| `SigmaOS-hyprland-config` | Hyprland compositor configuration engine (binds, window rules, monitors, Wallust variable substitution). 9 tests. |
+| `SigmaOS-quickshell` | QML/Quickshell desktop widget model (panels, bars, floating widgets, signals/slots, CSS generation). 6 tests. |
+| `SigmaOS-theme-color` | Multi-palette color engine (Catppuccin Mocha, Arch Cyan, Mint Emerald, Tokyo Night, Nord) with Wallust interpolation. 9 tests. |
+| `SigmaOS-notification-center-plugin` | Desktop notification daemon (urgency levels, actions, dismissal, sound triggers, history query). 7 tests. |
+| `SigmaOS-menus` | XDG application menu database with desktop entry parsing, categorization, and keyword search. 12 tests. |
+| `SigmaOS-theme-y` | Mint-Y GTK3 theme engine with Catppuccin Mocha accents, dark/light modes, and Waybar CSS generation. 12 tests. |
+| `SigmaOS-photo-viewer` | Image viewer engine with EXIF metadata parsing, zoom/rotation transforms, and slideshow manager. 13 tests. |
+| `SigmaOS-app-runtime` | Sandboxed app execution runtime with capability grants, resource limits (CPU/RAM/FDs), and process lifecycle. 12 tests. |
+| `SigmaOS-desktop-environment` | Polyglot desktop environment and window-management glue with Hyprland/Omarchy shell config validation. 6 tests. |
+| `SigmaOS-software-manager` | Software manager application state with search, category filtering, and transaction tracking. 5 tests. |
+| `SigmaOS-tray-icon` | System tray icon host and status notifier protocol engine. 5 tests. |
+| `SigmaOS-clock-global` | Global timezone converter and world clock indicator widget model. 5 tests. |
+| `SigmaOS-craft-core` | Shared creative project manifests, path-safe asset metadata, and format plugin registry. 5 tests. |
+| `SigmaOS-desktop-library` | Shared desktop library for settings, icons, and xapp integration. 6 tests. |
+| `SigmaOS-plymouth` | Boot splash theme manager with Plymouth script parsing and DRM/KMS splash validation. 5 tests. |
+| `SigmaOS-theme-marketplace` | Community theme marketplace registry with rating, search, and semantic version resolution. 11 tests. |
+| `SigmaOS-common` | Shared helpers and policy kit primitives used by all desktop applets. 5 tests. |
+| `SigmaOS-linux-omarchy` | Omarchy reference distribution integration engine with fail-fast validation. 22 tests. |
 
 ## Omarchy-Track Progress (86 / ~187 repos)
 

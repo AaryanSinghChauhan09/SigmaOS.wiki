@@ -152,6 +152,25 @@ SigmaOS features an Omarchy-inspired dynamic wallpaper switching pipeline (`bin/
   sigmaos-theme-bg-switcher set /path/to/wallpaper.jpg
   ```
 
+### Sovereign System Information Tool (`sigmafetch`)
+SigmaOS includes `bin/sigmafetch`, an Omarchy/fastfetch-inspired sovereign ASCII system info tool:
+- Displays sovereign microkernel + Linux host telemetry, uptime, memory, CPU model, display server, and active craft studios.
+- Integrates the 3,311 sovereign component fleet status live.
+- Formatted with Catppuccin Mocha colors and standard 16-color ANSI test bars.
+- Automatically invoked in the GUI console when running `neofetch`, `fastfetch`, `sigmafetch`, or `fetch`.
+
+### Component Fleet Parity Upgrades
+The desktop component fleet now includes 18 newly verified & upgraded flagship crates:
+- **`SigmaOS-hyprland-config`**: Wayland compositor configuration engine, keybind parsers, and Wallust variable substitution.
+- **`SigmaOS-quickshell`**: QML/Quickshell desktop widget model with CSS generation and panel positioning.
+- **`SigmaOS-theme-color`**: 5 core theme palettes with Wallust template string interpolation.
+- **`SigmaOS-notification-center-plugin`**: Desktop notification daemon with urgency levels, actions, and history.
+- **`SigmaOS-menus`**: XDG `.desktop` entry parser, category organization, and keyword search engine.
+- **`SigmaOS-theme-y`**: Mint-Y GTK3 theme generator with Catppuccin Mocha accent colors and Waybar CSS exports.
+- **`SigmaOS-photo-viewer`**: Image viewer engine with format detection, EXIF metadata parsing, and slideshow navigation.
+- **`SigmaOS-app-runtime`**: Sandboxed app execution runtime with capability grants, resource limits, and process lifecycle.
+- **`SigmaOS-desktop-environment`**, **`SigmaOS-software-manager`**, **`SigmaOS-tray-icon`**, **`SigmaOS-clock-global`**, **`SigmaOS-craft-core`**, **`SigmaOS-desktop-library`**, **`SigmaOS-plymouth`**, **`SigmaOS-theme-marketplace`**, **`SigmaOS-common`**, **`SigmaOS-linux-omarchy`**.
+
 ---
 
 ## Next milestones
