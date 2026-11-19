@@ -12,6 +12,7 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [Sovereign Desktop Dotfiles](Sovereign-Desktop-Dotfiles.md) — Deploy Hyprland + Waybar + Wallust configs; keybind reference; `sigmaos-update` guide.
 - [Launch Desktop Persona](Launch-Desktop-Persona.md) — `sigmaos-desktop` subcommand reference and architecture.
 - [SigmaOS vs Arch & Omarchy Feature Matrix](SigmaOS-vs-Omarchy-Feature-Matrix.md) — Side-by-side capability comparison across all dimensions.
+- [Post-Installation Setup](Post-Installation-Setup.md) — Enable systemd services, deploy dotfiles, set Fish shell, Wayland session entry.
 - [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
 - [Architecture](Architecture.md) — Component boundaries, IPC, and subsystem integration specifications.
 - [Engineering Principles](Principles.md) — 100+ software engineering principles (Gall's Law, Defensive Programming, Zero Stubs).
