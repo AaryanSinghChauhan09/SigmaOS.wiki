@@ -9,6 +9,9 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [Defensive Installer and Storage Safety](Defensive-Installer-and-Storage-Safety.md) — Default `DRY_RUN=1` simulation, multi-flag authentication, active host root drive protection, and QEMU virtual disk testing guide.
 - [Arch-Based Live ISO Specification](Arch-Based-Live-ISO-Specification.md) — Live media architecture, kernel modules, Wayland compositor, and packaging.
 - [Component Fleet Implementation Status](Component-Fleet-Implementation-Status.md) — Complete audit of the 22 implemented pure `std` Rust repositories with passing unit test suites.
+- [Sovereign Desktop Dotfiles](Sovereign-Desktop-Dotfiles.md) — Deploy Hyprland + Waybar + Wallust configs; keybind reference; `sigmaos-update` guide.
+- [Launch Desktop Persona](Launch-Desktop-Persona.md) — `sigmaos-desktop` subcommand reference and architecture.
+- [SigmaOS vs Arch & Omarchy Feature Matrix](SigmaOS-vs-Omarchy-Feature-Matrix.md) — Side-by-side capability comparison across all dimensions.
 - [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
 - [Architecture](Architecture.md) — Component boundaries, IPC, and subsystem integration specifications.
 - [Engineering Principles](Principles.md) — 100+ software engineering principles (Gall's Law, Defensive Programming, Zero Stubs).
