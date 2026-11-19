@@ -49,7 +49,11 @@
 | Dotfile re-deployment | Manual | Auto | **`--dotfiles-only`** |
 | Theme re-application | Manual | Auto | **`--theme-only`** |
 | Dry-run preview | ❌ | ❌ | ✅ (`--dry-run`) |
-| Health diagnostics (39-point) | ❌ | ❌ | ✅ (`sigmaos-doctor`) |
+| Btrfs snapshot hooks | Manual | ✅ (snapper) | **✅ (`sigmaos-snapshot` pre/post hooks)** |
+| Subvolume rollback tool | Manual | Manual | **✅ (`sigmaos-snapshot rollback`)** |
+| Health diagnostics (54-point) | ❌ | ❌ | **✅ (`sigmaos-doctor`)** |
+| Audio management CLI | Manual | ❌ | **✅ (`sigmaos-audio`)** |
+| Bluetooth management CLI | Manual | ❌ | **✅ (`sigmaos-bluetooth`)** |
 | Sovereign desktop tooling checks | ❌ | ❌ | ✅ |
 
 ## Installer & Safety

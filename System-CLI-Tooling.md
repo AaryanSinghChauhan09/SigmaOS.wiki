@@ -12,8 +12,11 @@
 | `sigmaos-wallpaper-set` | Wallpaper setter across Wayland & X11 backends + dynamic color extraction | `<image\|url>`, `--no-theme`, `--theme-only` |
 | `sigmaos-pkgmgr` | High-level package manager frontend for pacman & AUR helpers (`yay`/`paru`) | `install`, `remove`, `search`, `update`, `clean`, `aur`, `orphans`, `check` |
 | `sigmaos-network` | Keyboard-friendly network management wrapper around `nmcli` | `status`, `wifi [list\|connect\|off\|on]`, `ethernet`, `vpn`, `dns`, `speed` |
+| `sigmaos-audio` | PipeWire / WirePlumber audio volume & output sink switcher | `status`, `volume <level>`, `toggle`, `mute`, `sinks`, `sources`, `set-sink` |
+| `sigmaos-bluetooth` | BlueZ Bluetooth controller for pairing, connecting, and audio gear | `status`, `on`, `off`, `scan`, `devices`, `pair <MAC>`, `connect <MAC>` |
+| `sigmaos-snapshot` | Btrfs system recovery manager & rollback controller with pacman hooks | `create [desc]`, `list [--json]`, `rollback <name>`, `diff`, `clean`, `hook` |
 | `sigmaos-info` | Neofetch/fastfetch-style system hardware and environment summary | `--json`, `-h` |
-| `sigmaos-doctor` | 51-point system diagnostic health audit suite | `--help`, `-h` |
+| `sigmaos-doctor` | 54-point system diagnostic health audit suite | `--help`, `-h` |
 
 ---
 
@@ -83,10 +86,62 @@ sigmaos-wallpaper-set https://images.unsplash.com/photo-example.jpg
 
 ---
 
-## 4. System Diagnostics & Info (`sigmaos-doctor`, `sigmaos-info`)
+## 4. Audio & Bluetooth Stack (`sigmaos-audio`, `sigmaos-bluetooth`)
+
+Zero-friction PipeWire audio switching and BlueZ device management from the shell:
 
 ```bash
-# Run the 51-point comprehensive system health checker
+# View active audio volume and PipeWire routing
+sigmaos-audio status
+
+# Adjust volume or mute
+sigmaos-audio volume 65%
+sigmaos-audio volume +5%
+sigmaos-audio toggle
+
+# List and switch audio output devices (e.g. speakers to USB DAC)
+sigmaos-audio sinks
+sigmaos-audio set-sink 48
+
+# Scan and pair Bluetooth headphones
+sigmaos-bluetooth scan
+sigmaos-bluetooth pair AA:BB:CC:DD:EE:FF
+sigmaos-bluetooth connect AA:BB:CC:DD:EE:FF
+```
+
+---
+
+## 5. Btrfs Snapshot & Rollback Controller (`sigmaos-snapshot`)
+
+SigmaOS safeguards system upgrades using automated Btrfs snapshots integrated directly with `pacman` transaction hooks (`05-sigmaos-snapshot-pre.hook` and `95-sigmaos-snapshot-post.hook`):
+
+```bash
+# View filesystem status and snapshot storage metrics
+sigmaos-snapshot status
+
+# Create a manual recovery snapshot
+sigmaos-snapshot create "before_kernel_tweak"
+
+# List all system snapshots
+sigmaos-snapshot list
+sigmaos-snapshot list --json
+
+# Diff changed system files since snapshot creation
+sigmaos-snapshot diff sigmaos_20261119_161458_manual_test
+
+# Restore system state to previous snapshot
+sigmaos-snapshot rollback sigmaos_20261119_161458_manual_test
+
+# Prune older snapshots, keeping 10 most recent
+sigmaos-snapshot clean --keep 10
+```
+
+---
+
+## 6. System Diagnostics & Info (`sigmaos-doctor`, `sigmaos-info`)
+
+```bash
+# Run the 54-point comprehensive system health checker
 sigmaos-doctor
 
 # Display ASCII banner and system metrics
@@ -105,6 +160,9 @@ All core utilities can also be triggered directly from the repository root:
 ```bash
 ./run.sh --pkgmgr search <query>
 ./run.sh --network status
+./run.sh --audio volume +5%
+./run.sh --bluetooth scan
+./run.sh --snapshot list
 ./run.sh --theme list
 ./run.sh --wallpaper <path>
 ./run.sh --update
