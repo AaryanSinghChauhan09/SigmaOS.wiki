@@ -4,7 +4,10 @@
 
 | Method | Command | Description |
 |--------|---------|-------------|
-| Turnkey Auto-Launch | `./run.sh` or `sigmaos` | Automatically opens GUI if DISPLAY/WAYLAND active, else TUI |
+| Turnkey Auto-Launch | `./run.sh`, `sigmaos`, `make run`, `make launch` | Automatically opens GUI if DISPLAY/WAYLAND active, else TUI |
+| Omarchy Persona Desktop | `./run.sh --omarchy` or `sigmaos --omarchy` | Launches GUI with Catppuccin Mocha theme & Hyprland bindings |
+| Arch Linux Persona | `./run.sh --arch` or `sigmaos --arch` | Launches GUI with Minimalist Arch rolling-release theme |
+| Linux Mint Persona | `./run.sh --mint` or `sigmaos --mint` | Launches GUI with Mint-Y Emerald ergonomic layout |
 | Full WebKit2 Desktop | `./run.sh --gui` or `sigmaos-gui` | Full sovereign desktop with IPC bridge and window manager |
 | Native GTK3 App | `./run.sh --native` or `sigmaos-native` | Pure GTK3 dashboard with Neofetch, Doctor, and ALPM controls |
 | Isolated Sandbox Desktop | `sigmaos-sandbox sigmaos-gui` | Runs full GUI inside unprivileged bwrap sandbox container |
@@ -13,6 +16,7 @@
 | System Health Doctor | `sigmaos-doctor` or `./run.sh --doctor` | 39-point Omarchy-inspired health audit |
 | Interactive Shell | `sigmaos-interactive` | Interactive shell with ALPM aliases (pacman, yay, aur) |
 | Terminal REPL / TUI | `./run.sh --cli` or `bin/sigmaos-launch` | Interactive terminal shell & persona switcher |
+| Kernel Multiboot Desktop | `make iso-stub && make run-stub` | Boots bare-metal VGA Graphical Desktop in QEMU |
 
 ### 1. Full WebKit2 Desktop
 
