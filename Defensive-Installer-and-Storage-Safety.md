@@ -46,6 +46,12 @@ An industrial exit trap handles `SIGINT` (Ctrl+C), `SIGTERM`, and normal script 
 - Releases the global installer lockfile (`/tmp/sigma_install.lock`).
 - Flushes detailed diagnostic execution trails to `/tmp/sigma_install.log`.
 
+### 6. LUKS2 Full Disk Encryption & Interactive TUI
+The guided terminal installer (`sigmaos-installer-tui` or `omarchy install`) supports optional LUKS2 container encryption:
+- Sets up an encrypted container on the root partition with AES-XTS-PLAIN64 cipher.
+- Mounts and formats Btrfs subvolumes (`@` and `@home`) inside the mapper device `/dev/mapper/cryptroot`.
+- Prompts for a secure passphrase during installation and configures `crypttab` and initramfs hooks automatically.
+
 ---
 
 ## Safe Virtual Machine Testing (QEMU)

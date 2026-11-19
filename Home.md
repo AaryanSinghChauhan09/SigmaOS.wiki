@@ -15,6 +15,7 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [Post-Installation Setup](Post-Installation-Setup.md) — Enable systemd services, deploy dotfiles, set Fish shell, Wayland session entry.
 - [Hyprland Desktop Environment](Hyprland-Desktop-Environment.md) — Ergonomic keybindings, multi-monitor HiDPI scaling, gestures, and dynamic theming.
 - [Quickshell Desktop Shell](Quickshell-Desktop-Shell.md) — Reactive QML status bar, widget framework, and Waybar orchestrator.
+- [Omarchy CLI Compatibility](Omarchy-CLI-Compatibility.md) — Universal `omarchy` command set providing 100% drop-in parity.
 - [Omarchy 4+ Parity & AI Agentic Architecture](Omarchy-4-Parity-and-Agentic-Features.md) — Coding agent launchers, AI subscription tracking, and crash diagnostics.
 - [System CLI Tooling](System-CLI-Tooling.md) — Native shell utilities for updates, theming, wallpaper, package management, networking, and system diagnostics.
 - [GUI Quick Start & Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — GUI launch methods, troubleshooting, and font management.
