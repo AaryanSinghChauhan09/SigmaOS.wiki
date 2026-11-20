@@ -83,3 +83,37 @@ sudo pacman -S archiso  # On Arch only
 
 ### Build fails
 Check `out/build.log` for errors
+
+## Verified Build Status (2026-11-20)
+
+The ISO was built end-to-end in Docker and **verified booting in QEMU (UEFI)**
+to the SigmaOS live environment ("Welcome to SigmaOS Arch Linux Sovereign
+Desktop!" → systemd-firstboot setup wizard).
+
+Output: `out/sigmaos-desktop-2026.11.20-x86_64.iso` (~5 GB, BIOS + UEFI).
+
+### Fixes required to reach a bootable image
+
+1. **openssl/archiso version conflict** — `archlinux:latest` ships openssl 4.x
+   which breaks archiso deps. `build_archiso.sh` pins `openssl-3.6.5` and
+   `archiso-91` from the Arch archive.
+2. **mkinitcpio hooks** — the live initramfs needs the `mkinitcpio-archiso`
+   package (provides `archiso`, `archiso_loop_mnt`, `archiso_pxe_*` hooks).
+   Without it the initramfs could not find the squashfs → emergency shell.
+   `mkinitcpio.conf` HOOKS now uses the standard archiso set.
+3. **Microcode initrds** — `intel-ucode`/`amd-ucode` must be in
+   `packages.x86_64` AND their `.img` files present inside `efiboot.img`
+   (UEFI resolves `/sigmaos/boot/*` on the FAT volume, not ISO9660).
+4. **Kernel image** — `customize_airootfs.sh` copies the real `vmlinuz` to
+   `/boot/vmlinuz-linux` (not a symlink) and regenerates initramfs.
+5. **Packages** — removed AUR-only (`wallust`, `wlogout`) and ambiguous
+   `cargo`; added `syslinux`, `gptfdisk`, ucode, `mkinitcpio-archiso`.
+6. **Mirrors** — `mirrorlist` leads with non-stalling mirrors;
+   `pacman.conf` is self-contained (official repos only, no dead `[sigmaos]`).
+
+### Build notes
+
+- Persistent pacman cache at `work/pacman-cache/` avoids re-downloading ~3 GB.
+- `work/iso-work` is cleaned each build (stale `_run_once` markers break
+  `pacman-conf` generation).
+- Squashfs uses zstd level 19 — compression is the slowest step (~50 min).
