@@ -135,7 +135,7 @@ setup wizard:
 ### Download — GitHub Release
 `SigmaOS Desktop 2026.11.20` is published with the ISO split into 3 parts
 (GitHub 2 GB/asset limit) + sha256 checksums:
-https://github.com/AaryanSinghChauhan09/SigmaOS/releases/tag/sigmaos-desktop-2026.11.20
+https://github.com/AaryanSinghChauhan09/SigmaOS/releases/tag/sigmaos-desktop-2026.11.20-live
 
 Reassemble:
 ```bash
