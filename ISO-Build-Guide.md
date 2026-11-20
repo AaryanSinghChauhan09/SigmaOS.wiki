@@ -1,5 +1,15 @@
 # ISO Build Guide
 
+> **Repository move (2026-11-20):** the ISO build pipeline now lives in the
+> **[SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)**
+> component repository — `iso/archiso/`, `scripts/build_archiso.sh`,
+> `scripts/ci/qemu_iso_boot.sh`, and the `build-iso.yml`/`boot-smoke.yml`
+> workflows all moved there as part of connector-repo modularization.
+> Clone SigmaOS-ISO (or work in the fleet sibling `../SigmaOS-ISO`) and run
+> the same commands below; new CI builds and releases publish under
+> **SigmaOS-ISO releases**, not SigmaOS releases.
+
+
 This guide explains how to build the SigmaOS live ISO image.
 
 ## Quick Start
