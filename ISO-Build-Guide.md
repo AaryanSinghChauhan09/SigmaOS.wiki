@@ -278,3 +278,29 @@ qemu-system-x86_64 -m 4096 -enable-kvm \
 The build now fails fast if the initramfs regresses; if it succeeds,
 expect: BIOS menu → kernel → archiso_loop_mnt finds the media →
 squashfs mounts → tty1 autologin → Hyprland.
+
+## Automated Boot Verification (CI)
+
+Every ISO build now runs a **real QEMU boot test** before a release is
+published (`scripts/ci/qemu_iso_boot.sh`):
+
+- Extracts `vmlinuz-linux` + `initramfs-linux.img` from the built ISO.
+- Boots them in QEMU (KVM locally, TCG on GitHub runners) with the ISO
+  attached as cdrom and `console=ttyS0`.
+- **Passes** only when a userspace marker appears on serial (login
+  prompt / systemd target / SigmaOS banner).
+- **Fails fast** on kernel panic, `Failed to mount`, or emergency shell.
+
+The `SigmaOS QEMU Boot Smoke Test` workflow runs automatically after each
+successful `Build SigmaOS ISO` run (`workflow_run`), and nightly against
+the latest published release (downloaded parts are reassembled and
+SHA-256 verified first). The previous smoke "test" was a stub that only
+printed markers — it has been removed.
+
+Local usage:
+
+```bash
+bash scripts/ci/qemu_iso_boot.sh out/sigmaos-desktop-*-x86_64.iso
+# or test the latest published release (auto-download + verify):
+bash scripts/ci/qemu_boot_smoke.sh
+```
