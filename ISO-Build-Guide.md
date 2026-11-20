@@ -6,10 +6,15 @@ This guide explains how to build the SigmaOS live ISO image.
 
 ### Option 1: GitHub Actions (Recommended)
 
-The ISO is built automatically on push to main branch:
+The ISO is built automatically on push to `main`:
 1. Push changes to SigmaOS repository
-2. Go to Actions tab: https://github.com/AaryanSinghChauhan09/SigmaOS/actions
-3. Download ISO from artifacts when build completes
+2. The `Build SigmaOS ISO` workflow builds the image in Docker, frees runner
+   disk, and **auto-publishes a dated GitHub Release** with the ISO split
+   into `<2 GiB` `.part` files + SHA-256 checksums (releases are immutable,
+   so each build gets a unique tag).
+3. Also uploaded as a 7-day Actions artifact for quick access.
+
+Watch runs: https://github.com/AaryanSinghChauhan09/SigmaOS/actions
 
 ### Option 2: Docker (Any Linux Host)
 
@@ -40,12 +45,12 @@ The ISO uses:
 - **Waybar** status bar
 - **Wallust** dynamic theming
 - **PipeWire** audio stack
-- **116 curated packages**
+- **~105 curated packages** (lean live set — install more via `pacman -S`)
 
 ## Build Process
 
 1. **Validation**: Checks archiso profile structure
-2. **Package installation**: Downloads 116 packages from Arch repositories
+2. **Package installation**: Downloads ~105 packages from Arch repositories
 3. **Filesystem**: Creates squashed root filesystem
 4. **Boot configuration**: Configures systemd-boot for UEFI
 5. **ISO generation**: Creates bootable ISO image
@@ -53,7 +58,7 @@ The ISO uses:
 ## Output
 
 - **Location**: `out/sigmaos-desktop-YYYYMMDD-x86_64.iso`
-- **Size**: ~2-3 GB
+- **Size**: ~2 GB (lean live image; was ~5 GB before the package trim)
 - **Retention**: 7 days (GitHub Actions)
 
 ## Testing in QEMU
@@ -89,7 +94,7 @@ Check `out/build.log` for errors
 The ISO was built end-to-end in Docker and **verified booting in QEMU (UEFI)
 to the Hyprland desktop** (SigmaOS wallpaper, autostart session).
 
-Output: `out/sigmaos-desktop-2026.11.20-x86_64.iso` (~5 GB, BIOS + UEFI).
+Output: `out/sigmaos-desktop-2026.11.20-x86_64.iso` (~5 GB full set; the package trim in `main` produces a leaner ~2 GB image on the next build).
 
 ### Fixes required to reach a bootable image
 
@@ -168,8 +173,8 @@ most common causes:
 4. **Written in the wrong mode.** Use `dd`, Rufus (DD mode), balenaEtcher,
    or Ventoy. Avoid ISO-mode writes that hide the EFI system partition.
 
-After booting (UEFI, Secure Boot off) the live env decompresses a ~4 GB
-squashfs — first boot can take 30–60 s. You should land on the **Hyprland
+After booting (UEFI, Secure Boot off) the live env decompresses the
+squashfs image — first boot can take 30–60 s. You should land on the **Hyprland
 desktop**; `Super+Enter` opens a terminal, other VTs/SSH give a shell.
 
 ### Installer in the live session
