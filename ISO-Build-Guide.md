@@ -195,3 +195,13 @@ sudo sigmaos-install --destructive --confirm-disk /dev/vda /dev/vda   # VM only
 After install, `sigmaos-secureboot` (sbctl-based) can enrol a Machine
 Owner Key and sign the ESP's `*.efi` binaries so Secure Boot can be
 re-enabled: `sigmaos-secureboot all` (keys → sign → enrol).
+
+### Secure-Boot-signed ISO variant
+
+Each release also ships a `*-secureboot.iso` (signed `efiboot.img`:
+systemd-boot loader + kernel EFI stub) plus `SigmaOS-SecureBoot-CA.crt`.
+To boot it under Secure Boot, enrol the cert **once** per machine — copy
+the `.crt` to removable media and use the firmware's "Enroll Key" /
+"Install Custom Certificate" option, or via `sbctl enroll-keys` on an
+installed system. If no release key is configured, a per-build key is
+used and its cert is published with the release.
