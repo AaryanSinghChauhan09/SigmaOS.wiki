@@ -86,9 +86,8 @@ Check `out/build.log` for errors
 
 ## Verified Build Status (2026-11-20)
 
-The ISO was built end-to-end in Docker and **verified booting in QEMU (UEFI)**
-to the SigmaOS live environment ("Welcome to SigmaOS Arch Linux Sovereign
-Desktop!" → systemd-firstboot setup wizard).
+The ISO was built end-to-end in Docker and **verified booting in QEMU (UEFI)
+to the Hyprland desktop** (SigmaOS wallpaper, autostart session).
 
 Output: `out/sigmaos-desktop-2026.11.20-x86_64.iso` (~5 GB, BIOS + UEFI).
 
@@ -137,8 +136,45 @@ setup wizard:
 (GitHub 2 GB/asset limit) + sha256 checksums:
 https://github.com/AaryanSinghChauhan09/SigmaOS/releases/tag/sigmaos-desktop-2026.11.20-live
 
-Reassemble:
+Reassemble (helper script in the repo, or manual `cat`):
 ```bash
-cat sigmaos-desktop-2026.11.20-x86_64.iso.0*.part > sigmaos-desktop-2026.11.20-x86_64.iso
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS && cd SigmaOS
+./scripts/reassemble-iso.sh /path/to/downloaded/parts
+```
+```bash
+# manual
+cat sigmaos-desktop-2026.11.20-x86_64.iso.00.part \
+    sigmaos-desktop-2026.11.20-x86_64.iso.01.part \
+    sigmaos-desktop-2026.11.20-x86_64.iso.02.part \
+    > sigmaos-desktop-2026.11.20-x86_64.iso
 sha256sum -c sigmaos-desktop-2026.11.20-x86_64.iso.sha256
+```
+
+## Booting the ISO — requirements & troubleshooting
+
+If the ISO "doesn't boot at all", check these in order — they are the
+most common causes:
+
+1. **Secure Boot is ON (most common).** The ISO is **unsigned**. With
+   Secure Boot enabled the firmware rejects it before any boot — black
+   screen, "Secure Boot violation", or instant reboot. **Disable Secure
+   Boot** in BIOS/UEFI setup (or set boot to "Other OS"/"Custom").
+2. **Wrong boot mode.** Use **UEFI** boot — it is verified working. This
+   build had a BIOS/Legacy bootloader label bug (fixed in `main` for the
+   next ISO); prefer UEFI.
+3. **Parts not reassembled.** Flashing a `.part` file directly gives a
+   non-bootable stick. Always join the parts first (see above) and verify
+   the SHA-256.
+4. **Written in the wrong mode.** Use `dd`, Rufus (DD mode), balenaEtcher,
+   or Ventoy. Avoid ISO-mode writes that hide the EFI system partition.
+
+After booting (UEFI, Secure Boot off) the live env decompresses a ~4 GB
+squashfs — first boot can take 30–60 s. You should land on the **Hyprland
+desktop**; `Super+Enter` opens a terminal, other VTs/SSH give a shell.
+
+### Installer in the live session
+`sigmaos-install` defaults to **dry-run** (writes nothing). A real install
+needs both `--destructive` and `--confirm-disk <DEV>`:
+```bash
+sudo sigmaos-install --destructive --confirm-disk /dev/vda /dev/vda   # VM only
 ```
