@@ -191,3 +191,7 @@ It defaults to **dry-run** (writes nothing). A real install needs both
 ```bash
 sudo sigmaos-install --destructive --confirm-disk /dev/vda /dev/vda   # VM only
 ```
+
+After install, `sigmaos-secureboot` (sbctl-based) can enrol a Machine
+Owner Key and sign the ESP's `*.efi` binaries so Secure Boot can be
+re-enabled: `sigmaos-secureboot all` (keys → sign → enrol).
