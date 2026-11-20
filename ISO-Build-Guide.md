@@ -178,8 +178,16 @@ squashfs image — first boot can take 30–60 s. You should land on the **Hyprl
 desktop**; `Super+Enter` opens a terminal, other VTs/SSH give a shell.
 
 ### Installer in the live session
-`sigmaos-install` defaults to **dry-run** (writes nothing). A real install
-needs both `--destructive` and `--confirm-disk <DEV>`:
+`sigmaos-install` is a real **one-step installer** (Btrfs + GRUB + Hyprland)
+built on Arch's `arch-install-scripts` (`pacstrap`/`arch-chroot`/`genfstab`).
+It partitions GPT (1 GiB ESP + Btrfs `@/@home/@snapshots/@var_log`),
+pacstraps ~60 packages, installs GRUB for UEFI, generates the initramfs,
+strips the build-time `IgnorePkg` pin, carries the SigmaOS `/etc/skel` into
+the target, and prompts for a root password + username — producing a
+bootable desktop in one pass.
+
+It defaults to **dry-run** (writes nothing). A real install needs both
+`--destructive` and `--confirm-disk <DEV>`:
 ```bash
 sudo sigmaos-install --destructive --confirm-disk /dev/vda /dev/vda   # VM only
 ```
