@@ -181,10 +181,14 @@ desktop**; `Super+Enter` opens a terminal, other VTs/SSH give a shell.
 `sigmaos-install` is a real **one-step installer** (Btrfs + GRUB + Hyprland)
 built on Arch's `arch-install-scripts` (`pacstrap`/`arch-chroot`/`genfstab`).
 It partitions GPT (1 GiB ESP + Btrfs `@/@home/@snapshots/@var_log`),
-pacstraps ~60 packages, installs GRUB for UEFI, generates the initramfs,
-strips the build-time `IgnorePkg` pin, carries the SigmaOS `/etc/skel` into
-the target, and prompts for a root password + username — producing a
-bootable desktop in one pass.
+pacstraps ~65 packages (incl. `intel-ucode`/`amd-ucode`), installs GRUB
+for UEFI, generates the initramfs, strips the build-time `IgnorePkg` pin,
+carries the full SigmaOS `/etc/skel` (Hyprland, Waybar, Wallust, starship,
+bash/zsh configs) plus the `sigmaos-*` tools, systemd units, and pacman
+hooks into the target, and prompts for a root password, username **and
+that user's password** (required — sudo cannot authenticate without one;
+passwords are piped to `chpasswd` via stdin, never on the command line) —
+producing a bootable, SigmaOS-managed desktop in one pass.
 
 It defaults to **dry-run** (writes nothing). A real install needs both
 `--destructive` and `--confirm-disk <DEV>`:
