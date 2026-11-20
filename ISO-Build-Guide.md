@@ -205,3 +205,72 @@ the `.crt` to removable media and use the firmware's "Enroll Key" /
 "Install Custom Certificate" option, or via `sbctl enroll-keys` on an
 installed system. If no release key is configured, a per-build key is
 used and its cert is published with the release.
+
+## Boot repair — 2026-11-20 (post-release audit)
+
+A teardown of the published `2026.11.20` ISO showed it could **not** boot
+to the desktop on either firmware path. Three independent defects were
+found and fixed in `main` (commit `958f09a`); **a rebuild is required**
+before the fixes reach a release.
+
+### Defect 1 — BIOS/syslinux dead loop
+Custom syslinux configs used ISO-root-relative paths
+(`boot/syslinux/vesamenu.c32`, `boot/syslinux/splash.png`). isolinux
+resolves config paths relative to `/boot/syslinux/`, so the COM32 load
+failed and BIOS boot printed `Failed to load COM32 file
+boot/syslinux/vesamenu.c32` forever.
+**Fix:** replaced with the upstream archiso releng syslinux configs
+(whichsys.c32 firmware/PXE/local selector, chain.c32, memtest, HDT,
+`SERIAL 0 115200`), rebranded to SigmaOS, and shipped `splash.png`.
+Verified in QEMU: the SigmaOS boot menu renders on BIOS.
+
+### Defect 2 — initramfs had no archiso hooks and no disk drivers
+The shipped `initramfs-linux.img` was generated with
+`HOOKS="udev keymap consolefont"` only — `archiso`/`archiso_loop_mnt`
+were absent, and the module set contained no storage drivers. The kernel
+found **zero block devices** and dropped to an emergency shell on both
+UEFI and BIOS paths.
+**Fix:** `mkinitcpio.conf` now lists every required `.ko` storage driver
+explicitly in `MODULES=` (`ata_piix ata_generic pata_acpi pata_oldpiix
+sr_mod cdrom isofs usb-storage uas nvme vmd mmc_core mmc_block loop
+dm-snapshot overlay`). Only real modules are listed — `ahci`, `sd_mod`,
+`virtio_blk`, `virtio_scsi`, `btrfs`, `zstd` are built into the Arch
+kernel. `customize_airootfs.sh` now **verifies** both initramfs images
+contain the archiso hooks and `sr_mod`/`ata_piix`/`isofs`/`cdrom`, and
+aborts the build on regression — this failure mode can no longer ship
+silently.
+
+### Defect 3 — pacman hooks referenced missing binaries
+`05/95-sigmaos-snapshot-*.hook`, `clean_package_cache.hook`,
+`sigmaos-post-upgrade.hook`, `sigmaos-update.service/.timer`, and
+`sigmaos-provision-owner.service` all called programs that were not in
+the image (`sigmaos-snapshot`, `paccache`, `sigmaos-update`,
+`sigmaos-provision-owner`).
+**Fix:** shipped working implementations — the canonical
+`bin/sigmaos-snapshot` (btrfs pre/post-transaction snapshots with
+retention; its `hook` subcommand now always exits 0 so it can never
+abort a pacman transaction), a self-contained ISO variant of
+`sigmaos-update`, `sigmaos-provision-owner` for first boot, and
+`pacman-contrib` for `paccache`.
+
+### Also fixed
+- systemd-boot entries use a single `initrd` line (ucode is embedded by
+  the mkinitcpio `microcode` hook), matching upstream archiso.
+- `/etc/sudoers.d/wheel` tightened from `NOPASSWD: ALL` to standard sudo.
+- New skel shell configs: `.bashrc` (completion + starship), `.zshrc`,
+  `.config/starship.toml` (SigmaOS prompt).
+- `scripts/sigmaos_doctor.sh` now checks the real shipped configs
+  (`etc/skel/.config`) instead of the archived `config/omarchy/` tree —
+  doctor reports 0 failures.
+
+### Rebuild & verify
+```bash
+cd SigmaOS
+sudo scripts/build_archiso.sh --docker   # needs Docker access
+# then:
+qemu-system-x86_64 -m 4096 -enable-kvm \
+  -cdrom out/sigmaos-desktop-*-x86_64.iso -boot d
+```
+The build now fails fast if the initramfs regresses; if it succeeds,
+expect: BIOS menu → kernel → archiso_loop_mnt finds the media →
+squashfs mounts → tty1 autologin → Hyprland.
