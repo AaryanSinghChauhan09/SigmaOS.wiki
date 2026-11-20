@@ -117,3 +117,28 @@ Output: `out/sigmaos-desktop-2026.11.20-x86_64.iso` (~5 GB, BIOS + UEFI).
 - `work/iso-work` is cleaned each build (stale `_run_once` markers break
   `pacman-conf` generation).
 - Squashfs uses zstd level 19 — compression is the slowest step (~50 min).
+
+## Quick-Setup Live Experience (2026-11-20)
+
+The live ISO now boots **straight to the Hyprland desktop** — no shell, no
+setup wizard:
+
+- `~/.config/hypr/` is the real Hyprland config path (was wrongly
+  `~/.config/hyprland/` and silently ignored).
+- `.bash_profile` autostarts Hyprland on tty1 (`XDG_VTNR=1`); SSH/other VTs
+  still give a normal shell.
+- `systemd-firstboot.service` is masked — the interactive "Initial Setup"
+  TUI no longer blocks boot (machine-id is `uninitialized` on live media).
+- `/etc/motd` shows install/shell/help hints on first login.
+- Static SigmaOS wallpaper bundled (wallust is not in official repos).
+
+### Download — GitHub Release
+`SigmaOS Desktop 2026.11.20` is published with the ISO split into 3 parts
+(GitHub 2 GB/asset limit) + sha256 checksums:
+https://github.com/AaryanSinghChauhan09/SigmaOS/releases/tag/sigmaos-desktop-2026.11.20
+
+Reassemble:
+```bash
+cat sigmaos-desktop-2026.11.20-x86_64.iso.0*.part > sigmaos-desktop-2026.11.20-x86_64.iso
+sha256sum -c sigmaos-desktop-2026.11.20-x86_64.iso.sha256
+```
