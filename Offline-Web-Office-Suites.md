@@ -8,9 +8,9 @@
 | `SigmaOS-office` | Multi-engine document, spreadsheet, presentation, vector draw, database, and web-export core | Rust + Python + Web |
 | `SigmaOS-office-suites-complete` | Unified suite launcher (`sigmaos-office web` / `list` / `check` / `install`) | Bash |
 
-## 8 Integrated Offline Applications (`SigmaOS-office-web`)
+## 10 Integrated Offline Applications (`SigmaOS-office-web`)
 
-Inspired by **Google Workspace**, **Microsoft 365**, **Odoo**, and **Salesforce**:
+Inspired by **Google Workspace**, **Microsoft 365**, **Odoo**, **Adobe Creative/Acrobat**, and **Salesforce**:
 
 1. **Drive** — Local file dashboard, search, type/starred filters, duplicate/delete, quick-create templates.
 2. **Docs** — Ribbon formatting, heading outline, live word/char/read-time stats, find & replace, `.md` / `.html` / print-to-PDF export.
@@ -20,6 +20,8 @@ Inspired by **Google Workspace**, **Microsoft 365**, **Odoo**, and **Salesforce*
 6. **CRM Pipeline** — Lead → Qualified → Proposal → Negotiation → Closed Won stages with live pipeline value totals.
 7. **Invoices** — Line-item builder, configurable tax %, live subtotal/tax/total, print-to-PDF.
 8. **Notes** — Fast local scratchpads.
+9. **Design Studio** — Offline SVG vector & freehand design studio with fill/stroke pickers, layers panel, undo/clear, and `.svg` export.
+10. **PDF & E-Sign Studio** — Interactive canvas & typed signature pad, role/date stamping, approval checkboxes, initials blocks, and signed `.html`/PDF export.
 
 ## Offline-First Guarantees
 - Zero external CDN requests, fonts, or telemetry.
