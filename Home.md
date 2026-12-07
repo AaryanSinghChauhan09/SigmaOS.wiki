@@ -28,6 +28,9 @@ SigmaOS is an open-source operating system distribution and workstation environm
 - [Periodic Development Tasks](Periodic-Development-Tasks.md) — Maintenance checklists and verification gates.
 - [Component Index](Components.md) — Generated index of registered components.
 - [Fleet Status](Fleet-Status.md) — Current repository, branch, and registry audit.
+- [Offline Web Office Suites](Offline-Web-Office-Suites.md) — Zero-CDN 8-app offline PWA (`SigmaOS-office-web`, `SigmaOS-office`, `SigmaOS-office-suites-complete`).
+- [Future Plan: Linux & BSD Parity](Future-Plan-Linux-and-BSD-Parity.md) — Swappable OS stack, Linux/BSD fallback roadmap, and quota-staged components.
+- [Engineering Principles & AI Agent Skills](Engineering-Principles-and-Skills.md) — Codified engineering, security, distro-parity, web-suite, and wiki-sync skills.
 
 ---
 
