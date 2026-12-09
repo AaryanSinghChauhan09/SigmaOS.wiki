@@ -145,7 +145,26 @@ sigma-apt clean
 
 ---
 
+## 2026-12-09 Fleet Audit & Gap-Closing Status
+
+A full audit of all **73 Debian-related repositories** in the SigmaOS fleet (`SigmaOS-apt*`, `SigmaOS-dpkg*`, `SigmaOS-debconf`, `SigmaOS-debootstrap`, `SigmaOS-mmdebstrap`, `SigmaOS-lintian`, `SigmaOS-linux-debian`, `SigmaOS-debian-compat`, `SigmaOS-debian-distro-info`, `SigmaOS-debtap`, etc.) was completed and verified:
+
+| Component | Gap Found | Resolution & Verification |
+|---|---|---|
+| `SigmaOS-apt-cdrom` | 2 failing unit tests (`parse_cdrom_line` whitespace inside `[label]`) | Fixed URI label parsing; `cargo test` passes (7/7 + 1) |
+| `SigmaOS-apt-sortpkgs` | Compile errors (`E0382`/`E0716` in `lib.rs`, `main.rs` entrypoint mismatch) | Fixed lifetimes/borrows and wired `main.rs` to `apt_sortpkgs::run`; `cargo test` passes |
+| `SigmaOS-dpkg-architecture` | Missing root exports `native_arch()` and `wildcard_match()` needed by siblings | Exported both helpers cleanly; `cargo test` passes (4/4) |
+| `SigmaOS-dpkg-buildapi` | Failed to compile against `sigmaos-dpkg-architecture` | Compiles and passes `cargo test` (1 + 3) |
+| `SigmaOS-dpkg-name` | Failed to compile against `sigmaos-dpkg-architecture` | Compiles and passes `cargo test` (5/5) |
+| `SigmaOS-mmdebstrap` | Empty directory (0 LOC, no `Cargo.toml`, no `COMPONENT.toml`, no `.git`) | Implemented `#![forbid(unsafe_code)]` Rust crate (`6/6` AAA + failure-path tests passing, `tools-sigmaos.sh check` green); staged locally pending GitHub repo creation |
+| `SigmaOS-debtap` | Missing automated test script | Added `tests/test_debtap.sh` (AAA + failure-path checks); passing |
+| `SigmaOS-linux-debian` | Empty description & `depends_on = []` in `COMPONENT.toml` | Connected to 8 core Debian sibling repos; `cargo test` (8/8), `clippy`, `fmt`, and `./tools-sigmaos.sh check` all pass |
+| Fleet `STATUS.md` | Missing per-repo status, connection map, AI rules, and roadmap | Generated and pushed `STATUS.md` across SigmaOS repositories |
+
+---
+
 ## See Also
 
+- [Component-SigmaOS-linux-debian](Component-SigmaOS-linux-debian)
 - [Open-Source-OS-Inspirations-Matrix](Open-Source-OS-Inspirations-Matrix.md)
 - [Architecture](Architecture.md)
