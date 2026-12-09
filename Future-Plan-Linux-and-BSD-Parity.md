@@ -3,7 +3,12 @@
 > **Repo Creation & Quota Note (2026-12-09):** `gh` CLI is not authenticated in the current environment and GitHub repository creation quota has been constrained at 1,693+ public repositories. Per SigmaOS policy, missing standalone components are documented in this consolidated Linux & BSD future plan and implemented/consolidated inside existing canonical fleet repositories until `gh auth` / creation quota is available.
 
 ## 1. Verified Fleet & Recent Debian Parity Deliveries
-- **Registry Snapshot (`make verify` 2026-12-09):** `COMPONENTS.toml` declares **4,066** entries; **1,818** local `SigmaOS-*` checkouts; **150** consolidated suite constituents (0 missing from registry, 0 self-references, 0 multi-suite conflicts).
+- **Registry Snapshot (`make verify` 2026-12-09):** `COMPONENTS.toml` declares **4,067** entries; **1,818** `SigmaOS-*` sibling directories (**1,663** local git checkouts); **150** consolidated suite constituents (0 missing from registry, 0 self-references, 0 multi-suite conflicts); `make verify` **29 pass / 2 expected warns / 0 fail**.
+- **`SigmaOS-debconf`** (`c6814fc`): Ported `debconf-apt-progress` (debconf 1.5.x) onto the frontend/ConfModule stack — `#![forbid(unsafe_code)]`, 0 clippy warnings, **67/67** differential scenarios byte-identical vs real tool, and 8 AAA integration tests passing.
+- **`SigmaOS-dpkg-buildtree`**: Ported `dpkg-buildtree` (dpkg 1.22.6) to Rust — `#![forbid(unsafe_code)]`, 0 clippy warnings, **41/41** differential scenarios byte-identical vs real tool, and 8 AAA integration tests passing.
+- **`SigmaOS-dpkg-buildflags`**: Ported `dpkg-buildflags` (dpkg 1.22.6) to Rust — `#![forbid(unsafe_code)]`, 0 clippy warnings, **102/102** differential scenarios byte-identical vs real tool, and 11 AAA integration tests passing.
+- **`SigmaOS-dpkg-mergechangelogs`**: Ported `dpkg-mergechangelogs` (dpkg 1.22.6) to Rust — `#![forbid(unsafe_code)]`, 0 clippy warnings, **103/103** differential scenarios identical vs real tool, and 17 AAA integration tests passing.
+- **`SigmaOS-mmdebstrap`**: Registered in `COMPONENTS.toml` (`2329b81`) as `in-progress` for Debian-compatible rootfs bootstrapping.
 - **`SigmaOS-apt-sortpkgs`** (`fa8de1c`): Completed `hammerhead-title` parity audit — `#![forbid(unsafe_code)]`, 0 clippy warnings, 42/42 differential cases byte-identical against `/usr/bin/apt-sortpkgs` (apt 2.8.4), and 6 AAA integration tests passing.
 - **`SigmaOS-deb-systemd-invoke`** (`8f899a8`): Enforced `#![forbid(unsafe_code)]`, 0 clippy warnings, 12/12 AAA CLI tests passing.
 - **`SigmaOS-debian-distro-info`** (`f5b3d24`): Enforced `#![forbid(unsafe_code)]`, 0 clippy warnings, 6/6 AAA CLI tests passing.
