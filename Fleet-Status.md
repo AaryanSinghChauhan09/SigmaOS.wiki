@@ -18,7 +18,7 @@ Counts are local-workspace results, not a live GitHub account inventory. Dirty-w
 
 - The SigmaOS connector is on `main`; its doctor check confirms the expected branch.
 - `SigmaOS-kernel` was checked against GitHub on 2026-12-10: only `main` exists and there are no open pull requests.
-- The central SigmaOS Wiki branches were audited by ancestry. `master` descended from `main` by 89 commits; the content was fast-forwarded to `main`, and the redundant `master` ref is being removed.
+- The central SigmaOS Wiki branches were audited by ancestry. `master` descended from `main` by 89 commits; all wiki pages were fast-forwarded into `main`, which is now the sole intended branch.
 
 This is not an account-wide branch audit. Verify an individual component's GitHub branches and pull requests before making component-specific claims.
 
