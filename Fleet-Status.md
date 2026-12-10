@@ -8,9 +8,10 @@ Audit snapshot: **2026-12-10**. This page records measurable repository and regi
 
 - Registry audit: 4,066 entries and 4,066 unique component names; no duplicate declarations.
 - Consolidation audit: 13 suites and 150 constituents; no missing registry names, self references, or constituents assigned to multiple suites. Twenty-five constituents have no local checkout.
-- Local fleet audit: 1,666 Git checkouts, 2,400 declared components without a local checkout, and 77 dirty worktrees at audit time. All checked-out remotes matched their registry URLs.
-- Connector doctor: 30 checks passed, with no warnings or failures. The active installer entry resolves to `SigmaOS-live-installer`.
-- All tracked connector shell scripts passed `bash -n`.
+- Latest local fleet audit: 1,666 Git checkouts, 2,400 declared components without a local checkout, and 1 dirty worktree (`SigmaOS-apt-sortpkgs`). All checked-out remotes matched their registry URLs; all 1,666 checkouts have `COMPONENT.toml` and a workflows directory, and 1,665 have a recognized license file.
+- Before the latest documentation-policy edits, `make verify` passed 30/30 doctor checks with no warnings or failures; the active installer entry resolved to `SigmaOS-live-installer`.
+- Shell syntax checks for the files changed in the documentation-policy update passed. The full `make verify` target was not rerun after that update.
+- The connector `main` branch has no tracked `.md`, `.MD`, `.txt`, or `.TXT` files. CI now rejects tracked Markdown and text files on source branches.
 
 Counts are local-workspace results, not a live GitHub account inventory. Dirty-worktree counts can change as component work proceeds.
 
