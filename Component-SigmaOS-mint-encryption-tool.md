@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Encryption tool for SigmaOS |
+| `description` | Encryption tool for SigmaOS SigmaOS-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool |
-| `engine` | encryption_tool |
-| `category` | Developer Tools |
-| `language` | c |
+| `engine` | -mint-encryption-tool |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

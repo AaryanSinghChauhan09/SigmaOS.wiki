@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Waybar status bar themes for Omarchy persona with system monitoring, workspace management, and aesthetic design |
+| `description` | Waybar status bar themes for SigmaOS persona with system monitoring, workspace management, and aesthetic design |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes |
 | `engine` | config |
 | `category` | Desktop Environment |

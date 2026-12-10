@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sandcrawler component (Arch Linux inspired) |
+| `description` | SigmaOS sandcrawler component (Arch Linux inspired) (upstream: gitlab.archlinux.org/archlinux/sandcrawler) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sandcrawler |
 | `engine` | unknown |
 | `category` | Unclassified |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- gitlab.archlinux.org/archlinux/sandcrawler
 
 ## Change and integration guidance
 

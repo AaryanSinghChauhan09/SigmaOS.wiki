@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS official-images component (Arch Linux inspired) |
+| `description` | SigmaOS official-images component (Arch Linux inspired) (upstream: archlinux/official-images) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-official-images |
 | `engine` | image_graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/official-images
 
 ## Change and integration guidance
 

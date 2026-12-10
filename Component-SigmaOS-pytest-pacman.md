@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS pytest-pacman component (Arch Linux inspired) |
+| `description` | SigmaOS pytest-pacman component (Arch Linux inspired) (upstream: archlinux/pytest-pacman) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pytest-pacman |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/pytest-pacman
 
 ## Change and integration guidance
 

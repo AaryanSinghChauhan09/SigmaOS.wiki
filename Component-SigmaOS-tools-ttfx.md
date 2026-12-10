@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity) |
+| `description` | SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity) (upstream: omacom/ttfx) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- omacom/ttfx
 
 ## Change and integration guidance
 

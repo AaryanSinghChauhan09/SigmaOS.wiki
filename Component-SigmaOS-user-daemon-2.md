@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User daemon 2 component for SigmaOS |
+| `description` | SigmaOS sigmaos-user-daemon-2 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2 |
-| `engine` | daemon |
-| `category` | System Services |
-| `language` | unknown |
+| `engine` | -user-daemon-2 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

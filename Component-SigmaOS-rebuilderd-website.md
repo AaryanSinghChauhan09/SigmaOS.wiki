@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS rebuilderd-website component (Arch Linux inspired) |
+| `description` | SigmaOS rebuilderd-website component (Arch Linux inspired) (upstream: archlinux/rebuilderd-website) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd-website |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/rebuilderd-website
 
 ## Change and integration guidance
 

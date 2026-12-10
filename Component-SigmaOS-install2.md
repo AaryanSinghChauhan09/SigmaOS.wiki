@@ -13,20 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Alternate installer (ubiquity-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install2 |
-| `engine` | installer |
-| `category` | Utilities |
-| `language` | shell |
+| `engine` | -install2 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-filesystem](Component-SigmaOS-filesystem.md)
-- [SigmaOS-packages](Component-SigmaOS-packages.md)
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

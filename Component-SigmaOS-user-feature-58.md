@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User feature 58 component for SigmaOS |
+| `description` | SigmaOS sigmaos-user-feature-58 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-58 |
-| `engine` | common_lib |
-| `category` | Developer Tools |
-| `language` | unknown |
+| `engine` | -user-feature-58 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action](https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-github-actions.git](https://github.com/AaryanSinghChauhan09/SigmaOS-github-actions.git)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | GitHub Actions component for SigmaOS |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-github-actions.git |
 | `engine` | plugin_registry |
 | `category` | Utilities |
 | `language` | unknown |

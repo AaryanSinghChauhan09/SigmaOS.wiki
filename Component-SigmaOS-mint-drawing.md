@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Drawing Tool for SigmaOS |
+| `description` | Drawing Tool for SigmaOS SigmaOS-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing |
-| `engine` | drawing |
-| `category` | Utilities |
-| `language` | c |
+| `engine` | -mint-drawing |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

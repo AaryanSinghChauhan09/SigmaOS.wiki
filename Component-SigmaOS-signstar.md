@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS signstar component (Arch Linux inspired) |
+| `description` | SigmaOS signstar component (Arch Linux inspired) (upstream: archlinux/signstar) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signstar |
 | `engine` | unknown |
 | `category` | Unclassified |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/signstar
 
 ## Change and integration guidance
 

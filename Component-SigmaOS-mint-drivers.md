@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Driver manager component for SigmaOS |
+| `description` | Driver manager component for SigmaOS SigmaOS-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers |
-| `engine` | driver_manager |
-| `category` | Drivers & Hardware |
-| `language` | shell |
+| `engine` | -mint-drivers |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

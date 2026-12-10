@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System feature 57 component for SigmaOS |
+| `description` | SigmaOS sigmaos-system-feature-57 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-57 |
-| `engine` | system_core |
-| `category` | System Services |
-| `language` | unknown |
+| `engine` | -system-feature-57 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

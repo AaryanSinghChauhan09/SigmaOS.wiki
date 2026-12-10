@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS archlinux-repro component (Arch Linux inspired) |
+| `description` | SigmaOS archlinux-repro component (Arch Linux inspired) (upstream: archlinux/archlinux-repro) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-repro |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/archlinux-repro
 
 ## Change and integration guidance
 

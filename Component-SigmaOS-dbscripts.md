@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS dbscripts component (Arch Linux inspired) |
+| `description` | SigmaOS dbscripts component (Arch Linux inspired) (upstream: archlinux/dbscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbscripts |
 | `engine` | database_tool |
 | `category` | Databases |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/dbscripts
 
 ## Change and integration guidance
 

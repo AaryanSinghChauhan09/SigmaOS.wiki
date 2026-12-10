@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Theming, Elementary/Omarchy Design Tokens & Color Palettes |
+| `description` | SigmaOS Theming, Elementary/SigmaOS Design Tokens & Color Palettes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme |
 | `engine` | theme_engine |
 | `category` | Desktop |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Linux Aether - Native theming engine (omacom/aether parity) |
+| `description` | SigmaOS Linux Aether - Native theming engine (omacom/aether parity) (upstream: omacom/aether) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aether |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- omacom/aether
 
 ## Change and integration guidance
 

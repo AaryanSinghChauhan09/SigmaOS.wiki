@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS neoasknot component (Arch Linux inspired) |
+| `description` | SigmaOS neoasknot component (Arch Linux inspired) (upstream: archlinux/neoasknot) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-neoasknot |
 | `engine` | unknown |
 | `category` | Unclassified |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/neoasknot
 
 ## Change and integration guidance
 

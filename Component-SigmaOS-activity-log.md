@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux Mint/Omarchy/Arch-inspired component for SigmaOS. |
+| `description` | Linux-distro-inspired component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-activity-log |
 | `engine` | common_lib |
 | `category` | Developer Tools |

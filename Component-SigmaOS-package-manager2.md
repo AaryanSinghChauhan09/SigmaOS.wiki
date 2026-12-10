@@ -13,10 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Package Manager package manager compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager2 |
-| `engine` | Rust |
-| `category` | System |
-| `language` | unspecified |
-| `visibility` | unspecified |
+| `engine` | -package-manager2 |
+| `category` | sigmaos |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

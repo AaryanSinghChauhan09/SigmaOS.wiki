@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS buildbtw component (Arch Linux inspired) |
+| `description` | SigmaOS buildbtw component (Arch Linux inspired) (upstream: archlinux/buildbtw) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-buildbtw |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/buildbtw
 
 ## Change and integration guidance
 

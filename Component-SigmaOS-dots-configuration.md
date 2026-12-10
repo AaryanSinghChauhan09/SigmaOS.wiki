@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dotfiles manager (omadots-style) |
+| `description` | Dotfiles manager (dots-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration |
 | `engine` | dots |
 | `category` | Utilities |

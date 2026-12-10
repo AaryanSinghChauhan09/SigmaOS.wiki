@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprland Wayland compositor configuration for Omarchy persona with keybindings, window rules, and theme integration |
+| `description` | Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-config |
 | `engine` | config |
 | `category` | Desktop Environment |

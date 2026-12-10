@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS repod component (Arch Linux inspired) |
+| `description` | SigmaOS repod component (Arch Linux inspired) (upstream: archlinux/repod) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repod |
 | `engine` | vcs |
 | `category` | Version Control |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/repod
 
 ## Change and integration guidance
 

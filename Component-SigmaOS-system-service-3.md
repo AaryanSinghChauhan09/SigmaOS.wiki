@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System service 3 component for SigmaOS |
+| `description` | SigmaOS sigmaos-system-service-3 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3 |
-| `engine` | system_core |
-| `category` | System Services |
-| `language` | unknown |
+| `engine` | -system-service-3 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

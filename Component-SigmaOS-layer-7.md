@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Layer 7 component for SigmaOS |
+| `description` | SigmaOS sigmaos-layer-7 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7 |
-| `engine` | common_lib |
-| `category` | Developer Tools |
-| `language` | unknown |
+| `engine` | -layer-7 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

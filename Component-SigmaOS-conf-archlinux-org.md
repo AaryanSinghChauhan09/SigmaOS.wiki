@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS conf-archlinux-org component (Arch Linux inspired) |
+| `description` | SigmaOS conf-archlinux-org component (Arch Linux inspired) (upstream: archlinux/conf.archlinux.org) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-conf-archlinux-org |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/conf.archlinux.org
 
 ## Change and integration guidance
 

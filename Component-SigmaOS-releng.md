@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS releng component (Arch Linux inspired) |
+| `description` | SigmaOS releng component (Arch Linux inspired) (upstream: archlinux/releng) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-releng |
 | `engine` | release_engineering |
 | `category` | DevOps |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/releng
 
 ## Change and integration guidance
 

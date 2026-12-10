@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vector drawing app |
+| `description` | Vector drawing app alternate component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-draw2 |
-| `engine` | draw |
-| `category` | Creative |
-| `language` | shell |
+| `engine` | -draw2 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

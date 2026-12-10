@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS gluebuddy component (Arch Linux inspired) |
+| `description` | SigmaOS gluebuddy component (Arch Linux inspired) (upstream: archlinux/gluebuddy) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gluebuddy |
 | `engine` | database |
 | `category` | Databases |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/gluebuddy
 
 ## Change and integration guidance
 

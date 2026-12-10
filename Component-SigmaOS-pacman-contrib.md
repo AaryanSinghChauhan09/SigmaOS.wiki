@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums |
+| `description` | Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums (upstream: archlinux/pacman-contrib) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-contrib |
 | `engine` | package_tools |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/pacman-contrib
 
 ## Change and integration guidance
 

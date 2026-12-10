@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS archwiki component (Arch Linux inspired) |
+| `description` | SigmaOS archwiki component (Arch Linux inspired) (upstream: archlinux/archwiki) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki |
 | `engine` | documentation |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- archlinux/archwiki
 
 ## Change and integration guidance
 
