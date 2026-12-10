@@ -5,15 +5,14 @@ checkout to inventory branch and open-PR state across all owner repositories
 named `SigmaOS` or `SigmaOS-*`. The audit is read-only; it does not fetch
 checkouts or modify branches.
 
-## GitHub inventory — 2026-11-08
+## GitHub inventory — 2026-12-10
 
-- 1,082 SigmaOS repositories were audited.
-- 1,077 have exactly one branch, named `main`, and no open pull requests.
-- Five are empty repositories with no default branch or branches:
-  `SigmaOS-bsd-dragonfly`, `SigmaOS-emacs-3d-operations-theme-directory`,
-  `SigmaOS-GTK-`, `SigmaOS-probe-delete-me`, and `SigmaOS-sigma-system`.
-- No open pull requests were returned for the owner’s repositories.
+- 1,821 SigmaOS repositories were audited.
+- All 1,821 have exactly one branch, named `main`, use it as the default, and have no open pull requests.
+- No branches were deleted; the audit found no extra branches to review.
 
-Empty repositories were left intact. Before deleting any non-main branch in a
-future audit, compare its commit with `main`, confirm it has no open PR, and
-preserve any release or support branch with a distinct purpose.
+The audit covers owner repositories named `SigmaOS` or `SigmaOS-*`; it does not
+include forks or repositories under other owners. Branch listings are capped at
+100 per repository, with truncation reported for manual review. Before deleting
+any branch in a future audit, compare its commit with `main`, check open PRs,
+and preserve release or support branches with a distinct purpose.

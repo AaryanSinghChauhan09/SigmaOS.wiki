@@ -16,11 +16,12 @@ Counts are local-workspace results, not a live GitHub account inventory. Dirty-w
 
 ## Branch and pull-request checks
 
+- An account-wide read-only GraphQL audit completed on 2026-12-10: all 1,821 owner repositories named `SigmaOS` or `SigmaOS-*` have exactly one branch (`main`), use it as the default, and have no open pull requests.
 - The SigmaOS connector is on `main`; its doctor check confirms the expected branch.
 - `SigmaOS-kernel` was checked against GitHub on 2026-12-10: only `main` exists and there are no open pull requests.
 - The central SigmaOS Wiki branches were audited by ancestry. `master` descended from `main` by 89 commits; all wiki pages were fast-forwarded into `main`, which is now the sole intended branch.
 
-This is not an account-wide branch audit. Verify an individual component's GitHub branches and pull requests before making component-specific claims.
+The audit covers owner repositories with these names, and reports branches beyond its 100-branch per-repository page limit for review. It does not inspect forks or organizations where the owner is not the authenticated account.
 
 ## Security work recorded
 
