@@ -19,7 +19,7 @@ Counts are local-workspace results, not a live GitHub account inventory. Dirty-w
 ## Branch and pull-request checks
 
 - Account-wide read-only GraphQL audits completed on 2026-12-10: all 1,828 owner repositories named `SigmaOS` or `SigmaOS-*` have exactly one branch (`main`), use it as the default, and have no open pull requests; no repository detail records were unavailable.
-- The same inventory found 1,676 Wikis enabled and 152 disabled. A scoped remote check found no Wiki `main` branch for `SigmaOS-kernel`, `SigmaOS-filesystem`, `SigmaOS-security`, or `SigmaOS-ISO`.
+- After the requested feature update, 1,823 of 1,828 repositories have Wikis enabled. Five archived repositories are read-only and stayed disabled: `SigmaOS-pantheon`, `SigmaOS-parted`, `SigmaOS-plymouth-themes`, `SigmaOS-telemetry`, and `SigmaOS-zeromq`. A scoped remote check found no Wiki `main` branch for `SigmaOS-kernel`, `SigmaOS-filesystem`, `SigmaOS-security`, or `SigmaOS-ISO`.
 - The SigmaOS connector is on `main`; its doctor check confirms the expected branch.
 - `SigmaOS-kernel` was checked against GitHub on 2026-12-10: only `main` exists and there are no open pull requests.
 - The central SigmaOS Wiki branches were audited by ancestry. `master` descended from `main` by 89 commits; all wiki pages were fast-forwarded into `main`, which is now the sole intended branch.
