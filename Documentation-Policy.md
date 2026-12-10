@@ -19,4 +19,4 @@ The connector's `Documentation Policy` workflow rejects tracked `.md` and `.txt`
 
 ## Component Wikis
 
-Use `scripts/wiki_push.sh [SigmaOS-component ...]` to update Home pages for local component checkouts whose GitHub Wiki already has a `main` branch. The script preserves other pages and skips unavailable wikis. It does not enable Wiki settings or change repository visibility. Review each result and component status before treating generated metadata as implementation evidence.
+Use `scripts/wiki_push.sh [SigmaOS-component ...]` to dry-run updates to Home pages for local component checkouts whose GitHub Wiki already has a `main` branch. Pass `--apply` to commit and push those selected pages. The script preserves other pages and skips unavailable wikis. It does not enable Wiki settings or change repository visibility. Review each result and component status before treating generated metadata as implementation evidence.

@@ -18,7 +18,8 @@ Counts are local-workspace results, not a live GitHub account inventory. Dirty-w
 
 ## Branch and pull-request checks
 
-- An account-wide read-only GraphQL audit completed on 2026-12-10: all 1,821 owner repositories named `SigmaOS` or `SigmaOS-*` have exactly one branch (`main`), use it as the default, and have no open pull requests.
+- Account-wide read-only GraphQL audits completed on 2026-12-10: all 1,828 owner repositories named `SigmaOS` or `SigmaOS-*` have exactly one branch (`main`), use it as the default, and have no open pull requests; no repository detail records were unavailable.
+- The same inventory found 1,676 Wikis enabled and 152 disabled. A scoped remote check found no Wiki `main` branch for `SigmaOS-kernel`, `SigmaOS-filesystem`, `SigmaOS-security`, or `SigmaOS-ISO`.
 - The SigmaOS connector is on `main`; its doctor check confirms the expected branch.
 - `SigmaOS-kernel` was checked against GitHub on 2026-12-10: only `main` exists and there are no open pull requests.
 - The central SigmaOS Wiki branches were audited by ancestry. `master` descended from `main` by 89 commits; all wiki pages were fast-forwarded into `main`, which is now the sole intended branch.
@@ -29,7 +30,7 @@ The audit covers owner repositories with these names, and reports branches beyon
 
 - `SigmaOS-kernel` pledge activation now uses an atomic one-time transition. Unveil policy rejects non-canonical absolute paths and invalid permission sets, while nested path rules use the most-specific match.
 - Thirteen standalone pledge/unveil tests passed. The full `cargo test --offline --lib` run did not complete on the available host during compilation; this page does not claim a full kernel test pass.
-- The kernel's GitHub Wiki has not been initialized. Its component-specific status remains staged in the wiki-staging repository until that wiki is created.
+- GitHub reports `hasWikiEnabled=true` for `SigmaOS-kernel`, but its `.wiki.git` remote returns “Repository not found”; an initialization push was rejected. Its corrected Home page remains staged in the wiki-staging repository until GitHub materializes that Wiki.
 
 ## Registry and documentation policy
 
