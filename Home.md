@@ -45,6 +45,7 @@ make verify
 - [Historical documentation note](Historical-Documentation.md) — identifies superseded connector build notes.
 - [Documentation policy](Documentation-Policy.md) — source branch rules and Wiki update workflow.
 - [Component fleet implementation notes](Component-Fleet-Implementation-Status.md) — scope and evidence policy.
+- [Fleet Development Program](Fleet-Development-Program.md) — staged component, consolidation, parity, and Wiki work.
 
 ## Key repositories
 
