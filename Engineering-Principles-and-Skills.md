@@ -7,3 +7,4 @@ All SigmaOS repositories and AI agents uphold the following core standards, codi
 3. **`sigmaos-distro-parity-and-swapping`**: Swappable OS stack contracts and Linux/BSD fallback parity.
 4. **`sigmaos-web-suite-standards`**: Zero-CDN offline-first PWA architecture, Service Worker caching, autosave, and checksummed recovery.
 5. **`sigmaos-fleet-and-wiki-sync`**: `COMPONENT.toml` / `COMPONENTS.toml` consistency, `sigma_hub.sh` interconnectivity, and consolidated GitHub Wiki synchronization.
+6. **`sigmaos-debian-parity-and-packaging`**: Debian stable parity standards (`dpkg`/`apt`/debconf/rootfs), deb822 & archive formatting, override-file injection, `-a`/`-A`/`--arch` filtering, RAII rollback guards, cross-arch QEMU emulator staging, `#![forbid(unsafe_code)]`, and FIRST+AAA CLI verification.
