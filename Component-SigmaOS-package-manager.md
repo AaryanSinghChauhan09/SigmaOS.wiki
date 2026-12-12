@@ -11,16 +11,18 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package manager component for SigmaOS |
+| `description` | Rust package backend API and transaction engine with explicit pacman and Debian-compatible APT adapters |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager |
-| `engine` | sources_manager |
+| `engine` | package_manager |
 | `category` | Package Management |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- [SigmaOS-apt-get](Component-SigmaOS-apt-get.md)
+- [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
+- [SigmaOS-pacman](Component-SigmaOS-pacman.md)
 
 ## Inspirations
 
