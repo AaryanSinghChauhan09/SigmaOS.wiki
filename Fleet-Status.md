@@ -1,5 +1,16 @@
 # SigmaOS Fleet Status
 
+## Audit snapshot: 2026-12-14 (fleet sync)
+
+`make verify` in the SigmaOS connector (`SigmaOS-meta`) passed: registry audits, `bash -n` lint, and doctor (29 pass / 2 warn / 0 fail; the two warnings are aspirational `SigmaOS-installer`/`SigmaOS-hub` checkouts).
+
+- Registry: **4,314 entries**, 4,314 unique component names, 0 duplicates, 0 invalid entries; all 21 `*-wiki` documentation repos and the GNU coreutils fleet are now declared.
+- Local fleet: **1,910 checkouts**, 0 dirty worktrees, 0 missing `origin`, 0 origin/registry mismatches, 0 divergent branches (all unpushed commits pushed; 197 divergent repos reconciled, including 4 unrelated scaffold histories merged with local content winning).
+- GitHub: all declared coreutils repos now exist and are pushed (25 created under repository-creation rate limiting); `unregistered_account_repositories` = 0. Only documented placeholder `SigmaOS-udev` remains an empty repo (implementation pending, noted in registry).
+- Central wiki (`SigmaOS.wiki.git`): regenerated component index (4,314 pages) and ~10,500 generated component pages synced from `sigmaos-wiki-staging`; hand-written pages preserved.
+- SigmaOS-ISO: Debian live-session credentials merged (PR #4); CI gates repaired and merged (PR #5) — shellcheck now scans only shebang scripts, SC2144 glob bugs fixed, `gen-swappable-docs.sh` rewritten in python3, actions SHA-pinned.
+- Known maintainer-gated items: per-repo `.wiki.git` materialization requires one web-UI visit per repo; `SigmaOS-kernel` local branch `local/unpublished-kernel-history` (146 commits incl. pledge/unveil + io_uring work) awaits a merge/archive decision; 2,404 registry entries have no local checkout (cloned on demand via `make hub-connect`).
+
 Audit snapshot: **2026-12-10**. This page records measurable repository and registry checks; registry metadata does not prove implementation maturity.
 
 ## Connector verification
