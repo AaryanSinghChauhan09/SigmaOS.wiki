@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | du(1)-compatible disk usage reporter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-du |
 | `engine` | system_tool |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- coreutils
 
 ## Change and integration guidance
 

@@ -1,0 +1,15 @@
+# SigmaOS-timer
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Timer/cron-like scheduler for SigmaOS.
+
+## Commands
+
+- `sigmaos-timer add/list/remove/run/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

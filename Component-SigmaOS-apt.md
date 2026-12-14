@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust APT package manager with package archive inspection and classic/deb822 source discovery |
+| `description` | Universal APT wrapper for SigmaOS. Reads system.toml [package_manager] and delegates to the system's apt-get while recording the installation in the SigmaOS solver DB. Supports apt-get install, remove, and search actions. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -20,11 +20,11 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
+- None declared.
 
 ## Inspirations
 
-- None declared.
+- Debian apt
 
 ## Change and integration guidance
 

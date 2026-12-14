@@ -1,0 +1,18 @@
+# SigmaOS-gui-frameworks
+
+> GUI frameworks detector (GTK/Qt/SDL/GLFW)
+
+## Status
+
+- **Component**: sigmaos-gui-frameworks
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-gui-frameworks
+
+## Overview
+
+GUI frameworks detector (GTK/Qt/SDL/GLFW)
+
+## See Also
+
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

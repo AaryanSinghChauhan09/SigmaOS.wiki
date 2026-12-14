@@ -1,0 +1,15 @@
+# SigmaOS-notification-center
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Notification center for SigmaOS.
+
+## Commands
+
+- `sigmaos-notification-center add/list/remove/clear/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

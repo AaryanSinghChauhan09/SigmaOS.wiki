@@ -1,0 +1,15 @@
+# SigmaOS-snapshot
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Snapshot manager for SigmaOS.
+
+## Commands
+
+- `sigmaos-snapshot create/list/remove/restore/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)
