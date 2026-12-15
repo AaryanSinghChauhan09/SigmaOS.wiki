@@ -13,13 +13,6 @@ the dpkg database, `#MINVER#` version templating, substvars output.
   byte-identical (only intentional `--version` branding and perl
   hash-order debug lines differ).
 
-## Build & Test
-```sh
-cargo build
-cargo test
-cargo clippy --all-targets -- -D warnings
-cargo fmt --check
-```
-
 ## See Also
-- [SigmaOS Home](../Home)
+- [SigmaOS Home](../../Home)
+- [Component index](../../Component-SigmaOS-dpkg-shlibdeps)

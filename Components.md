@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4316 declarations**, **4316 distinct component names**, **0 names with repeated declarations**, and **4316 distinct repository URLs**.
+Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0 names with repeated declarations**, and **4318 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3679,6 +3679,7 @@ Registry snapshot: **4316 declarations**, **4316 distinct component names**, **0
 - [SigmaOS-debhelper](Component-SigmaOS-debhelper.md)
 - [SigmaOS-debian-distro-info](Component-SigmaOS-debian-distro-info.md)
 - [SigmaOS-debootstrap](Component-SigmaOS-debootstrap.md)
+- [SigmaOS-debsums](Component-SigmaOS-debsums.md)
 - [SigmaOS-debtags](Component-SigmaOS-debtags.md)
 - [SigmaOS-dget](Component-SigmaOS-dget.md)
 - [SigmaOS-disk-manager](Component-SigmaOS-disk-manager.md)
@@ -3710,6 +3711,7 @@ Registry snapshot: **4316 declarations**, **4316 distinct component names**, **0
 - [SigmaOS-dpkg-scansources](Component-SigmaOS-dpkg-scansources.md)
 - [SigmaOS-dpkg-shlibdeps](Component-SigmaOS-dpkg-shlibdeps.md)
 - [SigmaOS-dpkg-source](Component-SigmaOS-dpkg-source.md)
+- [SigmaOS-dpkg-split](Component-SigmaOS-dpkg-split.md)
 - [SigmaOS-dpkg-statoverride](Component-SigmaOS-dpkg-statoverride.md)
 - [SigmaOS-dpkg-trigger](Component-SigmaOS-dpkg-trigger.md)
 - [SigmaOS-dpkg-vendor](Component-SigmaOS-dpkg-vendor.md)
