@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0 names with repeated declarations**, and **4318 distinct repository URLs**.
+Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0 names with repeated declarations**, and **4324 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3662,6 +3662,7 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 
 ## System
 
+- [SigmaOS-annotate-output](Component-SigmaOS-annotate-output.md)
 - [SigmaOS-apt-cacher](Component-SigmaOS-apt-cacher.md)
 - [SigmaOS-apt-rdepends](Component-SigmaOS-apt-rdepends.md)
 - [SigmaOS-arch-update](Component-SigmaOS-arch-update.md)
@@ -3674,8 +3675,10 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-dbus](Component-SigmaOS-dbus.md)
 - [SigmaOS-deb-systemd-helper](Component-SigmaOS-deb-systemd-helper.md)
 - [SigmaOS-deb-systemd-invoke](Component-SigmaOS-deb-systemd-invoke.md)
+- [SigmaOS-debc](Component-SigmaOS-debc.md)
 - [SigmaOS-debclean](Component-SigmaOS-debclean.md)
 - [SigmaOS-debconf](Component-SigmaOS-debconf.md)
+- [SigmaOS-debdiff](Component-SigmaOS-debdiff.md)
 - [SigmaOS-debhelper](Component-SigmaOS-debhelper.md)
 - [SigmaOS-debian-distro-info](Component-SigmaOS-debian-distro-info.md)
 - [SigmaOS-debootstrap](Component-SigmaOS-debootstrap.md)
@@ -3731,6 +3734,7 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-job-control](Component-SigmaOS-job-control.md)
 - [SigmaOS-last](Component-SigmaOS-last.md)
 - [SigmaOS-lintian](Component-SigmaOS-lintian.md)
+- [SigmaOS-list-unreleased](Component-SigmaOS-list-unreleased.md)
 - [SigmaOS-log](Component-SigmaOS-log.md)
 - [SigmaOS-logger](Component-SigmaOS-logger.md)
 - [SigmaOS-logsave](Component-SigmaOS-logsave.md)
@@ -3740,6 +3744,7 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-lspci](Component-SigmaOS-lspci.md)
 - [SigmaOS-m4](Component-SigmaOS-m4.md)
 - [SigmaOS-memtester](Component-SigmaOS-memtester.md)
+- [SigmaOS-mergechanges](Component-SigmaOS-mergechanges.md)
 - [SigmaOS-meta](Component-SigmaOS-meta.md)
 - [SigmaOS-mirror-sync](Component-SigmaOS-mirror-sync.md)
 - [SigmaOS-mk-build-deps](Component-SigmaOS-mk-build-deps.md)
@@ -4038,6 +4043,7 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-chgrp](Component-SigmaOS-chgrp.md)
 - [SigmaOS-chmod](Component-SigmaOS-chmod.md)
 - [SigmaOS-chown](Component-SigmaOS-chown.md)
+- [SigmaOS-chsh](Component-SigmaOS-chsh.md)
 - [SigmaOS-cksum](Component-SigmaOS-cksum.md)
 - [SigmaOS-comm](Component-SigmaOS-comm.md)
 - [SigmaOS-command-completion](Component-SigmaOS-command-completion.md)
@@ -4145,6 +4151,7 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-wc](Component-SigmaOS-wc.md)
 - [SigmaOS-who](Component-SigmaOS-who.md)
 - [SigmaOS-whoami](Component-SigmaOS-whoami.md)
+- [SigmaOS-write](Component-SigmaOS-write.md)
 - [SigmaOS-yes](Component-SigmaOS-yes.md)
 
 ## Terminal
@@ -4296,7 +4303,6 @@ Registry snapshot: **4318 declarations**, **4318 distinct component names**, **0
 - [SigmaOS-tools-command-code](Component-SigmaOS-tools-command-code.md)
 - [SigmaOS-tools-deepseek-coder](Component-SigmaOS-tools-deepseek-coder.md)
 - [SigmaOS-tools-notepadpp](Component-SigmaOS-tools-notepadpp.md)
-- [SigmaOS-write](Component-SigmaOS-write.md)
 
 ## Text Processing
 
