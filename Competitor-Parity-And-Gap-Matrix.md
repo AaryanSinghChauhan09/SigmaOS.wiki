@@ -25,3 +25,12 @@ GitHub's content-creation secondary rate limit (`403`) is currently active on `A
 3. The following local/planned repositories are queued for GitHub creation once quota refills:
    - **Local implemented repos pending GitHub remote creation (6):** `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-pinky`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall` (`SigmaOS-chfn` created & pushed to `origin/main`).
    - **Missing Linux/BSD distro components queued (4):** `SigmaOS-seatd`, `SigmaOS-elogind`, `SigmaOS-ufw`, `SigmaOS-mandoc`
+
+## 3. User-Journey Release Gates & Hardware Compatibility
+
+Completion is measured by end-to-end user journeys rather than repository count:
+1. **Flagship vs. Secondary Base:** Arch/Hyprland (`SigmaOS-ISO` `archiso`) remains the flagship rolling release; Debian `trixie`/XFCE (`build_debian_live.sh`) is the secondary installable derivative track until its installer and upgrade QEMU gates match.
+2. **Release Gates:** Repeatable install → first-boot → network → signed package install/update → driver setup → snapshot rollback in automated QEMU tests (`qemu_iso_boot.sh`, `qemu_installer_e2e.sh`).
+3. **Hardware Compatibility Matrix (Verified):**
+   - `x86_64` QEMU UEFI + BIOS (`OVMF_CODE_4M.fd` / SeaBIOS): live ISO boot verified.
+   - Bare-metal GPU/Wi-Fi/Secure Boot/ARM64: staged via `SigmaOS-mint-drivers`, `SigmaOS-ISO`, and `SigmaOS-udev`; hardware sign-off tracked per milestone.
