@@ -23,5 +23,5 @@ GitHub's content-creation secondary rate limit (`403`) is currently active on `A
 1. All private `SigmaOS-*` repositories (`SigmaOS-dpkg-deb`, `SigmaOS-chsh`) were made **public** with Wikis enabled.
 2. Implementations for existing placeholder repos are being delivered in-place (e.g., `SigmaOS-udev` upgraded from placeholder to a tested Rust `#![forbid(unsafe_code)]` crate).
 3. The following local/planned repositories are queued for GitHub creation once quota refills:
-   - **Local implemented repos pending GitHub remote creation (7):** `SigmaOS-chfn`, `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-pinky`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall`
+   - **Local implemented repos pending GitHub remote creation (6):** `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-pinky`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall` (`SigmaOS-chfn` created & pushed to `origin/main`).
    - **Missing Linux/BSD distro components queued (4):** `SigmaOS-seatd`, `SigmaOS-elogind`, `SigmaOS-ufw`, `SigmaOS-mandoc`
