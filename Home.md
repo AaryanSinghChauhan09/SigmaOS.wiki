@@ -46,6 +46,8 @@ make verify
 - [Documentation policy](Documentation-Policy.md) — source branch rules and Wiki update workflow.
 - [Component fleet implementation notes](Component-Fleet-Implementation-Status.md) — scope and evidence policy.
 - [Fleet Development Program](Fleet-Development-Program.md) — staged component, consolidation, parity, and Wiki work.
+- [Competitor Parity & Gap Matrix](Competitor-Parity-And-Gap-Matrix.md) — consolidated Linux/BSD/microkernel parity & quota-aware roadmap.
+- [Per-Repo Skills & Agent Governance](Per-Repo-Skills-And-Agent-Governance.md) — fleet-wide `.agents/skills/` maintenance skills & verification gates.
 
 ## Key repositories
 
