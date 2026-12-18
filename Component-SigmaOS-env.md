@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | env(1)-compatible environment runner |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-env |
-| `engine` | system_tool |
-| `category` | System Utilities |
+| `engine` | messaging |
+| `category` | Messaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- coreutils
+- None declared.
 
 ## Change and integration guidance
 

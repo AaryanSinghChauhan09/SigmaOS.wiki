@@ -5,17 +5,17 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-write.git](https://github.com/AaryanSinghChauhan09/SigmaOS-write.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-write](https://github.com/AaryanSinghChauhan09/SigmaOS-write)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | write(1)-compatible terminal message sender: faithful util-linux write.c port — utmp USER_PROCESS recipient scan, tty writability checks, carefulputc-escaped message delivery |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write.git |
-| `engine` | system_tool |
-| `category` | System Utilities |
-| `language` | rust |
+| `description` | SigmaOS -write component |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write |
+| `engine` | -write |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- util-linux
+- native
 
 ## Change and integration guidance
 

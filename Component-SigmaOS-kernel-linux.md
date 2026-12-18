@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Kernel component - Rust implementation |
+| `description` | x86-64 syscall ABI metadata and errno mapping; not a syscall dispatcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-linux |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Change and integration guidance
 

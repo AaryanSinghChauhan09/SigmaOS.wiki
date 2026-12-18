@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  package manager component for SigmaOS |
+| `description` | Pacman-backed package CLI, installed-state queries, and rollback-aware transactions; Debian APT adapter is not implemented |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager |
-| `engine` | sources_manager |
+| `engine` | package_manager |
 | `category` | Package Management |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- [SigmaOS-pacman](Component-SigmaOS-pacman.md)
 
 ## Inspirations
 
-- Debian gnome-software
+- None declared.
 
 ## Change and integration guidance
 
