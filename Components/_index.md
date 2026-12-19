@@ -2620,7 +2620,6 @@ Total components: 3330
 - [SigmaOS-powerbi2](Components/powerbi2.md) — Data Tools (`Rust`)
 - [SigmaOS-printer-manager2](Components/printer-manager2.md) — System (`Rust`)
 - [SigmaOS-printing](Components/printing.md) — Drivers & Hardware (`printing`)
-- [SigmaOS-probe-delete-me](Components/probe-delete-me.md) — Testing (`test_probe`)
 - [SigmaOS-process](Components/process.md) — Developer Tools (`common_lib`)
 - [SigmaOS-process-controller](Components/process-controller.md) — System Services (`configurator`)
 - [SigmaOS-process-manager](Components/process-manager.md) — System Services (`sysadmin`)

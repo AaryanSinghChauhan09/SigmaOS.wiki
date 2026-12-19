@@ -2618,7 +2618,6 @@
 * [SigmaOS-powerbi2](Components/powerbi2.md) — Data Tools
 * [SigmaOS-printer-manager2](Components/printer-manager2.md) — System
 * [SigmaOS-printing](Components/printing.md) — Drivers & Hardware
-* [SigmaOS-probe-delete-me](Components/probe-delete-me.md) — Testing
 * [SigmaOS-process](Components/process.md) — Developer Tools
 * [SigmaOS-process-controller](Components/process-controller.md) — System Services
 * [SigmaOS-process-manager](Components/process-manager.md) — System Services
