@@ -57,3 +57,8 @@ cargo test --offline
 ## License
 
 MIT License
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-notifications.md)
+- [SigmaOS Home](Home)

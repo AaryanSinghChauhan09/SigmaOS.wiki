@@ -217,3 +217,8 @@ MIT OR Apache-2.0
 - All 30 tests passing
 - External inspirations removed (normalized to SigmaOS)
 - Workspace structure with 5 subcomponents
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dev.md)
+- [SigmaOS Home](Home)

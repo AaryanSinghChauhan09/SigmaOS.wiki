@@ -212,3 +212,8 @@ cargo test --offline
 ## License
 
 Apache-2.0 License - See LICENSE file for details
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-package-manager.md)
+- [SigmaOS Home](Home)

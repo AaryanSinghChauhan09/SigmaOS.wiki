@@ -66,3 +66,8 @@ cargo test --offline
 ## License
 
 MIT License
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-power-manager.md)
+- [SigmaOS Home](Home)

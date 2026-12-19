@@ -57,3 +57,8 @@ cargo test --offline
 ## License
 
 MIT License
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-network-manager.md)
+- [SigmaOS Home](Home)

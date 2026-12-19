@@ -210,3 +210,7 @@ Hyprland
 | `Super+L` | Lock screen (swaylock) |
 | `Super+1-0` | Switch workspace |
 | `Print` | Screenshot (region) |
+
+## See Also
+
+- [SigmaOS Home](Home)

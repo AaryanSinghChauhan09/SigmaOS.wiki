@@ -64,3 +64,7 @@ WantedBy=graphical.target
 - **Unit Tests**: 8 passing AAA-style unit tests
 - **Safety**: `#![forbid(unsafe_code)]`
 - **Inspirations**: systemd (Arch/Debian), OpenRC (Gentoo), runit (Void Linux)
+
+## See Also
+
+- [SigmaOS Home](Home)

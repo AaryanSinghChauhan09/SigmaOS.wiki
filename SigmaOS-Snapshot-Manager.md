@@ -146,3 +146,8 @@ cargo test --offline
 ## License
 
 MIT License - See LICENSE file for details
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-snapshot-manager.md)
+- [SigmaOS Home](Home)

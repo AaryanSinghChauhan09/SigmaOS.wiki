@@ -153,3 +153,8 @@ cargo test --offline
 ## License
 
 MIT License - See LICENSE file for details
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-update-manager.md)
+- [SigmaOS Home](Home)

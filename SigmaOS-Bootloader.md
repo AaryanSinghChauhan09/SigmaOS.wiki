@@ -205,3 +205,8 @@ cargo test --offline
 ## License
 
 MIT License - See LICENSE file for details
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bootloader.md)
+- [SigmaOS Home](Home)
