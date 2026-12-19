@@ -1,6 +1,6 @@
 # Debian-Inspired Edition & Packaging Architecture
 
-> **Last Updated:** 2026-12-18 | **Suite:** `trixie` (`trixie-sigmaos` overlay)
+> **Last Updated:** 2026-12-19 | **Suite:** `trixie` (`trixie-sigmaos` overlay) | **Parity Audit:** **134/134 passed**
 
 SigmaOS adopts Debian's clean separation of mechanism, policy, packaging QA, and reproducible image assembly across both its **Debian Trixie Edition** (`SigmaOS-ISO`) and its modular Rust toolchain (`SigmaOS-*`).
 
@@ -18,12 +18,13 @@ SigmaOS adopts Debian's clean separation of mechanism, policy, packaging QA, and
 
 | Capability | Canonical Component | Highlights |
 |---|---|---|
-| **Archive & `.deb` Core** | `SigmaOS-dpkg`, `SigmaOS-dpkg-deb`, `SigmaOS-dpkg-buildflags`, `SigmaOS-dpkg-divert`, `SigmaOS-dpkg-query` | Pure-Rust `ar`/`tar`, build flags, diversions, triggers, alternatives |
-| **APT & Keyring** | `SigmaOS-apt`, `SigmaOS-apt-file`, `SigmaOS-apt-key`, `SigmaOS-apt-mark`, `SigmaOS-apt-mint`, `SigmaOS-daemon-apt` | `deb822` parsing, `Contents-<arch>`, security-pocket filtering |
-| **Overlay & Repo Mgmt** | `SigmaOS-pkgs` (`debian/`), `SigmaOS-reprepro` | `trixie-sigmaos` `reprepro` distributions, `sigmaos-base` / `sigmaos-desktop-xfce` / `sigmaos-archive-keyring` |
-| **Packaging & QA** | `SigmaOS-debhelper`, `SigmaOS-lintian`, `SigmaOS-changelog` | `dh` sequencer, static `.deb` policy checks, `render-debian` `dpkg-parsechangelog` output |
-| **Bootstrap, Install & Tasks** | `SigmaOS-mmdebstrap`, `SigmaOS-live-installer`, `SigmaOS-preseed`, `SigmaOS-tasksel` | Cross-arch rootfs, preseed validation, task `.desc` selection |
-| **Runtime & Diagnostics** | `SigmaOS-needrestart`, `SigmaOS-doctor`, `SigmaOS-mint-drivers`, `SigmaOS-timeshift` | Deleted-lib/kernel scan, multi-distro diagnostics, firmware matching, snapshots |
+| **Archive & `.deb` Core** | `SigmaOS-dpkg`, `SigmaOS-dpkg-deb`, `SigmaOS-dpkg-buildflags`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-divert`, `SigmaOS-dpkg-parsechangelog`, `SigmaOS-dpkg-repack`, `SigmaOS-dpkg-scan`, `SigmaOS-dpkg-source`, `SigmaOS-update-alternatives` | Pure-Rust `ar`/`tar`, build flags, diversions, triggers, alternatives, repack, source/changelog |
+| **APT & Keyring** | `SigmaOS-apt`, `SigmaOS-apt-cdrom`, `SigmaOS-apt-extracttemplates`, `SigmaOS-apt-file`, `SigmaOS-apt-ftparchive`, `SigmaOS-apt-key`, `SigmaOS-apt-listbugs`, `SigmaOS-apt-listchanges`, `SigmaOS-apt-mark`, `SigmaOS-apt-mint`, `SigmaOS-apt-show-source`, `SigmaOS-apt-transport-https`, `SigmaOS-apt-transport-tor`, `SigmaOS-apt-utils`, `SigmaOS-aptdaemon`, `SigmaOS-aptitude`, `SigmaOS-aptkit`, `SigmaOS-daemon-apt` | `deb822` parsing, `Contents-<arch>`, security-pocket filtering, keyring mgmt, pinning |
+| **Overlay & Repo Mgmt** | `SigmaOS-pkgs` (`debian/`), `SigmaOS-reprepro`, `SigmaOS-deb-to-pkg`, `SigmaOS-debc`, `SigmaOS-debdiff`, `SigmaOS-debsums`, `SigmaOS-debtags` | `trixie-sigmaos` `reprepro` distributions, `sigmaos-base` / `sigmaos-desktop-xfce` / `sigmaos-archive-keyring`, checksum & tag verification |
+| **Packaging & QA** | `SigmaOS-debhelper`, `SigmaOS-quilt`, `SigmaOS-changelog` | `dh` sequencer, patch-series stack, `render-debian` `dpkg-parsechangelog` output |
+| **Bootstrap, Install & Tasks** | `SigmaOS-debootstrap`, `SigmaOS-mmdebstrap`, `SigmaOS-live-installer`, `SigmaOS-live-usb-builder`, `SigmaOS-live-environment`, `SigmaOS-live-iso`, `SigmaOS-live-media`, `SigmaOS-preseed`, `SigmaOS-tasksel`, `SigmaOS-automated-installation` | Offline `--resolve-only`/`--index`, cross-arch rootfs, preseed validation, task `.desc` selection |
+| **Init, Boot, Security & System** | `SigmaOS-systemd*` (29 crates), `SigmaOS-udev`, `SigmaOS-udev-rules`, `SigmaOS-udevd`, `SigmaOS-libudev0-shim`, `SigmaOS-grub`, `SigmaOS-grub-configurator`, `SigmaOS-bootloader-installation`, `SigmaOS-bootloader-theme`, `SigmaOS-initramfs`, `SigmaOS-initramfs-tools`, `SigmaOS-dracut`, `SigmaOS-cron`, `SigmaOS-logrotate`, `SigmaOS-man-db`, `SigmaOS-netplan`, `SigmaOS-polkit`, `SigmaOS-lightdm`, `SigmaOS-lightdm-settings`, `SigmaOS-cups-filters` | `#![forbid(unsafe_code)]`, real AAA tests (0 dummy `2+2` tests remaining across APT/dpkg/deb/Mint/Debian/systemd/Cinnamon/Flatpak) |
+| **Desktop & Sandboxing** | `SigmaOS-cinnamon*` (7 crates), `SigmaOS-flatpak-*` (4 crates), `SigmaOS-mint*`, `SigmaOS-timeshift`, `SigmaOS-needrestart`, `SigmaOS-doctor`, `SigmaOS-welcome` | Desktop policy, Flatpak `[Context]` `filesystems=` parsing, LUKS1/2 header parsing, firmware matching, snapshots |
 
 ## 3. Automated Fleet Parity Gate
 
@@ -34,4 +35,12 @@ make verify
 make debian-audit
 ```
 
-`scripts/audit_debian_derivative_parity.py` enforces `trixie` pinning, `deb822` + `unattended-upgrades` + `preseed.cfg`, `SigmaOS-pkgs` `trixie-sigmaos` overlay layout, `#![forbid(unsafe_code)]`, `tests/`, `GPL-3.0-or-later`, and zero external-distro origin hints.
+`scripts/audit_debian_derivative_parity.py` enforces **134/134** checks: `trixie` pinning, `deb822` + `unattended-upgrades` + `preseed.cfg`, `SigmaOS-pkgs` `trixie-sigmaos` overlay layout, `#![forbid(unsafe_code)]`, `tests/`, `GPL-3.0-or-later`, and zero external-distro origin hints.
+
+## 4. Security, Branch & Rolling-Release Hygiene Audit (2026-12-19)
+
+- **Secret Scan (`SigmaOS`, `SigmaOS-ISO`, `SigmaOS-pkgs`, `SigmaOS.wiki`):** `0` hardcoded tokens/keys/private keys detected.
+- **Skills Parity:** All 7 skills in `SigmaOS/skills/` are byte-identical to global agent skills.
+- **Branch Audit (1,676 checkouts):** `1,674` on single `main` branch; `2` intentionally preserved unmerged history branches (`SigmaOS-kernel` `local/unpublished-kernel-history`, `SigmaOS-pkgs` `refresh-pgp-keys`).
+- **Tag Audit (1,676 checkouts):** Only `SigmaOS-ISO` carries the rolling-release `sigmaos-rolling` tag.
+- **License Note:** `SigmaOS-live-usb-builder/LICENSE` currently contains Apache-2.0 text while `Cargo.toml`/`COMPONENT.toml` declare `GPL-3.0-or-later` (pending maintainer confirmation).
