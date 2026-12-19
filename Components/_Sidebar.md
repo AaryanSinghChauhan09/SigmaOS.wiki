@@ -1628,7 +1628,7 @@
 * [SigmaOS-gimp2](gimp2.md) — Creative
 * [SigmaOS-gintro](gintro.md) — Platform
 * [SigmaOS-gio](gio.md) — Library
-* [SigmaOS-github-action](github-action.md) — Developer Tools
+* [SigmaOS-github-action](github-action-workflows.md) — Developer Tools
 * [SigmaOS-github-actions](github-actions.md) — Utilities
 * [SigmaOS-gitkraken2](gitkraken2.md) — Dev Tools
 * [SigmaOS-glib](glib.md) — Library
@@ -1674,7 +1674,7 @@
 * [SigmaOS-grub-themes-arch](grub-themes-arch.md) — System Services
 * [SigmaOS-grub2](grub2.md) — Boot
 * [SigmaOS-gsettings-desktop-schemas](gsettings-desktop-schemas.md) — Components
-* [SigmaOS-gtk-plus](gtk-plus.md) — Utilities
+* [SigmaOS-gtk-plus](gtk-plus-apps.md) — Utilities
 * [SigmaOS-gtk-themes](gtk-themes.md) — Desktop/UI
 * [SigmaOS-guesthouse](guesthouse.md) — Developer Tools
 * [SigmaOS-guide-developer](guide-developer.md) — Documentation
