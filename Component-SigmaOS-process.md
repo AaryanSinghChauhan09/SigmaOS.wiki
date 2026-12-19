@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Persistent process-table and lifecycle model used by SigmaOS tools |
+| `description` | Process component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-process |
 | `engine` | common_lib |
-| `category` | System Services |
-| `language` | rust |
+| `category` | Developer Tools |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- None declared.
+- Debian procps
 
 ## Change and integration guidance
 
