@@ -8,6 +8,7 @@
 
 ## Guides
 
+- [[User-Guide]] — install, run, desktop, migration guides
 - [[Architecture]]
 - [[Agent-Guide]]
 - [[Contribution-Guide]]
