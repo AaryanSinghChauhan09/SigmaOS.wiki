@@ -602,7 +602,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 - [Memory Management](memory-management.md) - Memory allocation
 - [File System](file-system.md) - File system operations
 - [Device Drivers](device-drivers.md) - Hardware drivers
-- [Kernel Modules](kernel-modules.md) - Kernel extensibility
+- [Kernel Modules](Components/kernel-modules.md) - Kernel extensibility
 
 ---
 

@@ -767,7 +767,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 - [Kernel Management](kernel-management.md) - Kernel operations
 - [Module Management](module-management.md) - Kernel modules
 - [Boot Process](boot-process.md) - Boot process details
-- [Secure Boot](secure-boot.md) - Secure boot configuration
+- [Secure Boot](Components/secure-boot.md) - Secure boot configuration
 - [Boot Loader Types](boot-loader-types.md) - Boot loader comparison
 
 ---

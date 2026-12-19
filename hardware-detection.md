@@ -796,7 +796,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Kernel Modules](kernel-modules.md) - Module management
+- [Kernel Modules](Components/kernel-modules.md) - Module management
 - [Device Drivers](device-drivers.md) - Driver development
 - [Hardware Configuration](hardware-configuration.md) - Hardware setup
 - [System Information](system-information.md) - System details

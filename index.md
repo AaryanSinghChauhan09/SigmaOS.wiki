@@ -18,7 +18,7 @@ SigmaOS is a sovereign, AI-native operating system that combines the best practi
 
 - [Kernel](kernel.md) - The heart of SigmaOS
 - [Boot Loader](boot-loader.md) - System initialization and boot management
-- [Init System](init-system.md) - Process initialization and service management
+- [Init System](Components/init-system.md) - Process initialization and service management
 - [Package Manager](package-manager.md) - Package management and software installation
 - [Network Stack](network-stack.md) - Networking and connectivity
 - [File System](file-system.md) - Storage and file management
@@ -270,7 +270,7 @@ We are committed to providing a welcoming and inclusive environment:
 ### Development Resources
 
 - [Development Guide](development-guide.md)
-- [API Documentation](api-documentation.md)
+- [API Documentation](Components/api-documentation.md)
 - [Architecture Guide](architecture-guide.md)
 - [Testing Guide](testing-guide.md)
 

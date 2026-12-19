@@ -807,7 +807,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 ## See Also
 
 - [Build System](build-system.md) - Build automation
-- [Debugging Tools](debugging-tools.md) - Debugging utilities
+- [Debugging Tools](Components/debugging-tools.md) - Debugging utilities
 - [Code Quality](code-quality.md) - Code quality tools
 - [Development Environment](development-environment.md) - IDE setup
 - [Testing Framework](testing-framework.md) - Testing infrastructure

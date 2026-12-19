@@ -141,7 +141,7 @@ Curated index of standalone planning and design pages that are not part of the g
 - [Connector-Repo](Connector-Repo.md)
 - [Consolidation-Plan](Consolidation-Plan.md)
 - [Consolidation-and-Component-Federation](Consolidation-and-Component-Federation.md)
-- [Contributing](Contributing.md)
+- [Contributing](contributing.md)
 - [Craft-Core-Project-Format](Craft-Core-Project-Format.md)
 - [DRM-Display-Hotplug-and-Multi-Monitor-Layout](DRM-Display-Hotplug-and-Multi-Monitor-Layout.md)
 - [Debian-Edition-Parity-Checklist](Debian-Edition-Parity-Checklist.md)
