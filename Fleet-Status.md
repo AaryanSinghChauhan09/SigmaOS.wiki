@@ -1,5 +1,16 @@
 # SigmaOS Fleet Status
 
+## Audit snapshot: 2026-12-20 (Debian gap-closing)
+
+Progress against `SIGMAOS_DEBIAN_GAP_PLAN.md` (LMDE-style Debian trixie edition):
+
+- **Phase 1**: `trixie` codename pin + `snapshot.debian.org` pin verified; `--validate-only` passes (71 packages); workflow_dispatch reproducibility job added (double clean build → SHA-256 compare + manifest-diff evidence).
+- **Phase 2**: `SigmaOS-pkgs-deb` reprepro `trixie-sigmaos` tooling complete (publish/keyring/metapackage builders, all tests pass) + new `trixie-sigmaos-security` suite with `--suite`/`SIGMAOS_DEB_SUITE`; lintian CI gate added. Component `.deb`s exist for `sigmaos-changelog`, `sigmaos-doctor`, `sigmaos-welcome`, `sigmaos-live-credentials`; overlay-pipeline test exercises 5 debs end-to-end. **Blocked:** GitHub repo creation still rate-limited — pkgs-deb has 3 local commits awaiting `gh repo create`.
+- **Phase 3**: d-i preseed path expanded (guided LVM, trixie mirror, xfce-desktop, `sigmaos` user with interactive password — liveuser creds never copied, root locked); `sigmaos-debian-extras.service` installs `sigmaos-base` on first boot when the overlay source exists. Calamares Path A spike still pending.
+- **Phase 4**: `trixie-sigmaos-security` origin whitelisted in `unattended-upgrades`; `sigmaos-changelog render-debian` verified `dpkg-parsechangelog`-valid + autopkgtest smoke added; SECURITY.md covers Debian scope/channels.
+- **Phase 5/6**: doctor gained Wi-Fi/print-queue/suspend probes; `Debian-Edition-Parity-Checklist.md` + `Coming-From-Debian.md` wiki pages published; `publish-debian-release` CI job signs ISO (GPG via `SIGMAOS_GPG_KEY_FILE`) and publishes rolling `sigmaos-debian-rolling`.
+- `make debian-audit`: **170/170 passed**.
+
 ## Audit snapshot: 2026-12-19 (wiki + skills sync)
 
 - Registry: **4,327 declarations**, 4,327 unique component names (up from 4,316 on 2026-12-14).
