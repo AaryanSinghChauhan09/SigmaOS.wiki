@@ -1,6 +1,6 @@
 # Debian-Inspired Edition & Packaging Architecture
 
-> **Last Updated:** 2026-12-19 | **Suite:** `trixie` (`trixie-sigmaos` overlay) | **Parity Audit:** **142/142 passed**
+> **Last Updated:** 2026-12-19 | **Suite:** `trixie` (`trixie-sigmaos` overlay) | **Parity Audit:** **153/153 passed**
 
 SigmaOS adopts Debian's clean separation of mechanism, policy, packaging QA, and reproducible image assembly across both its **Debian Trixie Edition** (`SigmaOS-ISO`) and its modular Rust toolchain (`SigmaOS-*`).
 
@@ -35,13 +35,14 @@ make verify
 make debian-audit
 ```
 
-`scripts/audit_debian_derivative_parity.py` enforces **142/142** checks: `trixie` pinning, `deb822` + `unattended-upgrades` + `preseed.cfg`, `SigmaOS-pkgs` `trixie-sigmaos` overlay layout, `#![forbid(unsafe_code)]`, `tests/`, `GPL-3.0-or-later`, and zero external-distro origin hints.
+`scripts/audit_debian_derivative_parity.py` enforces **153/153** checks: `trixie` pinning, `deb822` + `unattended-upgrades` + `preseed.cfg`, `SigmaOS-pkgs` `trixie-sigmaos` overlay layout, `#![forbid(unsafe_code)]`, `tests/`, `GPL-3.0-or-later`, and zero external-distro origin hints.
 
 ## 4. Security, Branch & Rolling-Release Hygiene Audit (2026-12-19)
 
 - **Fleet-Wide Secret Scan (1,676 checkouts, 25,508 files):** `0` real hardcoded secrets/keys/tokens (only 4 test fixtures in `SigmaOS-mac-installer` and `SigmaOS-windows-vm`, including the AWS docs example key `AKIAIOSFODNN7EXAMPLE`).
 - **Offline-First Web Suite CDN Audit (7 checked-out repos):** `0` external CDN URLs across `SigmaOS-office-web`, `SigmaOS-office`, `SigmaOS-betteroffice`, `SigmaOS-genoffice`, `SigmaOS-ilovepdf`, `SigmaOS-webapp-manager`, and `SigmaOS-craft`.
-- **Swappable Stack & Declarative Upgrades:** Replaced stubs with real working CLIs + AAA tests in `SigmaOS-init` (`systemd`/`openrc`/`runit`/`s6` adapter), `SigmaOS-init-systemd`, `SigmaOS-init-openrc`, `SigmaOS-init-runit`, `SigmaOS-debtap` (cycles/orphans/rdeps), and `SigmaOS-kernel-debian` (fixed `COMPONENT.toml` `trixie`/`linux-image-amd64` + cmdline validator); replaced dummy `2+2` tests in `SigmaOS-nixos-configuration` and `SigmaOS-declarative-operating-system-configuration`.
+- **Swappable Stack & Declarative Upgrades:** Replaced stubs with real working CLIs + AAA tests in `SigmaOS-init` (`systemd`/`openrc`/`runit`/`s6` adapter), `SigmaOS-init-systemd`, `SigmaOS-init-openrc`, `SigmaOS-init-runit`, `SigmaOS-debtap` (cycles/orphans/rdeps), `SigmaOS-kernel-debian` (`trixie`/`linux-image-amd64` + cmdline validator), `SigmaOS-firewall` (default-deny `nftables`/`ufw` policy + port validator), `SigmaOS-btrfs` (subvolume layout/fstab/snapshot validator), and `SigmaOS-checkmate` (path/`os-release` checker); replaced dummy `2+2` tests in `SigmaOS-nixos-configuration`, `SigmaOS-declarative-operating-system-configuration`, `SigmaOS-subiquity`, and `SigmaOS-system-tools`; added AAA tests to `SigmaOS-dbus`, `SigmaOS-betteroffice`, `SigmaOS-genoffice`, `SigmaOS-ilovepdf`, `SigmaOS-webapp-manager`, and `SigmaOS-craft`.
+- **Identity Normalization:** Removed external-project docstring phrasing from `SigmaOS-dpkg-divert`, `SigmaOS-dpkg-parsechangelog`, `SigmaOS-debsums`, `SigmaOS-linux-mint`, `SigmaOS-mint`, `SigmaOS-subiquity`, and `SigmaOS-dbus`.
 - **Skills Parity:** All 7 skills in `SigmaOS/skills/` are byte-identical to global agent skills.
 - **Branch Audit (1,676 checkouts):** `1,674` on single `main` branch; `2` intentionally preserved unmerged history branches (`SigmaOS-kernel` `local/unpublished-kernel-history`, `SigmaOS-pkgs` `refresh-pgp-keys`).
 - **Tag Audit (1,676 checkouts):** Only `SigmaOS-ISO` carries the rolling-release `sigmaos-rolling` tag.
