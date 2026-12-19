@@ -13,6 +13,7 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Package manager | apt + `sigmaos-base` overlay | apt + `trixie-sigmaos` overlay | pacman | ✅ documented difference |
 | Sources | trixie + trixie-updates + trixie-security (+sigmaos suites when `SIGMAOS_DEB_REPO_URL` set) | same via `sigmaos-debian-trixie.sources`/`sigmaos-overlay.sources` | Arch repos | ✅ |
 | Unattended security updates | `unattended-upgrades` + `needrestart`, auto-reboot off | same | `sigmaos-update` | ✅ |
+| SigmaOS tools | `sigmaos-doctor` + `sigmaos-welcome` + live-credentials service in image; `sigmaos-changelog` via `sigmaos-base` overlay once published | same | fleet components | 🔶 image parity done; changelog pending overlay publish |
 
 ## Desktop & session
 
