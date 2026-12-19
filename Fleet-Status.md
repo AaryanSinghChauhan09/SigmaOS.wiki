@@ -1,5 +1,18 @@
 # SigmaOS Fleet Status
 
+## Audit snapshot: 2026-12-20 (wiki deep-clean)
+
+Second wiki pass after the morning registry sync — focus on link integrity, navigation, and hidden sections:
+
+- **Generated pages**: 4,328 `Component-*.md` + `Components.md` regenerated from `COMPONENTS.toml`; `--check` clean on both `SigmaOS.wiki` and `sigmaos-wiki-staging`.
+- **Generator improvement** (`SigmaOS-meta/scripts/generate_component_wiki.py`): `--write` now prunes orphaned generated pages (marker-guarded so hand-written `Component-*` pages survive); `--check` reports them. Removed the phantom `SigmaOS-probe-delete-me` registry entry and page.
+- **Broken links repaired**: ~380 across both wikis — `../SigmaOS-x/README.md` → `/Home`, bare refs → `/Home` or `Component-*` pages, 6,658 root-relative links inside `Components/` fixed to sibling-relative, case-mismatched `Development-Guidelines` normalized, dead see-also bullets removed where no target exists.
+- **Case-collisions eliminated**: 11 stub/rich page pairs in the umbrella wiki (kept rich page, repointed links) and `COMPONENTS.md`/`SECURITY.md` collisions in staging (renamed to `Component-Inventory.md`, stub deleted).
+- **Hidden sections surfaced**: `Components/` API-notes section (3,331 pages) linked from Home + sidebar with honest stale-count note; staging `handbook/` added to sidebar.
+- **Navigation**: `_Sidebar.md` added to both wikis; `Plans-and-Design-Index.md` created indexing 324 previously-unreachable planning/design pages; `Debian-Edition-Parity-Checklist` linked from Home.
+- **Sub-wiki interconnect**: ~3,300 thin `SigmaOS-*/Home.md` stubs now link to their `Component-*` registry page (or flat guide when no registry page exists).
+- **Known remaining**: `docs/imported/` archive (~11.5k README snapshots, 182 MB) intentionally kept — scope note corrected; per-repo `.wiki.git` push verified impossible without first web-UI wiki edit (clone → "Repository not found"), still maintainer-gated.
+
 ## Audit snapshot: 2026-12-20 (Debian gap-closing)
 
 Progress against `SIGMAOS_DEBIAN_GAP_PLAN.md` (LMDE-style Debian trixie edition):
