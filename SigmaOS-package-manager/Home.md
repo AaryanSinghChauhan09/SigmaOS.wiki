@@ -1,5 +1,7 @@
 # SigmaOS package manager
 
+- Full component guide: [SigmaOS-Package-Manager](../SigmaOS-Package-Manager)
+
 The package manager provides an explicit APT/pacman backend interface, deterministic memory backend, transaction engine, and CLI. It is Alpha; the legacy query facade still uses pacman and rollback is best-effort. Host package mutations were not used in CI.
 
 - Connections: SigmaOS-apt-get, SigmaOS-dpkg, SigmaOS-pacman, and SigmaOS fleet registry.
