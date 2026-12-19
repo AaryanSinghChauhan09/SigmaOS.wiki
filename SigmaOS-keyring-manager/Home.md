@@ -1,6 +1,6 @@
 # SigmaOS-keyring-manager
 
-- Full component guide: [SigmaOS-keyring-manager](../SigmaOS-keyring-manager)
+- Full component guide: [SigmaOS-keyring-manager](../SigmaOS-Keyring-Manager)
 
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 

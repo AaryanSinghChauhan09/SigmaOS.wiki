@@ -33,6 +33,6 @@ The sample history has a configurable capacity. When full, the oldest sample is 
 - `test_lowest_stratum_chosen_when_no_preferred_aaa`
 
 ## See Also
-- [SigmaOS-network-manager](SigmaOS-network-manager)
+- [SigmaOS-network-manager](SigmaOS-Network-Manager)
 - [SigmaOS-dns-resolver](SigmaOS-dns-resolver)
 - [SigmaOS-audit-log](SigmaOS-audit-log)

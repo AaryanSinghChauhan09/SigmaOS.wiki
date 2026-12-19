@@ -23,4 +23,4 @@ Login session and multi-seat management for SigmaOS (`#![forbid(unsafe_code)]`).
 ## See Also
 - [SigmaOS-user-manager](SigmaOS-user-manager)
 - [SigmaOS-screensaver](SigmaOS-screensaver)
-- [SigmaOS-power-manager](SigmaOS-power-manager)
+- [SigmaOS-power-manager](SigmaOS-Power-Manager)

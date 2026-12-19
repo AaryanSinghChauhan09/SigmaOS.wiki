@@ -37,6 +37,6 @@ Power sleep inhibit lease manager for SigmaOS. Provides a `Block`/`Delay` inhibi
 
 ## See Also
 
-- [SigmaOS-power-manager](SigmaOS-power-manager) — power state coordination
+- [SigmaOS-power-manager](SigmaOS-Power-Manager) — power state coordination
 - [SigmaOS-service-supervisor](SigmaOS-service-supervisor) — service lifecycle
 - [SigmaOS-cgroup-manager](SigmaOS-cgroup-manager) — resource limit management

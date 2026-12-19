@@ -37,6 +37,6 @@ ttl = 60
 - `test_ttl_zero_allowed_aaa`
 
 ## See Also
-- [SigmaOS-network-manager](SigmaOS-network-manager)
+- [SigmaOS-network-manager](SigmaOS-Network-Manager)
 - [SigmaOS-time-sync](SigmaOS-time-sync)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)

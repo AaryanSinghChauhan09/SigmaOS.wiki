@@ -21,6 +21,6 @@ Desktop notification daemon for SigmaOS (`#![forbid(unsafe_code)]`), implementin
 - `test_timeout_zero_means_never_expire_aaa`
 
 ## See Also
-- [SigmaOS-notifications](SigmaOS-notifications)
+- [SigmaOS-notifications](SigmaOS-Notifications)
 - [SigmaOS-wayland-portal](SigmaOS-wayland-portal)
 - [SigmaOS-session-manager](SigmaOS-session-manager)
