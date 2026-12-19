@@ -46,4 +46,4 @@ make debian-audit
 - **Skills Parity:** All 7 skills in `SigmaOS/skills/` are byte-identical to global agent skills.
 - **Branch Audit (1,676 checkouts):** `1,674` on single `main` branch; `2` intentionally preserved unmerged history branches (`SigmaOS-kernel` `local/unpublished-kernel-history`, `SigmaOS-pkgs` `refresh-pgp-keys`).
 - **Tag Audit (1,676 checkouts):** Only `SigmaOS-ISO` carries the rolling-release `sigmaos-rolling` tag.
-- **License Note:** `SigmaOS-live-usb-builder/LICENSE` currently contains Apache-2.0 text while `Cargo.toml`/`COMPONENT.toml` declare `GPL-3.0-or-later` (pending maintainer confirmation).
+- **License Alignment:** Replaced Apache-2.0 text in `SigmaOS-live-usb-builder/LICENSE` with canonical GNU GPL v3 (`GPL-3.0-or-later`) to match `Cargo.toml` and `COMPONENT.toml` (2026-12-19, per maintainer approval).
