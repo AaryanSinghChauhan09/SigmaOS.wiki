@@ -91,4 +91,4 @@ waits for multi-user, and requires a **non-uniform screendump** —
 proving pixels render, not just that systemd reached a target.
 
 ## Contributing
-See [SigmaOS Development Guidelines](../Development-Guidelines)
+See [SigmaOS Development Guidelines](../development-guidelines)

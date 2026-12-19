@@ -63,4 +63,4 @@ cargo fmt --check
 ```
 
 ## Contributing
-See [SigmaOS Development Guidelines](../Development-Guidelines)
+See [SigmaOS Development Guidelines](../development-guidelines)
