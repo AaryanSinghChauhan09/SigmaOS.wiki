@@ -48,6 +48,7 @@ make verify
 - [Fleet Development Program](Fleet-Development-Program.md) — staged component, consolidation, parity, and Wiki work.
 - [Competitor Parity & Gap Matrix](Competitor-Parity-And-Gap-Matrix.md) — consolidated Linux/BSD/microkernel parity & quota-aware roadmap.
 - [Debian-Inspired Edition & Packaging Guide](Debian-Edition-And-Packaging-Guide.md) — `trixie` live/installer profile, `trixie-sigmaos` `.deb` overlay, toolchain crates, and `make debian-audit`.
+- [Coming from Debian](Coming-From-Debian.md) — migration/upgrade notes for Debian trixie users: install paths, point-release model, overlay differences, known gaps.
 - [Per-Repo Skills & Agent Governance](Per-Repo-Skills-And-Agent-Governance.md) — fleet-wide `.agents/skills/` maintenance skills & verification gates.
 
 ## Key repositories
