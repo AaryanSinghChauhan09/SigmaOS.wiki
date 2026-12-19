@@ -697,7 +697,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Package Building](package-building.md) - Package creation
 - [Dependency Management](dependency-management.md) - Dependency handling
 - [Cross-Compilation](cross-compilation.md) - Cross-platform builds
 - [Build Caching](build-caching.md) - Cache management

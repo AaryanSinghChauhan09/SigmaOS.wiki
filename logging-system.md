@@ -532,7 +532,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 - [Log Filtering](log-filtering.md) - Log filtering rules
 - [Log Formatting](log-formatting.md) - Log format customization
 - [Log Rotation](log-rotation.md) - Log management
-- [Performance Monitoring](performance-monitoring.md) - System monitoring
 
 ---
 

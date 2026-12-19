@@ -393,11 +393,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Authentication System](authentication-system.md) - Login and authentication
-- [Permission Management](permission-management.md) - File permissions
-- [Group Management](group-management.md) - Group administration
-- [Password Policies](password-policies.md) - Password requirements
-- [User Security](user-security.md) - Security measures
 
 ---
 

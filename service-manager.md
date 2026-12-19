@@ -389,8 +389,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Process Management](process-management.md) - Process control
-- [Dependency Resolution](dependency-resolution.md) - Dependency handling
 - [Resource Management](resource-management.md) - Resource limits
 - [Service Configuration](service-configuration.md) - Configuration options
 - [Event System](event-system.md) - Event handling

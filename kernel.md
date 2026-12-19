@@ -598,10 +598,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Process Management](process-management.md) - Process control
 - [Memory Management](memory-management.md) - Memory allocation
 - [File System](file-system.md) - File system operations
-- [Device Drivers](device-drivers.md) - Hardware drivers
 - [Kernel Modules](Components/kernel-modules.md) - Kernel extensibility
 
 ---
