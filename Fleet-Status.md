@@ -5,7 +5,8 @@
 - Registry: **4,327 declarations**, 4,327 unique component names (up from 4,316 on 2026-12-14).
 - Central wiki (`SigmaOS.wiki.git`): all 4,327 generated `Component-*.md` pages regenerated from `COMPONENTS.toml` and verified clean by `generate_component_wiki.py --check`; 2,829 pages refreshed, `Components.md` index rebuilt, and the orphaned `SigmaOS-probe-delete-me` page removed (registry entry no longer declared). Same regeneration applied to `sigmaos-wiki-staging`.
 - Per-repo agent skills: `.agents/skills/*-maintenance/SKILL.md` coverage is complete across the fleet; ~1,942 files had invalid YAML frontmatter (unquoted `description:` containing `: `) and were repaired fleet-wide — 0 parse failures in the final 1,971-file scan. Ten scaffold-only components that exist solely in the secondary `~/sigmaos` checkout (about, archive, disk, files, image-viewer, media-player, notify, pkg, power, text-editor) received maintenance skills.
-- Global skill library (`~/.config/devin/skills/`): 122 entries covering maintenance, development, release, security, and OS-integration concerns.
+- Global skill library (`~/.config/devin/skills/`): 123 entries covering maintenance, development, release, security, and OS-integration concerns; `sigmaos-secrets-audit` added for credential-leak prevention.
+- Secrets posture: fleet-wide pattern scan (private keys, cloud tokens, credentialed URLs) across sigmaos-work found only test fixtures and `${GITHUB_TOKEN}` env interpolation — no real leaks; per-repo skills' `security_auth` domain rules extended (debug-off default, scoped DB/cloud credentials, fail-closed credential inputs). `AGENTS.md` skill-pointer coverage is 1,949/1,949.
 
 ## Audit snapshot: 2026-12-14 (fleet sync)
 
