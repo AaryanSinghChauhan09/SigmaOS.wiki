@@ -9,3 +9,5 @@ Implement the Secondary Memory Lifecycle Subsystem with robust lifecycle transit
 ## Consequences
 - Guaranteed deterministic storage lifecycles.
 - Complete auditability and leak-free resource accounting.
+
+*Status: specification stub — topic noted for future documentation; no detailed spec has been written yet.*

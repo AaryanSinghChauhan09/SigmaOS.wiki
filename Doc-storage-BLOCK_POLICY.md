@@ -7,3 +7,5 @@
 - Exactly-Once Request Completion
 - Lost-Completion Prevention
 - Double-Completion Prevention
+
+*Status: specification stub — topic noted for future documentation; no detailed spec has been written yet.*

@@ -7,3 +7,5 @@
 - Lost-Writeback Prevention
 - Double-Eviction Prevention
 - Observable OOM and Watermark Metrics
+
+*Status: specification stub — topic noted for future documentation; no detailed spec has been written yet.*
