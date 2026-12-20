@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Mirror reflector service for SigmaOS with latency-based mirror ranking
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-reflector
 

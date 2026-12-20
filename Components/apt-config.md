@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump. + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-config
 

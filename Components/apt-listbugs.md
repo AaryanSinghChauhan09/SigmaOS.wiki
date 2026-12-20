@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listbugs
 

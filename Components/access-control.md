@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-This repository is currently a minimal no_std component scaffold. Its library exposes a Component value with the fixed name SigmaOS-access-control.
+Provides access control functionality for resources, including permissions, roles, policies, and access control lists (ACLs).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-access-control
 

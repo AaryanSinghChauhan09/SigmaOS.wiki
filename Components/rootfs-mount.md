@@ -4,7 +4,7 @@
 **Category:** Boot  
 **Language:** rust
 
-rootfs mount component
+fstab(5) parsing and mount-order planning
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-mount
 

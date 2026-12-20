@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Audio device tuner (EQ, profiles)
+audio tuner component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner
 

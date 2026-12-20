@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-Post-install setup (omamac-style)
+Post-install setup (mac-style)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-setup
 

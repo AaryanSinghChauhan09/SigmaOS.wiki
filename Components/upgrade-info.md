@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-Release upgrade compatibility metadata
+upgrade info component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info
 

@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** rust
 
-Dependency resolution component for SigmaOS inspired by Pacman
+Dependency resolution component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-resolver
 

@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-gluon platform GUI toolkit component
+SigmaOS Gluon — framework for building JS desktop apps
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gluon
 

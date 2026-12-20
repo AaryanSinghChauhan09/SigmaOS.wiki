@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+pamac-aur component: real implementation with passing tests.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pamac-aur
 

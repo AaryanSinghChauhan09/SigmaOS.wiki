@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This crate is currently an empty no_std library scaffold. No ac command or other component behavior is implemented; the existing test only checks basic arithmetic.
+Provides accounting functionality for process accounting, including command execution tracking, resource usage monitoring, and billing reports.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ac
 

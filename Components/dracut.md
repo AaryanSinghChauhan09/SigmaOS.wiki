@@ -4,7 +4,7 @@
 **Category:** Boot  
 **Language:** rust
 
-dracut component
+dracut-style initramfs assembly from module directories plus backend dispatch
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dracut
 

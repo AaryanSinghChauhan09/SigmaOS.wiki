@@ -4,7 +4,7 @@
 **Category:** Browser  
 **Language:** 
 
-Arc browser compatibility layer for SigmaOS
+Browser argv[0] compat layer — family detection, arg translation, UA strings
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser
 

@@ -4,7 +4,7 @@
 **Category:** Runtime  
 **Language:** 
 
-Godot Rust runtime compatibility layer for SigmaOS
+Godot .tscn scene model — node tree, ext/sub-resources, signal connections
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-godot-rust
 

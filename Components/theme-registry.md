@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Theme registry & index
+theme registry component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry
 

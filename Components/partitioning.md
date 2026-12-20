@@ -4,7 +4,7 @@
 **Category:** Filesystems  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-partitioning
 

@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Runtime agent and live coding environment for SigmaOS
+Herdr runtime for SigmaOS live coding agents
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime
 

@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Offline-first web office suite (Docs, Sheets, Slides, Kanban, CRM, Invoices, Notes) with embedded Rust HTTP server, PWA bundler, and snapshot recovery.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office-web
 

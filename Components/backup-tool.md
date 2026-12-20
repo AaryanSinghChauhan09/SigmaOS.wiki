@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-Backup / restore with manifest & verification
+Backup helper — restic/borg wrapper.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool
 

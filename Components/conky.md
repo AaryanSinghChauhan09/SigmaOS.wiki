@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** c
 
-Conky system monitor for SigmaOS inspired by Arch Linux
+Conky system monitor for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-conky
 

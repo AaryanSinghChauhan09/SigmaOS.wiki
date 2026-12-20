@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+> Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-service
 

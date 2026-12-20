@@ -4,7 +4,7 @@
 **Category:** Terminal  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Ly TTY display-manager config (ly.cfg) parser.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ly
 

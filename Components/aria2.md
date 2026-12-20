@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aria2
 

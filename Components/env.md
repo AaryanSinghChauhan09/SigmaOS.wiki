@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+env(1)-compatible environment runner
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-env
 

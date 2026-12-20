@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-System info component for SigmaOS
+System information display — OS/kernel/CPU/RAM/disk/session/GPU/theme (fastfetch-style).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-info
 

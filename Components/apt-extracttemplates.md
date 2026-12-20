@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates
 

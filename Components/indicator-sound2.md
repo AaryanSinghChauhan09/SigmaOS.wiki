@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Sound indicator alt
+Sound indicator alternate component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2
 

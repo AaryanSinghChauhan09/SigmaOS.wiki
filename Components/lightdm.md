@@ -4,7 +4,7 @@
 **Category:** Display Manager  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+LightDM control — status/config/sessions/greeter/restart.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm
 

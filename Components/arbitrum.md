@@ -4,7 +4,7 @@
 **Category:** Science  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Arbitrum L2 blockchain model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arbitrum
 

@@ -4,7 +4,7 @@
 **Category:** Science  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+ai governance component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ai-governance
 

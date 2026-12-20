@@ -4,7 +4,7 @@
 **Category:** Filesystems  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SSH filesystem mount helper — mount/umount/list.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs
 

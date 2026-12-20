@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-GTK integration scaffold; planned build patches and theming glue
+GTK native toolkit integration for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK
 

@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+aptitude-style package marking CLI with persistent mark database
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude
 

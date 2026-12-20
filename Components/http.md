@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+HTTP server helper — serve/status/stop/LAN url.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-http
 

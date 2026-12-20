@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptability.
+Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-adaptability
 

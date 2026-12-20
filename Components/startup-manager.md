@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-Startup manager component for SigmaOS
+Startup manager — boot/startup application inventory plus dispatch
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-startup-manager
 

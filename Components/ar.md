@@ -4,7 +4,7 @@
 **Category:** Compilers  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Manages recording profiles (source, format, sample rate, channels, bit depth, duration limit) and recording sessions (start/stop, level metering, file output). Capture itself is delegated to a `CaptureBackend` — the real CLI wires pipewire/pulseaudio tools; tests use a deterministic fake. Level metering is computed from PCM samples so VU-meter logic is genuinely testable.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ar
 

@@ -4,7 +4,7 @@
 **Category:** Init System  
 **Language:** 
 
-GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies
+GNU Shepherd service model — status parsing, dependency graph
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-shepherd
 

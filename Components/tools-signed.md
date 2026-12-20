@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Tools signed - Cryptographic PDF signing utility (omacom/signed parity)
+SigmaOS Tools signed - Cryptographic PDF signing utility (omacom/signed parity) (upstream: omacom/signed)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-signed
 

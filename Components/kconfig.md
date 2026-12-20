@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kconfig component
+Kconfig language and .config file model (kernel-style)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kconfig
 

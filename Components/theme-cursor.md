@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Cursor theme pack & switcher
+theme cursor component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-cursor
 

@@ -4,7 +4,7 @@
 **Category:** Distribution  
 **Language:** 
 
-Mint distribution compatibility layer for SigmaOS
+Linux Mint update-manager model — apt sources, upgrade candidates, actions
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint
 

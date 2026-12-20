@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Firewall manager — nftables/iptables ruleset view + gated mutations.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iptables
 

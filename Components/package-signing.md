@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** unknown
 
-Package signing infrastructure: Ed25519 signatures, GPG keys, repo metadata signing
+Package signature generation and verification with key management
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing
 

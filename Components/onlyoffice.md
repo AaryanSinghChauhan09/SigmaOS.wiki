@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-onlyoffice component
+SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice
 

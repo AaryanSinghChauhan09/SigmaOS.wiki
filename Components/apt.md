@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Universal APT wrapper for SigmaOS. Reads system.toml [package_manager] and delegates to the system's apt-get while recording the installation in the SigmaOS solver DB. Supports apt-get install, remove, and search actions.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt
 

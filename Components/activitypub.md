@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activitypub.
+Provides ActivityPub protocol implementation for federated social networking, including actors, activities, objects, and federation with other servers.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-activitypub
 

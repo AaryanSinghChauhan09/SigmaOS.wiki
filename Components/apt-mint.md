@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-APT integration for Linux Mint repos in SigmaOS
+APT integration for Linux Mint repos in SigmaOS + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint
 

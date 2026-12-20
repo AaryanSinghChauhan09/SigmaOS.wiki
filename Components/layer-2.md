@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Layer 2 component for SigmaOS
+SigmaOS sigmaos-layer-2 component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2
 

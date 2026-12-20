@@ -4,7 +4,7 @@
 **Category:** User Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+> Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check-engine
 

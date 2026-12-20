@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-GRUB themes component for SigmaOS inspired by Arch Linux themes
+GRUB themes component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-themes
 

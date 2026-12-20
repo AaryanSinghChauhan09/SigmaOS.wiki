@@ -4,7 +4,7 @@
 **Category:** Boot  
 **Language:** rust
 
-initramfs tools component
+mkinitramfs-style initramfs builder — conf.d parsing, hooks, image naming
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools
 

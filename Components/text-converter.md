@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Text converter component for SigmaOS
+Text converter — charset registry, UTF-16/32 codecs, markup convert
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter
 

@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-Mint-inspired update policy and backend-reported update lifecycle; no repository or package operations
+mintupdate component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate
 

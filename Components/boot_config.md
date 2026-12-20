@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-A Rust model for boot-menu settings, kernel parameters, and boot entries. It formats command-line parameters and generates GRUB-style configuration text in memory.
+boot_config component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config
 

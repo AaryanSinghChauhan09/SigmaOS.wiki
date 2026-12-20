@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Service unit manager (start/enable/mask/status)
+systemd unit manager: units, targets, dependencies
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd
 

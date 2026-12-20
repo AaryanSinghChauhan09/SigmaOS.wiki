@@ -4,7 +4,7 @@
 **Category:** System  
 **Language:** 
 
-Flatpak Manager flatpak manager compatibility layer for SigmaOS
+Flatpak package-management model — apps, runtimes, repos plus backend dispatch
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-manager2
 

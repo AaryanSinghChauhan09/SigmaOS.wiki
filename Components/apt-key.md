@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired). + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-key
 

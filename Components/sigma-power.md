@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** makefile
 
-SigmaOS sigma-power - modular Rust crate for the SigmaOS system
+Power profile manager — powerprofilesctl, battery/AC.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power
 

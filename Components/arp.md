@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Neighbor table inspector — ip neigh with filters.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arp
 

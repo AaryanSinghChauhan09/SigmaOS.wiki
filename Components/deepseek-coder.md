@@ -4,7 +4,7 @@
 **Category:** AI Framework  
 **Language:** 
 
-DeepSeek Coder AI model compatibility layer for SigmaOS
+DeepSeek Coder AI integration for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder
 

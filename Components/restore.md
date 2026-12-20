@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Restore component for SigmaOS
+restore component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-restore
 

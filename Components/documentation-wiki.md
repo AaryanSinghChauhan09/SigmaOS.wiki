@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** markdown
 
-Documentation wiki component for SigmaOS inspired by Arch Wiki
+Documentation wiki component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-documentation-wiki
 

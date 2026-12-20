@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** unknown
 
-Terminal themes component for SigmaOS
+Terminal theme parser/editor — sectioned & flat formats, get/set/list/info CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes
 

@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-System configuration component for SigmaOS inspired by Arch configs
+System configuration component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-configs
 

@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Lock screen & idle screensaver
+screen saver component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-screen-saver
 

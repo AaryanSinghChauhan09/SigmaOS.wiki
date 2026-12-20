@@ -4,7 +4,7 @@
 **Category:** Remote Access  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Remmina connection manager — list/connect/new profiles.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-remmina
 

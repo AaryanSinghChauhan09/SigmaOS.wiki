@@ -4,7 +4,7 @@
 **Category:** Web Services  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Simple API gateway with route-based request routing and middleware
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway
 

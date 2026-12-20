@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-Cinnamon control center component for SigmaOS
+Part of SigmaOS multi-repository architecture
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center
 

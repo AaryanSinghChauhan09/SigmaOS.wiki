@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-EFI manager component for SigmaOS inspired by Arch Linux EFI setup
+EFI boot entry manager via efibootmgr.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager
 

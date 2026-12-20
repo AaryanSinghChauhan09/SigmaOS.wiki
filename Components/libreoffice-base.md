@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS LibreOffice Base - Database frontend and SQL table designer
+In-memory relational database with schema, rows, queries, and CSV export
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base
 

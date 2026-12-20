@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-GRUB bootloader component for SigmaOS inspired by Arch Linux GRUB config
+GRUB bootloader component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub
 

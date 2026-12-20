@@ -4,7 +4,7 @@
 **Category:** Desktop  
 **Language:** rust
 
-SigmaOS Theming, Elementary/Omarchy Design Tokens & Color Palettes
+SigmaOS Theming, Elementary/SigmaOS Design Tokens & Color Palettes
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme
 

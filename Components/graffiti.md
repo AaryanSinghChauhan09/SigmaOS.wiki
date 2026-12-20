@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-graffiti platform GUI toolkit component
+Graffiti Nim GUI toolkit model — nimble manifests, widget tree, event registry
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti
 

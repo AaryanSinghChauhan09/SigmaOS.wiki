@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Sync themes across machines
+theme sync component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync
 

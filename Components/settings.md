@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** rust
 
-System settings UI for SigmaOS with panels for display, sound, network, privacy, and accessibility
+System settings UI for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-settings
 

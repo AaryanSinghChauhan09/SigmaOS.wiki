@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-GRUB configurator for SigmaOS
+GRUB bootloader manager — entries, default, cmdline params.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator
 

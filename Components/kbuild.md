@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kbuild component
+Kbuild Makefile parser — obj-y/m fragments, subdir traversal, flags
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild
 

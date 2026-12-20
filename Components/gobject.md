@@ -4,7 +4,7 @@
 **Category:** Library  
 **Language:** 
 
-GObject library compatibility layer for SigmaOS
+GObject-style type system — GType hierarchy, signals, ParamSpec validation
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gobject
 

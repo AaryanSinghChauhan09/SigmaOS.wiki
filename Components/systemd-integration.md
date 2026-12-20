@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Systemd integration component for SigmaOS inspired by Arch Linux systemd setup
+systemd integration component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-integration
 

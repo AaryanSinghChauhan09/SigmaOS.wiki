@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** c
 
-Encryption tool for SigmaOS inspired by Linux Mint
+Encryption tool for SigmaOS SigmaOS-native component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool
 

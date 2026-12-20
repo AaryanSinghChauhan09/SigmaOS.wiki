@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-Validated package catalog, deterministic dependency planning, and installed-package metadata inventory; does not install packages or verify artifact bytes
+packages component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-packages
 

@@ -4,7 +4,7 @@
 **Category:** Virtualization  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Docker-compatible container platform with image, container, build, compose, and volume management
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-docker
 

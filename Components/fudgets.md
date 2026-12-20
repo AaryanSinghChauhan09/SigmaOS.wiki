@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-fudgets platform GUI toolkit component
+Fudgets Haskell GUI toolkit model — .cabal manifests, widget tree, layout specs
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets
 

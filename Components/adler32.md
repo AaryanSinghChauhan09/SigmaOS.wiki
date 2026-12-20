@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adler32.
+Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-adler32
 

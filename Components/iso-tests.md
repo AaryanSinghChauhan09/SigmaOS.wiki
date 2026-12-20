@@ -4,7 +4,7 @@
 **Category:** Testing  
 **Language:** unknown
 
-ISO smoke tests: boot, install, desktop, app, and recovery test automation
+ISO image validation and boot testing framework with integrity checks
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iso-tests
 

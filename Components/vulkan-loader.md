@@ -4,7 +4,7 @@
 **Category:** System Libraries  
 **Language:** rust
 
-Vulkan loader: ICD and layer dispatch
+Vulkan loader model — ICD/layer JSON manifests, minimal JSON parser
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader
 

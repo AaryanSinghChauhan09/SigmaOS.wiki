@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Message queue: publish/consume/ack, queues, states
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq
 

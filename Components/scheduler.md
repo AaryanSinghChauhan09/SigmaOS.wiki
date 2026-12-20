@@ -4,7 +4,7 @@
 **Category:** Scheduler  
 **Language:** rust
 
-CPU scheduling implementation for SigmaOS inspired by Linux kernel CFS and EEVDF
+CPU scheduling implementation for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-scheduler
 

@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired). + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-ftparchive
 

@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-avfoundation component
+AVFoundation-style media model — assets, tracks, time ranges, capture devices
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-avfoundation
 

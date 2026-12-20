@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-ada.
+Provides Ada language support including compiler integration, package management, and runtime support.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ada
 

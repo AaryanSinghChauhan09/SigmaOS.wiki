@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-Kernel APIs component for SigmaOS
+kernel apis component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-apis
 

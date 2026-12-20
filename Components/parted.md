@@ -4,7 +4,7 @@
 **Category:** Storage  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Partition manager: disks, tables, partitions, flags
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-parted
 

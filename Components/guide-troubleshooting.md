@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** shell
 
-Troubleshooting guide
+guide troubleshooting component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-guide-troubleshooting
 

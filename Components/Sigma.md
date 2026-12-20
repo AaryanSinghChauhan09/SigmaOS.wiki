@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-Sigma baseline system substrate bridging Linux Mint and Omarchy Linux
+Sovereign baseline substrate for the SigmaOS ecosystem
 
 Repository: https://github.com/AaryanSinghChauhan09/Sigma
 

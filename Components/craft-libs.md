@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs
 

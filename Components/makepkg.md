@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+[[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg
 

@@ -4,7 +4,7 @@
 **Category:** Remote Access  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins
 

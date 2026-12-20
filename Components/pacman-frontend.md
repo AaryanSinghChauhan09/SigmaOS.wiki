@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** c++
 
-Pacman frontend for SigmaOS
+pacman frontend component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend
 

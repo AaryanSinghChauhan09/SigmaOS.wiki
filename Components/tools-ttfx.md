@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity)
+SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity) (upstream: omacom/ttfx)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx
 

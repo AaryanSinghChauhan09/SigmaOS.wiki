@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Systemd presets for SigmaOS
+systemd presets component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets
 

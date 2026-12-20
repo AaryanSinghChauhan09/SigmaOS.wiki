@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS GenOffice — PDF viewer and editor component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-pdf
 

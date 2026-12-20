@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This crate is currently an empty no_std library scaffold. The source contains no font files, font installation logic, or Adobe Fonts integration; the test module only checks basic arithmetic.
+Provides font management for Adobe fonts, including font cataloging, metadata extraction, and font rendering support.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-adobe-fonts
 

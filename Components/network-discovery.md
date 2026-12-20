@@ -4,7 +4,7 @@
 **Category:** Network  
 **Language:** shell
 
-Discover hosts & services on the LAN
+Network discovery — mDNS browse/resolve, ARP-scan, SSDP.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery
 

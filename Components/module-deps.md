@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-module deps component
+Kernel module dependency files — modules.dep/alias parsing, load ordering
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps
 

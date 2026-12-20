@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Virtualization component for SigmaOS
+VM management — virsh/qemu-img.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization
 

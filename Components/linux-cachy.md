@@ -4,7 +4,7 @@
 **Category:** Linux  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy
 

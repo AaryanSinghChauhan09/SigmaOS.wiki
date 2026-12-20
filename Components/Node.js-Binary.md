@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** shell
 
-Node.js binary distribution manager
+Node.js binary distribution manager — version resolution (.nvmrc/.node-version/engines), official dist URLs, local store, SHA-256 verification
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-Node.js-Binary
 

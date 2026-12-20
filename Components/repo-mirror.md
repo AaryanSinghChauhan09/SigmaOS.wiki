@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-Repository mirror component for SigmaOS inspired by Arch Linux mirrors
+Repository mirror component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror
 

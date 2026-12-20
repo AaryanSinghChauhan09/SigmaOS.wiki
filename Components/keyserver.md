@@ -4,7 +4,7 @@
 **Category:** Security  
 **Language:** shell
 
-GPG keyserver component for SigmaOS inspired by Arch Linux keyring
+GPG keyserver component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keyserver
 

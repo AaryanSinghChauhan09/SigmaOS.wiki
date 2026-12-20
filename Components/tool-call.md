@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Tool call component for SigmaOS
+Pluggable tool registry — Tool trait, dispatch, builtins (echo/env/time/uuid), call accounting
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call
 

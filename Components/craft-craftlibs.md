@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Craft shared media and geometry libraries for SigmaOS — asset library, sRGB/HSL color math, 2D geometry (real implementation, suite constituent of SigmaOS-craft-core)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-craftlibs
 

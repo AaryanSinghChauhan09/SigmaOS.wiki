@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Layer 7 component for SigmaOS
+SigmaOS sigmaos-layer-7 component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7
 

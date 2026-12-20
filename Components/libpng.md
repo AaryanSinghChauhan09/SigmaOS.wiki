@@ -4,7 +4,7 @@
 **Category:** System Libraries  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Models PNG images, chunks, color types, compression, filtering, and metadata handling.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libpng
 

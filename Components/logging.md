@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-SigmaOS structured logging and observability framework
+SigmaOS logging: RFC3164 syslog parser, kernel dmesg ring buffer, in-memory log manager
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-logging
 

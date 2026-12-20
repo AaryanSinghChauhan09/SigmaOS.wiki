@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Console utilities component for SigmaOS inspired by Arch Linux tools
+Console utilities component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-console-utilities
 

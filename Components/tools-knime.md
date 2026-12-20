@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-tools knime component
+KNIME-style workflow pipeline engine with normalization and filter nodes
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-knime
 

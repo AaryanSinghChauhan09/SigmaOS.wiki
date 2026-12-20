@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel version component
+kernel version component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version
 

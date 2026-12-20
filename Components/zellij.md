@@ -4,7 +4,7 @@
 **Category:** Terminal  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Zellij session manager — ls/new/attach/kill/action.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zellij
 

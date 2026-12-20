@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** rust
 
-Installer, ISO builder, updater, rollback, packaging, and CI tooling
+tools component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools
 

@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Layer 5 component for SigmaOS
+SigmaOS sigmaos-layer-5 component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5
 

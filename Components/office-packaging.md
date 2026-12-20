@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+office packaging component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging
 

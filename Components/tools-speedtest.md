@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity)
+SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity) (upstream: omacom/omarchy-speedtest)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest
 

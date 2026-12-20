@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** 
 
-Timer timer compatibility layer for SigmaOS
+Systemd timer manager — list/status/create/run/enable user timers.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-timer2
 

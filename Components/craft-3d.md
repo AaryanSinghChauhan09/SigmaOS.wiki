@@ -4,7 +4,7 @@
 **Category:** Graphics  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Craft 3D modeling and scene studio for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-3d
 

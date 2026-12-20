@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-rwlocks component
+Writer-preferring reader/writer lock over std::sync::RwLock; stress/try CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks
 

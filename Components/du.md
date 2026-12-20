@@ -4,7 +4,7 @@
 **Category:** System Utilities  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+du(1)-compatible disk usage reporter
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-du
 

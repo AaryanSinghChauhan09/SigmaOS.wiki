@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-Networking stack implementation for SigmaOS inspired by Linux kernel networking
+Networking stack implementation for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-netstack
 

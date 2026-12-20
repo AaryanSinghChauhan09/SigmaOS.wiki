@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https
 

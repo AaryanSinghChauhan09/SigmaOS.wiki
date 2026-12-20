@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Mobile component for SigmaOS
+Mobile device detection — sysfs USB inventory merged by vid:pid
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mobile
 

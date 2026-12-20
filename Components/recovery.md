@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Provides a minimal recovery mode for a broken SigmaOS install: - recovery profiles (console, networking, graphical-fallback) - a guided checklist of diagnostic/repair steps with pass/fail state - snapshot & restore of user/system config files (dotfiles, fstab, network configs) to/from a recovery partition - boot-entry inspection (via injectable backend)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-recovery
 

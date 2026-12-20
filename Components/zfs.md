@@ -4,7 +4,7 @@
 **Category:** Filesystems  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zfs
 

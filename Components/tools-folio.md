@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Tools folio - Fast native file manager (omacom/folio parity)
+SigmaOS Tools folio - Fast native file manager (omacom/folio parity) (upstream: omacom/folio)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio
 

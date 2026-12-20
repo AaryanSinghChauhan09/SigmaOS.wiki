@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-BSPWM window manager for SigmaOS inspired by Arch Linux
+BSPWM window manager for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bspwm
 

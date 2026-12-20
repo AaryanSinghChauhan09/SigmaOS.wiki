@@ -4,7 +4,7 @@
 **Category:** Multimedia  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+FFmpeg media processing integration for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg
 

@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel object component
+Kernel object model — ELF symbol tables, modinfo, modalias matching
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-object
 

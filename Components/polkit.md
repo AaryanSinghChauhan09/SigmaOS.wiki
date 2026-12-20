@@ -4,7 +4,7 @@
 **Category:** User Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Polkit action and defaults authorization model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-polkit
 

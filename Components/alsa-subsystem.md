@@ -4,7 +4,7 @@
 **Category:** Device Drivers  
 **Language:** rust
 
-ALSA sound subsystem: PCM and control devices
+ALSA kernel-interface access layer (aplay/amixer-style control) plus backend dispatch
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-alsa-subsystem
 

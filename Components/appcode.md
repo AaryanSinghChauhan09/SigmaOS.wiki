@@ -4,7 +4,7 @@
 **Category:** Text Editors  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+JetBrains AppCode IDE model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-appcode
 

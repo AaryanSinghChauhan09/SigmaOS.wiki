@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-GitHub repository has no published branch; component scope remains unclassified.
+SigmaOS sigma-system - modular Rust crate for the SigmaOS system
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-system
 

@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-tkx platform GUI toolkit component
+Tk widget tree, geometry managers, Tcl command/substitution parser
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tkx
 

@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-accelerate.
+Hardware acceleration framework with GPU/CPU/NPU detection, compute capability, and memory management
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-accelerate
 

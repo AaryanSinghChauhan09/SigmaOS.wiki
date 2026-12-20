@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-Build the SigmaOS live ISO from a manifest
+Build the SigmaOS live ISOs (Arch archiso + Debian trixie live-build) from manifests
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ISO
 

@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Sway compositor for SigmaOS inspired by Arch Linux
+Sway compositor for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sway
 

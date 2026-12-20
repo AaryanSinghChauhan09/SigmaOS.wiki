@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS GenOffice — HTML authoring component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html
 

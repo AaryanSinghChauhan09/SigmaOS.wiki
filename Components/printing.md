@@ -4,7 +4,7 @@
 **Category:** Drivers & Hardware  
 **Language:** rust
 
-Printing system and printer management for the SigmaOS project.
+CUPS printer management — status/jobs/add/cancel.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-printing
 

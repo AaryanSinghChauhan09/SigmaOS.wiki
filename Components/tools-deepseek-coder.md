@@ -4,7 +4,7 @@
 **Category:** Text Editors  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+> DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder
 

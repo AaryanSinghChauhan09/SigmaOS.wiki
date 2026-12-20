@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Layer 8 component for SigmaOS
+SigmaOS sigmaos-layer-8 component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8
 

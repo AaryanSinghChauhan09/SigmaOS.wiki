@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/To/CSeq/Call-ID/Contact/Max-Forwards headers, Content-Length body split, and compact-header forms. Std-only.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-voip
 

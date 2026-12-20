@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-Cryptographic primitives and libraries for the SigmaOS project.
+Disk encryption — LUKS status/info/open/close.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-crypto
 

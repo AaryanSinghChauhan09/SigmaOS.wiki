@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-graffi platform GUI toolkit component
+R/GTK GUI model — R expression parser, GTK ctor/pack/signal/setter handling
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graffi
 

@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel threads component
+kernel threads component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads
 

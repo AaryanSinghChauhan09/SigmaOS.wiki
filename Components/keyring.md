@@ -4,7 +4,7 @@
 **Category:** User Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS component. GPL-3.0-or-later. cargo build && cargo test
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keyring
 

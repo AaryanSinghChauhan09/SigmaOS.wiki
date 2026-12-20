@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Hardware component for SigmaOS
+Hardware inventory — summary, USB/PCI, battery.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hardware
 

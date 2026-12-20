@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Display manager & login greeter launcher
+display manager component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager
 

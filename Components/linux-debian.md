@@ -4,7 +4,7 @@
 **Category:** Linux  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Real Debian packaging, control-file and dpkg compatibility core.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-debian
 

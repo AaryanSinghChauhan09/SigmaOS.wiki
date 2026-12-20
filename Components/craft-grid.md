@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Craft layout and grid publishing system for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-grid
 

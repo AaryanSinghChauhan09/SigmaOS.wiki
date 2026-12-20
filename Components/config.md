@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** unknown
 
-Versioned configuration schemas, profiles, defaults, themes, and migrations
+Config inspector — locate/show/edit/diff SigmaOS configs.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-config
 

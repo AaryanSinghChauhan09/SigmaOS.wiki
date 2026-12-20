@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Array component for SigmaOS
+Growable SigmaArray container with capacity instrumentation; interactive CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-array
 

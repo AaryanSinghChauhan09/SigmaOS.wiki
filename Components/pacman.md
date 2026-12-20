@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-Pacman compatible package tooling with makepkg source checksums and Arch PKGBUILD name/version/release validation
+Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman
 

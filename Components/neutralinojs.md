@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-neutralinojs platform GUI toolkit component
+SigmaOS Neutralino.js — lightweight web-based desktop apps
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-neutralinojs
 

@@ -4,7 +4,7 @@
 **Category:** Drivers & Hardware  
 **Language:** rust
 
-Validated device-driver registration, exact PCI matching, and in-memory lifecycle state
+GPU driver detection and installation helper.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-driver-manager
 

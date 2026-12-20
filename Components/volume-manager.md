@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-Volume manager component for SigmaOS
+LVM model — PV/VG/LV metadata, allocation, thin pools
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager
 

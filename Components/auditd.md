@@ -4,7 +4,7 @@
 **Category:** Security  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Audit framework helper — auditctl/ausearch.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-auditd
 

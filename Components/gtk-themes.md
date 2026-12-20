@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-GTK themes component for SigmaOS inspired by Linux Mint
+GTK themes component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-themes
 

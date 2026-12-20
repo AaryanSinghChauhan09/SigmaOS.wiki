@@ -4,7 +4,7 @@
 **Category:** AI Framework  
 **Language:** 
 
-Hermes Agent AI agent compatibility layer for SigmaOS
+Hermes AI agent integration for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent
 

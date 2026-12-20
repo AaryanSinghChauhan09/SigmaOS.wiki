@@ -4,7 +4,7 @@
 **Category:** Networking  
 **Language:** unknown
 
-GitHub repository has no published branch; component scope remains unclassified.
+SigmaOS Wi-Fi supplicant integration — WPA/WPA2/WPA3 client management (Networking)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wpa-supplicant
 

@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-Virtual filesystem layer, journaling & zero-copy paths
+Filesystem metadata journal — append-only WAL, CRC-32 records, commit/abort transactions, crash-recovery replay; complements SigmaOS-vfs
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem
 

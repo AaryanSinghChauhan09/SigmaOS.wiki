@@ -4,7 +4,7 @@
 **Category:** Multimedia  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Apple Music downloader model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apple-music-dl
 

@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel panic handler
+kernel panic handler component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler
 

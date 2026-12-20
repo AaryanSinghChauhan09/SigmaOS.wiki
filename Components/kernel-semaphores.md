@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel semaphores component
+kernel semaphores component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores
 

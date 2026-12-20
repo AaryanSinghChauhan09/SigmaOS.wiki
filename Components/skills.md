@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Skills component for SigmaOS
+Universal Agent Skill Registry and Execution Engine for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-skills
 

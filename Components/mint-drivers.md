@@ -4,7 +4,7 @@
 **Category:** Drivers & Hardware  
 **Language:** shell
 
-Driver manager component for SigmaOS inspired by Linux Mint drivers
+Driver registry — PCI/USB/modalias matching, install planning
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers
 

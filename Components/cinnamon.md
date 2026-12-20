@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-Cinnamon desktop component for SigmaOS inspired by Linux Mint
+Cinnamon desktop component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon
 

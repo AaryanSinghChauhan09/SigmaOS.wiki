@@ -4,7 +4,7 @@
 **Category:** System Utilities  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+base64(1)-compatible RFC 4648 base64 encoder/decoder
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-base64
 

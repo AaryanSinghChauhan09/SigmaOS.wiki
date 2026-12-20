@@ -4,7 +4,7 @@
 **Category:** Desktop  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Panel layout and position config model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-panels
 

@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS LibreOffice Draw - Vector drawing and spatial geometry engine
+Vector drawing document engine with layers, styles, and SVG export
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-draw
 

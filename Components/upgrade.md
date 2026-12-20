@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-Major-release upgrade assistant
+upgrade component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade
 

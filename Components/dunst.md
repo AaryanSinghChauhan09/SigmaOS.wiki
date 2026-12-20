@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** c
 
-Dunst notification daemon for SigmaOS
+Notification daemon control — dunstctl count/list/dismiss/pause.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dunst
 

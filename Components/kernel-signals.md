@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel signals component
+kernel signals component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals
 

@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS LibreOffice Math - Formula editor and symbolic equation evaluator
+Formula and equation editor with expression parser and evaluator
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-math
 

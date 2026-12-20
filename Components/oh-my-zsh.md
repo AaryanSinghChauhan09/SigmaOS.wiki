@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** shell
 
-Oh My Zsh component for SigmaOS
+Oh My Zsh model — .zshrc settings, plugins/themes, prompt escape tokenizer
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-oh-my-zsh
 

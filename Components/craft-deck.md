@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Craft presentation deck builder for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-deck
 

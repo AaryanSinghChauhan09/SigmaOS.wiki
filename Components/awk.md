@@ -4,7 +4,7 @@
 **Category:** System Utilities  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-awk
 

@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-mutexes component
+Mutex primitives — SigmaMutex with try_lock/lock_timeout + named MutexRegistry; stress/timeout/try CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mutexes
 

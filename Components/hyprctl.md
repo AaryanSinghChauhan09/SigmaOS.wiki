@@ -4,7 +4,7 @@
 **Category:** Display Server  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Hyprland IPC socket client (hyprctl command model).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hyprctl
 

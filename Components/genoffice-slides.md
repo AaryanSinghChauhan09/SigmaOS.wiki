@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS GenOffice — Presentation slides component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-slides
 

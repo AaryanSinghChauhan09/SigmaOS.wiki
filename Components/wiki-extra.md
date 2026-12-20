@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** shell
 
-Supplementary wiki content
+SigmaOS Wiki Extra Pages and Documentation
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra
 

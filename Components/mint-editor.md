@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Text Editor for SigmaOS inspired by Linux Mint
+Text editor model — settings store, syntax schemes, language detection
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor
 

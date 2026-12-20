@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+openoffice base component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base
 

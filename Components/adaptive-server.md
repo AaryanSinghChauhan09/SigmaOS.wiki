@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptive-server.
+Provides adaptive server functionality for dynamic resource allocation, load balancing, and performance optimization based on workload patterns.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-server
 

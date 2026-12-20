@@ -4,7 +4,7 @@
 **Category:** Device Drivers  
 **Language:** rust
 
-SigmaOS SigmaOS-pci
+PCI/USB device inspector — tree, drivers, class filters.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pci
 

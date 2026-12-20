@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** rust
 
-Tiling and stacking window manager for SigmaOS managing workspaces, focus, layouts, and keybindings
+Tiling and stacking window manager for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager
 

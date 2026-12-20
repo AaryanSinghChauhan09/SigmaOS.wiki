@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Linux Aether - Native theming engine (omacom/aether parity)
+SigmaOS Linux Aether - Native theming engine (omacom/aether parity) (upstream: omacom/aether)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aether
 

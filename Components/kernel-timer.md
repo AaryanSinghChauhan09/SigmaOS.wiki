@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel timer component
+kernel timer component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer
 

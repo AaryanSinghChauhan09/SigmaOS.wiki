@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation
+Portage package-db model — /var/db/pkg, .ebuild atoms, emerge sets
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-portage
 

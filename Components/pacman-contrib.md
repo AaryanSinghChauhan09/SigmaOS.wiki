@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** c
 
-Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums
+Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums (upstream: archlinux/pacman-contrib)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-contrib
 

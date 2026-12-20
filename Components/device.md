@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Device component for SigmaOS
+Device manager — USB/PCI list/info, driver unbind/bind.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-device
 

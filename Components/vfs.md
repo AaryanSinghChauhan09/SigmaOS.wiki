@@ -4,7 +4,7 @@
 **Category:** Filesystem  
 **Language:** rust
 
-Virtual Filesystem implementation for SigmaOS inspired by Linux kernel VFS
+Virtual Filesystem implementation for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vfs
 

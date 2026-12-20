@@ -4,7 +4,7 @@
 **Category:** Testing  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+API testing model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api-testing
 

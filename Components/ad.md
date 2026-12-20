@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-ad.
+Provides Active Directory functionality for identity management, including users, groups, organizational units, and domain services.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ad
 

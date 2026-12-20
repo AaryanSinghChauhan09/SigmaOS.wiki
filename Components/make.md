@@ -4,7 +4,7 @@
 **Category:** Compilers  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Models makefiles, targets, dependencies, rules, variables, pattern rules, and build execution.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-make
 

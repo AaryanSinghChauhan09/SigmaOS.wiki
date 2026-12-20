@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** unknown
 
-Mint backup component for SigmaOS
+mintbackup component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup
 

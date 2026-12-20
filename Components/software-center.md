@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications
+Package catalog model — .desktop/AppStream parsing, search
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-software-center
 

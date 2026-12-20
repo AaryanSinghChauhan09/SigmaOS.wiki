@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired). + .deb overlay packaging
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges
 

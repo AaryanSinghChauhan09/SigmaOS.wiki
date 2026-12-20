@@ -4,7 +4,7 @@
 **Category:** Display  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Libinput-style abstraction over evdev for keyboards, mice, touchpads, touchscreens, and tablets
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libinput
 

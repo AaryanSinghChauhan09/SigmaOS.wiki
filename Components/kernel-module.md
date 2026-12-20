@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-Kernel module component for SigmaOS
+kernel module component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module
 

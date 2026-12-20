@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-TMP configs component for SigmaOS
+systemd-tmpfiles.d model — rule types, age specs, expiry/removal
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs
 

@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-SigmaOS filesystem abstractions and VFS layer
+Filesystem manager — mounts, fsck hints, mount units.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fs
 

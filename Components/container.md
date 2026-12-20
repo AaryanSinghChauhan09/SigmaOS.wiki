@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** rust
 
-Part of SigmaOS architecture: SigmaOS-container
+Container runtime helper — podman/docker.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-container
 

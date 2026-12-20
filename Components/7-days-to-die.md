@@ -4,7 +4,7 @@
 **Category:** Games  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Survival game model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-7-days-to-die
 

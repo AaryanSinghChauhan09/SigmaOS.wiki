@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Desktop flavour configuration (browser, shell, WM)
+desktop configuration component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration
 

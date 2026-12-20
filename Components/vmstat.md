@@ -4,7 +4,7 @@
 **Category:** System Utilities  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+vmstat wrapper — one-shot/watch/io/mem views.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vmstat
 

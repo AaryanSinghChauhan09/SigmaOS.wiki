@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** rust
 
-SigmaOS system thingy utility
+thingy component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-thingy
 

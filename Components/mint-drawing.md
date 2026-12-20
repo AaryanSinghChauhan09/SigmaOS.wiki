@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Drawing Tool for SigmaOS inspired by Linux Mint
+Drawing document model — layered pressure strokes, annotations, undo
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing
 

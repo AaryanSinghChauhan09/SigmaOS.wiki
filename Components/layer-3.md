@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Layer 3 component for SigmaOS
+SigmaOS sigmaos-layer-3 component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3
 

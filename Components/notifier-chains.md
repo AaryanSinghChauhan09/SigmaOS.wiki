@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-notifier chains component
+Notification routing engine plus backend dispatch
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains
 

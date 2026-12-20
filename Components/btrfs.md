@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Btrfs filesystem component for SigmaOS inspired by Arch Linux Btrfs setup
+Btrfs filesystem manager — subvolumes, snapshots, scrub, balance.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs
 

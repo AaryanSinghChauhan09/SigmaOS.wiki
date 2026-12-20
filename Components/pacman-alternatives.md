@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-Pacman alternatives for SigmaOS
+pacman alternatives component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives
 

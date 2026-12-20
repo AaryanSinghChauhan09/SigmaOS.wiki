@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice
 

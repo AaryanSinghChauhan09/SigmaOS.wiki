@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch
 

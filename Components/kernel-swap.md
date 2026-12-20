@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel swap component
+kernel swap component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap
 

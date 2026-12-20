@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel security hooks component
+kernel security hooks component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks
 

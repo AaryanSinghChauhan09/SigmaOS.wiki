@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS BetterOffice — Presentation slides component
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-slides
 

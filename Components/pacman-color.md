@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** shell
 
-Colorized pacman for SigmaOS
+pacman color component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color
 

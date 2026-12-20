@@ -4,7 +4,7 @@
 **Category:** Web Services  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+API endpoint model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api
 

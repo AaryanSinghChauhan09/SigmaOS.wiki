@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Event component for SigmaOS
+Typed pub/sub EventBus with wildcard topics, unsubscribe, bounded history; publish/repl/stats CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-event
 

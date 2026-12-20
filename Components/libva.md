@@ -4,7 +4,7 @@
 **Category:** System Libraries  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Models VA displays, surfaces, codecs, profiles, image formats, and hardware-accelerated video processing.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libva
 

@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS LibreOffice Impress - Presentation slide engine
+Presentation slide engine with layouts, notes, transitions, and HTML export
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-impress
 

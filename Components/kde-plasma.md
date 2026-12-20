@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** shell
 
-KDE Plasma component for SigmaOS inspired by Arch Linux
+KDE Plasma component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma
 

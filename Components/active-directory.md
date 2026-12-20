@@ -4,7 +4,7 @@
 **Category:** User Management  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+active directory component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory
 

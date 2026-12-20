@@ -4,7 +4,7 @@
 **Category:** Kernel  
 **Language:** rust
 
-kernel preemption component
+kernel preemption component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption
 

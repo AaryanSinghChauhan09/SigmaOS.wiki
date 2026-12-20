@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Gradient generator component for SigmaOS
+Real SVG/CSS gradient generator — color stops, linear/radial, svg/css/stops CLI
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gradient-generator
 

@@ -4,7 +4,7 @@
 **Category:** Platform  
 **Language:** rust
 
-blockly platform GUI toolkit component
+Blockly workspace model — JSON serialization, blocks/inputs/fields/next-chains
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-blockly
 

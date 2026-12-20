@@ -4,7 +4,7 @@
 **Category:** Desktop  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+.desktop entry parser and application launcher model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-app-launcher
 

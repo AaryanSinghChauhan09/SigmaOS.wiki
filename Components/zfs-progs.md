@@ -4,7 +4,7 @@
 **Category:** Filesystems  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Low-level ZFS wrapper — allowlisted zfs/zpool passthrough with dataset-name validation and convenience summaries.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-progs
 

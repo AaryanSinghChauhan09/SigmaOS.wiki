@@ -4,7 +4,7 @@
 **Category:** Desktop/UI  
 **Language:** unknown
 
-Cinnamon screensaver component for SigmaOS
+Part of SigmaOS multi-repository architecture
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver
 

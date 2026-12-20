@@ -4,7 +4,7 @@
 **Category:** i18n  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Craft typography and font editor for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-font
 

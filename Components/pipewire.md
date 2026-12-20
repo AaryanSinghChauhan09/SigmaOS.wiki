@@ -4,7 +4,7 @@
 **Category:** Utilities  
 **Language:** c
 
-Pipewire audio/server component for SigmaOS inspired by Arch Linux audio
+Pipewire audio/server component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire
 

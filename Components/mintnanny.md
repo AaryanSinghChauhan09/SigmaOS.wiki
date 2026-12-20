@@ -4,7 +4,7 @@
 **Category:** Developer Tools  
 **Language:** unknown
 
-Mint nanny component for SigmaOS
+Parental-controls model — content filtering, time limits, usage tracking
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintnanny
 

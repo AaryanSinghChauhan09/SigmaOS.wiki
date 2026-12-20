@@ -4,7 +4,7 @@
 **Category:** Init System  
 **Language:** 
 
-systemd compatibility layer with service management, unit file parsing, target management, journal logging, and cgroup support
+systemd compat component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat
 

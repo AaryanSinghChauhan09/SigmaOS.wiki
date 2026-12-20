@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** shell
 
-Linux live component for SigmaOS inspired by Arch Live USB
+Linux live component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-live
 
