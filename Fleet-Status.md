@@ -1,5 +1,16 @@
 # SigmaOS Fleet Status
 
+## Audit snapshot: 2026-12-20 (evening — content truth pass)
+
+Deep content-truth pass on both wikis after the earlier structural cleanup:
+
+- **Description backfill**: 280 registry entries gained real descriptions — 142 from component `COMPONENT.toml`/READMEs, 103 synced from live GitHub repo descriptions, 35 derived from repo READMEs via `gh api`. Both `COMPONENTS.toml` registries updated by name only (documented in `SigmaOS-meta/AGENTS.md` that the two files must not be cross-copied — meta's is the richer wiki-generation source).
+- **`Components/` API notes revived**: re-extracted `pub struct/enum/trait/fn` surfaces from `src/` for 872 checked-out components (868 pages updated); pruned **1,248 phantom pages** for components absent from both registry and GitHub; synced 350 stale description lines; index + sidebar now consistent.
+- **Navigation completed**: generator now emits "Wiki pages" links from every `Component-*` page to its flat guide and sub-wiki Home (~2,000 pages/wiki); 320+324 rich `Home.md` pages cross-linked; 231 orphaned `Development`/`Architecture`/`CONFIGURATION` sub-pages linked.
+- **Phantom/duplicate purge**: 35+29 flat pages for nonexistent components (legacy `oma*` stubs, roadmap pages), 12 bare-name duplicates, 3 phantom component variants — all verified absent from registry AND GitHub before deletion; dead index/category links cleaned.
+- **Link integrity**: umbrella now reports **zero dead internal links** outside `docs/imported/` (Components sidebar pruned of 1,248 dead entries, 124 never-created See Also bullets removed, ~30 sub-wiki `/Home`+`../` fixes, repo-file links repointed to GitHub blob URLs, `file://` machine-local links de-linked). Staging: **zero dead internal links** total.
+- **Remaining**: ~500 registry descriptions still placeholder-grade but unfixable without inventing metadata (~428 repos don't exist on GitHub; ~136 live repos have stub-only READMEs). `docs/imported/` archive and per-repo `.wiki.git` init remain maintainer-gated.
+
 ## Audit snapshot: 2026-12-20 (wiki deep-clean)
 
 Second wiki pass after the morning registry sync — focus on link integrity, navigation, and hidden sections:
