@@ -1,5 +1,16 @@
 # SigmaOS Fleet Status
 
+## Audit snapshot: 2026-12-20 (late — honesty & casing pass)
+
+Final content-truth sweep on the `Components/` API-notes section and consolidated-component pages:
+
+- **Consolidation notices**: 257 umbrella + 128 staging flat/sub-wiki pages that still claimed "scope remains unclassified" now state the truthful registry fact — "Consolidated into `<target>`" — with a working link to the successor's `Component-*` page.
+- **Generator casing fix** (`SigmaOS-meta`): `generate_component_wiki.py` now emits "Wiki pages" links using the on-disk filename casing (e.g. `SigmaOS-Bootloader`), so generated links resolve on case-sensitive checkouts; both wikis regenerated (4,339 pages each).
+- **Fabricated API surfaces eliminated**: audited all 2,081 `Components/` pages — ~900 verified against local `src/**/*.rs`, and ~1,160 invented Rust-style listings for components with no published source were replaced with explicit availability notes. Real APIs were extracted live where possible: `GTK-plus` (GitHub `gh api`) and `tte-go` (86 types + 129 funcs from Go source); `m1n1` annotated as C/assembly.
+- **Link integrity re-verified**: zero dead internal links in both wikis after all passes.
+- **Registry gap closed**: 11 live components (coreutils ports `pathchk`/`nproc`/`uname`/`pwd`/`sleep`/`basenc`/`chfn`/`runcon`/`stdbuf`/`base32` + `kernel-arch`) added to both `COMPONENTS.toml` files; registry now 4,076 connector / 4,339 generated pages.
+- **Remaining**: ~2,385 registry entries have no GitHub repo or local checkout (planned/scaffold fleet) — their pages are honest stubs; ~20 `Doc-*` pages are 2–4 line specification stubs pending real content; `docs/imported/` archive and per-repo `.wiki.git` init remain maintainer-gated.
+
 ## Audit snapshot: 2026-12-20 (evening — content truth pass)
 
 Deep content-truth pass on both wikis after the earlier structural cleanup:
