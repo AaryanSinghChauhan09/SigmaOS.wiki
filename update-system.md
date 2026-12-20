@@ -1001,7 +1001,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Package Management](package-management.md) - Package operations
+- [Package Management](Package-Management.md) - Package operations
 
 ---
 

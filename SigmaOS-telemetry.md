@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component telemetry — No GitHub description is set; component scope remains unclassified.
+SigmaOS component telemetry — Consolidated into [SigmaOS-metrics-collection](Component-SigmaOS-metrics-collection).
 
 ## Build & Test
 ```sh

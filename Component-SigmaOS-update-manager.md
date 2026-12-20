@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-update-manager)
+- [Component guide](SigmaOS-Update-Manager)
 - [Component sub-wiki](SigmaOS-update-manager/Home)
 
 ## Change and integration guidance

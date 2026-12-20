@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-bootloader)
+- [Component guide](SigmaOS-Bootloader)
 - [Component sub-wiki](SigmaOS-bootloader/Home)
 
 ## Change and integration guidance
