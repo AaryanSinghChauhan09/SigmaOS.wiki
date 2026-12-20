@@ -10,15 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update
 
 ## API surface
 
-- struct `PackageUpdate`
-- struct `ParseError`
-- struct `CommandOutput`
-- struct `SystemCommandRunner`
-- struct `PacmanUpdateManager`
-- enum `UpdateError`
-- trait `CommandRunner`
-- fn `apply_upgrade()`
-- fn `check_updates()`
-- fn `new()`
-- fn `parse_upgrade_list()`
-- fn `with_runner()`
+*No implementation is available to extract an API surface from (component repository contains no source code yet).*

@@ -10,13 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power
 
 ## API surface
 
-- struct `PowerManager`
-- enum `PowerMode`
-- fn `as_str()`
-- fn `initialize()`
-- fn `is_initialized()`
-- fn `mode()`
-- fn `new()`
-- fn `set_mode()`
-- fn `set_swappiness()`
-- fn `swappiness()`
+*No implementation is available to extract an API surface from (component repository contains no source code yet).*

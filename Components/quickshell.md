@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-quickshell
 
 ## API surface
 
-- struct `Keybind`
-- struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
-- fn `general()`
-- fn `keybind()`
-- fn `monitor()`
-- fn `new()`
-- fn `render()`
+*No implementation is available to extract an API surface from (component repository contains no source code yet).*
