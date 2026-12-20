@@ -10,10 +10,10 @@ SigmaOS-Themes is a unified theming system for SigmaOS, providing icons, GTK3 th
 
 The repository contains 4 subcomponents, each with its own Cargo crate:
 
-- **sigmaos-theme-core** - Core theming engine, design tokens & color palettes
-- **sigmaos-theme-icons** - Icon theme pack
-- **sigmaos-theme-gtk3** - GTK3 theme engine
-- **sigmaos-theme-desktop** - Desktop-shell theme
+- **[sigmaos-theme-core](sigmaos-theme-core)** - Core theming engine, design tokens & color palettes
+- **[sigmaos-theme-icons](sigmaos-theme-icons)** - Icon theme pack
+- **[sigmaos-theme-gtk3](sigmaos-theme-gtk3)** - GTK3 theme engine
+- **[sigmaos-theme-desktop](sigmaos-theme-desktop)** - Desktop-shell theme
 
 ## Architecture
 
@@ -135,10 +135,10 @@ cargo test -p sigmaos-theme-desktop
 
 ### Test Coverage
 
-- **sigmaos-theme-core**: 6 tests (theme engine, registry, colors)
-- **sigmaos-theme-desktop**: 6 tests (config validation, CSS generation)
-- **sigmaos-theme-gtk3**: 5 tests (palette tokens, GTK3 CSS)
-- **sigmaos-theme-icons**: 5 tests (icon lookup, directory registration)
+- **[sigmaos-theme-core](sigmaos-theme-core)**: 6 tests (theme engine, registry, colors)
+- **[sigmaos-theme-desktop](sigmaos-theme-desktop)**: 6 tests (config validation, CSS generation)
+- **[sigmaos-theme-gtk3](sigmaos-theme-gtk3)**: 5 tests (palette tokens, GTK3 CSS)
+- **[sigmaos-theme-icons](sigmaos-theme-icons)**: 5 tests (icon lookup, directory registration)
 
 Total: 22 tests, all passing
 
