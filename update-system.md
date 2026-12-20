@@ -1002,10 +1002,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 ## See Also
 
 - [Package Management](package-management.md) - Package operations
-- [Security Updates](security-updates.md) - Security patching
-- [Rollback Systems](rollback-systems.md) - Rollback mechanisms
-- [Update Automation](update-automation.md) - Automation tools
-- [Update Monitoring](update-monitoring.md) - Update monitoring
 
 ---
 

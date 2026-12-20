@@ -208,7 +208,6 @@ sigmaos-install package-name
 ### Community Resources
 
 - [SigmaOS Forum](https://forum.sigmaos.org)
-- [SigmaOS IRC](irc://irc.sigmaos.org)
 - [SigmaOS GitHub](https://github.com/AaryanSinghChauhan09/SigmaOS)
 - [SigmaOS Discord](https://discord.gg/sigmaos)
 

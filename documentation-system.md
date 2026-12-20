@@ -890,11 +890,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Documentation Formats](doc-formats.md) - Supported formats
-- [Template System](template-system.md) - Template management
-- [Documentation Tools](doc-tools.md) - Documentation utilities
-- [Documentation Standards](doc-standards.md) - Standards and guidelines
-- [Documentation Automation](doc-automation.md) - Automation tools
 
 ---
 

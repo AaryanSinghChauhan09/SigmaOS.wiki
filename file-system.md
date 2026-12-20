@@ -436,11 +436,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Mount Management](mount-management.md) - Mount operations
-- [Filesystem Types](filesystem-types.md) - Filesystem comparison
-- [Storage Management](storage-management.md) - Storage configuration
-- [File Permissions](file-permissions.md) - Permission management
-- [Backup Systems](backup-systems.md) - Data backup
 
 ---
 

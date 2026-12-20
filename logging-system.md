@@ -528,10 +528,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Log Destinations](log-destinations.md) - Log output options
-- [Log Filtering](log-filtering.md) - Log filtering rules
-- [Log Formatting](log-formatting.md) - Log format customization
-- [Log Rotation](log-rotation.md) - Log management
 
 ---
 

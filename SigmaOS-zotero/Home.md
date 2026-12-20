@@ -12,7 +12,6 @@ This repository contains the SigmaOS-zotero component for SigmaOS.
 - [Registry entry](../Component-SigmaOS-zotero)
 - [Full component guide](../SigmaOS-zotero)
 - [SigmaOS Home](../Home)
-- [Development](Development)
 
 ## Commands
 

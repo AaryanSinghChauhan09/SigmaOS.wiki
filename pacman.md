@@ -227,6 +227,3 @@ pacman -Rns $(pacman -Qdtq)
 ## See Also
 
 - [Package Management](Package-Management.md)
-- [yay](yay.md)
-- [PKGBUILD](PKGBUILD.md)
-- [Configuration](Configuration.md)

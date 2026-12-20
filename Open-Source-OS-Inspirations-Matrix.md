@@ -159,4 +159,3 @@ Inspirations Hierarchy:
 - [Architecture](Architecture.md)
 - [Arch Linux Gap Closure Plan](arch-linux-gap-closure-plan.md)
 - [Component Registry](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/COMPONENTS.toml)
-- [Hub CLI Reference](Hub-CLI.md)

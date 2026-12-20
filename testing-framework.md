@@ -813,11 +813,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [Unit Testing](unit-testing.md) - Unit test patterns
-- [Integration Testing](integration-testing.md) - Integration test strategies
-- [Performance Testing](performance-testing.md) - Performance test methods
-- [Code Coverage](code-coverage.md) - Coverage analysis
-- [Test Automation](test-automation.md) - CI/CD integration
 
 ---
 

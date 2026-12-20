@@ -352,10 +352,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## See Also
 
-- [AUR Repository](aur-repository.md) - Arch User Repository
-- [Package Database](package-database.md) - Database management
 - [Package Signing](Components/package-signing.md) - Security features
-- [Mirror Management](mirror-management.md) - Mirror configuration
 
 ---
 

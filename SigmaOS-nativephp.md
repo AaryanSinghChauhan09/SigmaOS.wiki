@@ -24,4 +24,3 @@ Requires NativePHP framework.
 
 ## See Also
 
-- [SigmaOS-php](../SigmaOS-php/README.md) — PHP runtime (if exists)

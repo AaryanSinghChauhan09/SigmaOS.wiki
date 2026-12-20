@@ -4,7 +4,7 @@
 SigmaOS features a reproducible ISO generation profile based on `archiso` (the official Arch Linux live ISO build system) combined with Omarchy's Wayland Hyprland desktop environment, Wallust color theming, and Btrfs snapshot capabilities.
 
 ## Architecture & ISO Profile Structure
-Located at [`/home/aaryansinghchauhan/SigmaOS/iso/archiso`](file:///home/aaryansinghchauhan/SigmaOS/iso/archiso):
+Located at `/home/aaryansinghchauhan/SigmaOS/iso/archiso`:
 - `profiledef.sh`: Defines ISO metadata, filesystem labels (`SIGMAOS_ARCH_202611`), and boot modes (UEFI x86_64 + BIOS El Torito).
 - `packages.x86_64`: Curated package manifest including Linux kernel, Btrfs tools, NetworkManager, Hyprland, Waybar, Wallust, PipeWire, and Starship shell.
 - `airootfs`: Root overlay containing pre-configured default users, desktop autostarts, and systemd units.

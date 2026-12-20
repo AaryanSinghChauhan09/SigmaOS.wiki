@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-power-manager)
+- [Component guide](SigmaOS-power-manager/Home)
 - [Component sub-wiki](SigmaOS-power-manager/Home)
 
 ## Change and integration guidance

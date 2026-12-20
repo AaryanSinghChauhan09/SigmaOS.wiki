@@ -9,7 +9,7 @@ The SigmaOS Live ISO build pipeline utilizes an enhanced `archiso` profile defin
 - `airootfs/`: Root overlay containing `/etc/os-release` and welcome banner in `/etc/motd`.
 
 ## 3. Orchestration Script
-Run [`scripts/build_iso.sh`](file:///home/aaryansinghchauhan/SigmaOS/scripts/build_iso.sh):
+Run `scripts/build_iso.sh`:
 ```bash
 ./scripts/build_iso.sh          # Validate profile definitions
 sudo ./scripts/build_iso.sh --build  # Build bootable ISO

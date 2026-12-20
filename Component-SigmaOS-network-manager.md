@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-network-manager)
+- [Component guide](SigmaOS-network-manager/Home)
 - [Component sub-wiki](SigmaOS-network-manager/Home)
 
 ## Change and integration guidance

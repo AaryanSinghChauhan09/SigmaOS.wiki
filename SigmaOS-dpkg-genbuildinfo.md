@@ -84,8 +84,8 @@ cargo fmt --check
 ```
 
 ## See Also
-- [SigmaOS Home](../Home)
-- [SigmaOS-dpkg-parsechangelog](../SigmaOS-dpkg-parsechangelog)
+- [SigmaOS Home](Home)
+- [SigmaOS-dpkg-parsechangelog](SigmaOS-dpkg-parsechangelog)
 
 ---
 

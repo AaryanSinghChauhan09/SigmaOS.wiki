@@ -76,8 +76,8 @@ cargo fmt --check
 ```
 
 ## See Also
-- [SigmaOS Home](../Home)
-- [SigmaOS-dpkg-architecture](../SigmaOS-dpkg-architecture)
+- [SigmaOS Home](Home)
+- [SigmaOS-dpkg-architecture](SigmaOS-dpkg-architecture)
 
 ---
 

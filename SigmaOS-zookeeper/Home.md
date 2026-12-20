@@ -12,7 +12,6 @@ This repository contains the SigmaOS-zookeeper component for SigmaOS.
 - [Registry entry](../Component-SigmaOS-zookeeper)
 - [Full component guide](../SigmaOS-zookeeper)
 - [SigmaOS Home](../Home)
-- [Development](Development)
 
 ## Commands
 

@@ -60,11 +60,6 @@ SigmaOS is a sovereign, AI-native operating system that combines the best practi
 
 ### AI Components
 
-- [AI Framework](ai-framework.md) - AI and machine learning capabilities
-- [Neural Network](neural-network.md) - Neural network implementations
-- [Computer Vision](computer-vision.md) - Image and video processing
-- [Natural Language](natural-language.md) - Text processing and understanding
-- [Reinforcement Learning](reinforcement-learning.md) - Learning algorithms
 
 ## 🏗️ Architecture Principles
 
@@ -269,14 +264,11 @@ We are committed to providing a welcoming and inclusive environment:
 
 ### Development Resources
 
-- [Development Guide](development-guide.md)
 - [API Documentation](Components/api-documentation.md)
-- [Architecture Guide](architecture-guide.md)
-- [Testing Guide](testing-guide.md)
 
 ## 📝 License
 
-SigmaOS is released under the MIT License. See the [LICENSE](LICENSE) file for details.
+SigmaOS is released under the MIT License. See the [LICENSE](https://github.com/AaryanSinghChauhan09/SigmaOS/blob/main/LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 

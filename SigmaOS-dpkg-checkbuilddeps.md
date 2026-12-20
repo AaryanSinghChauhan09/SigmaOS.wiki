@@ -50,7 +50,7 @@ cargo fmt --check
 ```
 
 ## See Also
-- [SigmaOS Home](../Home)
+- [SigmaOS Home](Home)
 
 ---
 
