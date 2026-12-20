@@ -27,3 +27,5 @@ Candidates: ggplot2
 
 - [Registry entry](../Component-SigmaOS-ggplot2.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

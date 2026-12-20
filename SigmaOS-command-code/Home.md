@@ -27,3 +27,5 @@ Candidates: command-code
 
 - [Registry entry](../Component-SigmaOS-command-code.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

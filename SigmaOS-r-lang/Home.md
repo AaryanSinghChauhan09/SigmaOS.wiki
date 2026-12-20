@@ -27,3 +27,5 @@ Candidates: R
 
 - [Registry entry](../Component-SigmaOS-r-lang.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: scala scalac
 
 - [Registry entry](../Component-SigmaOS-scala.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: ilovesign
 
 - [Registry entry](../Component-SigmaOS-ilovesign.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -22,4 +22,5 @@ SigmaOS component: **generations** — immutable system generations (NixOS-inspi
 - [Registry entry](../Component-SigmaOS-generations)
 - [Full component guide](../SigmaOS-generations)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

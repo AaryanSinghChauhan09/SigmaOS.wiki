@@ -18,3 +18,5 @@ Kivy multitouch Python GUI framework integration for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-kivy.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

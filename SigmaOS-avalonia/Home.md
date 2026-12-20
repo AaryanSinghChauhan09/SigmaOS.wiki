@@ -27,3 +27,5 @@ Candidates: avalonia
 
 - [Registry entry](../Component-SigmaOS-avalonia.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

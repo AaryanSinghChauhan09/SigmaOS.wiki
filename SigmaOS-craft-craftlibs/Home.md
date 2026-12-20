@@ -26,3 +26,5 @@ Craft shared media and geometry libraries for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-craft-craftlibs.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

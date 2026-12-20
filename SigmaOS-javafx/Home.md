@@ -18,3 +18,5 @@ JavaFX rich client GUI framework integration for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-javafx.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

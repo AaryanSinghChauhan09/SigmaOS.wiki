@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-kernel-zorin** — kernel-zorin component for the S
 - [Registry entry](../Component-SigmaOS-kernel-zorin)
 - [Full component guide](../SigmaOS-kernel-zorin)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

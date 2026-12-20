@@ -27,3 +27,5 @@ Candidates: skyvia
 
 - [Registry entry](../Component-SigmaOS-skyvia.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -12,6 +12,7 @@ This repository contains the SigmaOS-zipkin component for SigmaOS.
 - [Registry entry](../Component-SigmaOS-zipkin)
 - [Full component guide](../SigmaOS-zipkin)
 - [SigmaOS Home](../Home)
+- [Development](Development)
 
 ## Commands
 

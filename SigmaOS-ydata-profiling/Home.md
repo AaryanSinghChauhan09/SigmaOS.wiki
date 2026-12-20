@@ -27,3 +27,5 @@ Candidates: ydata-profiling
 
 - [Registry entry](../Component-SigmaOS-ydata-profiling.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

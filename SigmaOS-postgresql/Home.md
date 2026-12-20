@@ -29,3 +29,5 @@ commands:
 - [Registry entry](../Component-SigmaOS-postgresql)
 - [Full component guide](../SigmaOS-postgresql)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -18,3 +18,5 @@ NW.js desktop web runtime integration for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-nwjs.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

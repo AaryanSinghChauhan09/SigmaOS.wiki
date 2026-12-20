@@ -7,4 +7,4 @@ M1N1 Done component for SigmaOS.
 
 ## See Also
 - [SigmaOS Home](../Home)
-
+- [Home](Home)

@@ -44,3 +44,5 @@ sigmaos-libreoffice-writer
 - [Registry entry](../Component-SigmaOS-libreoffice-writer)
 - [Full component guide](../SigmaOS-libreoffice-writer)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

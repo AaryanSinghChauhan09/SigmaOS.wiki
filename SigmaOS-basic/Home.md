@@ -27,3 +27,5 @@ Candidates: basic
 
 - [Registry entry](../Component-SigmaOS-basic.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

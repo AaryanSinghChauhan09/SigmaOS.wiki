@@ -27,3 +27,5 @@ Candidates: ilovepdf
 
 - [Registry entry](../Component-SigmaOS-ilovepdf.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

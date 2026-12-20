@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-theme-debian** — theme-debian component for the S
 - [Registry entry](../Component-SigmaOS-theme-debian)
 - [Full component guide](../SigmaOS-theme-debian)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: sqlcmd mysql-client psql
 
 - [Registry entry](../Component-SigmaOS-sql.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

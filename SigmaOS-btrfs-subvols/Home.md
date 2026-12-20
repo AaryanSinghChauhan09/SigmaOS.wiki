@@ -22,4 +22,5 @@ SigmaOS component: **btrfs-subvols** — btrfs subvolume and snapshot manager. M
 - [Registry entry](../Component-SigmaOS-btrfs-subvols)
 - [Full component guide](../SigmaOS-btrfs-subvols)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

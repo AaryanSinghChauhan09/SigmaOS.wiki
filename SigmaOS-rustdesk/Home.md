@@ -27,3 +27,5 @@ Candidates: rustdesk
 
 - [Registry entry](../Component-SigmaOS-rustdesk.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: warp
 
 - [Registry entry](../Component-SigmaOS-warp.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

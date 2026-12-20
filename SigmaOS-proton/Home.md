@@ -60,3 +60,5 @@ commands:
 - [Registry entry](../Component-SigmaOS-proton)
 - [Full component guide](../SigmaOS-proton)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

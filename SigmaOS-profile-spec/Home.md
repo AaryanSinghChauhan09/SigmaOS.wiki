@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-profile-spec** — profile-spec component for the S
 - [Registry entry](../Component-SigmaOS-profile-spec)
 - [Full component guide](../SigmaOS-profile-spec)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

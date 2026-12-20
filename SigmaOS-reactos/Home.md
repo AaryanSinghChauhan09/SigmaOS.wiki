@@ -47,3 +47,5 @@ sigmaos-reactos-create
 - [Registry entry](../Component-SigmaOS-reactos)
 - [Full component guide](../SigmaOS-reactos)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

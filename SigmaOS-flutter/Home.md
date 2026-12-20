@@ -27,3 +27,5 @@ Candidates: flutter
 
 - [Registry entry](../Component-SigmaOS-flutter.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

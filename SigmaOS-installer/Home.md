@@ -51,3 +51,5 @@ See [SigmaOS Development Guidelines](../development-guidelines)
 ## See Also
 - [Registry entry](../Component-SigmaOS-installer)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

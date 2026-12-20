@@ -27,3 +27,5 @@ Candidates: sas
 
 - [Registry entry](../Component-SigmaOS-sas.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

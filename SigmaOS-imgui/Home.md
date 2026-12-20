@@ -27,3 +27,5 @@ Candidates: imgui
 
 - [Registry entry](../Component-SigmaOS-imgui.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

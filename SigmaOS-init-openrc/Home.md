@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-init-openrc** — init-openrc component for the Sig
 - [Registry entry](../Component-SigmaOS-init-openrc)
 - [Full component guide](../SigmaOS-init-openrc)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

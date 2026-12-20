@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-init-runit** — init-runit component for the Sigma
 - [Registry entry](../Component-SigmaOS-init-runit)
 - [Full component guide](../SigmaOS-init-runit)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

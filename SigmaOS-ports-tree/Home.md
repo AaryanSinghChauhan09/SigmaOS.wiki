@@ -22,4 +22,5 @@ SigmaOS component: **ports-tree** — ports tree index (BSD-ports-inspired). Eve
 - [Registry entry](../Component-SigmaOS-ports-tree)
 - [Full component guide](../SigmaOS-ports-tree)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

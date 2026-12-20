@@ -22,4 +22,5 @@ SigmaOS component: **pipewire-studio** — audio graph manager (PipeWire-inspire
 - [Registry entry](../Component-SigmaOS-pipewire-studio)
 - [Full component guide](../SigmaOS-pipewire-studio)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

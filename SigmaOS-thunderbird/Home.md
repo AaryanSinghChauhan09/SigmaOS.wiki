@@ -27,3 +27,5 @@ Candidates: thunderbird
 
 - [Registry entry](../Component-SigmaOS-thunderbird.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

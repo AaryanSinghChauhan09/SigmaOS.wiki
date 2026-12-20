@@ -27,3 +27,5 @@ Candidates: sklearn
 
 - [Registry entry](../Component-SigmaOS-scikit-learn.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

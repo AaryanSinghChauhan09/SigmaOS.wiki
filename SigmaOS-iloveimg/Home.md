@@ -27,3 +27,5 @@ Candidates: iloveimg
 
 - [Registry entry](../Component-SigmaOS-iloveimg.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: flet
 
 - [Registry entry](../Component-SigmaOS-flet.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

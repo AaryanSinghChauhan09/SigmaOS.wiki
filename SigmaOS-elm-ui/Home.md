@@ -27,3 +27,5 @@ Candidates: elm-ui
 
 - [Registry entry](../Component-SigmaOS-elm-ui.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

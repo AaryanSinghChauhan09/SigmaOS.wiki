@@ -10,3 +10,5 @@ The current library validates and deterministically renders desktop configuratio
 
 - [Registry entry](../Component-SigmaOS-desktop-environment.md)
 - [SigmaOS Home](../Home)
+- [CONFIGURATION](CONFIGURATION)
+- [ARCHITECTURE](ARCHITECTURE)

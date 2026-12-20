@@ -50,3 +50,5 @@ http://localhost:8080/nifi
 - [Registry entry](../Component-SigmaOS-nifi)
 - [Full component guide](../SigmaOS-nifi)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

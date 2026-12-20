@@ -16,3 +16,5 @@ Build task runner for SigmaOS.
 
 - [Registry entry](../Component-SigmaOS-xtask.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

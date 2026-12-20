@@ -29,3 +29,5 @@ commands:
 - [Registry entry](../Component-SigmaOS-trino)
 - [Full component guide](../SigmaOS-trino)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

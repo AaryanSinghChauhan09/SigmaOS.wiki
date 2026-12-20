@@ -27,3 +27,5 @@ Candidates: compose
 
 - [Registry entry](../Component-SigmaOS-compose-multiplatform.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

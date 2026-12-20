@@ -70,3 +70,5 @@ commands:
 - [Registry entry](../Component-SigmaOS-pytorch)
 - [Full component guide](../SigmaOS-pytorch)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -22,4 +22,5 @@ SigmaOS component: **firmware-hub** — firmware blob catalog. Every binary firm
 - [Registry entry](../Component-SigmaOS-firmware-hub)
 - [Full component guide](../SigmaOS-firmware-hub)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

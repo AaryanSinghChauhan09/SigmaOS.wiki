@@ -18,3 +18,5 @@ Rust GTK4 bindings and widget integration for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-gtk-rs.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

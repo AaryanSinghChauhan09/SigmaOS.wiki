@@ -27,3 +27,5 @@ Candidates: gluon
 
 - [Registry entry](../Component-SigmaOS-gluon.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

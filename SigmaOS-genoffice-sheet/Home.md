@@ -27,3 +27,5 @@ Candidates: genoffice-sheet
 
 - [Registry entry](../Component-SigmaOS-genoffice-sheet.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

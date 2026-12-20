@@ -27,3 +27,5 @@ Candidates: tableau
 
 - [Registry entry](../Component-SigmaOS-tableau.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

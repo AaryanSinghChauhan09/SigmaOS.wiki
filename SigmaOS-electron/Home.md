@@ -27,3 +27,5 @@ Candidates: electron
 
 - [Registry entry](../Component-SigmaOS-electron.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

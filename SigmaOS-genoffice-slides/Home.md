@@ -27,3 +27,5 @@ Candidates: genoffice-slides
 
 - [Registry entry](../Component-SigmaOS-genoffice-slides.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

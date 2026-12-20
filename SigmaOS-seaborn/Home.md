@@ -27,3 +27,5 @@ Candidates: seaborn
 
 - [Registry entry](../Component-SigmaOS-seaborn.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

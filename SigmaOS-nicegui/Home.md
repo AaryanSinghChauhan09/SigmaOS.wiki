@@ -18,3 +18,5 @@ NiceGUI web-based Python UI framework integration for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-nicegui.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -44,3 +44,5 @@ sigmaos-libreoffice-draw
 - [Registry entry](../Component-SigmaOS-libreoffice-draw)
 - [Full component guide](../SigmaOS-libreoffice-draw)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

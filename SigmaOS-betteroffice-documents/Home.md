@@ -20,6 +20,7 @@ Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 - [Registry entry](../Component-SigmaOS-betteroffice-documents)
 - [Full component guide](../SigmaOS-betteroffice-documents)
 - [SigmaOS Home](../Home)
+- [Development](Development)
 
 ## Commands
 
@@ -31,3 +32,4 @@ Launcher CLI that detects the best available backing application
 | `betteroffice-docs list` | List candidate applications and install status |
 | `betteroffice-docs status` | Detection status (exit 1 if none found) |
 | `betteroffice-docs launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+- [Development](Development)

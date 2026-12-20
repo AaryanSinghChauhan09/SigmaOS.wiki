@@ -14,3 +14,6 @@ Rust implementation following Arch Linux conventions.
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
 - Repository: github.com/AaryanSinghChauhan09/SigmaOS-plocate
+
+## See Also
+- [plocate](SigmaOS-plocate)

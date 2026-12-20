@@ -50,3 +50,5 @@ raven run app.exe
 - [Registry entry](../Component-SigmaOS-raven)
 - [Full component guide](../SigmaOS-raven)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

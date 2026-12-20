@@ -21,4 +21,5 @@ retroactive modification breaks the chain and is detected by `verify_chain()`.
 - [Registry entry](../Component-SigmaOS-audit-log)
 - [Full component guide](../SigmaOS-audit-log)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: fyne
 
 - [Registry entry](../Component-SigmaOS-fyne.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

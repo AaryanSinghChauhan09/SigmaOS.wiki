@@ -27,3 +27,5 @@ Candidates: genoffice-markdown
 
 - [Registry entry](../Component-SigmaOS-genoffice-markdown.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: electrobun
 
 - [Registry entry](../Component-SigmaOS-electrobun.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

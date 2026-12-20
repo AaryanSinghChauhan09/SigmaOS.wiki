@@ -18,3 +18,5 @@ Redash query and visualization management for SigmaOS
 
 - [Registry entry](../Component-SigmaOS-redash.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-kernel-generic** — kernel-generic component for t
 - [Registry entry](../Component-SigmaOS-kernel-generic)
 - [Full component guide](../SigmaOS-kernel-generic)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

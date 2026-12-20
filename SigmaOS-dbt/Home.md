@@ -27,3 +27,5 @@ Candidates: dbt
 
 - [Registry entry](../Component-SigmaOS-dbt.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

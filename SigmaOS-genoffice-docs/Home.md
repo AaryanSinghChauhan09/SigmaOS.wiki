@@ -27,3 +27,5 @@ Candidates: genoffice-docs
 
 - [Registry entry](../Component-SigmaOS-genoffice-docs.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

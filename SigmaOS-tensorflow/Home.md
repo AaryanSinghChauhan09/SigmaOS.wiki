@@ -27,3 +27,5 @@ Candidates: python
 
 - [Registry entry](../Component-SigmaOS-tensorflow.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

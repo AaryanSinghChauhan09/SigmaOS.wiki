@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-theme-gentoo** — theme-gentoo component for the S
 - [Registry entry](../Component-SigmaOS-theme-gentoo)
 - [Full component guide](../SigmaOS-theme-gentoo)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

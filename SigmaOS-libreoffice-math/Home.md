@@ -44,3 +44,5 @@ sigmaos-libreoffice-math
 - [Registry entry](../Component-SigmaOS-libreoffice-math)
 - [Full component guide](../SigmaOS-libreoffice-math)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

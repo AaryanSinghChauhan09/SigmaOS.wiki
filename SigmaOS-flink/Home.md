@@ -27,3 +27,5 @@ Candidates: flink
 
 - [Registry entry](../Component-SigmaOS-flink.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

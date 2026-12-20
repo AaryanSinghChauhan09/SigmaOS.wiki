@@ -27,3 +27,5 @@ Candidates: gtk4
 
 - [Registry entry](../Component-SigmaOS-gtk4.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

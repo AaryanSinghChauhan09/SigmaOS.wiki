@@ -27,3 +27,5 @@ Candidates: airbyte
 
 - [Registry entry](../Component-SigmaOS-airbyte.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

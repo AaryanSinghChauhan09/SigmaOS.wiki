@@ -27,3 +27,5 @@ Candidates: altair
 
 - [Registry entry](../Component-SigmaOS-altair.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

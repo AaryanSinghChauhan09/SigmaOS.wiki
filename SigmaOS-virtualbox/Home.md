@@ -58,3 +58,5 @@ VBoxManage list vms
 - [Registry entry](../Component-SigmaOS-virtualbox)
 - [Full component guide](../SigmaOS-virtualbox)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

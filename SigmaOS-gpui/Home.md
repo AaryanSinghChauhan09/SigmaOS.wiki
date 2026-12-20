@@ -27,3 +27,5 @@ Candidates: gpui
 
 - [Registry entry](../Component-SigmaOS-gpui.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

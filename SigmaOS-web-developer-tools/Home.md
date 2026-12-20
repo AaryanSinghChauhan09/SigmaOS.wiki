@@ -19,4 +19,5 @@ Browser devtools suite launcher
 - [Registry entry](../Component-SigmaOS-web-developer-tools)
 - [Full component guide](../SigmaOS-web-developer-tools)
 - [SigmaOS Home](../Home)
-
+- [CONFIGURATION](CONFIGURATION)
+- [ARCHITECTURE](ARCHITECTURE)

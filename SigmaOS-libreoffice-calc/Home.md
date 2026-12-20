@@ -44,3 +44,5 @@ sigmaos-libreoffice-calc
 - [Registry entry](../Component-SigmaOS-libreoffice-calc)
 - [Full component guide](../SigmaOS-libreoffice-calc)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

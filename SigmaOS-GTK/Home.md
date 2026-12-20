@@ -27,3 +27,5 @@ Candidates: gtk3 gtk4
 
 - Full component guide: [SigmaOS-GTK](../SigmaOS-GTK)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

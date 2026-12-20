@@ -22,4 +22,5 @@ SigmaOS component: **zfs-snapshots** — ZFS-style dataset snapshots. Datasets h
 - [Registry entry](../Component-SigmaOS-zfs-snapshots)
 - [Full component guide](../SigmaOS-zfs-snapshots)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

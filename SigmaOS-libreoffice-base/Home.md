@@ -44,3 +44,5 @@ sigmaos-libreoffice-base
 - [Registry entry](../Component-SigmaOS-libreoffice-base)
 - [Full component guide](../SigmaOS-libreoffice-base)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

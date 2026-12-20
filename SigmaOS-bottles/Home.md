@@ -27,3 +27,5 @@ sigmaos-bottles path
 
 - [Registry entry](../Component-SigmaOS-bottles.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -64,3 +64,5 @@ commands:
 - [Registry entry](../Component-SigmaOS-wine)
 - [Full component guide](../SigmaOS-wine)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

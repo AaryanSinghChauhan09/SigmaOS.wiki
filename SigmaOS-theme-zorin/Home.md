@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-theme-zorin** — theme-zorin component for the Sig
 - [Registry entry](../Component-SigmaOS-theme-zorin)
 - [Full component guide](../SigmaOS-theme-zorin)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

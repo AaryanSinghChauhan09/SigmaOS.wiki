@@ -27,3 +27,5 @@ commands:
 
 - [Registry entry](../Component-SigmaOS-waterfox.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

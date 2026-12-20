@@ -18,4 +18,5 @@ SigmaOS component: **SigmaOS-theme-fedora** — theme-fedora component for the S
 - [Registry entry](../Component-SigmaOS-theme-fedora)
 - [Full component guide](../SigmaOS-theme-fedora)
 - [SigmaOS Home](../Home)
-
+- [Development](Development)
+- [Development](Development)

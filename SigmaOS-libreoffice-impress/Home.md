@@ -44,3 +44,5 @@ sigmaos-libreoffice-impress
 - [Registry entry](../Component-SigmaOS-libreoffice-impress)
 - [Full component guide](../SigmaOS-libreoffice-impress)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -18,4 +18,4 @@ SigmaOS kernel variant optimized for arch. Provides kernel configuration and bui
 - [SigmaOS-initramfs](../SigmaOS-initramfs/Home) — Initramfs builder
 - [Full component guide](../SigmaOS-kernel-arch)
 - [SigmaOS Home](../Home)
-
+- [Home](Home)

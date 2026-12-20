@@ -50,3 +50,5 @@ http://localhost:8000
 - [Registry entry](../Component-SigmaOS-posthog)
 - [Full component guide](../SigmaOS-posthog)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

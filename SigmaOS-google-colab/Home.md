@@ -27,3 +27,5 @@ Candidates: google-colab
 
 - [Registry entry](../Component-SigmaOS-google-colab.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -27,3 +27,5 @@ Candidates: snowsql
 
 - [Registry entry](../Component-SigmaOS-snowflake.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

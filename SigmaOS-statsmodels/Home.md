@@ -27,3 +27,5 @@ Candidates: statsmodels
 
 - [Registry entry](../Component-SigmaOS-statsmodels.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

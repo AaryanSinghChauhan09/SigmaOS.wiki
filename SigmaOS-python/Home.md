@@ -50,3 +50,5 @@ pip install package-name
 - [Registry entry](../Component-SigmaOS-python)
 - [Full component guide](../SigmaOS-python)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

@@ -29,3 +29,5 @@ Launcher CLI that detects the best available backing application
 - [Registry entry](../Component-SigmaOS-craft-effect)
 - [Full component guide](../SigmaOS-craft-effect)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

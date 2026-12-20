@@ -13,3 +13,4 @@ Arch system update tool for SigmaOS.
 ## See Also
 
 - [SigmaOS Home](../Home)
+- [Home](Home)

@@ -13,3 +13,6 @@ Rust implementation following Arch Linux conventions.
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
 - Repository: github.com/AaryanSinghChauhan09/SigmaOS-efivar
+
+## See Also
+- [efivar](SigmaOS-efivar)

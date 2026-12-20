@@ -27,3 +27,5 @@ Candidates: winboat
 
 - [Registry entry](../Component-SigmaOS-winboat.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)

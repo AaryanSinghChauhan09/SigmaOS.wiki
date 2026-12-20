@@ -27,3 +27,5 @@ Candidates: deskgap
 
 - [Registry entry](../Component-SigmaOS-deskgap.md)
 - [SigmaOS Home](../Home)
+- [Development](Development)
+- [Development](Development)
