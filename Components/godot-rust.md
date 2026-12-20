@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-godot-rust
 
 ## API surface
 
-- struct `Rust`
-- struct `Event`
-- struct `GodotRust`
-- enum `GodotRustError`
-- fn `add_event()`
-- fn `add_rust()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_rust()`
-- fn `new()`
-- fn `rust_count()`
+- struct `Scene`
+- struct `ExtResource`
+- struct `SubResource`
+- struct `Node`
+- enum `Value`
+- struct `Connection`
+- fn `parse()`
+- enum `ParseError`
+- fn `all_connections()`
+- fn `find_by_name_pub()`
+- fn `find_backend()`
+- fn `run_backend()`

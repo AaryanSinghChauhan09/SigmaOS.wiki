@@ -10,8 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-maintenance
 
 ## API surface
 
-- struct `Config`
-- struct `maintenance`
-- fn `initialize()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- enum `ComponentError`
+- struct `Component`
 - fn `new()`
+- fn `init()`
+- fn `is_ready()`
 - fn `run()`
+- fn `reset()`

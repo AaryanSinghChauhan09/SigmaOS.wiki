@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-irq-management
 
 ## API surface
 
-- struct `Management`
-- struct `Event`
-- struct `IrqManagement`
-- enum `IrqManagementError`
-- fn `add_event()`
-- fn `add_management()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_management()`
-- fn `management_count()`
-- fn `new()`
+- fn `cpu_count()`
+- struct `IrqLine`
+- fn `total()`
+- fn `hot_cpu()`
+- fn `parse_interrupts()`
+- fn `live_interrupts()`
+- fn `affinity_list()`
+- fn `affinity_mask()`
+- fn `parse_cpu_list()`
+- fn `restricted_irqs()`
+- fn `imbalance_report()`
+- fn `summary()`

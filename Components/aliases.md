@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aliases
 
 ## API surface
 
-- struct `AliasesItem`
-- struct `Event`
-- struct `Aliases`
-- enum `AliasesError`
-- fn `add_aliases_item()`
-- fn `add_event()`
-- fn `aliases_item_count()`
-- fn `event_count()`
-- fn `get_aliases_item()`
-- fn `get_event()`
-- fn `new()`
+- struct `Alias`
+- enum `AliasError`
+- fn `valid_alias_name()`
+- fn `parse_aliases()`
+- fn `render_alias()`
+- fn `parse_alias_file()`
+- fn `load()`
+- fn `set()`
+- fn `unset()`
+- fn `list()`
+- fn `merged_with_rc()`
+- fn `install_rc_source()`

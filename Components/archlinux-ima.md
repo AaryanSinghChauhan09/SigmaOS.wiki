@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS component repository
+ archlinux ima component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ima
 

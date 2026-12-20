@@ -4,16 +4,20 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data processing engine with jobs, tasks, dependencies, and validation
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-processing
 
 ## API surface
 
 - struct `ProcessingTask`
-- struct `DataProcessing`
 - enum `ProcessingError`
-- fn `add_task()`
-- fn `get_task()`
+- struct `DataProcessing`
 - fn `new()`
+- fn `add_task()`
 - fn `task_count()`
+- fn `get_task()`
+- fn `items()`
+- fn `remove()`
+- fn `save_to()`
+- fn `load_from()`

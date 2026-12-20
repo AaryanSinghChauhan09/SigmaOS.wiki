@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-spreadshe
 
 ## API surface
 
-- struct `OoSpreadsheet`
-- struct `OoSheet`
-- struct `OnlyofficeSpreadsheetManager`
-- enum `OnlyofficeSpreadsheetError`
-- fn `add_item()`
-- fn `add_sheet()`
-- fn `count()`
-- fn `get_item()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `set_enabled()`
-- fn `sheet_count()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

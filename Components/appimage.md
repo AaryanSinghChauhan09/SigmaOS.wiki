@@ -10,13 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-appimage
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
-- enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- struct `AppImageInfo`
+- fn `inspect()`
+- fn `extract_squashfs()`
+- enum `Error`
+- struct `Service`
 - fn `new()`
 - fn `run()`
-- fn `validate()`
+- fn `stop()`
+- fn `status()`
+- struct `Config`
+- fn `from_file()`

@@ -13,3 +13,7 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-get
 - enum `AptError`
 - enum `AptCommand`
 - fn `parse()`
+- fn `takes_packages()`
+- struct `AptOptions`
+- struct `AptInvocation`
+- fn `flag_argv()`

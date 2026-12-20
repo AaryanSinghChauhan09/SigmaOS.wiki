@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-server
 
 ## API surface
 
-- struct `ServerItem`
-- struct `Event`
-- struct `Server`
-- enum `ServerError`
-- fn `add_event()`
-- fn `add_server_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_server_item()`
-- fn `new()`
-- fn `server_item_count()`
+- enum `State`
+- fn `parse()`
+- fn `is_failed()`
+- struct `Unit`
+- fn `parse_units()`
+- fn `parse_unit_files()`
+- fn `report()`

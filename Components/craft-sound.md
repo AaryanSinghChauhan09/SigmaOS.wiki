@@ -10,18 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-sound
 
 ## API surface
 
-- struct `AudioBuffer`
-- struct `Note`
+- enum `SoundError`
 - struct `AudioTrack`
-- struct `AudioProject`
-- enum `SampleRate`
-- enum `MidiEvent`
-- fn `add_track()`
-- fn `duration_secs()`
-- fn `from_midi()`
-- fn `name()`
+- struct `Mixer`
 - fn `new()`
-- fn `peak_amplitude()`
-- fn `push_sample()`
-- fn `rms_level()`
-- fn `track_count()`
+- fn `add_track()`
+- fn `active_track_count()`

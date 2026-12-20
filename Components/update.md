@@ -10,9 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-update
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `Channel`
+- fn `label()`
+- enum `UpdateKind`
+- struct `AvailableUpdate`
+- enum `UpdateState`
+- struct `AppliedUpdate`
+- enum `UpdateError`
+- struct `SigmaOSUpdate`
 - fn `new()`
-- fn `run()`
+- fn `offer()`
+- fn `available()`
+- fn `for_channel()`
+- fn `check()`
+- fn `apply()`
+- fn `apply_all()`
+- fn `rollback()`
+- fn `needs_reboot()`
+- fn `status_line()`
+- fn `applied()`

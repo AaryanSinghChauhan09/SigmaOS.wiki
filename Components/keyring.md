@@ -10,9 +10,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keyring
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `S`
+- fn `start()`
+- fn `stop()`

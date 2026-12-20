@@ -10,8 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-looker
 
 ## API surface
 
-- struct `LookMlView`
+- fn `parse_views()`
 - enum `AggregationType`
 - enum `LookMlField`
-- fn `generate_sql()`
+- struct `LookMlView`
 - fn `new()`
+- fn `generate_sql()`

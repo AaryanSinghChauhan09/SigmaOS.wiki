@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS component repository
+ archlinux dotfiles component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-dotfiles
 

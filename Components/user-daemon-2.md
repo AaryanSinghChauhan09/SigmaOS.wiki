@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2
 
 ## API surface
 
-- struct `Daemon`
-- struct `Event`
-- struct `UserDaemonTwo`
-- enum `UserDaemonTwoError`
-- fn `add_daemon()`
-- fn `add_event()`
-- fn `daemon_count()`
-- fn `event_count()`
-- fn `get_daemon()`
-- fn `get_event()`
-- fn `new()`
+- struct `UserManager`
+- fn `describe()`
+- fn `manager_running()`
+- fn `linger_enabled()`
+- fn `visible_units()`
+- fn `parse_list_units()`
+- fn `user_systemctl()`

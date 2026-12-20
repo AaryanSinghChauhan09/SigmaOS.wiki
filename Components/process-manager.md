@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager
 
 ## API surface
 
-- struct `Registry`
-- struct `Component`
-- enum `RegistryError`
-- fn `get()`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- enum `RestartPolicy`
+- enum `ProcessState`
+- struct `ProcessSpec`
+- struct `ProcessRecord`
+- enum `PmError`
+- struct `ProcessManager`
 - fn `new()`
 - fn `register()`
-- fn `remove()`
+- fn `start()`
+- fn `report_exit()`
+- fn `state()`
+- fn `restart_count()`
+- fn `records()`
+- fn `restore()`

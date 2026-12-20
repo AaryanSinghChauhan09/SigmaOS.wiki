@@ -10,14 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-top
 
 ## API surface
 
-- struct `TopItem`
-- struct `Event`
-- struct `Top`
-- enum `TopError`
-- fn `add_event()`
-- fn `add_top_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_top_item()`
+- fn `find_backend()`
+- fn `run_backend()`
+- struct `ProcStat`
+- fn `parse()`
+- fn `cpu_jiffies()`
+- struct `ProcStatus`
+- struct `CpuJiffies`
+- fn `total()`
+- fn `busy()`
+- fn `delta()`
+- struct `MemInfo`
+- fn `used_pct()`
+- struct `ProcRow`
 - fn `new()`
-- fn `top_item_count()`
+- enum `SortKey`
+- fn `sort_rows()`
+- fn `render_batch()`
+- struct `Snapshot`
+- fn `parse_passwd()`
+- fn `load_snapshot()`

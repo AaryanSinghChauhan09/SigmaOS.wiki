@@ -10,13 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-sc
 
 ## API surface
 
-- struct `IniConfig`
-- struct `Component`
+- enum `GschemaError`
+- struct `EnumValue`
+- struct `GKey`
+- struct `Schema`
+- fn `parse()`
 - enum `IniError`
-- fn `get()`
+- struct `IniConfig`
 - fn `new()`
-- fn `remove()`
-- fn `render()`
-- fn `section_count()`
-- fn `set()`
 - fn `set_global()`
+- fn `set()`
+- fn `get()`
+- fn `remove()`
+- fn `section_count()`
+- fn `render()`
+- struct `Component`

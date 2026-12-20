@@ -4,7 +4,7 @@
 **Category:** Desktop  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS-workspace — Cargo workspace consolidation for core components.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-workspace
 

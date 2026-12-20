@@ -10,14 +10,20 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder
 
 ## API surface
 
-- struct `Coder`
-- struct `Event`
-- struct `DeepseekCoder`
-- enum `DeepseekCoderError`
-- fn `add_coder()`
-- fn `add_event()`
-- fn `coder_count()`
-- fn `event_count()`
-- fn `get_coder()`
-- fn `get_event()`
+- enum `ComponentError`
+- enum `EntryState`
+- struct `ComponentEntry`
 - fn `new()`
+- fn `activate()`
+- fn `deactivate()`
+- fn `add_meta()`
+- struct `ComponentManager`
+- fn `add()`
+- fn `get()`
+- fn `active_entries()`
+- fn `count()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

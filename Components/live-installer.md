@@ -10,14 +10,27 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer
 
 ## API surface
 
-- struct `Installer`
-- struct `Event`
-- struct `LiveInstaller`
-- enum `LiveInstallerError`
-- fn `add_event()`
-- fn `add_installer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_installer()`
-- fn `installer_count()`
+- enum `FsType`
+- fn `label()`
+- struct `Partition`
+- enum `InstallStep`
+- enum `StepState`
+- struct `Step`
+- enum `InstallError`
+- struct `SigmaOSInstaller`
+- struct `Disk`
 - fn `new()`
+- fn `select_disk()`
+- fn `partition_plan()`
+- fn `advance()`
+- fn `run_full()`
+- fn `set_user()`
+- fn `add_package()`
+- fn `progress()`
+- fn `status_line()`
+- fn `step()`
+- fn `current_step()`
+- enum `FirmwareMode`
+- fn `parse()`
+- struct `PreseedConfig`
+- fn `into_installer()`

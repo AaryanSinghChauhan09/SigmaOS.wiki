@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7
 
 ## API surface
 
-- struct `Layer`
-- struct `Event`
-- struct `LayerSeven`
-- enum `LayerSevenError`
-- fn `add_event()`
-- fn `add_layer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_layer()`
-- fn `layer_count()`
-- fn `new()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- struct `HttpRequest`
+- struct `HttpResponse`
+- fn `parse()`
+- fn `encode()`
+- enum `HttpError`

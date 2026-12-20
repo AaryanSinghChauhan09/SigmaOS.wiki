@@ -4,19 +4,37 @@
 **Category:** Boot  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS initramfs component following standard Linux initramfs conventions.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
-- enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- enum `PackError`
+- fn `collect_tree()`
+- enum `Compression`
+- fn `pack_dir()`
+- fn `pack_dir_compressed()`
+- struct `CpioEntry`
+- fn `file()`
+- fn `dir()`
+- fn `symlink()`
+- enum `CpioError`
+- struct `InitramfsBuilder`
 - fn `new()`
-- fn `run()`
-- fn `validate()`
+- fn `add()`
+- fn `len()`
+- fn `is_empty()`
+- fn `build()`
+- struct `Component`
+- fn `name()`
+- enum `InitramfsError`
+- struct `HookPayload`
+- struct `Hook`
+- struct `InitramfsConfig`
+- struct `BuildStep`
+- struct `BuildPlan`
+- fn `load()`
+- fn `plan()`
+- fn `manifest()`
+- fn `plan_json()`

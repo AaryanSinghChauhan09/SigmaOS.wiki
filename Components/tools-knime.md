@@ -10,10 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-knime
 
 ## API surface
 
+- trait `KnimeNode`
 - struct `MinMaxNormalizationNode`
 - struct `FilterNode`
 - struct `KnimePipeline`
-- trait `KnimeNode`
+- fn `new()`
 - fn `add_node()`
 - fn `execute()`
-- fn `new()`

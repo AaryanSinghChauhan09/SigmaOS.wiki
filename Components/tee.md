@@ -10,9 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tee
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- fn `is_utf8_locale()`
+- struct `QResult`
+- fn `quotef()`
+- fn `quoteaf()`
+- fn `quote_locale()`
+- enum `OutputError`
+- struct `TeeOpts`
+- enum `TeeFail`
+- fn `tee_files()`

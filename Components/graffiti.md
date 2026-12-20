@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti
 
 ## API surface
 
-- struct `GraffitiItem`
-- struct `Event`
-- struct `Graffiti`
-- enum `GraffitiError`
-- fn `add_event()`
-- fn `add_graffiti_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_graffiti_item()`
-- fn `graffiti_item_count()`
-- fn `new()`
+- struct `Nimble`
+- fn `parse_nimble()`
+- enum `WidgetKind`
+- fn `parse()`
+- enum `Layout`
+- struct `Widget`
+- struct `Ui`
+- fn `add()`
+- fn `walk()`
+- fn `on()`
+- fn `find_backend()`
+- fn `run_backend()`

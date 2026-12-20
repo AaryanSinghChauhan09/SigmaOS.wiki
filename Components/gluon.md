@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gluon
 
 ## API surface
 
-- struct `GluonItem`
-- struct `Event`
-- struct `Gluon`
-- enum `GluonError`
-- fn `add_event()`
-- fn `add_gluon_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_gluon_item()`
-- fn `gluon_item_count()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

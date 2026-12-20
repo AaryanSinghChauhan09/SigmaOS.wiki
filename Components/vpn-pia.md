@@ -10,9 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-pia
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `VpnError`
+- enum `VpnKind`
+- fn `parse()`
+- fn `suffix()`
+- struct `VpnProfile`
 - fn `new()`
-- fn `run()`
+- struct `VpnManager`
+- fn `add()`
+- fn `get()`
+- fn `get_mut()`
+- fn `remove()`
+- fn `names()`
+- fn `by_kind()`
+- fn `autoconnect()`
+- fn `to_json()`
+- fn `from_json()`

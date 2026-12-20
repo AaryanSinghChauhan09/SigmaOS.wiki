@@ -4,7 +4,7 @@
 **Category:** Unclassified  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Azure Kubernetes Service model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aks
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aks
 
 - struct `Cluster`
 - struct `Node`
-- struct `Aks`
 - enum `AksError`
+- struct `Aks`
+- fn `new()`
 - fn `add_cluster()`
-- fn `add_node()`
 - fn `cluster_count()`
 - fn `get_cluster()`
+- fn `add_node()`
 - fn `get_node()`
-- fn `new()`
+- fn `cluster_items()`
+- fn `node_items()`
+- fn `save_to()`
+- fn `load_from()`

@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-portage
 
 ## API surface
 
-- struct `PortageItem`
-- struct `Event`
-- struct `Portage`
-- enum `PortageError`
-- fn `add_event()`
-- fn `add_portage_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_portage_item()`
-- fn `new()`
-- fn `portage_item_count()`
+- struct `PackageId`
+- fn `parse()`
+- fn `pv()`
+- fn `full()`
+- fn `split_category()`
+- struct `Atom`
+- fn `parse_atom()`
+- fn `dep_alternatives()`
+- struct `InstalledPkg`
+- fn `load_db()`
+- fn `keyword_ok()`
+- fn `satisfies()`
+- fn `find_backend()`
+- fn `run_backend()`

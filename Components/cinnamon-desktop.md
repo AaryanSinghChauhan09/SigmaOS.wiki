@@ -12,10 +12,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop
 
 - struct `CinnamonDesktop`
 - enum `SessionType`
-- enum `DesktopError`
-- fn `initialize()`
-- fn `name()`
 - fn `new()`
+- fn `name()`
+- fn `version()`
 - fn `session_type()`
 - fn `set_session_type()`
-- fn `version()`
+- fn `initialize()`
+- enum `DesktopError`
+- struct `SessionInfo`
+- fn `detect_session()`
+- fn `session_matches()`

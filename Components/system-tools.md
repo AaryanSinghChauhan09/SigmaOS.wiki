@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-tools
 
 ## API surface
 
-- struct `Tools`
-- struct `Event`
-- struct `SystemTools`
-- enum `SystemToolsError`
-- fn `add_event()`
-- fn `add_tools()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_tools()`
-- fn `new()`
-- fn `tools_count()`
+- fn `dir_size()`
+- fn `largest_children()`
+- struct `FileEntry`
+- fn `inventory()`
+- fn `now_unix()`
+- fn `parse_disk_usage()`
+- fn `journal_usage()`
+- fn `cache_dirs()`
+- fn `scan_caches()`
+- struct `CleanCandidate`
+- fn `cleanup_plan()`
+- fn `human()`

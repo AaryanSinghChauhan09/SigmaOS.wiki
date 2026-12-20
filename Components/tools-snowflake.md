@@ -10,11 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snowflake
 
 ## API surface
 
+- enum `WarehouseSize`
+- fn `credits_per_hour()`
 - struct `SnowflakeWarehouse`
 - struct `SnowflakeRouter`
-- enum `WarehouseSize`
-- fn `add_warehouse()`
-- fn `credits_per_hour()`
-- fn `estimate_query_cost_credits()`
 - fn `new()`
+- fn `add_warehouse()`
 - fn `route_query()`
+- fn `estimate_query_cost_credits()`

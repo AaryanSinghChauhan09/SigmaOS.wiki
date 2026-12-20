@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS component repository
+ archlinux link component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-link
 

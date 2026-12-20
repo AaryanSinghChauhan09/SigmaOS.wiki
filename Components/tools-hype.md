@@ -10,11 +10,25 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype
 
 ## API surface
 
-- struct `MarkdownSlide`
-- struct `HypePresentation`
+- enum `HypeError`
+- struct `RenderOpts`
+- fn `render_slide()`
+- enum `Inline`
+- enum `Block`
+- fn `parse_inline()`
+- fn `parse_markdown()`
+- struct `Deck`
+- fn `parse()`
+- fn `load()`
 - fn `current_slide()`
-- fn `from_markdown()`
-- fn `from_markdown_string()`
+- fn `len()`
+- fn `is_empty()`
 - fn `next_slide()`
-- fn `prev_slide()`
-- fn `slide_count()`
+- fn `prev()`
+- fn `goto()`
+- fn `progress()`
+- fn `titles()`
+- enum `SlideKind`
+- struct `Slide`
+- fn `title()`
+- fn `text()`

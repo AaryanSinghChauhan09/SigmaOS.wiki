@@ -12,6 +12,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-app-center
 
 - struct `AppListing`
 - struct `AppCenterCatalog`
-- fn `count()`
 - fn `new()`
 - fn `register()`
+- fn `count()`
+- fn `find_by_id()`
+- fn `is_empty()`
+- fn `permissions_for()`

@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins
 
 ## API surface
 
-- struct `PluginRegistry`
-- struct `Component`
 - enum `PluginError`
 - trait `Plugin`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
-- fn `names()`
+- struct `PluginRegistry`
 - fn `new()`
 - fn `register()`
 - fn `run()`
+- fn `names()`
+- fn `len()`
+- fn `is_empty()`
+- struct `CommandPlugin`
+- fn `load_dir()`
+- struct `Component`
+- fn `name()`

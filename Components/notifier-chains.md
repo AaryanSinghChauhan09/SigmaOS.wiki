@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains
 
 ## API surface
 
-- struct `Chains`
-- struct `Event`
-- struct `NotifierChains`
-- enum `NotifierChainsError`
-- fn `add_chains()`
-- fn `add_event()`
-- fn `chains_count()`
-- fn `event_count()`
-- fn `get_chains()`
-- fn `get_event()`
-- fn `new()`
+- fn `find_backend()`
+- fn `run_backend()`
+- enum `Urgency`
+- fn `parse()`
+- struct `Notification`
+- struct `RuleMatch`
+- struct `RuleAction`
+- struct `Rule`
+- struct `Route`
+- struct `RuleSet`
+- fn `route()`
+- enum `ParseError`
+- fn `glob_match()`

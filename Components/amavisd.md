@@ -4,7 +4,7 @@
 **Category:** Security  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Amavisd-new email scanner model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amavisd
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amavisd
 
 - struct `Policy`
 - struct `Scan`
-- struct `Amavisd`
 - enum `AmavisdError`
-- fn `add_policy()`
-- fn `add_scan()`
-- fn `get_policy()`
-- fn `get_scan()`
+- struct `Amavisd`
 - fn `new()`
+- fn `add_policy()`
 - fn `policy_count()`
+- fn `get_policy()`
+- fn `add_scan()`
+- fn `get_scan()`
+- fn `policy_items()`
+- fn `scan_items()`
+- fn `save_to()`
+- fn `load_from()`

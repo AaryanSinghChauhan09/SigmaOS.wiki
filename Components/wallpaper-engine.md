@@ -10,20 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-engine
 
 ## API surface
 
-- struct `MonitorBackground`
-- struct `WallpaperManager`
 - enum `WallpaperSource`
 - enum `WallpaperTransition`
-- fn `disable_slideshow()`
-- fn `enable_slideshow()`
-- fn `get_background()`
-- fn `get_image()`
-- fn `is_slideshow_active()`
-- fn `list_outputs()`
+- struct `MonitorBackground`
 - fn `new()`
-- fn `remove_background()`
+- struct `WallpaperManager`
 - fn `set_background()`
 - fn `set_background_configured()`
+- fn `get_image()`
+- fn `get_background()`
+- fn `remove_background()`
+- fn `list_outputs()`
+- fn `enable_slideshow()`
+- fn `disable_slideshow()`
+- fn `is_slideshow_active()`
+- fn `slideshow_interval()`
 - fn `set_blur()`
 - fn `set_dim()`
-- fn `slideshow_interval()`
+- fn `snapshot()`
+- fn `restore()`

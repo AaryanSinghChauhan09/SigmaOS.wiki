@@ -4,16 +4,20 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data validation model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-validation
 
 ## API surface
 
 - struct `ValidationConstraint`
-- struct `DataValidation`
 - enum `ValidationError`
+- struct `DataValidation`
+- fn `new()`
 - fn `add_constraint()`
 - fn `constraint_count()`
 - fn `get_constraint()`
-- fn `new()`
+- fn `items()`
+- fn `remove()`
+- fn `save_to()`
+- fn `load_from()`

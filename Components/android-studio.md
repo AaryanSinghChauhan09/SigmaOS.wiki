@@ -4,7 +4,7 @@
 **Category:** Development Tools  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Android Studio IDE model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-studio
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-studio
 
 - struct `Project`
 - struct `Module`
-- struct `AndroidStudio`
 - enum `AndroidStudioError`
-- fn `add_module()`
-- fn `add_project()`
-- fn `get_module()`
-- fn `get_project()`
+- struct `AndroidStudio`
 - fn `new()`
+- fn `add_project()`
 - fn `project_count()`
+- fn `get_project()`
+- fn `add_module()`
+- fn `get_module()`
+- fn `project_items()`
+- fn `module_items()`
+- fn `save_to()`
+- fn `load_from()`

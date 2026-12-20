@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS component repository
+ archlinux themes slim component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim
 

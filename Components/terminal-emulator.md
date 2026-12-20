@@ -10,6 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator
 
 ## API surface
 
-- struct `Component`
-- fn `name()`
+- enum `TermError`
+- struct `Rgb`
+- struct `Attrs`
+- struct `Cell`
+- struct `Grid`
 - fn `new()`
+- fn `get()`
+- fn `set()`
+- fn `erase_row()`
+- fn `scroll_up()`
+- struct `Cursor`
+- enum `TermAction`
+- struct `EscapeParser`
+- fn `feed()`
+- struct `Terminal`
+- fn `write()`

@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-directo
 
 ## API surface
 
-- struct `IniConfig`
-- struct `Component`
-- enum `IniError`
-- fn `get()`
-- fn `name()`
-- fn `new()`
-- fn `remove()`
-- fn `render()`
-- fn `section_count()`
-- fn `set()`
-- fn `set_global()`
+- enum `Lisp`
+- enum `LispError`
+- fn `read_all()`
+- struct `PackageEntry`
+- fn `parse_archive_contents()`
+- struct `PackageSpec`
+- fn `generate_init_el()`
+- fn `elisp_quote()`
+- fn `index_by_name()`

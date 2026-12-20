@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-security-utility
 
 ## API surface
 
-- struct `Utility`
-- struct `Event`
-- struct `SecurityUtility`
-- enum `SecurityUtilityError`
-- fn `add_event()`
-- fn `add_utility()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_utility()`
-- fn `new()`
-- fn `utility_count()`
+- enum `HashAlg`
+- fn `label()`
+- fn `strength()`
+- struct `ShadowEntry`
+- struct `Finding`
+- struct `Report`
+- fn `classify_hash()`
+- fn `parse_line()`
+- fn `audit()`

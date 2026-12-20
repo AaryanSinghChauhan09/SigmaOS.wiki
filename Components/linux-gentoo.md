@@ -10,9 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-gentoo
 
 ## API surface
 
-- struct `Config`
 - struct `State`
+- fn `start()`
+- fn `stop()`
+- enum `UseFlagState`
+- struct `PortageConfig`
+- fn `to_make_conf()`
+- fn `is_use_enabled()`
+- struct `EbuildDependency`
+- struct `Ebuild`
+- fn `atom()`
+- fn `resolve_dependencies()`
+- struct `EmergeTask`
+- fn `new()`
+- fn `command()`
+- struct `Config`
 - struct `Supervisor`
 - fn `initialize()`
 - fn `is_healthy()`
-- fn `new()`
+- fn `portage()`

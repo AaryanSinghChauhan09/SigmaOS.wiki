@@ -4,19 +4,22 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+> Data Science Tools — Recovery Engine — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-recovery-engine
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
 - enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- struct `Plan`
 - fn `new()`
-- fn `run()`
+- fn `add_step()`
+- fn `len()`
+- fn `is_empty()`
 - fn `validate()`
+- fn `run()`
+- fn `steps()`
+- fn `save_to()`
+- fn `load_from()`
+- struct `Component`
+- fn `name()`

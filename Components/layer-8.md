@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8
 
 ## API surface
 
-- struct `Layer`
-- struct `Event`
-- struct `LayerEight`
-- enum `LayerEightError`
-- fn `add_event()`
-- fn `add_layer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_layer()`
-- fn `layer_count()`
-- fn `new()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- fn `crc32()`
+- enum `MsgType`
+- fn `from_u8()`
+- struct `Envelope`
+- fn `encode()`
+- fn `decode()`
+- fn `decode_stream()`
+- enum `FrameError`

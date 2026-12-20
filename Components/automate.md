@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-automate
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `AutomateError`
+- enum `Trigger`
+- enum `Action`
+- struct `AutomationRule`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `with_priority()`
+- fn `add_action()`
+- struct `AutomateEngine`
+- fn `register_rule()`
+- fn `trigger_event()`
+- fn `rules()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `history()`

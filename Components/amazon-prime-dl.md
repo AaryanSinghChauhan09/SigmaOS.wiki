@@ -4,7 +4,7 @@
 **Category:** Multimedia  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Amazon Prime video downloader model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amazon-prime-dl
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amazon-prime-dl
 
 - struct `Video`
 - struct `Download`
-- struct `AmazonPrimeDl`
 - enum `AmazonPrimeDlError`
-- fn `add_download()`
-- fn `add_video()`
-- fn `get_download()`
-- fn `get_video()`
+- struct `AmazonPrimeDl`
 - fn `new()`
+- fn `add_video()`
 - fn `video_count()`
+- fn `get_video()`
+- fn `add_download()`
+- fn `get_download()`
+- fn `video_items()`
+- fn `download_items()`
+- fn `save_to()`
+- fn `load_from()`

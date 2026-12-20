@@ -4,19 +4,25 @@
 **Category:** Science  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+ML pipeline model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-ml
 
 ## API surface
 
+- enum `FeatureType`
 - struct `Feature`
 - struct `PipelineStep`
-- struct `MlPipeline`
-- enum `FeatureType`
 - enum `MlError`
+- struct `MlPipeline`
+- fn `new()`
 - fn `add_feature()`
 - fn `add_step()`
 - fn `feature_count()`
-- fn `new()`
 - fn `step_count()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `features()`
+- fn `steps()`
+- fn `feature()`
+- fn `step()`

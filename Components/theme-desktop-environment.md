@@ -10,29 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-enviro
 
 ## API surface
 
-- struct `Config`
-- struct `Icon`
-- struct `IconTheme`
-- struct `Color`
-- struct `ColorPalette`
-- struct `Service`
-- enum `ComponentError`
-- enum `IconSize`
-- fn `add_icon()`
-- fn `add_size()`
-- fn `blend()`
-- fn `find_icon()`
-- fn `from_file()`
-- fn `get_custom()`
-- fn `is_running()`
-- fn `list_icons()`
+- enum `ShellThemeError`
+- enum `PanelPosition`
+- enum `ShellVariant`
+- struct `ShellThemeConfig`
 - fn `new()`
-- fn `pixels()`
-- fn `process()`
-- fn `rgb()`
-- fn `set_custom()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
-- fn `to_hex()`
-- fn `to_rgba()`
+- fn `set_panel_height()`
+- fn `set_opacity()`
+- fn `set_border_radius()`
+- fn `generate_css()`

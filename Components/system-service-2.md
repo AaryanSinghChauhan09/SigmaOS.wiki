@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2
 
 ## API surface
 
-- struct `Service`
-- struct `Event`
-- struct `SystemServiceTwo`
-- enum `SystemServiceTwoError`
-- fn `add_event()`
-- fn `add_service()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_service()`
-- fn `new()`
-- fn `service_count()`
+- enum `Op`
+- fn `verb()`
+- fn `expects_active()`
+- fn `parse()`
+- struct `OpResult`
+- fn `is_active()`
+- fn `is_enabled()`
+- fn `is_failed()`
+- fn `op_argv()`
+- fn `run_op()`
+- fn `verify_active()`
+- fn `precheck()`

@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agent-openclaw
 
@@ -13,6 +13,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agent-openclaw
 - struct `Config`
 - struct `State`
 - struct `Supervisor`
+- fn `new()`
 - fn `initialize()`
 - fn `is_healthy()`
-- fn `new()`

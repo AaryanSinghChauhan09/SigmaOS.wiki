@@ -10,14 +10,28 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bar-widgets
 
 ## API surface
 
+- enum `WidgetError`
+- enum `Category`
+- struct `WidgetSpec`
+- fn `builtin_widgets()`
+- struct `WidgetRegistry`
+- fn `new()`
+- fn `load()`
+- fn `save()`
+- fn `register()`
+- fn `remove()`
+- fn `get()`
+- fn `all()`
+- fn `in_category()`
+- fn `unknown_config_keys()`
+- fn `default_paths()`
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
 - fn `general()`
-- fn `keybind()`
 - fn `monitor()`
-- fn `new()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`

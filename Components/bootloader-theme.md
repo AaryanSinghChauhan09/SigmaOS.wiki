@@ -10,14 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-theme
 
 ## API surface
 
+- struct `Color`
+- fn `parse()`
+- fn `render()`
 - struct `Theme`
-- struct `Event`
-- struct `BootloaderTheme`
-- enum `BootloaderThemeError`
-- fn `add_event()`
-- fn `add_theme()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_theme()`
-- fn `new()`
-- fn `theme_count()`
+- fn `valid_name()`
+- fn `themes_dir()`
+- fn `render_theme()`
+- fn `parse_theme()`
+- fn `theme_dir()`
+- fn `theme_txt()`
+- fn `install()`
+- fn `load()`
+- fn `list()`
+- fn `delete()`
+- fn `make_font()`

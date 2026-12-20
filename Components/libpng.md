@@ -10,16 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libpng
 
 ## API surface
 
+- enum `ColorType`
+- fn `channels()`
+- enum `ChunkType`
 - struct `PngChunk`
 - struct `PngImage`
-- struct `LibpngManager`
-- enum `ColorType`
-- enum `ChunkType`
 - enum `LibpngError`
-- fn `add_image()`
-- fn `channels()`
-- fn `clear()`
-- fn `count()`
-- fn `get_image()`
+- struct `LibpngManager`
 - fn `new()`
+- fn `add_image()`
+- fn `get_image()`
+- fn `count()`
 - fn `remove_image()`
+- fn `clear()`

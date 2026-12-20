@@ -10,14 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus
 
 ## API surface
 
-- struct `Plus`
-- struct `Event`
-- struct `GtkPlus`
-- enum `GtkPlusError`
-- fn `add_event()`
-- fn `add_plus()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_plus()`
-- fn `new()`
-- fn `plus_count()`
+- struct `GtkLib`
+- struct `GtkStack`
+- fn `gtk_major_of()`
+- fn `parse_so_version()`
+- fn `scan_libs()`
+- fn `versions_present()`

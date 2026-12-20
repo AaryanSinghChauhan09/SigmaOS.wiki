@@ -4,21 +4,33 @@
 **Category:** System Libraries  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Cairo-dock panel applet: position and config model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cairo-dock
 
 ## API surface
 
+- enum `DockError`
+- enum `Position`
+- fn `parse()`
+- struct `DockConfig`
+- fn `load()`
+- fn `to_json()`
+- fn `pin()`
+- fn `unpin()`
+- fn `reorder()`
+- fn `resolve_launcher()`
+- fn `default_paths()`
+- fn `launcher_dirs()`
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
-- fn `general()`
-- fn `keybind()`
-- fn `monitor()`
-- fn `name()`
 - fn `new()`
+- fn `general()`
+- fn `monitor()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`
+- fn `name()`

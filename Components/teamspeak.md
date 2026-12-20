@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-teamspeak
 
 - struct `Server`
 - struct `Channel`
-- struct `Teamspeak`
 - enum `TeamspeakError`
-- fn `add_channel()`
-- fn `add_server()`
-- fn `get_channel()`
-- fn `get_server()`
+- struct `Teamspeak`
 - fn `new()`
+- fn `add_server()`
 - fn `server_count()`
+- fn `get_server()`
+- fn `add_channel()`
+- fn `get_channel()`
+- fn `server_items()`
+- fn `channel_items()`
+- fn `save_to()`
+- fn `load_from()`

@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-appcode
 
 - struct `Project`
 - struct `Workspace`
-- struct `Appcode`
 - enum `AppcodeError`
-- fn `add_project()`
-- fn `add_workspace()`
-- fn `get_project()`
-- fn `get_workspace()`
+- struct `Appcode`
 - fn `new()`
+- fn `add_project()`
 - fn `project_count()`
+- fn `get_project()`
+- fn `add_workspace()`
+- fn `get_workspace()`
+- fn `project_items()`
+- fn `workspace_items()`
+- fn `save_to()`
+- fn `load_from()`

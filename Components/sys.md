@@ -4,25 +4,29 @@
 **Category:** Unclassified  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS-sys — shared syscall/ABI abstraction layer.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sys
 
 ## API surface
 
-- struct `SyscallArgs`
-- struct `SyscallEntry`
-- struct `SyscallTable`
-- struct `FnHandler`
 - enum `AbiError`
-- enum `Capability`
-- enum `TableError`
-- trait `SyscallHandler`
-- fn `arg()`
-- fn `contains()`
-- fn `dispatch()`
-- fn `errno()`
-- fn `len()`
+- struct `Errno`
 - fn `new()`
-- fn `register()`
+- struct `InvalidErrno`
+- fn `errno()`
+- struct `SyscallArgs`
+- fn `arg()`
 - fn `with_arg()`
+- struct `ArgumentIndexError`
+- trait `SyscallHandler`
+- enum `Capability`
+- struct `SyscallEntry`
+- enum `TableError`
+- struct `SyscallTable`
+- fn `register()`
+- fn `dispatch()`
+- fn `is_empty()`
+- fn `len()`
+- fn `contains()`
+- struct `FnHandler`

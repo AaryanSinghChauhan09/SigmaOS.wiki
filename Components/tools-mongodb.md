@@ -12,8 +12,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-mongodb
 
 - struct `MongoDocument`
 - struct `MongoCollection`
-- fn `count()`
-- fn `delete_one()`
-- fn `find()`
-- fn `insert_one()`
 - fn `new()`
+- fn `insert_one()`
+- fn `find()`
+- fn `delete_one()`
+- fn `count()`
+- fn `documents()`
+- fn `load_documents()`

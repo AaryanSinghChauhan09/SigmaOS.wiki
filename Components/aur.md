@@ -10,17 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aur
 
 ## API surface
 
-- struct `Pkgbuild`
-- struct `Component`
+- struct `AurRequest`
+- enum `AurStep`
+- struct `AurPlan`
+- fn `plan_install()`
+- fn `pkgbuild_from_text()`
 - enum `PkgbuildError`
+- struct `Pkgbuild`
+- fn `new()`
+- fn `name()`
+- fn `pkgver()`
+- fn `pkgrel()`
 - fn `arch()`
 - fn `depends()`
-- fn `env()`
 - fn `makedepends()`
-- fn `name()`
-- fn `new()`
-- fn `pkgrel()`
-- fn `pkgver()`
-- fn `render()`
 - fn `source()`
+- fn `env()`
 - fn `validate()`
+- fn `render()`
+- struct `Component`

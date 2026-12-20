@@ -10,8 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-telemetry
 
 ## API surface
 
-- struct `Config`
-- struct `telemetry`
-- fn `initialize()`
+- enum `ComponentError`
+- struct `Component`
 - fn `new()`
-- fn `start()`
+- fn `init()`
+- fn `is_ready()`
+- fn `run()`
+- fn `reset()`

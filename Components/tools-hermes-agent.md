@@ -10,12 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent
 
 ## API surface
 
-- struct `Service`
-- struct `Component`
 - enum `ServiceError`
 - enum `ServiceState`
-- fn `name()`
+- struct `Service`
 - fn `new()`
 - fn `start()`
-- fn `state()`
 - fn `stop()`
+- fn `state()`
+- fn `name()`
+- struct `Component`

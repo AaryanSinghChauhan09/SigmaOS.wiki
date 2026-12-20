@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6
 
 ## API surface
 
-- struct `Layer`
-- struct `Event`
-- struct `LayerSix`
-- enum `LayerSixError`
-- fn `add_event()`
-- fn `add_layer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_layer()`
-- fn `layer_count()`
-- fn `new()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- fn `base64_encode()`
+- fn `base64_decode()`
+- fn `percent_encode()`
+- fn `percent_decode()`
+- fn `normalize_lf()`
+- enum `PresentationError`

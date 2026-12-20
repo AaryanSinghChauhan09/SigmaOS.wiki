@@ -10,14 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-threejs
 
 ## API surface
 
-- struct `ThreejsItem`
-- struct `Event`
-- struct `Threejs`
-- enum `ThreejsError`
-- fn `add_event()`
-- fn `add_threejs_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_threejs_item()`
+- struct `Vec3`
 - fn `new()`
-- fn `threejs_item_count()`
+- struct `Quat`
+- fn `from_euler_xyz()`
+- fn `rotate()`
+- struct `Transform`
+- enum `NodeKind`
+- enum `LightType`
+- enum `CameraSpec`
+- struct `Node`
+- struct `Scene`
+- struct `Material`
+- enum `Geometry`
+- fn `add_node()`
+- fn `roots()`
+- fn `world_transform()`
+- fn `subtree()`
+- fn `find()`
+- fn `stats()`
+- struct `SceneStats`
+- fn `compose()`
+- fn `find_backend()`
+- fn `run_backend()`

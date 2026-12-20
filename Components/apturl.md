@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apturl
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `AptUrlError`
+- enum `InstallAction`
+- struct `AptPackageRequest`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `with_version()`
+- struct `AptUrlRequest`
+- fn `parse()`
+- fn `to_apt_command()`
+- struct `AptUrlBuilder`
+- fn `add_package()`
+- fn `action()`
+- fn `channel()`
+- fn `auto_confirm()`
+- fn `build()`

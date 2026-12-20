@@ -10,11 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-menus
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
+- enum `Rule`
+- enum `MenuEntry`
+- struct `MenuFile`
+- fn `submenus()`
+- fn `walk()`
+- enum `MenuError`
+- fn `parse()`
 - enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
+- struct `AssetRegistry`
 - fn `new()`
 - fn `register()`
 - fn `resolve()`
+- fn `len()`
+- fn `is_empty()`
+- struct `Component`
+- fn `name()`

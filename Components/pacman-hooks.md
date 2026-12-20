@@ -10,14 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-hooks
 
 ## API surface
 
-- struct `Hooks`
-- struct `Event`
-- struct `PacmanHooks`
-- enum `PacmanHooksError`
-- fn `add_event()`
-- fn `add_hooks()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_hooks()`
-- fn `hooks_count()`
+- enum `HookError`
+- enum `Operation`
+- fn `parse()`
+- fn `fires_for()`
+- enum `TriggerType`
+- struct `HookTrigger`
+- struct `HookAction`
+- struct `Hook`
+- fn `parse_hook_file()`
+- fn `parse_hook_text()`
+- fn `scan_hooks_dir()`
+- struct `HookDir`
 - fn `new()`
+- fn `scan()`
+- enum `TransactionEvent`
+- fn `matches_trigger()`
+- struct `PlannedExec`
+- fn `plan_execution()`

@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-folder-color-switche
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `FolderColorError`
+- enum `MochaColor`
+- fn `name()`
+- fn `from_any()`
+- fn `hex()`
+- fn `parse()`
+- struct `FolderColorStore`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `set_color()`
+- fn `get_color()`
+- fn `remove_color()`
+- fn `count_by_color()`
+- fn `len()`
+- fn `is_empty()`

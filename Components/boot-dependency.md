@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency
 
 ## API surface
 
-- struct `Dependency`
-- struct `Event`
-- struct `BootDependency`
-- enum `BootDependencyError`
-- fn `add_dependency()`
-- fn `add_event()`
-- fn `dependency_count()`
-- fn `event_count()`
-- fn `get_dependency()`
-- fn `get_event()`
-- fn `new()`
+- struct `UnitDeps`
+- fn `all_deps()`
+- fn `parse_deps()`
+- fn `scan_units()`
+- fn `boot_units()`
+- struct `Finding`
+- fn `audit()`
+- fn `default_dirs()`
+- fn `default_targets()`

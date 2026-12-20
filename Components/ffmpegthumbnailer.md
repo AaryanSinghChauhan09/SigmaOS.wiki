@@ -4,15 +4,12 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-ffmpegthumbnailer component
+Video thumbnail generator — single/batch/sprite.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbnailer
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `State`
+- fn `start()`
+- fn `stop()`

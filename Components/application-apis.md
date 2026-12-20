@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis
 
 ## API surface
 
-- struct `Apis`
-- struct `Event`
-- struct `ApplicationApis`
-- enum `ApplicationApisError`
-- fn `add_apis()`
-- fn `add_event()`
-- fn `apis_count()`
-- fn `event_count()`
-- fn `get_apis()`
-- fn `get_event()`
-- fn `new()`
+- struct `DBusInterface`
+- fn `parse_introspection()`
+- fn `scan_interfaces()`
+- struct `Service`
+- fn `parse_service()`
+- fn `scan_services()`
+- fn `summarize()`
+- fn `passive()`

@@ -4,7 +4,7 @@
 **Category:** Compilers  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Android Gradle build model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-gradle
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-gradle
 
 - struct `Task`
 - struct `Dependency`
-- struct `AndroidGradle`
 - enum `AndroidGradleError`
-- fn `add_dependency()`
-- fn `add_task()`
-- fn `get_dependency()`
-- fn `get_task()`
+- struct `AndroidGradle`
 - fn `new()`
+- fn `add_task()`
 - fn `task_count()`
+- fn `get_task()`
+- fn `add_dependency()`
+- fn `get_dependency()`
+- fn `task_items()`
+- fn `dependency_items()`
+- fn `save_to()`
+- fn `load_from()`

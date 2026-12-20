@@ -10,19 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-calc
 
 ## API surface
 
-- struct `CellRef`
-- struct `Cell`
-- struct `Sheet`
-- enum `CellValue`
-- fn `as_number()`
-- fn `as_str()`
-- fn `cell_count()`
-- fn `from_a1()`
-- fn `get()`
-- fn `has_formula()`
+- enum `ComponentError`
+- enum `EntryStatus`
+- struct `ComponentEntry`
 - fn `new()`
-- fn `set()`
-- fn `set_formula()`
-- fn `sum_column()`
-- fn `to_a1()`
-- fn `with_formula()`
+- fn `start()`
+- fn `stop()`
+- fn `add_tag()`
+- struct `ComponentRegistry`
+- fn `register()`
+- fn `get()`
+- fn `running_count()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

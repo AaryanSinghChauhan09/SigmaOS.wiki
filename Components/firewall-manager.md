@@ -10,14 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-firewall-manager
 
 ## API surface
 
-- struct `Firewall`
-- struct `Event`
-- struct `FirewallManager`
-- enum `FirewallManagerError`
-- fn `add_event()`
-- fn `add_firewall()`
-- fn `event_count()`
-- fn `firewall_count()`
-- fn `get_event()`
-- fn `get_firewall()`
+- enum `FirewallError`
+- enum `RuleAction`
+- enum `Protocol`
+- enum `Direction`
+- struct `FirewallRule`
 - fn `new()`
+- fn `set_description()`
+- fn `set_priority()`
+- struct `FirewallManager`
+- fn `save()`
+- fn `add_rule()`
+- fn `remove_rule()`
+- fn `get_rule()`
+- fn `set_rule_enabled()`
+- fn `list_rules()`
+- fn `evaluate()`
+- fn `set_default_policy()`
+- fn `add_zone()`
+- fn `list_zones()`
+- fn `enabled_rule_count()`

@@ -4,15 +4,12 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-gamemode component
+Feral GameMode wrapper — dbus status/start/stop, gamemoderun.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gamemode
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `State`
+- fn `start()`
+- fn `stop()`

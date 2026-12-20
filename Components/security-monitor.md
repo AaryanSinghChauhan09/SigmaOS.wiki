@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-security-monitor
 
 ## API surface
 
-- struct `Monitor`
+- enum `EventKind`
+- fn `label()`
 - struct `Event`
-- struct `SecurityMonitor`
-- enum `SecurityMonitorError`
-- fn `add_event()`
-- fn `add_monitor()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_monitor()`
-- fn `monitor_count()`
-- fn `new()`
+- struct `Attacker`
+- struct `Report`
+- enum `Error`
+- fn `parse_line()`
+- fn `analyze()`

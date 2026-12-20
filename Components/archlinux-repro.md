@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-SigmaOS archlinux-repro component (Arch Linux inspired)
+ archlinux repro component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-repro
 

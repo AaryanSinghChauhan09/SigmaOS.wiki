@@ -12,12 +12,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-command-code
 
 - struct `CommandExecution`
 - struct `EnvVar`
-- struct `CommandCodeSession`
 - enum `CommandError`
+- struct `CommandCodeSession`
+- fn `new()`
+- fn `set_timeout()`
+- fn `set_env()`
+- fn `record()`
+- fn `last_succeeded()`
 - fn `execution_count()`
 - fn `history()`
-- fn `last_succeeded()`
-- fn `new()`
-- fn `record()`
-- fn `set_env()`
-- fn `set_timeout()`

@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets
 
 ## API surface
 
-- struct `FudgetsItem`
-- struct `Event`
-- struct `Fudgets`
-- enum `FudgetsError`
-- fn `add_event()`
-- fn `add_fudgets_item()`
-- fn `event_count()`
-- fn `fudgets_item_count()`
-- fn `get_event()`
-- fn `get_fudgets_item()`
-- fn `new()`
+- struct `Cabal`
+- struct `ExecSpec`
+- fn `parse_cabal()`
+- enum `FKind`
+- fn `parse()`
+- enum `LayoutSpec`
+- struct `Widget`
+- struct `Ui`
+- fn `add()`
+- fn `preferred_size()`
+- fn `find_backend()`
+- fn `run_backend()`

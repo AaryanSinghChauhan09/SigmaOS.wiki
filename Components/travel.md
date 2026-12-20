@@ -10,14 +10,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-travel
 
 ## API surface
 
-- struct `TravelItem`
-- struct `Event`
-- struct `Travel`
-- enum `TravelError`
-- fn `add_event()`
-- fn `add_travel_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_travel_item()`
-- fn `new()`
-- fn `travel_item_count()`
+- struct `TzInfo`
+- fn `parse_tzif()`
+- fn `offset_at()`
+- fn `load_zone()`
+- fn `fmt_local()`

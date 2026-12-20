@@ -10,16 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-make
 
 ## API surface
 
+- enum `TargetType`
 - struct `MakeTarget`
 - struct `MakeVariable`
 - struct `Makefile`
-- struct `MakeManager`
-- enum `TargetType`
 - enum `MakeError`
+- struct `MakeManager`
+- fn `new()`
 - fn `add_makefile()`
+- fn `get_makefile()`
+- fn `count()`
 - fn `add_target()`
 - fn `add_variable()`
 - fn `clear()`
-- fn `count()`
-- fn `get_makefile()`
-- fn `new()`
+- fn `parse_makefile()`

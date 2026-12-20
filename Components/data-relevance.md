@@ -4,16 +4,20 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data relevance model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-relevance
 
 ## API surface
 
 - struct `RelevanceScorer`
-- struct `DataRelevance`
 - enum `RelevanceError`
-- fn `add_scorer()`
-- fn `get_scorer()`
+- struct `DataRelevance`
 - fn `new()`
+- fn `add_scorer()`
 - fn `scorer_count()`
+- fn `get_scorer()`
+- fn `items()`
+- fn `remove()`
+- fn `save_to()`
+- fn `load_from()`

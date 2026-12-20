@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** rust
 
-SigmaOS archwiki component (Arch Linux inspired)
+SigmaOS archwiki component (Arch Linux inspired) (upstream: archlinux/archwiki)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki
 

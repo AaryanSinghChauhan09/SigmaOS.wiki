@@ -10,14 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-font-manager
 
 ## API surface
 
+- enum `FontError`
 - struct `Font`
-- struct `Event`
-- struct `FontManager`
-- enum `FontManagerError`
-- fn `add_event()`
-- fn `add_font()`
-- fn `event_count()`
-- fn `font_count()`
-- fn `get_event()`
-- fn `get_font()`
+- struct `FontConfig`
 - fn `new()`
+- fn `add_font()`
+- fn `get_font()`
+- fn `remove_font()`
+- fn `list_fonts()`
+- fn `to_json()`
+- fn `from_json()`

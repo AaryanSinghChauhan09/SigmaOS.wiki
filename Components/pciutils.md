@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-pciutils component
+ pciutils component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils
 

@@ -10,14 +10,7 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-labs
 
 ## API surface
 
-- struct `Labs`
-- struct `Event`
-- struct `LinuxLabs`
-- enum `LinuxLabsError`
-- fn `add_event()`
-- fn `add_labs()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_labs()`
-- fn `labs_count()`
-- fn `new()`
+- struct `Tool`
+- fn `scan_tools_dir()`
+- fn `tools_versions()`
+- fn `kselftest_path()`

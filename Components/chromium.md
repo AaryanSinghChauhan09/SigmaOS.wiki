@@ -8,3 +8,15 @@ Optimized Chromium browser profile with hardware acceleration and privacy sandbo
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-chromium
 
+## API surface
+
+- enum `ChromiumError`
+- struct `ChromiumProfile`
+- fn `new()`
+- fn `add_extension()`
+- struct `ChromiumPolicy`
+- struct `ChromiumManager`
+- fn `add_profile()`
+- fn `get_profile()`
+- fn `add_policy()`
+- fn `list_profiles()`

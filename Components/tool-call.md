@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call
 
 ## API surface
 
-- struct `Call`
-- struct `Event`
-- struct `ToolCall`
-- enum `ToolCallError`
-- fn `add_call()`
-- fn `add_event()`
-- fn `call_count()`
-- fn `event_count()`
-- fn `get_call()`
-- fn `get_event()`
+- trait `Tool`
+- enum `ToolError`
+- struct `ToolRegistry`
 - fn `new()`
+- fn `with_builtins()`
+- fn `register()`
+- fn `contains()`
+- fn `names()`
+- fn `list()`
+- fn `call()`
+- fn `call_count()`
+- fn `error_count()`

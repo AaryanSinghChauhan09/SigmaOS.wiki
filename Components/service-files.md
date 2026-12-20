@@ -10,14 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-service-files
 
 ## API surface
 
-- struct `File`
-- struct `Event`
-- struct `ServiceFiles`
-- enum `ServiceFilesError`
-- fn `add_event()`
-- fn `add_file()`
-- fn `event_count()`
-- fn `file_count()`
-- fn `get_event()`
-- fn `get_file()`
-- fn `new()`
+- struct `UnitFile`
+- fn `get()`
+- fn `get_all()`
+- fn `section_names()`
+- fn `unit_type()`
+- fn `parse_unit()`
+- fn `default_unit_dirs()`
+- fn `find_unit()`
+- fn `load_unit()`
+- fn `list_unit_files()`
+- fn `enable()`
+- fn `disable()`
+- fn `mask()`
+- fn `unmask()`
+- fn `is_enabled()`
+- fn `daemon_reload()`
+- fn `list_unit_files_systemctl()`
+- fn `verify()`

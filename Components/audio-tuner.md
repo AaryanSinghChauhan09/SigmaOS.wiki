@@ -10,13 +10,25 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `TunerError`
+- struct `AudioPreset`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `with_bass()`
+- fn `with_mid()`
+- fn `with_treble()`
+- fn `with_volume()`
+- fn `with_description()`
+- struct `TunerConfig`
+- fn `add_preset()`
+- fn `remove_preset()`
+- fn `get_preset()`
+- fn `set_current_preset()`
+- fn `current_preset()`
+- fn `list_presets()`
+- fn `set_global_volume()`
+- fn `toggle_mute()`
+- fn `state_path()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `to_json()`
+- fn `from_json()`

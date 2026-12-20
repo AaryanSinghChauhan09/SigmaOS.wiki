@@ -10,15 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-documen
 
 ## API surface
 
-- struct `Comment`
-- struct `Paragraph`
-- struct `Section`
-- struct `CollabDocument`
-- enum `ParagraphStyle`
 - enum `DocumentError`
-- fn `add_comment()`
-- fn `add_paragraph()`
-- fn `comment_count()`
+- enum `Block`
+- struct `Document`
 - fn `new()`
-- fn `paragraph_count()`
-- fn `paragraphs()`
+- fn `push()`
+- fn `word_count()`
+- fn `replace_all()`
+- fn `to_markdown()`
+- fn `to_html()`

@@ -10,5 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2
 
 ## API surface
 
-- struct `Config`
-- fn `init()`
+- struct `Device`
+- struct `AudioStack`
+- fn `parse_short()`
+- fn `parse_volume()`
+- fn `parse_mute()`
+- fn `detect_server()`
+- fn `active_count()`

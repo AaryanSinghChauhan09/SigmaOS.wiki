@@ -4,23 +4,25 @@
 **Category:** Languages  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-python
 
 ## API surface
 
-- struct `Pkgbuild`
-- struct `Component`
 - enum `PkgbuildError`
+- struct `Pkgbuild`
+- fn `new()`
+- fn `name()`
+- fn `pkgver()`
+- fn `pkgrel()`
 - fn `arch()`
 - fn `depends()`
-- fn `env()`
 - fn `makedepends()`
-- fn `name()`
-- fn `new()`
-- fn `pkgrel()`
-- fn `pkgver()`
-- fn `render()`
 - fn `source()`
+- fn `env()`
 - fn `validate()`
+- fn `render()`
+- fn `parse_fields()`
+- fn `parse()`
+- struct `Component`

@@ -10,12 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-apple
 
 ## API surface
 
-- struct `Registry`
-- struct `Component`
 - enum `RegistryError`
-- fn `get()`
-- fn `is_empty()`
-- fn `len()`
+- struct `Registry`
 - fn `new()`
 - fn `register()`
+- fn `get()`
 - fn `remove()`
+- fn `len()`
+- fn `is_empty()`
+- fn `entries()`
+- fn `save_to()`
+- fn `load_from()`
+- struct `Component`
+- fn `name()`

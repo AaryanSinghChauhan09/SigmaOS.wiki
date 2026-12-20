@@ -8,3 +8,8 @@ An evolving Rust audio library exposing AudioManager and modules for audio graph
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio
 
+## API surface
+
+- struct `S`
+- fn `start()`
+- fn `stop()`

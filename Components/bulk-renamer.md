@@ -10,5 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer
 
 ## API surface
 
-- struct `Config`
-- fn `init()`
+- enum `Rule`
+- struct `Rename`
+- fn `apply_rules()`
+- fn `plan()`
+- fn `collisions()`
+- fn `apply()`

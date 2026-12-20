@@ -10,14 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-effect
 
 ## API surface
 
-- struct `Effect`
-- struct `Transition`
-- struct `EffectsEngine`
-- enum `EffectType`
-- enum `TransitionType`
 - enum `EffectError`
-- fn `add_effect()`
-- fn `add_transition()`
-- fn `effect_count()`
-- fn `new()`
-- fn `transition_count()`
+- enum `EffectKind`
+- struct `EffectChain`
+- fn `add_vignette()`
+- fn `add_blur()`
+- fn `to_filter_css()`

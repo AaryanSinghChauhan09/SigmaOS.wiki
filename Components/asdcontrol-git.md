@@ -10,13 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-asdcontrol-git
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `AsdError`
+- struct `DisplaySettings`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `set_brightness()`
+- fn `set_contrast()`
+- struct `ConfigSnapshot`
+- fn `add_device()`
+- fn `diff()`
+- struct `AsdController`
+- fn `register_device()`
+- fn `get_device()`
+- fn `get_device_mut()`
+- fn `commit_snapshot()`
+- fn `rollback_to()`
+- fn `history_len()`
+- fn `devices()`
+- fn `history()`
+- fn `device_count()`
+- fn `save_to()`
+- fn `load_from()`

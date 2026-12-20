@@ -10,10 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sas
 
 ## API surface
 
-- struct `SasVariable`
 - enum `SasType`
-- fn `character()`
+- struct `SasVariable`
 - fn `numeric()`
-- fn `sas_declaration()`
-- fn `with_format()`
+- fn `character()`
 - fn `with_label()`
+- fn `with_format()`
+- fn `sas_declaration()`

@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm
 
 ## API surface
 
-- struct `Shm`
-- struct `Event`
-- struct `IpcShm`
-- enum `IpcShmError`
-- fn `add_event()`
-- fn `add_shm()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_shm()`
-- fn `new()`
-- fn `shm_count()`
+- struct `ShmFile`
+- fn `scan_dev_shm()`
+- struct `ShmSegment`
+- fn `parse_ipcs()`
+- fn `live_segments()`
+- struct `ShmLimits`
+- fn `limits()`
+- fn `usage_summary()`
+- fn `detached_segments()`

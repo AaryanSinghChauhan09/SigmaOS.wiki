@@ -10,14 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes
 
 ## API surface
 
+- enum `ThemeFormat`
 - struct `Theme`
-- struct `Event`
-- struct `TerminalThemes`
-- enum `TerminalThemesError`
-- fn `add_event()`
-- fn `add_theme()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_theme()`
-- fn `new()`
-- fn `theme_count()`
+- enum `ThemeError`
+- fn `parse()`
+- fn `load()`
+- fn `get()`
+- fn `set()`
+- fn `upsert()`
+- fn `entries()`
+- fn `render()`

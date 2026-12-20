@@ -10,9 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-window-management-li
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `RuleError`
+- struct `Placement`
+- struct `WindowRule`
 - fn `new()`
-- fn `run()`
+- fn `matches()`
+- struct `RuleEngine`
+- fn `add()`
+- fn `get()`
+- fn `remove()`
+- fn `match_window()`
+- fn `ids()`
+- fn `to_json()`
+- fn `from_json()`

@@ -10,8 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon
 
 ## API surface
 
-- struct `Config`
-- struct `pantheon`
-- fn `initialize()`
-- fn `launch()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- enum `ComponentError`
+- struct `Component`
 - fn `new()`
+- fn `init()`
+- fn `is_ready()`
+- fn `run()`
+- fn `reset()`

@@ -10,11 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-design
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
-- enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
+- enum `DesignError`
+- enum `LayerKind`
+- struct `DesignLayer`
+- struct `ColorToken`
+- struct `DesignCanvas`
 - fn `new()`
-- fn `register()`
-- fn `resolve()`
+- fn `add_layer()`
+- fn `set_visible()`
+- fn `add_token()`
+- fn `to_css_tokens()`
+- fn `to_svg()`

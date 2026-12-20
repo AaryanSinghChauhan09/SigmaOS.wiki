@@ -4,14 +4,20 @@
 **Category:** Graphics  
 **Language:** rust
 
-SigmaOS official-images component (Arch Linux inspired)
+SigmaOS official-images component (Arch Linux inspired) (upstream: archlinux/official-images)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-official-images
 
 ## API surface
 
-- struct `OfficialImages`
-- enum `OfficialImagesError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- enum `ImageError`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- struct `TemplateContext`
+- fn `get()`
+- fn `render_template()`
+- struct `ArchImage`
+- struct `ImageVariant`
+- fn `official_images()`
+- fn `release_tags()`

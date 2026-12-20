@@ -10,14 +10,20 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-neutralinojs
 
 ## API surface
 
-- struct `NeutralinojsItem`
-- struct `Event`
-- struct `Neutralinojs`
-- enum `NeutralinojsError`
-- fn `add_event()`
-- fn `add_neutralinojs_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_neutralinojs_item()`
-- fn `neutralinojs_item_count()`
+- struct `NeutralinoConfig`
+- fn `config()`
+- fn `security_warnings()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

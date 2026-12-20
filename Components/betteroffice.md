@@ -10,14 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice
 
 ## API surface
 
-- struct `BetterofficeItem`
-- struct `Event`
-- struct `Betteroffice`
-- enum `BetterofficeError`
-- fn `add_betteroffice_item()`
-- fn `add_event()`
-- fn `betteroffice_item_count()`
-- fn `event_count()`
-- fn `get_betteroffice_item()`
-- fn `get_event()`
+- enum `OfficeError`
+- enum `DocKind`
+- struct `TextDoc`
+- struct `SheetDoc`
+- fn `column_sum()`
+- fn `row_count()`
+- fn `col_count()`
+- struct `Slide`
+- struct `SlidesDoc`
+- struct `Document`
+- enum `DocBody`
 - fn `new()`
+- fn `validate()`
+- fn `touch()`
+- fn `save()`
+- fn `load()`
+- fn `render_text()`
+- fn `default_docs_dir()`

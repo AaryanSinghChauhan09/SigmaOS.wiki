@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-module-signing
 
 ## API surface
 
-- struct `Signing`
-- struct `Event`
-- struct `ModuleSigning`
-- enum `ModuleSigningError`
-- fn `add_event()`
-- fn `add_signing()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_signing()`
-- fn `new()`
-- fn `signing_count()`
+- struct `SigInfo`
+- fn `parse_modinfo()`
+- fn `parse_config_sig()`
+- fn `sig_enforced()`
+- fn `find_modules()`
+- fn `audit()`
+- fn `summarize()`

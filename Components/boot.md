@@ -10,15 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot
 
 ## API surface
 
-- struct `BootTracker`
 - enum `BootPhase`
+- fn `name()`
+- fn `from_name()`
 - enum `BootState`
 - enum `BootError`
-- fn `advance()`
-- fn `fail()`
-- fn `name()`
+- struct `BootTracker`
 - fn `new()`
 - fn `start()`
-- fn `state()`
+- fn `advance()`
+- fn `fail()`
 - fn `success()`
+- fn `state()`
 - fn `total_duration_ms()`
+- fn `phases()`

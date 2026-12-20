@@ -11,8 +11,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli
 ## API surface
 
 - struct `CodexRequest`
-- struct `CodexResponse`
 - enum `ShellType`
-- fn `is_destructive()`
 - fn `new()`
 - fn `system_context()`
+- struct `CodexResponse`
+- fn `is_destructive()`

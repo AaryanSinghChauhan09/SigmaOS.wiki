@@ -10,8 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager
 
 ## API surface
 
-- struct `PowerManagerConfig`
-- enum `LidAction`
 - enum `PowerAction`
-- fn `action_after_idle_minutes()`
-- fn `action_on_lid_close()`
+- fn `label()`
+- fn `destructive()`
+- enum `BatteryState`
+- struct `Battery`
+- enum `PowerError`
+- struct `PendingAction`
+- struct `SigmaOSPower`
+- fn `new()`
+- fn `note_activity()`
+- fn `idle_for()`
+- fn `is_idle()`
+- fn `set_idle_timeout()`
+- fn `inhibit()`
+- fn `uninhibit()`
+- fn `inhibitors()`
+- fn `set_session_active()`
+- fn `request()`
+- fn `execute_pending()`
+- fn `pending()`
+- fn `cancel_pending()`
+- fn `battery_line()`
+- fn `status_line()`

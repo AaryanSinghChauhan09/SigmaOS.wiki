@@ -10,6 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-JS-interpreter
 
 ## API surface
 
-- struct `JsInterpreterHost`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `JsValue`
+- fn `truthy()`
+- fn `to_number()`
+- struct `JsInterpreterHost`
+- fn `new()`
 - fn `eval_simple_expression()`
+- fn `eval()`
+- fn `set_var()`

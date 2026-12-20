@@ -10,16 +10,20 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recorder
 
 ## API surface
 
+- enum `RecordingState`
 - struct `ScreenRegion`
 - struct `RecordingSession`
-- struct `ScreenRecorderEngine`
-- enum `RecordingState`
 - enum `RecorderError`
-- fn `add_session()`
-- fn `get_session()`
-- fn `get_state()`
+- struct `ScreenRecorderEngine`
 - fn `new()`
-- fn `pause()`
-- fn `session_count()`
 - fn `start()`
 - fn `stop()`
+- fn `pause()`
+- fn `get_state()`
+- fn `add_session()`
+- fn `session_count()`
+- fn `get_session()`
+- fn `sessions()`
+- fn `remove_session()`
+- fn `save()`
+- fn `load()`

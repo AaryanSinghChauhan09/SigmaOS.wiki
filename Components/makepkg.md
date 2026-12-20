@@ -10,12 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg
 
 ## API surface
 
+- fn `render_srcinfo()`
+- enum `Arch`
+- fn `parse()`
+- fn `as_str()`
 - struct `Source`
 - struct `Options`
 - struct `Pkgbuild`
-- enum `Arch`
-- enum `PkgError`
-- fn `as_str()`
 - fn `full_version()`
-- fn `parse()`
+- enum `PkgError`
 - fn `render()`

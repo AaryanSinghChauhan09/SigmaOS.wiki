@@ -4,7 +4,7 @@
 **Category:** System Libraries  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Ammunition game model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ammo
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ammo
 
 - struct `Round`
 - struct `Magazine`
-- struct `Ammo`
 - enum `AmmoError`
-- fn `add_magazine()`
-- fn `add_round()`
-- fn `get_magazine()`
-- fn `get_round()`
+- struct `Ammo`
 - fn `new()`
+- fn `add_round()`
 - fn `round_count()`
+- fn `get_round()`
+- fn `add_magazine()`
+- fn `get_magazine()`
+- fn `round_items()`
+- fn `magazine_items()`
+- fn `save_to()`
+- fn `load_from()`

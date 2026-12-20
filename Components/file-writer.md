@@ -10,13 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-file-writer
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `WriterError`
+- enum `ThemeMode`
+- struct `WriterConfig`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `set_font_size()`
+- fn `set_line_height()`
+- struct `TextStats`
+- struct `DocumentBuffer`
+- fn `set_text()`
+- fn `text()`
+- fn `is_dirty()`
+- fn `mark_saved()`
+- fn `append()`
+- fn `stats()`
+- fn `move_cursor()`

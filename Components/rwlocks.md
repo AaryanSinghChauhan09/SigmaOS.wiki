@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks
 
 ## API surface
 
-- struct `RwlocksItem`
-- struct `Event`
-- struct `Rwlocks`
-- enum `RwlocksError`
-- fn `add_event()`
-- fn `add_rwlocks_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_rwlocks_item()`
+- struct `RwLock`
 - fn `new()`
-- fn `rwlocks_item_count()`
+- fn `read()`
+- fn `try_read()`
+- fn `write()`
+- fn `try_write()`
+- fn `strong_count()`
+- struct `ReadGuard`
+- struct `WriteGuard`

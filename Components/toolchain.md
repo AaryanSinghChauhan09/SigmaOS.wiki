@@ -4,22 +4,22 @@
 **Category:** Compilers  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Defines the build targets SigmaOS produces and the flags/linker settings each requires: - `x86_64-unknown-none` — bare-metal kernel (no libc, no OS) - `x86_64-unknown-linux-gnu` — hosted userland tools - `aarch64-unknown-none` — ARM64 bare-metal kernel
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-toolchain
 
 ## API surface
 
-- struct `Target`
-- struct `FlagProfile`
-- struct `SysrootLayout`
-- struct `ToolchainConfig`
 - enum `ToolchainError`
 - enum `Arch`
 - enum `Env`
-- fn `default_target_triple()`
-- fn `flag_profile()`
-- fn `is_bare_metal()`
-- fn `sysroot_layout()`
-- fn `target_spec_json()`
+- struct `Target`
 - fn `triple()`
+- fn `is_bare_metal()`
+- struct `FlagProfile`
+- fn `flag_profile()`
+- fn `target_spec_json()`
+- struct `SysrootLayout`
+- fn `sysroot_layout()`
+- struct `ToolchainConfig`
+- fn `default_target_triple()`

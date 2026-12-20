@@ -10,10 +10,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool
 
 ## API surface
 
-- struct `UserBackupManifest`
-- struct `BackupToolRunner`
-- enum `BackupCommand`
-- enum `ToolError`
-- fn `execute()`
-- fn `new()`
-- fn `validate_manifest()`
+- struct `State`
+- fn `start()`
+- fn `stop()`

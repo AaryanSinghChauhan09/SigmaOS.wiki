@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-SigmaOS archbbs component (Arch Linux inspired)
+SigmaOS archbbs component (Arch Linux inspired) (upstream: archlinux/archbbs)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs
 

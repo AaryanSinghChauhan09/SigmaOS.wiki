@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-anti-pattern
 
 - struct `Pattern`
 - struct `Detection`
-- struct `AntiPattern`
 - enum `AntiPatternError`
-- fn `add_detection()`
-- fn `add_pattern()`
-- fn `get_detection()`
-- fn `get_pattern()`
+- struct `AntiPattern`
 - fn `new()`
+- fn `add_pattern()`
 - fn `pattern_count()`
+- fn `get_pattern()`
+- fn `add_detection()`
+- fn `get_detection()`
+- fn `pattern_items()`
+- fn `detection_items()`
+- fn `save_to()`
+- fn `load_from()`

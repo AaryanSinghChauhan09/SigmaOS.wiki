@@ -11,15 +11,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs
 ## API surface
 
 - struct `Color`
-- struct `Point`
-- struct `Size`
-- struct `Rect`
-- struct `FontRef`
-- struct `Utils`
-- enum `LibError`
-- fn `clamp()`
-- fn `contains()`
-- fn `lerp()`
-- fn `new()`
 - fn `rgb()`
 - fn `rgba()`
+- struct `Point`
+- fn `new()`
+- struct `Size`
+- struct `Rect`
+- fn `contains()`
+- struct `FontRef`
+- enum `LibError`
+- struct `Utils`
+- fn `clamp()`
+- fn `lerp()`

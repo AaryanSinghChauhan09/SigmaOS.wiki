@@ -4,18 +4,21 @@
 **Category:** Text Editors  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-architecture-theme-directory
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
 - enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- struct `AssetRegistry`
 - fn `new()`
 - fn `register()`
 - fn `resolve()`
+- fn `len()`
+- fn `is_empty()`
+- fn `items()`
+- fn `save_to()`
+- fn `load_from()`
+- struct `Component`
+- fn `name()`

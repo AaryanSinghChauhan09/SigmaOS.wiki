@@ -10,13 +10,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-grid
 
 ## API surface
 
-- struct `Cell`
-- struct `GridLayout`
-- enum `Alignment`
 - enum `GridError`
-- fn `add_cell()`
-- fn `cell_count()`
-- fn `cells()`
-- fn `get_cell()`
+- struct `GridSpec`
 - fn `new()`
-- fn `remove_cell()`
+- fn `column_width_px()`
+- fn `span_width_px()`

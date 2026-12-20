@@ -10,21 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sticky-notes
 
 ## API surface
 
-- struct `StickyNote`
-- struct `StickyNotesManager`
 - enum `NoteColor`
-- fn `add_note()`
 - fn `as_str()`
-- fn `count()`
-- fn `deserialize()`
-- fn `from_str()`
+- fn `parse()`
+- struct `StickyNote`
+- fn `new()`
+- struct `StickyNotesManager`
+- fn `add_note()`
 - fn `get()`
 - fn `get_mut()`
-- fn `move_note()`
-- fn `new()`
-- fn `paint_order()`
-- fn `raise()`
 - fn `remove()`
-- fn `serialize()`
 - fn `update_text()`
+- fn `move_note()`
+- fn `raise()`
+- fn `paint_order()`
+- fn `count()`
+- fn `serialize()`
+- fn `deserialize()`
 - fn `version()`

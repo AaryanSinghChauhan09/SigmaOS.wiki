@@ -10,16 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-metabase
 
 ## API surface
 
-- struct `QueryFilter`
-- struct `AnalyticsQuery`
-- struct `QueryResult`
-- struct `MetabaseEngine`
-- enum `FilterOp`
-- fn `build_query()`
-- fn `execute()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `saved_query_count()`
-- fn `with_filter()`
-- fn `with_group_by()`
-- fn `with_limit()`
-- fn `with_metric()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

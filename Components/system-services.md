@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-services
 
 ## API surface
 
-- struct `Services`
-- struct `Event`
-- struct `SystemServices`
-- enum `SystemServicesError`
-- fn `add_event()`
-- fn `add_services()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_services()`
-- fn `new()`
-- fn `services_count()`
+- struct `LsbHeader`
+- fn `starts_in()`
+- fn `stops_in()`
+- enum `ScriptStatus`
+- struct `ScriptEntry`
+- fn `description()`
+- fn `parse_lsb_header()`
+- fn `parse_status_all()`
+- fn `scan_scripts()`
+- fn `live_statuses()`
+- fn `catalog()`
+- fn `orphans()`
+- fn `init_d_dir()`

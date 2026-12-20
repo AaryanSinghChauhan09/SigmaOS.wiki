@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw
 
 ## API surface
 
-- struct `OpenclawItem`
-- struct `Event`
-- struct `Openclaw`
-- enum `OpenclawError`
-- fn `add_event()`
-- fn `add_openclaw_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_openclaw_item()`
+- enum `ComponentError`
+- enum `EntryStatus`
+- struct `ComponentEntry`
 - fn `new()`
-- fn `openclaw_item_count()`
+- fn `start()`
+- fn `stop()`
+- fn `add_tag()`
+- struct `ComponentRegistry`
+- fn `register()`
+- fn `get()`
+- fn `running_count()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

@@ -10,13 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude
 
 ## API surface
 
-- struct `MarkSet`
+- struct `PkgAttrs`
+- struct `PatternError`
+- struct `Pattern`
+- fn `parse()`
+- fn `matches()`
+- fn `filter()`
+- fn `glob_match()`
 - enum `MarkError`
 - enum `Mark`
 - enum `Action`
-- fn `get()`
-- fn `is_empty()`
-- fn `len()`
-- fn `mark()`
+- struct `MarkSet`
 - fn `new()`
+- fn `mark()`
+- fn `get()`
 - fn `resolve()`
+- fn `len()`
+- fn `is_empty()`
+- fn `iter()`
+- fn `load()`
+- fn `save()`

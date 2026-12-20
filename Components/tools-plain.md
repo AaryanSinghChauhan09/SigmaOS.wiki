@@ -10,18 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-plain
 
 ## API surface
 
-- struct `TextBuffer`
 - enum `SyntaxType`
-- fn `delete_line()`
-- fn `detect_syntax()`
-- fn `from_string()`
-- fn `get_line()`
-- fn `get_path()`
-- fn `insert_line()`
-- fn `is_dirty()`
-- fn `line_count()`
-- fn `mark_saved()`
+- struct `TextBuffer`
 - fn `new()`
-- fn `render_content()`
+- fn `from_string()`
 - fn `set_path()`
+- fn `get_path()`
+- fn `line_count()`
+- fn `get_line()`
+- fn `insert_line()`
 - fn `update_line()`
+- fn `delete_line()`
+- fn `is_dirty()`
+- fn `render_content()`
+- fn `detect_syntax()`
+- fn `mark_saved()`
+- fn `load()`
+- fn `save()`
+- fn `lines()`

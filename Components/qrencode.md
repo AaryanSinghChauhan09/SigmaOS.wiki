@@ -10,21 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode
 
 ## API surface
 
-- struct `QrVersion`
-- struct `QrCode`
 - enum `ErrorCorrection`
-- enum `QrError`
 - fn `as_str()`
-- fn `contact_qr()`
-- fn `estimate_version()`
-- fn `is_dark()`
-- fn `module_count()`
-- fn `new()`
+- struct `QrVersion`
 - fn `size()`
+- struct `QrCode`
+- fn `new()`
+- fn `with_ec()`
+- fn `with_options()`
 - fn `to_ascii()`
-- fn `to_matrix()`
 - fn `to_unicode()`
-- fn `url_qr()`
+- fn `to_matrix()`
+- fn `module_count()`
+- fn `is_dark()`
+- fn `estimate_version()`
 - fn `validate_data()`
 - fn `wifi_qr()`
-- fn `with_options()`
+- fn `contact_qr()`
+- fn `url_qr()`
+- enum `QrError`

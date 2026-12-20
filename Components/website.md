@@ -10,8 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-website
 
 ## API surface
 
-- struct `WebPage`
-- struct `WebsiteCompiler`
-- fn `add_page()`
+- enum `SiteError`
+- struct `Page`
 - fn `new()`
-- fn `page_count()`
+- struct `Site`
+- fn `name()`
+- fn `add()`
+- fn `get()`
+- fn `remove()`
+- fn `routes()`
+- fn `render_page()`
+- fn `render_index()`
+- fn `to_json()`
+- fn `from_json()`

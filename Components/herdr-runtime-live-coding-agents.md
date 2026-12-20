@@ -10,12 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime-live-c
 
 ## API surface
 
-- struct `Service`
-- struct `Component`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `ServiceError`
 - enum `ServiceState`
-- fn `name()`
+- struct `Service`
 - fn `new()`
-- fn `start()`
 - fn `state()`
-- fn `stop()`
+- fn `name()`
+- struct `Component`

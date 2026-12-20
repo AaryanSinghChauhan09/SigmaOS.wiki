@@ -10,8 +10,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system
 
 ## API surface
 
-- struct `SystemComponent`
 - trait `Component`
+- struct `SystemComponent`
 - fn `new()`
 - fn `orchestrator()`
 - fn `orchestrator_mut()`

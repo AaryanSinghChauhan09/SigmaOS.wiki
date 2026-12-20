@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-link
 
 ## API surface
 
-- struct `LinkItem`
-- struct `Event`
-- struct `Link`
-- enum `LinkError`
-- fn `add_event()`
-- fn `add_link_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_link_item()`
-- fn `link_item_count()`
-- fn `new()`
+- fn `is_utf8_locale()`
+- struct `QResult`
+- fn `quotef()`
+- fn `quoteaf()`
+- fn `quote_locale()`
+- fn `lc_messages_is_en()`
+- fn `do_link()`
+- fn `errno_str()`

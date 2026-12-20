@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-screen-shot
 
 ## API surface
 
-- struct `Screenshot`
-- struct `ScreenshotEngine`
 - enum `OutputTarget`
 - enum `CaptureMode`
 - enum `Annotation`
-- fn `annotate()`
-- fn `capture()`
-- fn `clear_annotations()`
+- struct `Screenshot`
 - fn `filename_for()`
+- struct `ScreenshotEngine`
 - fn `new()`
+- fn `annotate()`
+- fn `clear_annotations()`
 - fn `resolve_output()`
+- fn `capture()`

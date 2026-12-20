@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Universal AI & Agentic Suite for SigmaOS. 1. Coding Agent Switcher (bin/sigmaos-agent):
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cli
 
@@ -13,6 +13,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cli
 - struct `Config`
 - struct `State`
 - struct `Supervisor`
+- fn `new()`
 - fn `initialize()`
 - fn `is_healthy()`
-- fn `new()`

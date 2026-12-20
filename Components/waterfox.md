@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-waterfox
 
 ## API surface
 
-- struct `WaterfoxItem`
-- struct `Event`
-- struct `Waterfox`
 - enum `WaterfoxError`
-- fn `add_event()`
-- fn `add_waterfox_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_waterfox_item()`
+- enum `PrivacyMode`
+- enum `PrefValue`
+- struct `WaterfoxProfile`
 - fn `new()`
-- fn `waterfox_item_count()`
+- fn `set_pref()`
+- fn `render_user_js()`
+- struct `WaterfoxProfileManager`
+- fn `add_profile()`
+- fn `get_profile()`
+- fn `profiles()`
+- fn `get_profile_mut()`
+- fn `render_profiles_ini()`

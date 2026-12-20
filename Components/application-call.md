@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-application-call
 
 ## API surface
 
-- struct `Call`
-- struct `Event`
-- struct `ApplicationCall`
-- enum `ApplicationCallError`
-- fn `add_call()`
-- fn `add_event()`
-- fn `call_count()`
-- fn `event_count()`
-- fn `get_call()`
-- fn `get_event()`
+- enum `CallError`
+- struct `DesktopApp`
+- struct `AppCaller`
 - fn `new()`
+- fn `at_dirs()`
+- fn `find()`
+- fn `expand_exec()`
+- fn `launch()`
+- fn `call()`

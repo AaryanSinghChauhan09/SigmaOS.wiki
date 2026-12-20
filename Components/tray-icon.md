@@ -10,11 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tray-icon
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
 - enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
+- struct `AssetRegistry`
 - fn `new()`
 - fn `register()`
 - fn `resolve()`
+- fn `len()`
+- fn `is_empty()`
+- struct `Component`

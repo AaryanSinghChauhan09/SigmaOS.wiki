@@ -10,9 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xapp-python
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `PythonAppError`
+- struct `PythonApp`
 - fn `new()`
-- fn `run()`
+- fn `argv()`
+- struct `PythonAppRegistry`
+- fn `add()`
+- fn `get()`
+- fn `get_mut()`
+- fn `remove()`
+- fn `names()`
+- fn `to_json()`
+- fn `from_json()`

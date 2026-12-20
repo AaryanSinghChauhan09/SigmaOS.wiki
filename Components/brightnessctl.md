@@ -4,15 +4,12 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-brightnessctl component
+Backlight control — brightnessctl wrapper + sysfs fallback.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-brightnessctl
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `State`
+- fn `start()`
+- fn `stop()`

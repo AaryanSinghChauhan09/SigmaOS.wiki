@@ -10,12 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
+- struct `Plan`
 - fn `new()`
-- fn `run()`
+- fn `add_step()`
+- fn `len()`
+- fn `is_empty()`
 - fn `validate()`
+- fn `run()`
+- struct `Component`

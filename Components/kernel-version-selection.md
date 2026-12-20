@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version-selec
 
 ## API surface
 
-- struct `Version`
-- struct `Event`
-- struct `KernelVersionSelection`
-- enum `KernelVersionSelectionError`
-- fn `add_event()`
-- fn `add_version()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_version()`
+- enum `KernelError`
+- struct `KernelImage`
+- fn `version_cmp()`
+- fn `scan_boot()`
+- fn `render_entry()`
+- struct `KernelSelection`
 - fn `new()`
-- fn `version_count()`
+- fn `kernels()`
+- fn `current()`
+- fn `default_kernel()`
+- fn `write_entry()`

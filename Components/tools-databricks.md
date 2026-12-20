@@ -10,10 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-databricks
 
 ## API surface
 
+- enum `CellKind`
 - struct `NotebookCell`
 - struct `ExecutionResult`
 - struct `DatabricksExecutor`
-- enum `CellKind`
+- fn `new()`
 - fn `execute_cell()`
 - fn `get_var()`
-- fn `new()`

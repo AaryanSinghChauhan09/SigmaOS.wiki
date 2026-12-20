@@ -10,17 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-film
 
 ## API surface
 
-- struct `Clip`
-- struct `Scene`
-- struct `FilmProject`
-- enum `ClipType`
 - enum `FilmError`
-- fn `add_clip()`
-- fn `add_scene()`
-- fn `clip_count()`
-- fn `clips()`
-- fn `get_clip()`
+- struct `VideoClip`
 - fn `new()`
-- fn `remove_clip()`
-- fn `scene_count()`
-- fn `scenes()`
+- fn `duration_ms()`
+- struct `Timeline`
+- fn `total_duration_ms()`

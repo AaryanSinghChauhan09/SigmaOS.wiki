@@ -10,15 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-emergency-shell
 
 ## API surface
 
+- enum `ShellError`
+- struct `EmergencyShell`
+- fn `new()`
+- fn `at()`
+- fn `cwd()`
+- fn `should_exit()`
+- fn `exec_tokens()`
+- fn `exec_line()`
+- fn `repl()`
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
 - fn `general()`
-- fn `keybind()`
 - fn `monitor()`
-- fn `name()`
-- fn `new()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`
+- fn `name()`

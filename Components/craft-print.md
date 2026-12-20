@@ -10,13 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-print
 
 ## API surface
 
-- struct `PrintJob`
-- struct `Printer`
-- struct `PrintManager`
-- enum `JobState`
 - enum `PrintError`
-- fn `add_printer()`
-- fn `job_count()`
-- fn `jobs()`
+- enum `PaperSize`
+- fn `dimensions_mm()`
+- struct `PrintJob`
 - fn `new()`
-- fn `submit_job()`
+- fn `printable_area_mm()`

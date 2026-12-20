@@ -10,9 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libappindicator
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
 - enum `ToolError`
-- fn `name()`
+- struct `Tool`
 - fn `new()`
+- fn `name()`
 - fn `run()`
+- struct `Component`

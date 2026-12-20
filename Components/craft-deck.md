@@ -10,17 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-deck
 
 ## API surface
 
-- struct `Slide`
-- struct `DeckTheme`
-- struct `Deck`
-- enum `SlideLayout`
-- enum `Transition`
 - enum `DeckError`
-- fn `add_slide()`
-- fn `current_index()`
-- fn `current_slide()`
+- enum `SlideLayout`
+- struct `Slide`
+- struct `Deck`
 - fn `new()`
-- fn `next_slide()`
-- fn `prev_slide()`
+- fn `add_slide()`
+- fn `move_slide()`
 - fn `remove_slide()`
-- fn `slide_count()`
+- fn `to_markdown()`
+- fn `to_html_deck()`

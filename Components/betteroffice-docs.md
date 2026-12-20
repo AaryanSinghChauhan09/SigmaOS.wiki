@@ -10,11 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-docs
 
 ## API surface
 
-- struct `Paragraph`
-- struct `Document`
 - enum `Align`
+- struct `Paragraph`
 - fn `new()`
-- fn `para_count()`
-- fn `push()`
-- fn `to_html()`
 - fn `word_count()`
+- fn `to_html()`
+- struct `Document`
+- fn `push()`
+- fn `para_count()`
+- fn `to_text()`
+- fn `from_markdown()`
+- fn `to_markdown()`

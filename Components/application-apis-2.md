@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2
 
 ## API surface
 
-- struct `Apis`
-- struct `Event`
-- struct `ApplicationApisTwo`
-- enum `ApplicationApisTwoError`
-- fn `add_apis()`
-- fn `add_event()`
-- fn `apis_count()`
-- fn `event_count()`
-- fn `get_apis()`
-- fn `get_event()`
-- fn `new()`
+- struct `NameOwner`
+- fn `parse_busctl()`
+- fn `well_known()`
+- fn `unique()`
+- fn `conflicts()`
+- fn `by_unit()`
+- fn `live_system()`
+- fn `live_user()`

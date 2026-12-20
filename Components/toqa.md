@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-toqa
 
 ## API surface
 
-- struct `ToqaItem`
-- struct `Event`
-- struct `Toqa`
-- enum `ToqaError`
-- fn `add_event()`
-- fn `add_toqa_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_toqa_item()`
-- fn `new()`
-- fn `toqa_item_count()`
+- enum `WidgetClass`
+- fn `parse()`
+- enum `Geometry`
+- struct `Widget`
+- fn `text()`
+- struct `Ui`
+- fn `get()`
+- fn `find_by_class()`
+- struct `Command`
+- fn `tokenize()`
+- fn `unquote()`
+- fn `split_options()`
+- fn `build_ui()`
+- fn `by_class()`
+- fn `find_backend()`
+- fn `run_backend()`

@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Agile methodology model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agile
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-agile
 
 - struct `Sprint`
 - struct `Story`
-- struct `Agile`
 - enum `AgileError`
-- fn `add_sprint()`
-- fn `add_story()`
-- fn `get_sprint()`
-- fn `get_story()`
+- struct `Agile`
 - fn `new()`
+- fn `add_sprint()`
 - fn `sprint_count()`
+- fn `get_sprint()`
+- fn `add_story()`
+- fn `get_story()`
+- fn `sprint_items()`
+- fn `story_items()`
+- fn `save_to()`
+- fn `load_from()`

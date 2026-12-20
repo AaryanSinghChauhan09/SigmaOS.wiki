@@ -11,9 +11,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-sharing
 ## API surface
 
 - struct `SharingGrant`
-- struct `DataSharing`
 - enum `SharingError`
-- fn `add_grant()`
-- fn `get_grant()`
-- fn `grant_count()`
+- struct `DataSharing`
 - fn `new()`
+- fn `add_grant()`
+- fn `grant_count()`
+- fn `get_grant()`
+- fn `grant_items()`
+- fn `save_to()`
+- fn `load_from()`

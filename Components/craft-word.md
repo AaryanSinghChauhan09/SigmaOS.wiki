@@ -10,12 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-word
 
 ## API surface
 
-- struct `Paragraph`
-- struct `Section`
-- struct `WordDocument`
-- enum `ParagraphStyle`
 - enum `WordError`
-- fn `add_paragraph()`
+- struct `TextRun`
+- struct `WordDoc`
 - fn `new()`
-- fn `paragraph_count()`
-- fn `paragraphs()`
+- fn `add_paragraph()`
+- fn `word_count()`
+- fn `to_markdown()`

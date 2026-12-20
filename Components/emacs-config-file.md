@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-file
 
 ## API surface
 
-- struct `IniConfig`
-- struct `Component`
 - enum `IniError`
-- fn `get()`
-- fn `name()`
+- struct `IniConfig`
 - fn `new()`
-- fn `remove()`
-- fn `render()`
-- fn `section_count()`
-- fn `set()`
 - fn `set_global()`
+- fn `set()`
+- fn `get()`
+- fn `remove()`
+- fn `section_count()`
+- fn `render()`
+- fn `parse()`
+- fn `load_from()`
+- fn `save_to()`
+- fn `section_names()`
+- fn `keys_in()`
+- struct `Component`
+- fn `name()`

@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ethereum-cex
 
 ## API surface
 
-- struct `Cex`
-- struct `Event`
-- struct `EthereumCex`
-- enum `EthereumCexError`
-- fn `add_cex()`
-- fn `add_event()`
-- fn `cex_count()`
-- fn `event_count()`
-- fn `get_cex()`
-- fn `get_event()`
-- fn `new()`
+- struct `Level`
+- struct `BookSide`
+- fn `best()`
+- fn `depth_near()`
+- fn `spread()`
+- fn `mid()`
+- fn `spread_bps()`
+- fn `market_buy_avg()`
+- fn `market_sell_avg()`
+- fn `normalize_pair()`
+- fn `valid_amount()`
+- fn `valid_price()`
+- fn `round_tick()`

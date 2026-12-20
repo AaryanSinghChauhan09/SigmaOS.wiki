@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apple-music-dl
 
 - struct `Track`
 - struct `Download`
-- struct `AppleMusicDl`
 - enum `AppleMusicDlError`
-- fn `add_download()`
-- fn `add_track()`
-- fn `get_download()`
-- fn `get_track()`
+- struct `AppleMusicDl`
 - fn `new()`
+- fn `add_track()`
 - fn `track_count()`
+- fn `get_track()`
+- fn `add_download()`
+- fn `get_download()`
+- fn `track_items()`
+- fn `download_items()`
+- fn `save_to()`
+- fn `load_from()`

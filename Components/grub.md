@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub
 
 ## API surface
 
-- struct `GrubItem`
-- struct `Event`
-- struct `Grub`
 - enum `GrubError`
-- fn `add_event()`
-- fn `add_grub_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_grub_item()`
-- fn `grub_item_count()`
+- struct `BootEntry`
+- struct `GrubConfig`
 - fn `new()`
+- fn `add_entry()`
+- fn `get_entry()`
+- fn `list_entries()`
+- fn `set_default()`
+- fn `to_json()`
+- fn `from_json()`
+- fn `to_grub_cfg()`

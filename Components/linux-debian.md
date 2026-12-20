@@ -10,13 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-debian
 
 ## API surface
 
-- struct `DebControl`
-- struct `DpkgQuery`
 - enum `DebPriority`
 - enum `DebSection`
-- fn `depends_line()`
-- fn `install_command()`
-- fn `list_command()`
+- struct `DebControl`
 - fn `new()`
-- fn `status_command()`
+- fn `depends_line()`
 - fn `to_control_file()`
+- fn `to_deb()`
+- struct `DpkgQuery`
+- fn `status_command()`
+- fn `list_command()`
+- fn `install_command()`

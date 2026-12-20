@@ -10,16 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer
 
 ## API surface
 
+- enum `DbEngine`
 - struct `QueryResult`
 - struct `Transaction`
-- struct `DbearerConnection`
-- struct `ConnectionPool`
-- enum `DbEngine`
 - enum `DbError`
-- fn `add_connection()`
+- struct `DbearerConnection`
+- fn `new()`
 - fn `connect()`
-- fn `connection_count()`
 - fn `disconnect()`
 - fn `execute_query()`
+- struct `ConnectionPool`
+- fn `add_connection()`
 - fn `get_connection()`
-- fn `new()`
+- fn `connection_count()`

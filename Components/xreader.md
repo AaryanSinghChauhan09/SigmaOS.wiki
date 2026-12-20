@@ -10,9 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xreader
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `ReaderError`
+- struct `Handler`
 - fn `new()`
-- fn `run()`
+- fn `render()`
+- struct `ReaderRegistry`
+- fn `add()`
+- fn `get()`
+- fn `remove()`
+- fn `for_file()`
+- fn `exts()`
+- fn `to_json()`
+- fn `from_json()`

@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api
 
 - struct `Endpoint`
 - struct `Request`
-- struct `Api`
 - enum `ApiError`
+- struct `Api`
+- fn `new()`
 - fn `add_endpoint()`
-- fn `add_request()`
 - fn `endpoint_count()`
 - fn `get_endpoint()`
+- fn `add_request()`
 - fn `get_request()`
-- fn `new()`
+- fn `endpoint_items()`
+- fn `request_items()`
+- fn `save_to()`
+- fn `load_from()`

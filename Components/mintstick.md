@@ -10,12 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintstick
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
 - enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
+- struct `Plan`
 - fn `new()`
-- fn `run()`
+- fn `add_step()`
+- fn `len()`
+- fn `is_empty()`
 - fn `validate()`
+- fn `run()`
+- fn `steps()`
+- fn `load_from()`
+- fn `save_to()`
+- struct `Component`
+- fn `name()`

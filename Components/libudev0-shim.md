@@ -4,14 +4,17 @@
 **Category:** System Libraries  
 **Language:** rust
 
-SigmaOS libudev0-shim component (Arch Linux inspired)
+libudev.so.0 compatibility shim for SigmaOS with symbol mapping
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libudev0-shim
 
 ## API surface
 
-- struct `Libudev0Shim`
-- enum `Libudev0ShimError`
-- fn `name()`
+- enum `ShimError`
+- struct `SymbolMap`
 - fn `new()`
-- fn `run()`
+- fn `resolve()`
+- fn `version()`
+- struct `Libudev0Shim`
+- fn `check_symbol()`
+- fn `list_mappings()`

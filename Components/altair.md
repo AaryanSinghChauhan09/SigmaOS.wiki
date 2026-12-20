@@ -4,19 +4,19 @@
 **Category:** Unclassified  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Altair declarative chart specification management for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-altair
 
 ## API surface
 
-- struct `Planet`
-- struct `Orbit`
-- struct `Altair`
 - enum `AltairError`
-- fn `add_orbit()`
-- fn `add_planet()`
-- fn `get_orbit()`
-- fn `get_planet()`
+- enum `MarkType`
+- struct `AltairEncoding`
 - fn `new()`
-- fn `planet_count()`
+- struct `AltairChart`
+- fn `add_encoding()`
+- struct `AltairManager`
+- fn `add_chart()`
+- fn `get_chart()`
+- fn `filter_by_mark()`

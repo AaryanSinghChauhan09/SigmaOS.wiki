@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mutexes
 
 ## API surface
 
-- struct `MutexesItem`
-- struct `Event`
-- struct `Mutexes`
-- enum `MutexesError`
-- fn `add_event()`
-- fn `add_mutexes_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mutexes_item()`
-- fn `mutexes_item_count()`
+- struct `SigmaMutex`
 - fn `new()`
+- fn `lock()`
+- fn `try_lock()`
+- fn `lock_timeout()`
+- fn `is_poisoned()`
+- fn `into_inner()`
+- struct `MutexRegistry`
+- fn `global()`
+- fn `get()`
+- fn `len()`
+- fn `is_empty()`

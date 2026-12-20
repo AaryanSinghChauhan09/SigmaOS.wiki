@@ -10,14 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager
 
 ## API surface
 
-- struct `Network`
-- struct `Event`
+- enum `LinkState`
+- struct `NetInterface`
+- struct `Route`
+- enum `NetError`
 - struct `NetworkManager`
-- enum `NetworkManagerError`
-- fn `add_event()`
-- fn `add_network()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_network()`
-- fn `network_count()`
 - fn `new()`
+- fn `add_interface()`
+- fn `set_link_state()`
+- fn `add_route()`
+- fn `remove_route()`
+- fn `interface_count()`
+- fn `route_count()`
+- fn `get_interface()`
+- fn `interfaces()`
+- fn `routes()`

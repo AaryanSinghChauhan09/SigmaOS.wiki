@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser
 
 ## API surface
 
-- struct `Browser`
-- struct `Event`
-- struct `ArcBrowser`
-- enum `ArcBrowserError`
-- fn `add_browser()`
-- fn `add_event()`
-- fn `browser_count()`
-- fn `event_count()`
-- fn `get_browser()`
-- fn `get_event()`
-- fn `new()`
+- enum `BrowserFamily`
+- fn `engine_token()`
+- fn `uses_chromium_flags()`
+- struct `BrowserSpec`
+- fn `detect_argv0()`
+- fn `detect_cmd()`
+- struct `BrowserInvocation`
+- fn `translate_args()`
+- fn `build_invocation()`
+- fn `user_agent()`
+- fn `find_backend()`
+- fn `run_backend()`

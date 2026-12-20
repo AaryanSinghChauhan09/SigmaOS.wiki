@@ -10,12 +10,20 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-admin
 
 ## API surface
 
-- struct `Registry`
-- struct `Component`
-- enum `RegistryError`
-- fn `get()`
-- fn `is_empty()`
-- fn `len()`
-- fn `new()`
-- fn `register()`
-- fn `remove()`
+- enum `AdminError`
+- fn `passwd_path()`
+- fn `group_path()`
+- fn `shadow_path()`
+- struct `PasswdEntry`
+- struct `GroupEntry`
+- enum `ShadowStatus`
+- fn `label()`
+- fn `classify_shadow()`
+- fn `parse_passwd()`
+- fn `parse_group()`
+- fn `parse_shadow()`
+- struct `Finding`
+- enum `Severity`
+- fn `is_login_shell()`
+- fn `audit()`
+- fn `load_live()`

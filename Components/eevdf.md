@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-eevdf
 
 ## API surface
 
-- struct `EevdfItem`
-- struct `Event`
-- struct `Eevdf`
-- enum `EevdfError`
-- fn `add_eevdf_item()`
-- fn `add_event()`
-- fn `eevdf_item_count()`
-- fn `event_count()`
-- fn `get_eevdf_item()`
-- fn `get_event()`
-- fn `new()`
+- struct `Task`
+- fn `parse_task_block()`
+- fn `parse_sched_debug()`
+- fn `eligible_overdue()`
+- fn `rank_by_vruntime()`
+- fn `vruntime_spread()`
+- fn `policy_histogram()`

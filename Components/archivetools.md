@@ -4,7 +4,7 @@
 **Category:** Storage  
 **Language:** rust
 
-SigmaOS archivetools component (Arch Linux inspired)
+SigmaOS archivetools component (Arch Linux inspired) (upstream: archlinux/archivetools)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools
 

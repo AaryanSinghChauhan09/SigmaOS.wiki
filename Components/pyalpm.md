@@ -4,14 +4,32 @@
 **Category:** Package Management  
 **Language:** rust
 
-SigmaOS pyalpm component (Arch Linux inspired)
+ALPM package management interface with database sync, install, remove, and query
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pyalpm
 
 ## API surface
 
-- struct `Pyalpm`
-- enum `PyalpmError`
-- fn `name()`
+- enum `AlpmError`
+- struct `Package`
 - fn `new()`
-- fn `run()`
+- fn `with_description()`
+- fn `with_dependencies()`
+- enum `TransactionType`
+- struct `AlpmDatabase`
+- fn `sync()`
+- fn `is_synced()`
+- fn `add_package()`
+- fn `get_package()`
+- fn `install()`
+- fn `remove()`
+- fn `list_installed()`
+- fn `list_available()`
+- fn `packages()`
+- fn `len()`
+- fn `is_empty()`
+- fn `parse_desc()`
+- fn `load_sync_dir()`
+- fn `install_with_deps()`
+- fn `save_to()`
+- fn `load_from()`

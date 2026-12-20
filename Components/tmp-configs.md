@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs
 
 ## API surface
 
-- struct `Configs`
-- struct `Event`
-- struct `TmpConfigs`
-- enum `TmpConfigsError`
-- fn `add_configs()`
-- fn `add_event()`
-- fn `configs_count()`
-- fn `event_count()`
-- fn `get_configs()`
-- fn `get_event()`
-- fn `new()`
+- fn `find_backend()`
+- fn `run_backend()`
+- fn `valid_type_token()`
+- struct `TmpfilesRule`
+- fn `parse_rule()`
+- fn `parse_file()`
+- enum `ParseError`
+- fn `parse_age()`
+- fn `is_expired()`
+- fn `should_remove()`
+- fn `mode_is_valid()`
+- fn `owner_is_default()`

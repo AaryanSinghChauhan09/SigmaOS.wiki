@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gpui-kit
 
 ## API surface
 
+- struct `Component`
+- struct `Prop`
+- fn `parse_manifest()`
+- fn `scan_dir()`
 - struct `Kit`
-- struct `Event`
-- struct `GpuiKit`
-- enum `GpuiKitError`
-- fn `add_event()`
-- fn `add_kit()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_kit()`
-- fn `kit_count()`
 - fn `new()`
+- fn `add()`
+- fn `validate()`
+- fn `by_kind()`
+- fn `len()`
+- fn `is_empty()`

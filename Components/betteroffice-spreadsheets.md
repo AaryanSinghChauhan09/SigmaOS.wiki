@@ -10,16 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-spreads
 
 ## API surface
 
-- struct `CellRef`
-- struct `Cell`
-- struct `Sheet`
-- struct `Workbook`
+- enum `SheetError`
 - enum `CellValue`
-- enum `SpreadsheetError`
-- fn `add_sheet()`
-- fn `cell_count()`
-- fn `get_cell()`
-- fn `get_sheet()`
+- struct `Sheet`
 - fn `new()`
 - fn `set_cell()`
-- fn `sheet_count()`
+- fn `eval_cell()`
+- fn `to_csv()`

@@ -10,12 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base
 
 ## API surface
 
-- struct `ColumnDef`
-- struct `TableSchema`
-- struct `Database`
-- enum `ColumnType`
-- fn `create_table()`
-- fn `drop_table()`
-- fn `get_table()`
-- fn `list_tables()`
+- enum `ComponentError`
+- enum `EntryStatus`
+- struct `ComponentEntry`
 - fn `new()`
+- fn `start()`
+- fn `stop()`
+- fn `add_tag()`
+- struct `ComponentRegistry`
+- fn `register()`
+- fn `get()`
+- fn `running_count()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

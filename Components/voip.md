@@ -10,8 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-voip
 
 ## API surface
 
-- struct `Config`
-- struct `voip`
-- fn `initialize()`
-- fn `launch()`
-- fn `new()`
+- enum `SipMethod`
+- fn `parse()`
+- fn `as_str()`
+- enum `SipClass`
+- fn `from_code()`
+- enum `SipMessage`
+- fn `header()`
+- fn `headers()`
+- fn `body()`
+- fn `call_id()`
+- fn `cseq()`
+- enum `SipError`

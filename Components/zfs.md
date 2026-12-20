@@ -10,9 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zfs
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `Dataset`
+- struct `Snapshot`
+- fn `full()`
+- fn `valid_dataset_name()`
+- fn `parse_snapshot()`
+- fn `snapshot_name()`

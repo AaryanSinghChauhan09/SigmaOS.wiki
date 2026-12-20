@@ -10,14 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aether.nvim
 
 ## API surface
 
-- struct `AetherNvimItem`
-- struct `Event`
-- struct `AetherNvim`
+- enum `PluginSource`
+- enum `LoadType`
+- struct `Plugin`
+- struct `Theme`
+- struct `InstallEvent`
 - enum `AetherNvimError`
-- fn `add_aether_nvim_item()`
-- fn `add_event()`
-- fn `aether_nvim_item_count()`
-- fn `event_count()`
-- fn `get_aether_nvim_item()`
-- fn `get_event()`
+- struct `AetherNvim`
 - fn `new()`
+- fn `add_plugin()`
+- fn `remove_plugin()`
+- fn `get_plugin()`
+- fn `list_plugins()`
+- fn `plugin_count()`
+- fn `add_theme()`
+- fn `remove_theme()`
+- fn `get_theme()`
+- fn `list_themes()`
+- fn `theme_count()`
+- fn `add_install_event()`
+- fn `list_install_events()`
+- fn `state_path()`
+- fn `save_to()`
+- fn `load_from()`

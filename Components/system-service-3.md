@@ -10,14 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3
 
 ## API surface
 
-- struct `Service`
-- struct `Event`
-- struct `SystemServiceThree`
-- enum `SystemServiceThreeError`
-- fn `add_event()`
-- fn `add_service()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_service()`
-- fn `new()`
-- fn `service_count()`
+- enum `Priority`
+- fn `from_u8()`
+- fn `label()`
+- fn `at_least()`
+- struct `JournalEntry`
+- fn `get()`
+- fn `message()`
+- fn `priority()`
+- fn `unit()`
+- fn `timestamp_us()`
+- fn `is_unit()`
+- fn `parse_export()`
+- struct `Query`
+- fn `argv()`
+- fn `run()`
+- struct `Boot`
+- fn `parse_boots()`
+- fn `list_boots()`
+- fn `filter_priority()`

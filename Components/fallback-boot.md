@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fallback-boot
 
 ## API surface
 
-- struct `Boot`
-- struct `Event`
-- struct `FallbackBoot`
-- enum `FallbackBootError`
-- fn `add_boot()`
-- fn `add_event()`
-- fn `boot_count()`
-- fn `event_count()`
-- fn `get_boot()`
-- fn `get_event()`
-- fn `new()`
+- struct `BootCount`
+- fn `parse()`
+- fn `render()`
+- fn `eligible()`
+- fn `record_attempt()`
+- fn `mark_success()`
+- struct `BootEntry`
+- fn `parse_bls()`
+- fn `parse_grub_entry()`
+- fn `select_boot()`
+- fn `record_failure()`
+- fn `record_success()`
+- fn `load_bls_dir()`
+- fn `rewrite_count()`

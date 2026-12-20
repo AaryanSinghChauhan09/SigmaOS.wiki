@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-secure-boot
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
+- struct `SecureBootState`
+- fn `read_state()`
+- fn `status_lines()`
+- fn `get_var()`
 - enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
+- struct `Plan`
 - fn `new()`
-- fn `run()`
+- fn `add_step()`
+- fn `len()`
+- fn `is_empty()`
 - fn `validate()`
+- fn `run()`
+- struct `Component`
+- fn `name()`

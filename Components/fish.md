@@ -10,13 +10,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fish
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
-- fn `new()`
-- fn `process()`
+- struct `State`
 - fn `start()`
 - fn `stop()`
-- fn `to_file()`

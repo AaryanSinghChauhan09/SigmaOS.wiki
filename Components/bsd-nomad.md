@@ -13,6 +13,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-nomad
 - struct `Config`
 - struct `State`
 - struct `Supervisor`
+- fn `new()`
 - fn `initialize()`
 - fn `is_healthy()`
-- fn `new()`

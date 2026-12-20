@@ -10,15 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-app-launcher
 
 ## API surface
 
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
-- fn `general()`
-- fn `keybind()`
-- fn `monitor()`
-- fn `name()`
 - fn `new()`
+- fn `general()`
+- fn `monitor()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`
+- fn `name()`
+- enum `LaunchError`
+- struct `DesktopApp`
+- fn `parse_desktop()`
+- fn `parse_app()`
+- fn `applications_dirs()`
+- fn `scan()`
+- fn `search()`
+- fn `expand_exec()`
+- fn `split_exec()`
+- fn `launch()`
+- fn `find_app()`

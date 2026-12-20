@@ -10,15 +10,29 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-panels
 
 ## API surface
 
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
-- fn `general()`
-- fn `keybind()`
-- fn `monitor()`
-- fn `name()`
 - fn `new()`
+- fn `general()`
+- fn `monitor()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`
+- fn `name()`
+- enum `PanelError`
+- enum `Position`
+- fn `parse()`
+- struct `Panel`
+- fn `modules()`
+- fn `module_count()`
+- fn `validate()`
+- struct `BarConfig`
+- fn `load()`
+- fn `to_json()`
+- fn `panel()`
+- fn `default_panel()`
+- fn `enabled_panels()`
+- fn `default_paths()`

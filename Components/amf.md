@@ -4,7 +4,7 @@
 **Category:** Device Drivers  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+AMD Advanced Media Framework model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amf
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amf
 
 - struct `Encoder`
 - struct `Stream`
-- struct `Amf`
 - enum `AmfError`
+- struct `Amf`
+- fn `new()`
 - fn `add_encoder()`
-- fn `add_stream()`
 - fn `encoder_count()`
 - fn `get_encoder()`
+- fn `add_stream()`
 - fn `get_stream()`
-- fn `new()`
+- fn `encoder_items()`
+- fn `stream_items()`
+- fn `save_to()`
+- fn `load_from()`

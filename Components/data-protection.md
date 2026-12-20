@@ -4,16 +4,19 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data protection model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-protection
 
 ## API surface
 
 - struct `ProtectionRule`
-- struct `DataProtection`
 - enum `ProtectionError`
-- fn `add_rule()`
-- fn `get_rule()`
+- struct `DataProtection`
 - fn `new()`
+- fn `add_rule()`
 - fn `rule_count()`
+- fn `get_rule()`
+- fn `rule_items()`
+- fn `save_to()`
+- fn `load_from()`

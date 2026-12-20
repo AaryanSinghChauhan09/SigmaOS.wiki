@@ -10,12 +10,26 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cache
 
 ## API surface
 
-- struct `PackageRecord`
-- struct `PackageCache`
+- enum `ListsError`
+- fn `index_files()`
+- fn `decompress()`
+- fn `parse_packages()`
+- fn `load_dir()`
 - enum `CacheError`
-- fn `is_empty()`
-- fn `len()`
-- fn `load()`
+- struct `PackageRecord`
 - fn `new()`
+- struct `PackageCache`
+- fn `load()`
 - fn `search()`
 - fn `show()`
+- fn `records()`
+- fn `len()`
+- fn `is_empty()`
+- fn `depends_names()`
+- fn `rdepends()`
+- fn `dep_closure()`
+- struct `DepClause`
+- enum `VersionRel`
+- fn `parse_dep_clauses()`
+- fn `parse_dep_names()`
+- fn `debian_version_cmp()`

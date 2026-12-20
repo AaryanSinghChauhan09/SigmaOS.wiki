@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-writer
 
 ## API surface
 
-- struct `Paragraph`
-- struct `WriterDocument`
-- enum `TextStyle`
-- fn `add_paragraph()`
-- fn `char_count()`
-- fn `heading_count()`
-- fn `is_heading()`
+- enum `ComponentError`
+- enum `EntryStatus`
+- struct `ComponentEntry`
 - fn `new()`
-- fn `to_markdown()`
-- fn `total_words()`
-- fn `word_count()`
+- fn `start()`
+- fn `stop()`
+- fn `add_tag()`
+- struct `ComponentRegistry`
+- fn `register()`
+- fn `get()`
+- fn `running_count()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

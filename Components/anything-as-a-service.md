@@ -10,12 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-anything-as-a-servic
 
 ## API surface
 
-- struct `Service`
-- struct `Component`
+- struct `ServiceRecord`
+- enum `SupervisorError`
+- fn `state_dir()`
+- fn `pid_alive()`
+- fn `start()`
+- fn `stop()`
+- fn `status()`
+- fn `is_running()`
+- fn `list()`
 - enum `ServiceError`
 - enum `ServiceState`
-- fn `name()`
+- struct `Service`
 - fn `new()`
-- fn `start()`
 - fn `state()`
-- fn `stop()`
+- fn `name()`
+- struct `Component`

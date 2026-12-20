@@ -10,10 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-pdf
 
 ## API surface
 
-- struct `Annotation`
-- struct `PdfDocument`
-- enum `PdfConformance`
-- fn `add_annotation()`
-- fn `annotation_count()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `set_conformance()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

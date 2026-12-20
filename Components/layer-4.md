@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4
 
 ## API surface
 
-- struct `Layer`
-- struct `Event`
-- struct `LayerFour`
-- enum `LayerFourError`
-- fn `add_event()`
-- fn `add_layer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_layer()`
-- fn `layer_count()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- fn `checksum()`
+- struct `UdpDatagram`
 - fn `new()`
+- fn `encode()`
+- fn `decode()`
+- struct `TcpFlags`
+- struct `TcpHeader`
+- fn `compute_checksum()`
+- fn `verify_checksum()`
+- enum `LayerFourError`

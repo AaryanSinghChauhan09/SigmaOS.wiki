@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool
 
 ## API surface
 
-- struct `Encryption`
-- struct `Event`
-- struct `MintEncryptionTool`
-- enum `MintEncryptionToolError`
-- fn `add_encryption()`
-- fn `add_event()`
-- fn `encryption_count()`
-- fn `event_count()`
-- fn `get_encryption()`
-- fn `get_event()`
-- fn `new()`
+- struct `LuksHeader`
+- fn `is_luks()`
+- fn `parse_luks_dump()`
+- fn `luks_dump()`
+- fn `is_active()`
+- fn `luks_format()`
+- fn `luks_open()`
+- fn `luks_close()`

@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-service
 
 ## API surface
 
-- struct `ServiceItem`
-- struct `Event`
-- struct `Service`
-- enum `ServiceError`
-- fn `add_event()`
-- fn `add_service_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_service_item()`
-- fn `new()`
-- fn `service_item_count()`
+- enum `ServiceState`
+- fn `classify()`
+- fn `as_str()`
+- struct `ServiceRecord`
+- fn `state()`
+- fn `is_failed()`
+- fn `memory_bytes()`
+- fn `parse_show()`
+- fn `show()`
+- fn `parse_unit_list()`
+- fn `list_units()`
+- fn `summarize()`

@@ -10,13 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-apt
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `DaemonError`
+- enum `OpType`
+- struct `PackageOp`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- enum `DaemonState`
+- struct `AptDaemon`
+- fn `state()`
+- fn `submit_request()`
+- fn `process_next()`
+- fn `queue_len()`
+- fn `pending()`
+- fn `save_to()`
+- fn `load_from()`

@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-owe
 
 ## API surface
 
-- struct `WallpaperDescriptor`
-- struct `OweEngine`
 - enum `WallpaperKind`
+- struct `WallpaperDescriptor`
+- fn `new()`
+- fn `kind()`
+- fn `is_playable()`
+- fn `output()`
+- fn `loop_video()`
+- fn `path()`
+- struct `OweEngine`
+- fn `set_wallpaper()`
 - fn `count()`
 - fn `get_for_output()`
-- fn `is_playable()`
-- fn `kind()`
-- fn `new()`
-- fn `output()`
-- fn `path()`
-- fn `set_wallpaper()`

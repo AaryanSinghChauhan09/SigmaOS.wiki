@@ -10,20 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-font
 
 ## API surface
 
-- struct `FontMetrics`
-- struct `Glyph`
-- struct `Font`
-- struct `FontFace`
-- struct `FontRegistry`
-- enum `FontWeight`
-- enum `FontStyle`
-- fn `add_glyph()`
-- fn `cap_height_ratio()`
-- fn `char()`
-- fn `family_faces()`
-- fn `find_best_match()`
-- fn `find_glyph()`
-- fn `glyph_count()`
-- fn `line_height()`
+- enum `FontError`
+- struct `FontSpec`
 - fn `new()`
-- fn `register()`
+- struct `TypeScale`
+- fn `step_px()`
+- fn `to_css()`

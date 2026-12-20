@@ -4,7 +4,7 @@
 **Category:** GUI Frameworks  
 **Language:** rust
 
-SigmaOS svntogit-community component (Arch Linux inspired)
+SigmaOS svntogit-community component (Arch Linux inspired) (upstream: archlinux/svntogit-community)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community
 

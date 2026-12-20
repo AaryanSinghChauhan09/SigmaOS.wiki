@@ -4,16 +4,19 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data catalog model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-catalog
 
 ## API surface
 
 - struct `DatasetEntry`
-- struct `DataCatalog`
 - enum `CatalogError`
+- struct `DataCatalog`
+- fn `new()`
 - fn `add_dataset()`
 - fn `dataset_count()`
 - fn `get_dataset()`
-- fn `new()`
+- fn `dataset_items()`
+- fn `save_to()`
+- fn `load_from()`

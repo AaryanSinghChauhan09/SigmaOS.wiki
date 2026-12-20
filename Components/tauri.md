@@ -10,14 +10,7 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tauri
 
 ## API surface
 
-- struct `TauriItem`
-- struct `Event`
-- struct `Tauri`
-- enum `TauriError`
-- fn `add_event()`
-- fn `add_tauri_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_tauri_item()`
-- fn `new()`
-- fn `tauri_item_count()`
+- struct `TauriApp`
+- fn `has_build_output()`
+- fn `config_path()`
+- fn `discover_apps()`

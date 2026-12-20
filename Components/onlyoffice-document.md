@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-document
 
 ## API surface
 
-- struct `OoDocument`
-- struct `OoCollaborator`
-- struct `OnlyofficeDocumentManager`
-- enum `OnlyofficeDocumentError`
-- fn `add_config()`
-- fn `add_item()`
-- fn `config_count()`
-- fn `count()`
-- fn `get_item()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `set_enabled()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

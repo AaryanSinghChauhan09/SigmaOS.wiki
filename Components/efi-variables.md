@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-efi-variables
 
 ## API surface
 
-- struct `Variables`
-- struct `Event`
-- struct `EfiVariables`
-- enum `EfiVariablesError`
-- fn `add_event()`
-- fn `add_variables()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_variables()`
-- fn `new()`
-- fn `variables_count()`
+- struct `EfiVar`
+- fn `is_boot_service()`
+- fn `is_runtime()`
+- fn `is_nonvolatile()`
+- fn `utf16_string()`
+- fn `boot_description()`
+- fn `parse_var()`
+- fn `scan()`
+- fn `guid_name()`
+- fn `secureboot_state()`
+- fn `boot_order()`
+- fn `boot_entries()`

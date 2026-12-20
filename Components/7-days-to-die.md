@@ -11,11 +11,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-7-days-to-die
 ## API surface
 
 - struct `GameResource`
-- struct `SurvivalGame`
 - enum `GameError`
-- fn `add_resource()`
-- fn `advance_day()`
-- fn `current_day()`
-- fn `get_resource()`
+- struct `SurvivalGame`
 - fn `new()`
+- fn `add_resource()`
 - fn `resource_count()`
+- fn `get_resource()`
+- fn `current_day()`
+- fn `advance_day()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `resources()`
+- fn `spend()`

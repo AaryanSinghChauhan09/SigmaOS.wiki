@@ -10,8 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc
 
 ## API surface
 
-- struct `CalcGrid`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `CellValue`
-- fn `get_cell()`
+- struct `CalcGrid`
+- fn `parse_cell_ref()`
+- fn `cell_ref()`
+- fn `eval_formula()`
 - fn `new()`
 - fn `set_cell()`
+- fn `get_cell()`
+- fn `evaluate()`

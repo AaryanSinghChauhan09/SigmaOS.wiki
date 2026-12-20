@@ -10,9 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `LinkState`
+- enum `AddressMode`
+- struct `Interface`
 - fn `new()`
-- fn `run()`
+- fn `validate_cidr()`
+- fn `validate_interface_name()`
+- struct `NetworkManager`
+- fn `add_interface()`
+- fn `get()`
+- fn `get_mut()`
+- fn `up()`
+- fn `down()`
+- fn `set_static()`
+- fn `set_dhcp()`
+- fn `connect_wifi()`
+- fn `disconnect()`
+- fn `list()`
+- fn `online()`

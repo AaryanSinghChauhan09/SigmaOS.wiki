@@ -10,21 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office
 
 ## API surface
 
-- struct `Config`
+- enum `OfficeError`
+- enum `DocumentKind`
+- enum `OfficeBackend`
 - struct `DocumentMetadata`
-- struct `Document`
-- struct `FormatConverter`
-- struct `Service`
-- enum `DocumentFormat`
-- enum `ComponentError`
-- fn `convert()`
-- fn `from_file()`
-- fn `get_property()`
-- fn `is_running()`
 - fn `new()`
-- fn `process()`
-- fn `register_converter()`
-- fn `set_property()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `with_pages()`
+- struct `OfficeSuiteManager`
+- fn `set_preferred_backend()`
+- fn `backend_for()`
+- fn `open_document()`
+- fn `recent_count()`
+- fn `recent_documents()`
+- fn `clear_recents()`
+- fn `save_to()`
+- fn `load_from()`
+- fn `detect_file()`

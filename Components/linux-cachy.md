@@ -10,6 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy
 
 ## API surface
 
-- struct `CachyKernelTuning`
-- enum `PerformanceProfile`
-- fn `for_profile()`
+- struct `CpuPolicy`
+- fn `parse_cpulist()`
+- fn `policies()`
+- fn `thp_mode()`
+- fn `sched_knobs()`
+- struct `TuningReport`
+- fn `audit()`

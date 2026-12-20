@@ -4,7 +4,7 @@
 **Category:** Languages  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Android Kotlin model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-kotlin
 
@@ -12,11 +12,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-android-kotlin
 
 - struct `Class`
 - struct `Function`
-- struct `AndroidKotlin`
 - enum `AndroidKotlinError`
+- struct `AndroidKotlin`
+- fn `new()`
 - fn `add_class()`
-- fn `add_function()`
 - fn `class_count()`
 - fn `get_class()`
+- fn `add_function()`
 - fn `get_function()`
-- fn `new()`
+- fn `class_items()`
+- fn `function_items()`
+- fn `save_to()`
+- fn `load_from()`

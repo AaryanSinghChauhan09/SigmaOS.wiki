@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-array
 
 ## API surface
 
-- struct `ArrayItem`
-- struct `Event`
-- struct `Array`
-- enum `ArrayError`
-- fn `add_array_item()`
-- fn `add_event()`
-- fn `array_item_count()`
-- fn `event_count()`
-- fn `get_array_item()`
-- fn `get_event()`
-- fn `new()`
+- struct `MdArray`
+- fn `total()`
+- fn `up()`
+- fn `degraded()`
+- fn `active()`
+- fn `parse_mdstat()`
+- fn `parse_mdadm_scan()`
+- fn `sysfs_level()`
+- fn `sysfs_degraded()`
+- fn `sysfs_raid_disks()`
+- fn `findings()`

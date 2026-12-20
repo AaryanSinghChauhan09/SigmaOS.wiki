@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-docs
 
 ## API surface
 
-- struct `Style`
-- struct `Paragraph`
-- struct `Document`
-- fn `append_paragraph()`
-- fn `bold()`
-- fn `italic()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `paragraph_count()`
-- fn `paragraphs()`
-- fn `style_count()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

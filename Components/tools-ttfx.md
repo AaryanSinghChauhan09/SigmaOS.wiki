@@ -10,10 +10,27 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx
 
 ## API surface
 
-- struct `EffectConfig`
-- struct `TextEffect`
-- enum `Effect`
-- fn `default_speed()`
-- fn `frame_count()`
-- fn `get_frame()`
+- enum `TtfxError`
+- fn `all_effects()`
+- fn `find_effect()`
+- trait `Effect`
+- struct `FnEffect`
 - fn `new()`
+- struct `Typewriter`
+- struct `FadeIn`
+- struct `MatrixRain`
+- struct `Beams`
+- struct `BinaryPath`
+- struct `Snow`
+- fn `builtin_effects()`
+- struct `Args`
+- fn `parse_args()`
+- fn `render_all()`
+- fn `list_effects()`
+- fn `run()`
+- struct `TermSize`
+- struct `Frame`
+- fn `blank()`
+- fn `set()`
+- fn `get()`
+- fn `is_blank()`

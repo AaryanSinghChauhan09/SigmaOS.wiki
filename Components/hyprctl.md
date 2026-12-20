@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hyprctl
 
 ## API surface
 
+- enum `IpcError`
+- fn `socket_path()`
+- fn `request_at()`
+- fn `request()`
+- fn `request_with_socket()`
+- enum `DesktopError`
 - struct `Keybind`
 - struct `DesktopConfig`
-- struct `Component`
-- enum `DesktopError`
-- fn `bind()`
-- fn `exec_once()`
-- fn `general()`
-- fn `keybind()`
-- fn `monitor()`
 - fn `new()`
+- fn `general()`
+- fn `monitor()`
+- fn `bind()`
+- fn `keybind()`
+- fn `exec_once()`
 - fn `render()`
+- struct `Component`

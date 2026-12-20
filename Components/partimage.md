@@ -10,12 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-partimage
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
-- enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
-- fn `new()`
-- fn `register()`
-- fn `resolve()`
+- struct `ImageInfo`
+- enum `ImageError`
+- fn `save_image()`
+- fn `restore_image()`
+- fn `verify_image()`
+- fn `verify_against()`

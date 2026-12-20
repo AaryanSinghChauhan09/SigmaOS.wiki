@@ -11,9 +11,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-spark
 ## API surface
 
 - struct `SparkRdd`
-- fn `collect()`
-- fn `count()`
-- fn `filter()`
-- fn `map()`
 - fn `parallelize()`
+- fn `map()`
+- fn `filter()`
 - fn `reduce()`
+- fn `count()`
+- fn `collect()`

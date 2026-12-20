@@ -10,7 +10,9 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-ani
 
 ## API surface
 
-- struct `AnimationTrack`
-- enum `Easing`
+- enum `AniError`
+- struct `Keyframe`
+- struct `Track`
 - fn `new()`
+- fn `add_keyframe()`
 - fn `sample()`

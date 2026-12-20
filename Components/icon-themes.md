@@ -10,14 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes
 
 ## API surface
 
-- struct `Theme`
-- struct `Event`
-- struct `IconThemes`
-- enum `IconThemesError`
-- fn `add_event()`
-- fn `add_theme()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_theme()`
-- fn `new()`
-- fn `theme_count()`
+- struct `IconTheme`
+- struct `IconDir`
+- fn `covers()`
+- enum `ThemeError`
+- fn `parse_index_theme()`
+- fn `theme_dirs()`
+- struct `InstalledTheme`
+- fn `installed_themes()`
+- fn `load_theme()`
+- fn `lookup_icon()`

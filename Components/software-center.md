@@ -10,13 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-software-center
 
 ## API surface
 
-- struct `AppListing`
-- struct `SoftwareCenterCatalog`
-- enum `CatalogError`
-- fn `add_listing()`
-- fn `count()`
-- fn `flatpak_listings()`
-- fn `get()`
-- fn `new()`
-- fn `remove()`
-- fn `search_title()`
+- struct `DesktopEntry`
+- fn `parse()`
+- fn `name()`
+- fn `comment()`
+- fn `exec()`
+- fn `icon()`
+- fn `categories()`
+- fn `hidden()`
+- fn `is_application()`
+- struct `Component`
+- fn `parse_component()`
+- struct `CatalogEntry`
+- struct `Catalog`
+- fn `load()`
+- fn `search()`
+- fn `by_category()`
+- fn `installed()`
+- fn `count_by_category()`
+- fn `find_backend()`
+- fn `run_backend()`

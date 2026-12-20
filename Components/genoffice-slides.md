@@ -10,9 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-slides
 
 ## API surface
 
-- struct `Tool`
 - struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `run()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

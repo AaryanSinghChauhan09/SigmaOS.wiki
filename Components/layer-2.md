@@ -10,14 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2
 
 ## API surface
 
-- struct `Layer`
-- struct `Event`
-- struct `LayerTwo`
-- enum `LayerTwoError`
-- fn `add_event()`
-- fn `add_layer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_layer()`
-- fn `layer_count()`
+- struct `State`
+- fn `start()`
+- fn `stop()`
+- struct `MacAddress`
+- fn `parse()`
+- fn `is_multicast()`
+- struct `VlanTag`
+- struct `EthernetFrame`
 - fn `new()`
+- fn `with_vlan()`
+- fn `encode()`
+- fn `decode()`
+- fn `header_len()`
+- fn `wire_len()`
+- enum `LayerTwoError`

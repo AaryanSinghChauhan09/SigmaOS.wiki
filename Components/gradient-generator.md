@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gradient-generator
 
 ## API surface
 
-- struct `Generator`
-- struct `Event`
-- struct `GradientGenerator`
-- enum `GradientGeneratorError`
-- fn `add_event()`
-- fn `add_generator()`
-- fn `event_count()`
-- fn `generator_count()`
-- fn `get_event()`
-- fn `get_generator()`
+- struct `ColorStop`
 - fn `new()`
+- enum `GradientKind`
+- enum `GradientError`
+- struct `Gradient`
+- fn `linear()`
+- fn `radial()`
+- fn `stop_count()`
+- fn `stops()`
+- fn `to_svg_element()`
+- fn `to_svg_document()`
+- fn `to_css()`
+- fn `normalize_color()`
+- fn `parse_stops()`

@@ -10,8 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-locale
 
 ## API surface
 
-- struct `Component`
+- fn `get()`
+- fn `set()`
+- fn `unset()`
+- fn `read()`
+- fn `write()`
 - enum `ParseError`
-- fn `new()`
 - fn `parse()`
 - fn `serialize()`

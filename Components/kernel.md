@@ -10,8 +10,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel
 
 ## API surface
 
-- struct `KernelInstance`
-- enum `KernelState`
-- fn `is_operational()`
-- fn `new()`
-- fn `tick()`
+- struct `S`
+- fn `start()`
+- fn `stop()`

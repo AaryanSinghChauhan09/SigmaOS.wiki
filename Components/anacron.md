@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Anacron-style missed-job scheduler on stamp files.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-anacron
 

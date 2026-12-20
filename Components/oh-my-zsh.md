@@ -10,14 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-oh-my-zsh
 
 ## API surface
 
-- struct `Zsh`
-- struct `Event`
-- struct `OhMyZsh`
-- enum `OhMyZshError`
-- fn `add_event()`
-- fn `add_zsh()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_zsh()`
-- fn `new()`
-- fn `zsh_count()`
+- struct `Zshrc`
+- fn `parse_zshrc()`
+- fn `has_plugin()`
+- fn `theme_name()`
+- struct `PromptSegment`
+- struct `Theme`
+- fn `parse_theme()`
+- fn `tokenize_prompt()`
+- fn `token_meaning()`
+- fn `render_prompt()`
+- struct `Plugin`
+- fn `parse_plugin_manifest()`
+- fn `plugin_closure()`
+- fn `find_backend()`
+- fn `run_backend()`

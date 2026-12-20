@@ -10,9 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic
 
 ## API surface
 
-- struct `Config`
 - struct `State`
+- fn `start()`
+- fn `stop()`
+- struct `Config`
 - struct `Supervisor`
+- fn `new()`
 - fn `initialize()`
 - fn `is_healthy()`
-- fn `new()`

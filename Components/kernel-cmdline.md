@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cmdline
 
 ## API surface
 
-- struct `Kernel`
-- struct `Event`
-- struct `KernelCmdline`
-- enum `KernelCmdlineError`
-- fn `add_event()`
-- fn `add_kernel()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_kernel()`
-- fn `kernel_count()`
-- fn `new()`
+- enum `CmdlineError`
+- struct `Cmdline`
+- fn `parse()`
+- fn `from_proc()`
+- fn `get()`
+- fn `has()`
+- fn `set()`
+- fn `set_flag()`
+- fn `remove()`
+- fn `render()`
+- fn `map()`
+- fn `default_entries_dir()`
+- fn `edit_entry_options()`

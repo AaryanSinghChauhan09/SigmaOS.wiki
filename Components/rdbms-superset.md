@@ -10,15 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset
 
 ## API surface
 
-- struct `Dataset`
-- struct `Chart`
-- struct `SupersetDashboard`
-- enum `ChartType`
-- fn `add_chart()`
-- fn `add_dataset()`
-- fn `add_row()`
-- fn `chart_count()`
-- fn `column_count()`
-- fn `get_dataset()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `row_count()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

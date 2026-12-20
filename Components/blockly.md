@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-blockly
 
 ## API surface
 
-- struct `BlocklyItem`
-- struct `Event`
-- struct `Blockly`
-- enum `BlocklyError`
-- fn `add_blockly_item()`
-- fn `add_event()`
-- fn `blockly_item_count()`
-- fn `event_count()`
-- fn `get_blockly_item()`
-- fn `get_event()`
-- fn `new()`
+- struct `Workspace`
+- struct `Variable`
+- struct `Block`
+- struct `Input`
+- enum `Field`
+- fn `parse_workspace()`
+- fn `top_level()`
+- fn `next_chain()`
+- fn `render()`
+- fn `find_backend()`
+- fn `run_backend()`

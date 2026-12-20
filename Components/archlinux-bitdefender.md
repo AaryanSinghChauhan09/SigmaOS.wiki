@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+ archlinux bitdefender component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitdefender
 

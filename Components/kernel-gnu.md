@@ -10,9 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gnu
 
 ## API surface
 
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - struct `GlibcVersion`
-- struct `GlibcCompat`
-- fn `abi_tag()`
-- fn `check_symbol()`
-- fn `libc_path()`
 - fn `new()`
+- struct `GlibcCompat`
+- fn `check_symbol()`
+- fn `abi_tag()`
+- fn `libc_path()`

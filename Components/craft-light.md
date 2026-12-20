@@ -10,13 +10,7 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-light
 
 ## API surface
 
-- struct `Light`
-- struct `LightingManager`
-- enum `LightType`
 - enum `LightError`
-- fn `add_light()`
-- fn `get_light()`
-- fn `lights()`
-- fn `lights_by_type()`
+- struct `ExposureProfile`
 - fn `new()`
-- fn `remove_light()`
+- fn `gain_multiplier()`

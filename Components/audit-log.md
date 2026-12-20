@@ -4,15 +4,20 @@
 **Category:** Security  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Structured security audit logging with tamper-evident chaining
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `EventKind`
+- struct `AuditEvent`
+- enum `AuditError`
+- struct `AuditLog`
 - fn `new()`
-- fn `run()`
+- fn `append()`
+- fn `verify_chain()`
+- fn `len()`
+- fn `is_empty()`
+- fn `events()`
+- fn `restore()`

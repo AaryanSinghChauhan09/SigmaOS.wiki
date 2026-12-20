@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-wl-clipboard component
+Wayland clipboard manager — wl-copy/paste/persist wrapper.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wl-clipboard
 

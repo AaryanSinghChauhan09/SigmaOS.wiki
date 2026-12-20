@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vfs
 
 ## API surface
 
-- struct `VfsItem`
-- struct `Event`
-- struct `Vfs`
 - enum `VfsError`
-- fn `add_event()`
-- fn `add_vfs_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_vfs_item()`
+- struct `Mount`
+- fn `normalize()`
+- struct `MountTable`
 - fn `new()`
-- fn `vfs_item_count()`
+- fn `mount()`
+- fn `unmount()`
+- fn `resolve()`
+- fn `iter()`
+- fn `len()`
+- fn `is_empty()`

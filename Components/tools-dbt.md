@@ -12,5 +12,5 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-dbt
 
 - struct `DbtModel`
 - struct `DbtCompiler`
-- fn `compile_dag()`
 - fn `parse_model()`
+- fn `compile_dag()`

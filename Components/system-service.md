@@ -10,14 +10,20 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-service
 
 ## API surface
 
-- struct `Service`
-- struct `Event`
-- struct `SystemService`
-- enum `SystemServiceError`
-- fn `add_event()`
-- fn `add_service()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_service()`
-- fn `new()`
-- fn `service_count()`
+- enum `UnitState`
+- fn `parse()`
+- fn `as_str()`
+- fn `enabled_at_boot()`
+- struct `CatalogEntry`
+- struct `Catalog`
+- fn `len()`
+- fn `is_empty()`
+- fn `get()`
+- fn `by_state()`
+- fn `masked()`
+- fn `search()`
+- fn `state_counts()`
+- fn `parse_list_unit_files()`
+- fn `load_catalog()`
+- fn `is_enabled()`
+- fn `drift()`

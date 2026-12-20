@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder
 
 ## API surface
 
-- struct `Message`
-- struct `CompletionRequest`
-- struct `CoderSession`
 - enum `ModelType`
 - enum `MessageRole`
+- struct `Message`
+- struct `CompletionRequest`
 - enum `CoderError`
+- struct `CoderSession`
+- fn `new()`
 - fn `add_message()`
+- fn `request_completion()`
+- fn `completion()`
 - fn `message_count()`
 - fn `messages()`
-- fn `new()`
-- fn `request_completion()`

@@ -10,9 +10,6 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-arch
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- fn `machine_name()`
+- fn `is_utf8_locale()`
+- fn `lquote()`

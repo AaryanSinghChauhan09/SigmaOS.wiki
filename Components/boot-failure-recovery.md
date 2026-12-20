@@ -10,14 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot-failure-recover
 
 ## API surface
 
-- struct `Recovery`
-- struct `Event`
-- struct `BootFailureRecovery`
-- enum `BootFailureRecoveryError`
-- fn `add_event()`
-- fn `add_recovery()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_recovery()`
-- fn `new()`
-- fn `recovery_count()`
+- fn `journalctl_bin()`
+- fn `systemctl_bin()`
+- struct `BootError`
+- struct `FailedUnit`
+- enum `ErrorClass`
+- fn `classify()`
+- fn `parse_journal_errors()`
+- fn `parse_failed_units()`
+- struct `BootReport`
+- fn `is_healthy()`
+- fn `class_counts()`
+- fn `suggestions()`
+- fn `collect()`

@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-SigmaOS archmanweb component (Arch Linux inspired)
+SigmaOS archmanweb component (Arch Linux inspired) (upstream: archlinux/archmanweb)
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb
 

@@ -10,11 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader
 
 ## API surface
 
-- struct `BootloaderManager`
-- enum `BootloaderType`
-- fn `as_str()`
-- fn `bootloader()`
-- fn `initialize()`
-- fn `is_initialized()`
+- enum `BootError`
+- struct `Module`
+- struct `Mb2Header`
+- fn `sigmaos_default()`
+- fn `verify()`
+- fn `to_bytes()`
+- struct `Mb1Header`
 - fn `new()`
-- fn `reset()`

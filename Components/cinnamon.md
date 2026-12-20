@@ -10,11 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
 - enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
+- struct `AssetRegistry`
 - fn `new()`
 - fn `register()`
 - fn `resolve()`
+- fn `len()`
+- fn `is_empty()`
+- fn `items()`
+- fn `save_to()`
+- fn `load_from()`
+- struct `Component`

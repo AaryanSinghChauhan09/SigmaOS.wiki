@@ -8,3 +8,8 @@ Central sovereign operating system umbrella repository linking all ecosystem com
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS
 
+## API surface
+
+- struct `State`
+- fn `start()`
+- fn `stop()`

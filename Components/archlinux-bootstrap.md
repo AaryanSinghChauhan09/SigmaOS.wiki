@@ -4,7 +4,7 @@
 **Category:** Boot  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+ archlinux bootstrap component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bootstrap
 

@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kdump
 
 ## API surface
 
-- struct `KdumpItem`
-- struct `Event`
-- struct `Kdump`
-- enum `KdumpError`
-- fn `add_event()`
-- fn `add_kdump_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_kdump_item()`
-- fn `kdump_item_count()`
-- fn `new()`
+- struct `KexecState`
+- fn `kexec_state()`
+- enum `CrashKernel`
+- fn `parse_crashkernel()`
+- fn `cmdline_crashkernel()`
+- fn `live_crashkernel()`
+- fn `vmcore_present()`
+- fn `tools()`
+- fn `recommended_size()`
+- fn `total_ram()`
+- fn `verdict()`

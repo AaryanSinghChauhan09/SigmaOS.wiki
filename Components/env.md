@@ -10,14 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-env
 
 ## API surface
 
-- struct `EnvVar`
-- struct `EnvScope`
-- struct `EnvManager`
-- enum `EnvError`
-- fn `add_config()`
-- fn `add_item()`
-- fn `config_count()`
-- fn `count()`
-- fn `get_item()`
+- fn `quote()`
+- fn `quoteaf()`
+- fn `init_locale()`
+- fn `devmsg()`
+- fn `sig2str()`
+- fn `operand2sig()`
+- struct `SplitError`
+- fn `build_argv()`
+- enum `SigMode`
+- struct `SignalPlan`
 - fn `new()`
-- fn `set_enabled()`
+- fn `parse_action()`
+- fn `parse_block()`
+- fn `reset_debug()`
+- fn `mask_debug()`
+- fn `list_handling()`
+- fn `apply_environ()`
+- fn `print_environ()`

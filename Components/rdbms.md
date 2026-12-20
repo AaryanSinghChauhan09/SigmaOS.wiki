@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms
 
 ## API surface
 
-- struct `RdbmsItem`
-- struct `Event`
-- struct `Rdbms`
+- enum `Dialect`
 - enum `RdbmsError`
-- fn `add_event()`
-- fn `add_rdbms_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_rdbms_item()`
-- fn `new()`
-- fn `rdbms_item_count()`
+- fn `quote_ident()`
+- fn `quote_qualified()`
+- struct `ConnParams`
+- fn `parse_conn_string()`
+- fn `build_conn_string()`

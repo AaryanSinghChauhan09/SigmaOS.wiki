@@ -10,14 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rt-scheduler
 
 ## API surface
 
-- struct `Scheduler`
-- struct `Event`
-- struct `RtScheduler`
-- enum `RtSchedulerError`
-- fn `add_event()`
-- fn `add_scheduler()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_scheduler()`
-- fn `new()`
-- fn `scheduler_count()`
+- enum `Policy`
+- fn `parse()`
+- fn `is_rt()`
+- fn `label()`
+- struct `SchedInfo`
+- fn `parse_sched()`
+- fn `parse_chrt()`
+- fn `scan_procs()`
+- fn `rt_processes()`
+- fn `rt_bandwidth_ok()`

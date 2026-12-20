@@ -10,13 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config
 
 ## API surface
 
-- struct `IniConfig`
-- struct `Component`
 - enum `IniError`
-- fn `get()`
+- struct `IniConfig`
 - fn `new()`
-- fn `remove()`
-- fn `render()`
-- fn `section_count()`
-- fn `set()`
 - fn `set_global()`
+- fn `set()`
+- fn `get()`
+- fn `remove()`
+- fn `section_count()`
+- fn `render()`
+- struct `Component`

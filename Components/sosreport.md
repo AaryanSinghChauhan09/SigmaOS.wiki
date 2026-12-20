@@ -10,14 +10,24 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sosreport
 
 ## API surface
 
-- struct `SosreportItem`
-- struct `Event`
-- struct `Sosreport`
-- enum `SosreportError`
-- fn `add_event()`
-- fn `add_sosreport_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_sosreport_item()`
+- enum `SosError`
+- struct `PluginData`
+- trait `SosPlugin`
+- struct `OsInfoPlugin`
+- struct `KernelPlugin`
+- struct `HardwarePlugin`
+- struct `NetworkPlugin`
+- struct `ServicesPlugin`
+- struct `LogsPlugin`
+- struct `PackagesPlugin`
+- struct `ConfigFilesPlugin`
+- struct `SosReport`
 - fn `new()`
-- fn `sosreport_item_count()`
+- fn `register_plugin()`
+- fn `collect()`
+- fn `stage()`
+- fn `archive()`
+- fn `cleanup()`
+- fn `run()`
+- fn `list_plugins()`
+- struct `CliOptions`

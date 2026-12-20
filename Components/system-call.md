@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-call
 
 ## API surface
 
-- struct `Call`
-- struct `Event`
-- struct `SystemCall`
-- enum `SystemCallError`
-- fn `add_call()`
-- fn `add_event()`
-- fn `call_count()`
-- fn `event_count()`
-- fn `get_call()`
-- fn `get_event()`
-- fn `new()`
+- enum `SyscallClass`
+- fn `syscall_name()`
+- fn `syscall_number()`
+- fn `classify()`
+- struct `SyscallEvent`
+- fn `parse_proc_syscall()`
+- fn `current_syscall()`
+- struct `StraceRow`
+- fn `parse_strace_c()`
+- fn `strace_summary()`
+- fn `class_totals()`

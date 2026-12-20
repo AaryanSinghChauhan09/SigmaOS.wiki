@@ -10,9 +10,7 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-progs
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- fn `valid_pool_name()`
+- fn `valid_dataset_name()`
+- fn `is_snapshot_ref()`
+- fn `passthrough_allowed()`

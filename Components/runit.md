@@ -10,14 +10,27 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-runit
 
 ## API surface
 
-- struct `RunitItem`
-- struct `Event`
-- struct `Runit`
-- enum `RunitError`
-- fn `add_event()`
-- fn `add_runit_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_runit_item()`
+- struct `ServiceDir`
+- fn `inspect()`
+- fn `name()`
+- fn `scan_services()`
+- fn `active_services()`
+- struct `SvCommand`
+- struct `SvArgs`
+- fn `parse_sv_args()`
+- fn `plan_sv()`
+- fn `status_line()`
+- enum `SvParseError`
+- fn `find_backend()`
+- fn `run_backend()`
+- enum `ServiceState`
+- enum `RestartPolicy`
+- struct `ServiceDef`
 - fn `new()`
-- fn `runit_item_count()`
+- struct `RunitSupervisor`
+- fn `add_service()`
+- fn `start()`
+- fn `stop()`
+- fn `handle_exit()`
+- fn `running_count()`
+- fn `status()`

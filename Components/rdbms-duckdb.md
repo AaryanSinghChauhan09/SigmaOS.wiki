@@ -10,19 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-duckdb
 
 ## API surface
 
-- struct `Column`
-- struct `Table`
-- struct `DuckDb`
-- struct `AnalyticsQuery`
 - enum `ColumnType`
-- fn `create_table()`
-- fn `create_table_sql()`
-- fn `ddl()`
-- fn `drop_table()`
-- fn `filter()`
-- fn `has_table()`
+- struct `Column`
 - fn `new()`
-- fn `select_col()`
+- fn `ddl()`
+- struct `Table`
+- fn `create_table_sql()`
+- struct `DuckDb`
+- fn `create_table()`
+- fn `has_table()`
+- fn `drop_table()`
 - fn `table_count()`
-- fn `to_sql()`
+- struct `AnalyticsQuery`
+- fn `select_col()`
+- fn `filter()`
 - fn `with_limit()`
+- fn `to_sql()`

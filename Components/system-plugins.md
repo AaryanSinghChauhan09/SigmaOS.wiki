@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-plugins
 
 ## API surface
 
-- struct `Plugin`
-- struct `Event`
-- struct `SystemPlugins`
-- enum `SystemPluginsError`
-- fn `add_event()`
-- fn `add_plugin()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_plugin()`
-- fn `new()`
-- fn `plugin_count()`
+- enum `PluginError`
+- struct `Manifest`
+- fn `is_valid()`
+- fn `version_cmp()`
+- fn `parse_manifest()`
+- fn `scan_dir()`
+- fn `discover()`
+- fn `default_dirs()`
+- struct `Registry`
+- fn `resolve()`
+- fn `render_report()`

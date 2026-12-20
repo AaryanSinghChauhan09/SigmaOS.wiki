@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-efi-boot-services
 
 ## API surface
 
-- struct `Services`
-- struct `Event`
-- struct `EfiBootServices`
-- enum `EfiBootServicesError`
-- fn `add_event()`
-- fn `add_services()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_services()`
-- fn `new()`
-- fn `services_count()`
+- struct `BootEntry`
+- struct `EfiBoot`
+- fn `parse_efibootmgr()`
+- fn `current_boot()`
+- fn `in_order()`
+- fn `entry()`
+- fn `order_position()`
+- fn `validate_order()`
+- struct `Efivar`
+- fn `list_efivars()`
+- fn `boot_efivars()`
+- fn `boot_order_argv()`

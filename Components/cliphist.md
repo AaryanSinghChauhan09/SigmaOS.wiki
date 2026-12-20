@@ -4,15 +4,12 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS SigmaOS-cliphist component
+Clipboard history — cliphist list/search/copy-back.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cliphist
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
-- fn `new()`
-- fn `run()`
+- struct `State`
+- fn `start()`
+- fn `stop()`

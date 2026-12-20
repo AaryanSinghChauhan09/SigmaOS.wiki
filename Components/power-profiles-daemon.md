@@ -10,12 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemo
 
 ## API surface
 
-- struct `Service`
-- struct `Component`
 - enum `ServiceError`
 - enum `ServiceState`
-- fn `name()`
+- struct `Service`
 - fn `new()`
 - fn `start()`
-- fn `state()`
 - fn `stop()`
+- fn `state()`
+- fn `name()`
+- enum `Profile`
+- fn `as_str()`
+- fn `parse()`
+- enum `Backend`
+- fn `detect_backend()`
+- fn `platform_profile_choices()`
+- fn `platform_profile()`
+- fn `apply_profile()`
+- fn `current_profile()`
+- struct `Component`

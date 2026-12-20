@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-deadline-scheduler
 
 ## API surface
 
-- struct `Scheduler`
-- struct `Event`
-- struct `DeadlineScheduler`
-- enum `DeadlineSchedulerError`
-- fn `add_event()`
-- fn `add_scheduler()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_scheduler()`
-- fn `new()`
-- fn `scheduler_count()`
+- struct `DlParams`
+- fn `valid()`
+- fn `utilization()`
+- fn `parse_dl_sched()`
+- fn `parse_chrt_d()`
+- fn `admission_check()`
+- fn `total_utilization()`
+- fn `chrt_argv()`

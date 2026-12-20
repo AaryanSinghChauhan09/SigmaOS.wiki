@@ -12,10 +12,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sql-ds
 
 - struct `AggQuery`
 - enum `AggFunc`
-- fn `agg()`
-- fn `build()`
+- fn `sql_name()`
+- fn `new()`
 - fn `group_by()`
+- fn `agg()`
 - fn `having()`
 - fn `limit()`
-- fn `new()`
-- fn `sql_name()`
+- fn `build()`

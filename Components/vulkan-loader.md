@@ -10,14 +10,22 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader
 
 ## API surface
 
-- struct `Loader`
-- struct `Event`
-- struct `VulkanLoader`
-- enum `VulkanLoaderError`
-- fn `add_event()`
-- fn `add_loader()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_loader()`
-- fn `loader_count()`
-- fn `new()`
+- enum `Json`
+- fn `get()`
+- fn `as_str()`
+- fn `as_bool()`
+- fn `as_f64()`
+- fn `as_array()`
+- fn `as_object()`
+- enum `JsonError`
+- fn `parse()`
+- struct `Icd`
+- struct `Layer`
+- fn `parse_icd()`
+- fn `parse_layer()`
+- fn `split_path_list()`
+- fn `merge_search_paths()`
+- fn `discover_icd()`
+- fn `discover_layers()`
+- fn `find_backend()`
+- fn `run_backend()`

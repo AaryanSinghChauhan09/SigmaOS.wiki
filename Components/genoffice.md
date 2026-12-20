@@ -10,12 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice
 
 ## API surface
 
-- struct `GenOfficeDocument`
-- struct `GenOfficeSuite`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `DocumentFormat`
-- fn `apps()`
-- fn `has_app()`
+- fn `from_extension()`
+- fn `from_path()`
+- struct `GenOfficeDocument`
+- fn `new()`
 - fn `mark_offline_ready()`
 - fn `mime_type()`
-- fn `new()`
+- struct `GenOfficeSuite`
 - fn `register_app()`
+- fn `has_app()`
+- fn `apps()`

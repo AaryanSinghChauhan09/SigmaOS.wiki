@@ -10,12 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-partitioning
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
-- enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
-- fn `name()`
-- fn `new()`
-- fn `register()`
-- fn `resolve()`
+- enum `SizeSpec`
+- struct `PartSpec`
+- struct `PlannedPart`
+- fn `size_human()`
+- enum `PlanError`
+- fn `plan_layout()`
+- fn `standard_specs()`
+- fn `render_plan()`

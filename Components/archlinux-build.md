@@ -4,7 +4,7 @@
 **Category:** DevOps  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+ archlinux build component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build
 

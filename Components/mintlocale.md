@@ -10,9 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale
 
 ## API surface
 
-- struct `Component`
-- enum `ParseError`
-- fn `name()`
-- fn `new()`
+- struct `LocaleEntry`
+- fn `output_name()`
+- enum `LocaleError`
 - fn `parse()`
+- fn `load()`
+- fn `generate()`
+- fn `missing()`
+- fn `archive_path()`
+- enum `ParseError`
 - fn `serialize()`
+- struct `Component`
+- fn `new()`
+- fn `name()`

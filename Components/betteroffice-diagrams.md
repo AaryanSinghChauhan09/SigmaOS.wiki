@@ -10,10 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-diagram
 
 ## API surface
 
+- enum `DiagramError`
+- enum `NodeShape`
 - struct `DiagramNode`
 - struct `DiagramEdge`
-- struct `DiagramGraph`
-- fn `add_edge()`
-- fn `add_node()`
+- struct `Diagram`
 - fn `new()`
-- fn `node_count()`
+- fn `add_node()`
+- fn `connect()`
+- fn `to_svg()`
+- fn `to_dot()`

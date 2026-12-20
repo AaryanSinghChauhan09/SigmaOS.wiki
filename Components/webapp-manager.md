@@ -10,8 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-webapp-manager
 
 ## API surface
 
-- struct `WebAppDescriptor`
-- struct `WebAppManager`
-- fn `count()`
-- fn `create_webapp()`
+- enum `WebAppError`
+- struct `WebApp`
 - fn `new()`
+- fn `launch_args()`
+- struct `WebAppManager`
+- fn `add()`
+- fn `get()`
+- fn `get_mut()`
+- fn `remove()`
+- fn `names()`
+- fn `to_json()`
+- fn `from_json()`

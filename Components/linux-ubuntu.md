@@ -10,13 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-ubuntu
 
 ## API surface
 
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - struct `UbuntuRelease`
-- struct `Ppa`
-- struct `SnapPackage`
-- fn `add_command()`
-- fn `install_command()`
-- fn `is_supported()`
 - fn `new()`
-- fn `ppa_string()`
 - fn `ppa_suite()`
+- fn `is_supported()`
 - fn `ubuntu_lts_releases()`
+- struct `Ppa`
+- fn `ppa_string()`
+- fn `add_command()`
+- struct `SnapPackage`
+- fn `install_command()`

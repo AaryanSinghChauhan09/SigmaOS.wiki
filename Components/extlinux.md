@@ -10,14 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-extlinux
 
 ## API surface
 
-- struct `ExtlinuxItem`
-- struct `Event`
-- struct `Extlinux`
-- enum `ExtlinuxError`
-- fn `add_event()`
-- fn `add_extlinux_item()`
-- fn `event_count()`
-- fn `extlinux_item_count()`
-- fn `get_event()`
-- fn `get_extlinux_item()`
-- fn `new()`
+- struct `BootEntry`
+- struct `ExtlinuxConfig`
+- fn `parse()`
+- fn `parse_globals()`
+- fn `parse_full()`
+- fn `display_name()`
+- fn `validate_append()`
+- fn `find()`
+- fn `default_entry()`

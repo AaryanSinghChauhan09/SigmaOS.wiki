@@ -10,13 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- struct `Request`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- fn `with_header()`
+- fn `with_body()`
+- struct `Response`
+- fn `ok()`
+- fn `not_found()`
+- fn `internal_error()`
+- enum `GatewayError`
+- struct `ApiGateway`
+- fn `add_middleware()`
+- fn `add_route()`
+- fn `handle()`

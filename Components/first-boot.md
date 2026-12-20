@@ -10,12 +10,23 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-first-boot
 
 ## API surface
 
-- struct `Plan`
-- struct `Component`
-- enum `PlanError`
-- fn `add_step()`
-- fn `is_empty()`
-- fn `len()`
+- enum `WizardError`
+- enum `Step`
+- fn `id()`
+- fn `all()`
+- struct `Answers`
+- enum `SetupAction`
+- fn `actions()`
+- trait `Prompter`
+- struct `Wizard`
 - fn `new()`
+- fn `with_default()`
 - fn `run()`
+- enum `PlanError`
+- struct `Plan`
+- fn `add_step()`
+- fn `len()`
+- fn `is_empty()`
 - fn `validate()`
+- struct `Component`
+- fn `name()`

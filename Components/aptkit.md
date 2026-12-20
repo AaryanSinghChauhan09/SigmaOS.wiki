@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-aptkit
 
 ## API surface
 
-- struct `AptkitItem`
-- struct `Event`
-- struct `Aptkit`
 - enum `AptkitError`
-- fn `add_aptkit_item()`
-- fn `add_event()`
-- fn `aptkit_item_count()`
-- fn `event_count()`
-- fn `get_aptkit_item()`
-- fn `get_event()`
+- enum `Op`
+- fn `action()`
+- struct `Transaction`
 - fn `new()`
+- fn `push()`
+- fn `install()`
+- fn `remove()`
+- fn `purge()`
+- fn `upgrade()`
+- fn `ops()`
+- fn `is_empty()`
+- fn `argv_groups()`
+- struct `Aptkit`
+- fn `simulate()`
+- fn `commit()`

@@ -10,9 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xapp-thumbnailers
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
-- fn `name()`
+- enum `ThumbError`
+- struct `Thumbnailer`
 - fn `new()`
-- fn `run()`
+- fn `render()`
+- struct `ThumbnailerRegistry`
+- fn `add()`
+- fn `get()`
+- fn `remove()`
+- fn `lookup()`
+- fn `mimes()`
+- fn `to_json()`
+- fn `from_json()`

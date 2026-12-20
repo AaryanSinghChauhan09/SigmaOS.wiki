@@ -10,9 +10,24 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-log-viewer
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- enum `ToolError`
+- struct `LogEntry`
+- enum `LogLevel`
+- fn `from_syslog_pri()`
 - fn `name()`
+- fn `severity()`
+- struct `LogFilter`
+- fn `matches()`
+- fn `glob_match()`
+- fn `parse_syslog()`
+- struct `LogViewer`
 - fn `new()`
-- fn `run()`
+- fn `ingest_lines()`
+- fn `load_file()`
+- fn `query()`
+- fn `count()`
+- fn `sorted()`
+- fn `stats()`
+- fn `time_range()`
+- fn `since()`
+- fn `render()`
+- struct `ViewerState`

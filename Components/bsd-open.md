@@ -10,11 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-open
 
 ## API surface
 
-- struct `PledgeSet`
-- struct `UnveilEntry`
-- struct `PfRule`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `Promise`
+- struct `PledgeSet`
 - fn `new()`
-- fn `pf_rule_string()`
 - fn `pledge_string()`
+- struct `UnveilEntry`
 - fn `unveil_statement()`
+- struct `PfRule`
+- fn `pf_rule_string()`

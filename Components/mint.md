@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mint
 
 ## API surface
 
-- struct `MintItem`
-- struct `Event`
-- struct `Mint`
-- enum `MintError`
-- fn `add_event()`
-- fn `add_mint_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mint_item()`
-- fn `mint_item_count()`
-- fn `new()`
+- enum `PkgState`
+- struct `PkgEntry`
+- struct `SourceLine`
+- fn `parse_source_line()`
+- fn `parse_sources()`
+- fn `parse_upgradable()`
+- enum `UpdateAction`
+- fn `apt_argv()`
+- fn `select_upgradable()`
+- fn `summarize()`
+- fn `find_backend()`
+- fn `run_backend()`

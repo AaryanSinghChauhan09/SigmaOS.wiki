@@ -4,16 +4,19 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data validity model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-validity
 
 ## API surface
 
 - struct `ValiditySchema`
-- struct `DataValidity`
 - enum `ValidityError`
-- fn `add_schema()`
-- fn `get_schema()`
+- struct `DataValidity`
 - fn `new()`
+- fn `add_schema()`
 - fn `schema_count()`
+- fn `get_schema()`
+- fn `schema_items()`
+- fn `save_to()`
+- fn `load_from()`

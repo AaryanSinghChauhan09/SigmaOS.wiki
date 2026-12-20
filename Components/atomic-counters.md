@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-atomic-counters
 
 ## API surface
 
-- struct `Counters`
-- struct `Event`
-- struct `AtomicCounters`
-- enum `AtomicCountersError`
-- fn `add_counters()`
-- fn `add_event()`
-- fn `counters_count()`
-- fn `event_count()`
-- fn `get_counters()`
-- fn `get_event()`
-- fn `new()`
+- struct `Opt`
+- enum `OptState`
+- fn `parse_config()`
+- fn `get()`
+- struct `CheckResult`
+- fn `evaluate()`
+- fn `score()`
+- fn `findings()`

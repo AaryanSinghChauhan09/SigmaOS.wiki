@@ -10,8 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-activemq
 
 ## API surface
 
-- struct `Config`
-- struct `activemq`
-- fn `deploy()`
-- fn `initialize()`
+- enum `ComponentError`
+- struct `Component`
 - fn `new()`
+- fn `init()`
+- fn `is_ready()`
+- fn `run()`
+- fn `reset()`
+- struct `Connector`
+- fn `parse_connectors()`
+- fn `detect_version()`
+- fn `security_findings()`

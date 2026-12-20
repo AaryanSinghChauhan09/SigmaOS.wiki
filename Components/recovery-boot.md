@@ -11,13 +11,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-boot
 ## API surface
 
 - struct `Boot`
-- struct `Event`
-- struct `RecoveryBoot`
-- enum `RecoveryBootError`
-- fn `add_boot()`
-- fn `add_event()`
-- fn `boot_count()`
-- fn `event_count()`
-- fn `get_boot()`
-- fn `get_event()`
-- fn `new()`
+- fn `parse_list_boots()`
+- struct `JournalError`
+- enum `FailureCategory`
+- fn `severity()`
+- fn `label()`
+- fn `classify()`
+- fn `extract_errors()`
+- struct `BootHealth`
+- fn `unhealthy()`
+- fn `recovery_plan()`
+- fn `analyze_previous()`

@@ -10,14 +10,14 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dracut
 
 ## API surface
 
-- struct `DracutItem`
-- struct `Event`
-- struct `Dracut`
-- enum `DracutError`
-- fn `add_dracut_item()`
-- fn `add_event()`
-- fn `dracut_item_count()`
-- fn `event_count()`
-- fn `get_dracut_item()`
-- fn `get_event()`
+- fn `find_backend()`
+- fn `run_backend()`
+- enum `ModuleError`
+- struct `Module`
+- struct `DracutBuilder`
 - fn `new()`
+- fn `add_module()`
+- fn `staging()`
+- fn `install()`
+- fn `pack()`
+- fn `cleanup()`

@@ -4,15 +4,23 @@
 **Category:** Package Management  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Arch runs executables from `/etc/pacman.d/hooks/` before and after package transactions. This crate models that mechanism: hooks declare when they run and receive transaction details on stdin.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-hooks
 
 ## API surface
 
-- struct `HookInput`
-- struct `Hook`
+- struct `Trigger`
+- struct `Action`
+- struct `HookFile`
+- fn `parse()`
+- fn `load()`
+- fn `load_dir()`
+- fn `matches()`
+- fn `actions_for()`
+- fn `transaction_parts()`
 - enum `HookError`
 - enum `HookWhen`
-- fn `parse()`
+- struct `HookInput`
 - fn `read_from()`
+- struct `Hook`

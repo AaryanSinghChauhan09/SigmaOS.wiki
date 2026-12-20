@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-gliff
 
 ## API surface
 
-- struct `GliffSession`
 - enum `SessionState`
 - enum `InputEvent`
+- struct `GliffSession`
+- fn `new()`
 - fn `connect()`
 - fn `disconnect()`
-- fn `events_processed()`
-- fn `host()`
-- fn `new()`
-- fn `port()`
 - fn `send_input()`
 - fn `state()`
+- fn `host()`
+- fn `port()`
+- fn `events_processed()`
+- fn `fps_limit()`

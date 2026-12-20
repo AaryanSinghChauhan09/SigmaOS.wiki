@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mobile
 
 ## API surface
 
-- struct `MobileItem`
-- struct `Event`
-- struct `Mobile`
-- enum `MobileError`
-- fn `add_event()`
-- fn `add_mobile_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mobile_item()`
-- fn `mobile_item_count()`
-- fn `new()`
+- fn `find_backend()`
+- fn `run_backend()`
+- enum `DeviceKind`
+- struct `MobileDevice`
+- fn `phone_name()`
+- fn `vendor_name()`
+- fn `classify()`
+- fn `scan_sysfs()`
+- fn `parse_adb_devices()`
+- fn `parse_lsusb()`
+- fn `merge()`
+- fn `phones()`

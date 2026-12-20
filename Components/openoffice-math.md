@@ -10,6 +10,8 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math
 
 ## API surface
 
-- struct `MathFormula`
 - enum `MathNode`
+- struct `MathFormula`
 - fn `fraction()`
+- fn `parse()`
+- fn `eval()`

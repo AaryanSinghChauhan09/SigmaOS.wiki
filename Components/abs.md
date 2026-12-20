@@ -10,10 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-abs
 
 ## API surface
 
-- struct `AbstractClass`
-- struct `AbstractBaseSystem`
-- enum `AbstractError`
-- fn `add_class()`
-- fn `class_count()`
-- fn `get_class()`
-- fn `new()`
+- enum `AbsError`
+- struct `Pkgbuild`
+- fn `repo_dep_names()`
+- struct `BuildUnit`
+- struct `BuildPlan`
+- fn `scan_repo()`
+- fn `parse_pkgbuild()`
+- fn `build_order()`
+- fn `plan_repo()`
+- fn `makepkg_command()`
+- fn `makepkg_commands()`
+- fn `render_build_script()`

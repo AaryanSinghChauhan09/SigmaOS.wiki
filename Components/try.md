@@ -10,6 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-try
 
 ## API surface
 
-- struct `TryLauncherConfig`
 - enum `LiveSessionMode`
+- fn `label()`
+- fn `id()`
+- struct `TryLauncherConfig`
 - fn `live_default()`
+- fn `cmdline()`
+- fn `iso_layout()`
+- fn `validate_tree()`
+- fn `menu_entries()`

@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-module-blacklist
 
 ## API surface
 
-- struct `Blacklist`
-- struct `Event`
+- enum `BlacklistError`
+- struct `ModuleRule`
+- fn `validate_module()`
 - struct `ModuleBlacklist`
-- enum `ModuleBlacklistError`
-- fn `add_blacklist()`
-- fn `add_event()`
-- fn `blacklist_count()`
-- fn `event_count()`
-- fn `get_blacklist()`
-- fn `get_event()`
 - fn `new()`
+- fn `available_modules()`
+- fn `rules()`
+- fn `blacklisted()`
+- fn `blacklist()`
+- fn `unblacklist()`
+- fn `is_blacklisted()`
+- fn `is_loaded()`

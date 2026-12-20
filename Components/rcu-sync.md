@@ -10,14 +10,10 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rcu-sync
 
 ## API surface
 
-- struct `Sync`
-- struct `Event`
-- struct `RcuSync`
-- enum `RcuSyncError`
-- fn `add_event()`
-- fn `add_sync()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_sync()`
-- fn `new()`
-- fn `sync_count()`
+- struct `Knob`
+- fn `scan_sysctls()`
+- fn `parse_config_rcu()`
+- fn `rcu_flavor()`
+- fn `stall_assessment()`
+- fn `sysfs_rcu_knobs()`
+- fn `expedited_enabled()`

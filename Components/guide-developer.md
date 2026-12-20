@@ -10,8 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-guide-developer
 
 ## API surface
 
-- struct `Component`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `ParseError`
-- fn `new()`
 - fn `parse()`
 - fn `serialize()`
+- struct `Component`
+- fn `new()`

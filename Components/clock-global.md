@@ -10,13 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-clock-global
 
 ## API surface
 
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - struct `CityClock`
 - struct `LocalTime`
+- fn `format_24h()`
+- fn `format_12h()`
 - struct `GlobalClockRegistry`
+- fn `new()`
 - fn `add_city()`
 - fn `city_count()`
-- fn `format_12h()`
-- fn `format_24h()`
 - fn `local_time()`
-- fn `new()`
 - fn `snapshot()`

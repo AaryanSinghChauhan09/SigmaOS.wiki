@@ -10,14 +10,19 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint
 
 ## API surface
 
-- struct `Mint`
-- struct `Event`
-- struct `AptMint`
-- enum `AptMintError`
-- fn `add_event()`
-- fn `add_mint()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mint()`
-- fn `mint_count()`
-- fn `new()`
+- struct `Upgrade`
+- fn `is_security()`
+- fn `parse_upgradable()`
+- fn `upgradable()`
+- fn `security_updates()`
+- struct `Source`
+- fn `parse_deb_line()`
+- fn `parse_sources_file()`
+- fn `sources_dir()`
+- fn `list_sources()`
+- struct `Policy`
+- fn `parse_policy()`
+- fn `policy()`
+- fn `held()`
+- fn `hold()`
+- fn `unhold()`

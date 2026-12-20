@@ -10,14 +10,18 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bios-boot
 
 ## API surface
 
-- struct `Bios`
-- struct `Event`
+- enum `BootError`
+- struct `BootEntry`
+- fn `parse_line()`
+- struct `BootStatus`
 - struct `BiosBoot`
-- enum `BiosBootError`
-- fn `add_bios()`
-- fn `add_event()`
-- fn `bios_count()`
-- fn `event_count()`
-- fn `get_bios()`
-- fn `get_event()`
 - fn `new()`
+- fn `status()`
+- fn `status_verbose()`
+- fn `entries()`
+- fn `create()`
+- fn `delete()`
+- fn `boot_next()`
+- fn `set_boot_order()`
+- fn `set_timeout()`
+- fn `parse_status()`

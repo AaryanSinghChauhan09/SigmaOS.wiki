@@ -10,14 +10,11 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zen-browser
 
 ## API surface
 
-- struct `Browser`
-- struct `Event`
-- struct `ZenBrowser`
-- enum `ZenBrowserError`
-- fn `add_browser()`
-- fn `add_event()`
-- fn `browser_count()`
-- fn `event_count()`
-- fn `get_browser()`
-- fn `get_event()`
-- fn `new()`
+- enum `ZenError`
+- enum `SidebarPosition`
+- struct `ZenTheme`
+- struct `ZenWorkspace`
+- struct `ZenProfile`
+- fn `validate()`
+- fn `export_workspaces_json()`
+- fn `build_launch_args()`

@@ -10,10 +10,16 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-sheets
 
 ## API surface
 
-- struct `Sheet`
 - enum `CellValue`
-- fn `get()`
+- struct `Sheet`
 - fn `new()`
 - fn `set()`
+- fn `get()`
 - fn `sum_column()`
 - fn `used_cells()`
+- fn `cells()`
+- fn `from_csv()`
+- fn `to_csv()`
+- fn `column_stats()`
+- struct `ColumnStats`
+- fn `parse_csv_rows()`

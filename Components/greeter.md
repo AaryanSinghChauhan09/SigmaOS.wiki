@@ -10,13 +10,21 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-greeter
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `GreeterError`
+- enum `SessionType`
+- struct `UserEntry`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- struct `AccessibilityConfig`
+- enum `AuthState`
+- struct `GreeterSession`
+- fn `active_session()`
+- fn `register_user()`
+- fn `select_user()`
+- fn `authenticate()`
+- fn `state()`
+- fn `selected_user()`
+- fn `users()`
+- fn `user_count()`
+- fn `remove_user()`
+- fn `save_to()`
+- fn `load_from()`

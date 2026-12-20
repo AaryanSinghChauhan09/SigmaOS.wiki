@@ -10,14 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-memory-accoun
 
 ## API surface
 
-- struct `Memory`
-- struct `Event`
-- struct `KernelMemoryAccounting`
-- enum `KernelMemoryAccountingError`
-- fn `add_event()`
-- fn `add_memory()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_memory()`
-- fn `memory_count()`
-- fn `new()`
+- struct `MemInfo`
+- fn `used_kb()`
+- fn `used_pct()`
+- fn `swap_used_kb()`
+- fn `swap_used_pct()`
+- fn `parse_meminfo()`
+- fn `meminfo()`
+- struct `CgroupMem`
+- fn `parse_kv_stat()`
+- fn `cgroup_mem()`
+- fn `self_cgroup_path()`
+- fn `self_mem()`
+- fn `tree_mem()`
+- fn `human_bytes()`

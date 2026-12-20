@@ -4,7 +4,7 @@
 **Category:** Messaging  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+ archlinux bitwarden component for SigmaOS
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitwarden
 

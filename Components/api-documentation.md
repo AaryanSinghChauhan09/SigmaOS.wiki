@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-api-documentation
 
 ## API surface
 
-- struct `Documentation`
-- struct `Event`
-- struct `ApiDocumentation`
-- enum `ApiDocumentationError`
-- fn `add_documentation()`
-- fn `add_event()`
-- fn `documentation_count()`
-- fn `event_count()`
-- fn `get_documentation()`
-- fn `get_event()`
-- fn `new()`
+- enum `Json`
+- fn `get()`
+- fn `as_str()`
+- fn `as_arr()`
+- fn `as_obj()`
+- fn `as_f64()`
+- fn `parse_json()`
+- struct `Operation`
+- struct `Spec`
+- fn `parse_spec()`
+- fn `lint()`
+- fn `render_table()`

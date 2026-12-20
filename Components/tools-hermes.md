@@ -10,13 +10,13 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes
 
 ## API surface
 
-- struct `AgentStep`
-- struct `AgentTrace`
 - enum `StepStatus`
-- fn `done_count()`
+- struct `AgentStep`
+- fn `new()`
 - fn `execute()`
 - fn `fail()`
-- fn `has_errors()`
 - fn `is_done()`
-- fn `new()`
+- struct `AgentTrace`
 - fn `push()`
+- fn `done_count()`
+- fn `has_errors()`

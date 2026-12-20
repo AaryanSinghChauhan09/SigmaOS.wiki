@@ -4,16 +4,20 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data completeness checker with coverage requirements and field validation
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-completeness
 
 ## API surface
 
 - struct `CompletenessRequirement`
-- struct `DataCompleteness`
 - enum `CompletenessError`
-- fn `add_requirement()`
-- fn `get_requirement()`
+- struct `DataCompleteness`
 - fn `new()`
+- fn `add_requirement()`
 - fn `requirement_count()`
+- fn `get_requirement()`
+- fn `items()`
+- fn `remove()`
+- fn `save_to()`
+- fn `load_from()`

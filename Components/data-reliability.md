@@ -4,16 +4,19 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data reliability model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-reliability
 
 ## API surface
 
 - struct `ReliabilitySLA`
-- struct `DataReliability`
 - enum `ReliabilityError`
-- fn `add_sla()`
-- fn `get_sla()`
+- struct `DataReliability`
 - fn `new()`
+- fn `add_sla()`
 - fn `sla_count()`
+- fn `get_sla()`
+- fn `sla_items()`
+- fn `save_to()`
+- fn `load_from()`

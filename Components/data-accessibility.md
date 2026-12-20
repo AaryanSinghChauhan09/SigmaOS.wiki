@@ -4,16 +4,19 @@
 **Category:** Accessibility  
 **Language:** rust
 
-GitHub description is a placeholder; component scope remains unclassified.
+Data accessibility model.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-accessibility
 
 ## API surface
 
 - struct `AccessPermission`
-- struct `DataAccessibility`
 - enum `AccessibilityError`
-- fn `add_permission()`
-- fn `get_permission()`
+- struct `DataAccessibility`
 - fn `new()`
+- fn `add_permission()`
 - fn `permission_count()`
+- fn `get_permission()`
+- fn `permission_items()`
+- fn `save_to()`
+- fn `load_from()`

@@ -10,13 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-chatroom
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
+- enum `ChatError`
+- enum `PresenceStatus`
+- struct `ChatUser`
 - fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+- enum `MessagePayload`
+- struct `ChatMessage`
+- fn `text()`
+- struct `ChatRoom`
+- fn `join()`
+- fn `leave()`
+- fn `post_message()`
+- fn `history()`
+- fn `save_to()`
+- fn `load_from()`

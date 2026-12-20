@@ -10,10 +10,17 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html
 
 ## API surface
 
-- struct `HtmlElement`
-- struct `HtmlDocument`
-- fn `append()`
-- fn `element_count()`
+- struct `Component`
+- enum `ComponentStatus`
+- enum `ComponentError`
+- struct `ComponentRegistry`
 - fn `new()`
-- fn `render()`
-- fn `with_id()`
+- fn `register()`
+- fn `get()`
+- fn `activate()`
+- fn `list()`
+- fn `detected_binary()`
+- fn `detected_pkgconfig()`
+- fn `detected_desktop()`
+- fn `detect_version()`
+- fn `status_report()`

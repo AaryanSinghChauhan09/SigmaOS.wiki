@@ -10,10 +10,12 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-linux
 
 ## API surface
 
-- struct `KernelAbi`
+- struct `State`
+- fn `start()`
+- fn `stop()`
 - enum `Syscall`
 - enum `SyscallError`
-- fn `dispatch()`
-- fn `errno_to_str()`
-- fn `new()`
 - fn `to_errno()`
+- struct `KernelAbi`
+- fn `new()`
+- fn `errno_to_str()`

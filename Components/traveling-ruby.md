@@ -10,14 +10,15 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby
 
 ## API surface
 
-- struct `Ruby`
-- struct `Event`
-- struct `TravelingRuby`
-- enum `TravelingRubyError`
-- fn `add_event()`
-- fn `add_ruby()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_ruby()`
-- fn `new()`
-- fn `ruby_count()`
+- struct `Requirement`
+- fn `parse()`
+- fn `satisfied_by()`
+- struct `Version`
+- struct `Dependency`
+- enum `Source`
+- fn `parse_gemfile_line()`
+- fn `parse_gemfile()`
+- fn `parse_lock_specs()`
+- fn `resolve()`
+- fn `find_backend()`
+- fn `run_backend()`
