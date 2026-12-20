@@ -72,6 +72,6 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 
 ## See Also
 
-- [[Debian-Edition-And-Packaging-Guide]]
-- [[Coming-From-Debian]]
-- [[Fleet-Status]]
+- [Debian-Edition-And-Packaging-Guide](Debian-Edition-And-Packaging-Guide.md)
+- [Coming-From-Debian](Coming-From-Debian.md)
+- [Fleet-Status](Fleet-Status.md)

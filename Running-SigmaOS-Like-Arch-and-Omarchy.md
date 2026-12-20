@@ -176,6 +176,6 @@ sigpkg aur neovim
 
 ## See Also
 
-- [[GUI-Quick-Start-and-Troubleshooting]] — Detailed GUI troubleshooting reference
-- [[Omarchy-Desktop-Parity]] — What SigmaOS implements from Omarchy
-- [[Zero-Friction-Execution-and-Runtime-Guide]] — Full runtime architecture
+- [GUI-Quick-Start-and-Troubleshooting](GUI-Quick-Start-and-Troubleshooting.md) — Detailed GUI troubleshooting reference
+- [Omarchy-Desktop-Parity](Omarchy-Desktop-Parity.md) — What SigmaOS implements from Omarchy
+- [Zero-Friction-Execution-and-Runtime-Guide](Zero-Friction-Execution-and-Runtime-Guide.md) — Full runtime architecture

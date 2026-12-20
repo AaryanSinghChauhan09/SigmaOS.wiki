@@ -218,6 +218,6 @@ Doctor checks include:
 
 ## See Also
 
-- [[Running-SigmaOS-Like-Arch-and-Omarchy]] — Full setup and launch guide
-- [[Omarchy-Desktop-Parity]] — Omarchy-inspired features now in SigmaOS
-- [[Zero-Friction-Execution-and-Runtime-Guide]] — Runtime architecture deep-dive
+- [Running-SigmaOS-Like-Arch-and-Omarchy](Running-SigmaOS-Like-Arch-and-Omarchy.md) — Full setup and launch guide
+- [Omarchy-Desktop-Parity](Omarchy-Desktop-Parity.md) — Omarchy-inspired features now in SigmaOS
+- [Zero-Friction-Execution-and-Runtime-Guide](Zero-Friction-Execution-and-Runtime-Guide.md) — Runtime architecture deep-dive

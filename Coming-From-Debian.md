@@ -42,8 +42,8 @@ SigmaOS Debian Edition is a Debian trixie derivative: it uses the stock Debian k
 
 ## See Also
 
-- [[Debian-Edition-And-Packaging-Guide]]
-- [[Debian-Trixie-Parity]]
-- [[Installer-Guide]]
-- [[Security-and-Encryption]]
-- [[Fleet-Status]]
+- [Debian-Edition-And-Packaging-Guide](Debian-Edition-And-Packaging-Guide.md)
+- [Debian-Trixie-Parity](Debian-Trixie-Parity.md)
+- [Installer-Guide](Installer-Guide.md)
+- [Security-and-Encryption](Security-and-Encryption.md)
+- [Fleet-Status](Fleet-Status.md)
