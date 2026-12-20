@@ -60,3 +60,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-bigdata)
+- [Full component guide](../SigmaOS-bigdata)
+- [SigmaOS Home](../Home)

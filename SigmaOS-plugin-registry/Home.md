@@ -41,3 +41,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-plugin-registry)
+- [Full component guide](../SigmaOS-plugin-registry)
+- [SigmaOS Home](../Home)

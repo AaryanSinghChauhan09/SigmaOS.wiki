@@ -40,3 +40,7 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Full component guide](../SigmaOS-lumon.nvim)
+- [SigmaOS Home](../Home)

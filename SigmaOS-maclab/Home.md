@@ -40,3 +40,8 @@ make test
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-maclab)
+- [Full component guide](../SigmaOS-maclab)
+- [SigmaOS Home](../Home)

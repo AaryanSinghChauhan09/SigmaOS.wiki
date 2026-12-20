@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-lazyvim)
+- [Full component guide](../SigmaOS-lazyvim)
+- [SigmaOS Home](../Home)

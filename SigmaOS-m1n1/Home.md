@@ -40,3 +40,8 @@ make test
 
 ## Contributing
 See [SigmaOS Development Guidelines](../development-guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-m1n1)
+- [Full component guide](../SigmaOS-m1n1)
+- [SigmaOS Home](../Home)

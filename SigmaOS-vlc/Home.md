@@ -41,3 +41,8 @@ See [SigmaOS Development Guidelines](../development-guidelines)
 | `sigmaos-vlc list` | Media player candidates |
 | `launch` | Launch first available player |
 | `status` | Detection status |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-vlc)
+- [Full component guide](../SigmaOS-vlc)
+- [SigmaOS Home](../Home)
