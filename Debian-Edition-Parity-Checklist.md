@@ -63,8 +63,8 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Capability | Status |
 |---|---|
 | Signed ISO (detached GPG) | 🔶 CI job staged; needs `SIGMAOS_GPG_KEY_FILE` secret |
-| Signed SHA256SUMS / release page | 🔶 rolling `sigmaos-debian-rolling` job added |
-| Reproducible builds | 🔶 dispatch-only double-build SHA-256 gate added |
+| Signed SHA256SUMS / release page | 🔶 `sigmaos-debian-rolling` release live (parts + sha256 + manifest); GPG signature pending key custody |
+| Reproducible builds | 🔶 dispatch-only double-build SHA-256 gate; `SOURCE_DATE_EPOCH` + squashfs timestamp clamping merged, validation run in progress |
 | `trixie-sigmaos` signed repo | 🔶 reprepro tooling + keyring deb ready; first publish pending |
 | lintian / autopkgtest gates | ✅ pkgs-deb + sigmaos-changelog |
 | piuparts install/upgrade | ⬜ needs published point-release debs |
