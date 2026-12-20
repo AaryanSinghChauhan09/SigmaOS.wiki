@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-package-manager/Home)
+- [Component guide](SigmaOS-package-manager)
 - [Component sub-wiki](SigmaOS-package-manager/Home)
 
 ## Change and integration guidance

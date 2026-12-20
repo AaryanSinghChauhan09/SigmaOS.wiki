@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-dev/Home)
+- [Component guide](SigmaOS-dev)
 - [Component sub-wiki](SigmaOS-dev/Home)
 
 ## Change and integration guidance
