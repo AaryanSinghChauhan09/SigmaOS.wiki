@@ -4,7 +4,7 @@
 **Category:** Package Management  
 **Language:** rust
 
-[[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver
+[SigmaOS-pm](../SigmaOS-pm) - Package manager dispatcher [SigmaOS-pkg-solver](../SigmaOS-pkg-solver) - Dependency solver
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg
 
