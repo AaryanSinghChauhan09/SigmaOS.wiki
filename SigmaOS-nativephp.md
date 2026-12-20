@@ -7,6 +7,7 @@ NativePHP — build native desktop apps with PHP.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nativephp)
 - [SigmaOS Home](Home)
 # SigmaOS nativephp
 

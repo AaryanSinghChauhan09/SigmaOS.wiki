@@ -76,6 +76,7 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-buildapi)
 - [SigmaOS Home](Home)
 - [SigmaOS-dpkg-architecture](SigmaOS-dpkg-architecture)
 

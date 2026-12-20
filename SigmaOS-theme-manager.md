@@ -23,4 +23,5 @@ sigmaos-theme-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-manager)
 

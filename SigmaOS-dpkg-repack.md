@@ -81,6 +81,7 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-repack)
 - [SigmaOS Home](Home)
 - [SigmaOS-dpkg-query](SigmaOS-dpkg-query)
 - [SigmaOS-dpkg-deb](SigmaOS-dpkg-deb)
