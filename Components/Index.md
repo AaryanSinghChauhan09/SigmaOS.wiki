@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Component API notes: 3,330 pages (snapshot from 2026-11; registry now tracks 4,328 components — see [Components](../Components.md) for the current generated index)
+Component API notes: 3,329 pages. API surfaces were re-extracted from source on 2026-12-20 for the ~870 components with local checkouts; remaining entries are a 2026-11 snapshot. Registry now tracks 4,328 components — see [Components](../Components.md) for the current generated index
 
 - [Sigma](Sigma.md) — System Services (`substrate_core`)
 - [SigmaOS](SigmaOS.md) — Utilities (`os_root`)
