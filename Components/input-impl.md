@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-input-impl
 
 ## API surface
 
-- struct `InputImplItem`
-- struct `Event`
-- struct `InputImpl`
-- enum `InputImplError`
-- fn `add_event()`
-- fn `add_input_impl_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_input_impl_item()`
-- fn `input_impl_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

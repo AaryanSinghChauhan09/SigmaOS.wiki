@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-connection-manager
 
 ## API surface
 
-- struct `Connection`
-- struct `Event`
-- struct `ConnectionManager`
-- enum `ConnectionManagerError`
-- fn `add_connection()`
-- fn `add_event()`
-- fn `connection_count()`
-- fn `event_count()`
-- fn `get_connection()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

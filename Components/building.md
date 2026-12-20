@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-building
 
 ## API surface
 
-- struct `BuildingItem`
-- struct `Event`
-- struct `Building`
-- enum `BuildingError`
-- fn `add_building_item()`
-- fn `add_event()`
-- fn `building_item_count()`
-- fn `event_count()`
-- fn `get_building_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

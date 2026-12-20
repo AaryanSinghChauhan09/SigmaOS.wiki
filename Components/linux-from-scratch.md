@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-from-scratch
 
 ## API surface
 
-- struct `Scratch`
-- struct `Event`
-- struct `LinuxFromScratch`
-- enum `LinuxFromScratchError`
-- fn `add_event()`
-- fn `add_scratch()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_scratch()`
-- fn `new()`
-- fn `scratch_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

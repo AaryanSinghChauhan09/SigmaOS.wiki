@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vbnet
 
 ## API surface
 
-- struct `VbnetItem`
-- struct `Event`
-- struct `Vbnet`
-- enum `VbnetError`
-- fn `add_event()`
-- fn `add_vbnet_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_vbnet_item()`
-- fn `new()`
-- fn `vbnet_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

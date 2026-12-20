@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mousetrap
 
 ## API surface
 
-- struct `MousetrapItem`
-- struct `Event`
-- struct `Mousetrap`
-- enum `MousetrapError`
-- fn `add_event()`
-- fn `add_mousetrap_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mousetrap_item()`
-- fn `mousetrap_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

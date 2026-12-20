@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drm-kms
 
 ## API surface
 
-- struct `Kms`
-- struct `Event`
-- struct `DrmKms`
-- enum `DrmKmsError`
-- fn `add_event()`
-- fn `add_kms()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_kms()`
-- fn `kms_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

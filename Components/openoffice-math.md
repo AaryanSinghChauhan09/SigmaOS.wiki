@@ -4,7 +4,7 @@
 **Category:** Office  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math
 

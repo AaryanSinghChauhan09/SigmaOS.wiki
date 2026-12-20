@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimview
 
 ## API surface
 
-- struct `NimviewItem`
-- struct `Event`
-- struct `Nimview`
-- enum `NimviewError`
-- fn `add_event()`
-- fn `add_nimview_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_nimview_item()`
-- fn `new()`
-- fn `nimview_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

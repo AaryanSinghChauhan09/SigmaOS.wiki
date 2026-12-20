@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-diet
 
 ## API surface
 
-- struct `DietItem`
-- struct `Event`
-- struct `Diet`
-- enum `DietError`
-- fn `add_diet_item()`
-- fn `add_event()`
-- fn `diet_item_count()`
-- fn `event_count()`
-- fn `get_diet_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

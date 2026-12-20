@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-interface
 
 ## API surface
 
-- struct `InterfaceItem`
-- struct `Event`
-- struct `Interface`
-- enum `InterfaceError`
-- fn `add_event()`
-- fn `add_interface_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_interface_item()`
-- fn `interface_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

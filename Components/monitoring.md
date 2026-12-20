@@ -10,8 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring
 
 ## API surface
 
-- struct `Config`
-- struct `monitoring`
-- fn `initialize()`
-- fn `new()`
-- fn `start()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

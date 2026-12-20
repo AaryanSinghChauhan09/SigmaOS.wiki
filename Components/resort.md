@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-resort
 
 ## API surface
 
-- struct `ResortItem`
-- struct `Event`
-- struct `Resort`
-- enum `ResortError`
-- fn `add_event()`
-- fn `add_resort_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_resort_item()`
-- fn `new()`
-- fn `resort_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

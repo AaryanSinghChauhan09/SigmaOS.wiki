@@ -10,18 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-i3bar
 
 ## API surface
 
-- struct `Tool`
-- struct `Component`
-- struct `I3Block`
-- struct `I3Bar`
-- enum `ToolError`
-- enum `I3BarPosition`
-- enum `BlockKind`
-- fn `add_block()`
-- fn `blocks_in()`
-- fn `name()`
-- fn `new()`
-- fn `remove_block()`
-- fn `run()`
-- fn `toggle()`
-- fn `with_command()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

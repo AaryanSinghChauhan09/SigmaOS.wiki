@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinema
 
 ## API surface
 
-- struct `CinemaItem`
-- struct `Event`
-- struct `Cinema`
-- enum `CinemaError`
-- fn `add_cinema_item()`
-- fn `add_event()`
-- fn `cinema_item_count()`
-- fn `event_count()`
-- fn `get_cinema_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

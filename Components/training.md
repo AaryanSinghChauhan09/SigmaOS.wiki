@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-training
 
 ## API surface
 
-- struct `TrainingItem`
-- struct `Event`
-- struct `Training`
-- enum `TrainingError`
-- fn `add_event()`
-- fn `add_training_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_training_item()`
-- fn `new()`
-- fn `training_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

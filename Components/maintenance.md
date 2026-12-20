@@ -4,7 +4,7 @@
 **Category:** Documentation  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-cleaner (archived duplicate).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-maintenance
 

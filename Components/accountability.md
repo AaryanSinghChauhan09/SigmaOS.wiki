@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-accountability
 
 ## API surface
 
-- struct `Responsibility`
-- struct `AccountabilitySystem`
-- enum `AccountabilityError`
-- fn `add_responsibility()`
-- fn `get_responsibility()`
-- fn `new()`
-- fn `responsibility_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

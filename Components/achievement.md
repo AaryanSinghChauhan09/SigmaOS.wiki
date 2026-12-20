@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-achievement
 
 ## API surface
 
-- struct `Achievement`
-- struct `AchievementSystem`
-- enum `AchievementError`
-- fn `achievement_count()`
-- fn `add_achievement()`
-- fn `get_achievement()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

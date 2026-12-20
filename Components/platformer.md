@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-platformer
 
 ## API surface
 
-- struct `PlatformerItem`
-- struct `Event`
-- struct `Platformer`
-- enum `PlatformerError`
-- fn `add_event()`
-- fn `add_platformer_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_platformer_item()`
-- fn `new()`
-- fn `platformer_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-themes-arch
 
 ## API surface
 
-- struct `Theme`
-- struct `Event`
-- struct `GrubThemesArch`
-- enum `GrubThemesArchError`
-- fn `add_event()`
-- fn `add_theme()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_theme()`
-- fn `new()`
-- fn `theme_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

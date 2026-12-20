@@ -10,5 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user
 
 ## API surface
 
-- struct `UserGuideBook`
-- fn `get_handbook_title()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

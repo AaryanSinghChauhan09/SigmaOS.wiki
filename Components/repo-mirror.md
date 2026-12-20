@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror
 
 ## API surface
 
-- struct `Mirror`
-- struct `Event`
-- struct `RepoMirror`
-- enum `RepoMirrorError`
-- fn `add_event()`
-- fn `add_mirror()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mirror()`
-- fn `mirror_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

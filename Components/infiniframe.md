@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-infiniframe
 
 ## API surface
 
-- struct `InfiniframeItem`
-- struct `Event`
-- struct `Infiniframe`
-- enum `InfiniframeError`
-- fn `add_event()`
-- fn `add_infiniframe_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_infiniframe_item()`
-- fn `infiniframe_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

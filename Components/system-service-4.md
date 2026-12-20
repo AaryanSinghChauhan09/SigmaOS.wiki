@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-System service 4 component for SigmaOS
+Consolidated into SigmaOS-system-service (archived duplicate).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4
 

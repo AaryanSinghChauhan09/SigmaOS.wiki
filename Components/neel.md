@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-neel
 
 ## API surface
 
-- struct `NeelItem`
-- struct `Event`
-- struct `Neel`
-- enum `NeelError`
-- fn `add_event()`
-- fn `add_neel_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_neel_item()`
-- fn `neel_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-prime-applet
 
 ## API surface
 
-- struct `Applet`
-- struct `Event`
-- struct `NvidiaPrimeApplet`
-- enum `NvidiaPrimeAppletError`
-- fn `add_applet()`
-- fn `add_event()`
-- fn `applet_count()`
-- fn `event_count()`
-- fn `get_applet()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

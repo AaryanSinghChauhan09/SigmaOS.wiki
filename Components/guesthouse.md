@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-guesthouse
 
 ## API surface
 
-- struct `GuesthouseItem`
-- struct `Event`
-- struct `Guesthouse`
-- enum `GuesthouseError`
-- fn `add_event()`
-- fn `add_guesthouse_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_guesthouse_item()`
-- fn `guesthouse_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

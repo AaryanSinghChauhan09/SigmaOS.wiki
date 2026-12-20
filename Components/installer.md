@@ -4,14 +4,10 @@
 **Category:** Utilities  
 **Language:** shell
 
-Graphical live installer (partition, copy, bootloader)
+Consolidated into SigmaOS-install (real installer implementation; stub removal pending).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-installer
 
 ## API surface
 
-- struct `InstallationTarget`
-- struct `InstallerEngineLegacy`
-- fn `configure()`
-- fn `is_ready()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

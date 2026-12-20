@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keera-hails
 
 ## API surface
 
-- struct `Hails`
-- struct `Event`
-- struct `KeeraHails`
-- enum `KeeraHailsError`
-- fn `add_event()`
-- fn `add_hails()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_hails()`
-- fn `hails_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

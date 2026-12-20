@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rpg
 
 ## API surface
 
-- struct `RpgItem`
-- struct `Event`
-- struct `Rpg`
-- enum `RpgError`
-- fn `add_event()`
-- fn `add_rpg_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_rpg_item()`
-- fn `new()`
-- fn `rpg_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

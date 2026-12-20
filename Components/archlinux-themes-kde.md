@@ -10,11 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-kde
 
 ## API surface
 
-- struct `AssetRegistry`
-- struct `Component`
-- enum `AssetError`
-- fn `is_empty()`
-- fn `len()`
-- fn `new()`
-- fn `register()`
-- fn `resolve()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-farming
 
 ## API surface
 
-- struct `FarmingItem`
-- struct `Event`
-- struct `Farming`
-- enum `FarmingError`
-- fn `add_event()`
-- fn `add_farming_item()`
-- fn `event_count()`
-- fn `farming_item_count()`
-- fn `get_event()`
-- fn `get_farming_item()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

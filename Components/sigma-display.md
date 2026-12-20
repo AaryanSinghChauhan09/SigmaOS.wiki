@@ -10,11 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-display
 
 ## API surface
 
-- struct `DisplayProvider`
-- enum `DisplayMode`
-- fn `as_str()`
-- fn `initialize()`
-- fn `is_initialized()`
-- fn `mode()`
-- fn `new()`
-- fn `set_mode()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

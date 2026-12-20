@@ -10,11 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-adjustments
 
 ## API surface
 
-- struct `SystemAdjuster`
-- enum `GovernorMode`
-- fn `as_str()`
-- fn `generate_sysctl_conf()`
-- fn `governor()`
-- fn `new()`
-- fn `swappiness()`
-- fn `vfs_cache_pressure()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

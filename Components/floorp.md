@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-floorp
 
 ## API surface
 
-- struct `FloorpItem`
-- struct `Event`
-- struct `Floorp`
-- enum `FloorpError`
-- fn `add_event()`
-- fn `add_floorp_item()`
-- fn `event_count()`
-- fn `floorp_item_count()`
-- fn `get_event()`
-- fn `get_floorp_item()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

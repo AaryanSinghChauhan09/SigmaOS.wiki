@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-audit
 
 ## API surface
 
-- struct `Audit`
-- struct `Event`
-- struct `LinuxAudit`
-- enum `LinuxAuditError`
-- fn `add_audit()`
-- fn `add_event()`
-- fn `audit_count()`
-- fn `event_count()`
-- fn `get_audit()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

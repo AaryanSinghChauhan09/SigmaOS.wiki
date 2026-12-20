@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-software-documentati
 
 ## API surface
 
-- struct `Documentation`
-- struct `Event`
-- struct `SoftwareDocumentation`
-- enum `SoftwareDocumentationError`
-- fn `add_documentation()`
-- fn `add_event()`
-- fn `documentation_count()`
-- fn `event_count()`
-- fn `get_documentation()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

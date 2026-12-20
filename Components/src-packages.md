@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-src-packages
 
 ## API surface
 
-- struct `Packages`
-- struct `Event`
-- struct `SrcPackages`
-- enum `SrcPackagesError`
-- fn `add_event()`
-- fn `add_packages()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_packages()`
-- fn `new()`
-- fn `packages_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

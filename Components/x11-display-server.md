@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-x11-display-server
 
 ## API surface
 
-- struct `Server`
-- struct `Event`
-- struct `X11DisplayServer`
-- enum `X11DisplayServerError`
-- fn `add_event()`
-- fn `add_server()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_server()`
-- fn `new()`
-- fn `server_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

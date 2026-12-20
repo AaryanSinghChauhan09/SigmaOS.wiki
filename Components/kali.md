@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kali
 
 ## API surface
 
-- struct `KaliItem`
-- struct `Event`
-- struct `Kali`
-- enum `KaliError`
-- fn `add_event()`
-- fn `add_kali_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_kali_item()`
-- fn `kali_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

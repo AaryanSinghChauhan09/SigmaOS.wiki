@@ -4,7 +4,7 @@
 **Category:** Network  
 **Language:** rust
 
-Networking stack: TCP/IP, TLS, mDNS discovery
+Consolidated into SigmaOS-networking (working alternative; stub removal 2026-12-07).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network
 

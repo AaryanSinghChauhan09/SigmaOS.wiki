@@ -4,7 +4,7 @@
 **Category:** Languages  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-Node.js-Binary (case-variant duplicate; stub removal 2026-12-07).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary
 

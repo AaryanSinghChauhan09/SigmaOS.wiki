@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-rescue
 
 ## API surface
 
-- struct `Rescue`
-- struct `Event`
-- struct `GrubRescue`
-- enum `GrubRescueError`
-- fn `add_event()`
-- fn `add_rescue()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_rescue()`
-- fn `new()`
-- fn `rescue_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

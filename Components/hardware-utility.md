@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-utility
 
 ## API surface
 
-- struct `Hardware`
-- struct `Event`
-- struct `HardwareUtility`
-- enum `HardwareUtilityError`
-- fn `add_event()`
-- fn `add_hardware()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_hardware()`
-- fn `hardware_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

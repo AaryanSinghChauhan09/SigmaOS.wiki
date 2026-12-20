@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-signature-verificati
 
 ## API surface
 
-- struct `Signature`
-- struct `Event`
-- struct `SignatureVerification`
-- enum `SignatureVerificationError`
-- fn `add_event()`
-- fn `add_signature()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_signature()`
-- fn `new()`
-- fn `signature_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

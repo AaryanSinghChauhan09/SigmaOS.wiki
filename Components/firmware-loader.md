@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-loader
 
 ## API surface
 
-- struct `Firmware`
-- struct `Event`
-- struct `FirmwareLoader`
-- enum `FirmwareLoaderError`
-- fn `add_event()`
-- fn `add_firmware()`
-- fn `event_count()`
-- fn `firmware_count()`
-- fn `get_event()`
-- fn `get_firmware()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,13 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant
 
 ## API surface
 
-- struct `Config`
-- struct `Service`
-- enum `ComponentError`
-- fn `from_file()`
-- fn `is_running()`
-- fn `new()`
-- fn `process()`
-- fn `start()`
-- fn `stop()`
-- fn `to_file()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

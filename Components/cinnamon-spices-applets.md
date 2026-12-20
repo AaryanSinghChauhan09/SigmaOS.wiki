@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-appl
 
 ## API surface
 
-- struct `Applets`
-- struct `Event`
-- struct `CinnamonSpicesApplets`
-- enum `CinnamonSpicesAppletsError`
-- fn `add_applets()`
-- fn `add_event()`
-- fn `applets_count()`
-- fn `event_count()`
-- fn `get_applets()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

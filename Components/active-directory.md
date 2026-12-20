@@ -10,12 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory
 
 ## API surface
 
-- struct `AdUser`
-- struct `AdDomain`
-- enum `AdError`
-- fn `add_group()`
-- fn `add_user()`
-- fn `get_group()`
-- fn `get_user()`
-- fn `new()`
-- fn `user_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

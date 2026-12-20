@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-acti
 
 ## API surface
 
-- struct `Actions`
-- struct `Event`
-- struct `CinnamonSpicesActions`
-- enum `CinnamonSpicesActionsError`
-- fn `actions_count()`
-- fn `add_actions()`
-- fn `add_event()`
-- fn `event_count()`
-- fn `get_actions()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads
 
 ## API surface
 
-- struct `Thread`
-- struct `Event`
-- struct `KernelThreads`
-- enum `KernelThreadsError`
-- fn `add_event()`
-- fn `add_thread()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_thread()`
-- fn `new()`
-- fn `thread_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

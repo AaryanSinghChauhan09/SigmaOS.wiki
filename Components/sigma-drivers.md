@@ -10,12 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-drivers
 
 ## API surface
 
-- struct `HardwareDriver`
-- enum `DriverStatus`
-- fn `as_str()`
-- fn `load()`
-- fn `name()`
-- fn `new()`
-- fn `status()`
-- fn `unload()`
-- fn `vendor_id()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

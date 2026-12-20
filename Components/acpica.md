@@ -10,12 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-acpica
 
 ## API surface
 
-- struct `AmlTable`
-- struct `AmlInterpreter`
-- enum `AmlError`
-- fn `add_table()`
-- fn `define_name()`
-- fn `get_table()`
-- fn `new()`
-- fn `resolve_name()`
-- fn `table_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

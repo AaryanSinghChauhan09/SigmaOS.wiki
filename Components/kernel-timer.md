@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer
 
 ## API surface
 
-- struct `Timer`
-- struct `Event`
-- struct `KernelTimer`
-- enum `KernelTimerError`
-- fn `add_event()`
-- fn `add_timer()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_timer()`
-- fn `new()`
-- fn `timer_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

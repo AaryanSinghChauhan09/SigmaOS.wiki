@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-mana
 
 ## API surface
 
-- struct `Manager`
-- struct `Event`
-- struct `SystemdServiceManager`
-- enum `SystemdServiceManagerError`
-- fn `add_event()`
-- fn `add_manager()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_manager()`
-- fn `manager_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

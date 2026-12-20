@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-memory-balloon
 
 ## API surface
 
-- struct `Memory`
-- struct `Event`
-- struct `MemoryBalloon`
-- enum `MemoryBalloonError`
-- fn `add_event()`
-- fn `add_memory()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_memory()`
-- fn `memory_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

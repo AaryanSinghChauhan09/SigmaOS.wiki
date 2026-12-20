@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ebpf
 
 ## API surface
 
-- struct `EbpfItem`
-- struct `Event`
-- struct `Ebpf`
-- enum `EbpfError`
-- fn `add_ebpf_item()`
-- fn `add_event()`
-- fn `ebpf_item_count()`
-- fn `event_count()`
-- fn `get_ebpf_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

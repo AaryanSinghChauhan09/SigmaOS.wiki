@@ -4,7 +4,7 @@
 **Category:** System Services  
 **Language:** unknown
 
-User daemon 2 component for SigmaOS
+Scaffold stub Consolidated into SigmaOS-user-daemon (stub removal 2026-12-08).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2
 

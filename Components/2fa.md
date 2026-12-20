@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-2fa
 
 ## API surface
 
-- struct `TwoFactorCredential`
-- struct `TwoFactorAuth`
-- enum `TwoFactorError`
-- fn `add_credential()`
-- fn `credential_count()`
-- fn `get_credential()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

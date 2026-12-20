@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-partition-manager
 
 ## API surface
 
-- struct `Partition`
-- struct `Event`
-- struct `PartitionManager`
-- enum `PartitionManagerError`
-- fn `add_event()`
-- fn `add_partition()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_partition()`
-- fn `new()`
-- fn `partition_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

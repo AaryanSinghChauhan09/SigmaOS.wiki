@@ -10,8 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-anonymity-gateway
 
 ## API surface
 
-- struct `VirtualInterface`
-- struct `AnonymityGateway`
-- fn `add_interface()`
-- fn `is_workstation_isolated()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fgui
 
 ## API surface
 
-- struct `FguiItem`
-- struct `Event`
-- struct `Fgui`
-- enum `FguiError`
-- fn `add_event()`
-- fn `add_fgui_item()`
-- fn `event_count()`
-- fn `fgui_item_count()`
-- fn `get_event()`
-- fn `get_fgui_item()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pcie
 
 ## API surface
 
-- struct `PcieItem`
-- struct `Event`
-- struct `Pcie`
-- enum `PcieError`
-- fn `add_event()`
-- fn `add_pcie_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_pcie_item()`
-- fn `new()`
-- fn `pcie_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

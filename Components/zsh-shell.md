@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zsh-shell
 
 ## API surface
 
-- struct `Shell`
-- struct `Event`
-- struct `ZshShell`
-- enum `ZshShellError`
-- fn `add_event()`
-- fn `add_shell()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_shell()`
-- fn `new()`
-- fn `shell_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

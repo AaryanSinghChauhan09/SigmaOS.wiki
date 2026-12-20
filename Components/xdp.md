@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xdp
 
 ## API surface
 
-- struct `XdpItem`
-- struct `Event`
-- struct `Xdp`
-- enum `XdpError`
-- fn `add_event()`
-- fn `add_xdp_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_xdp_item()`
-- fn `new()`
-- fn `xdp_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

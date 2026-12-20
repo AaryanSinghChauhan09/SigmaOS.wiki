@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libsystemd
 
 ## API surface
 
-- struct `LibsystemdItem`
-- struct `Event`
-- struct `Libsystemd`
-- enum `LibsystemdError`
-- fn `add_event()`
-- fn `add_libsystemd_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_libsystemd_item()`
-- fn `libsystemd_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

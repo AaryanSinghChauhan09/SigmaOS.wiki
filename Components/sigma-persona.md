@@ -10,9 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-persona
 
 ## API surface
 
-- struct `PersonaManager`
-- enum `SystemPersona`
-- fn `current()`
-- fn `label()`
-- fn `new()`
-- fn `switch_persona()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

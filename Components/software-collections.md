@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-software-collections
 
 ## API surface
 
-- struct `Collections`
-- struct `Event`
-- struct `SoftwareCollections`
-- enum `SoftwareCollectionsError`
-- fn `add_collections()`
-- fn `add_event()`
-- fn `collections_count()`
-- fn `event_count()`
-- fn `get_collections()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tracepoints
 
 ## API surface
 
-- struct `TracepointsItem`
-- struct `Event`
-- struct `Tracepoints`
-- enum `TracepointsError`
-- fn `add_event()`
-- fn `add_tracepoints_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_tracepoints_item()`
-- fn `new()`
-- fn `tracepoints_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap
 
 ## API surface
 
-- struct `Swap`
-- struct `Event`
-- struct `KernelSwap`
-- enum `KernelSwapError`
-- fn `add_event()`
-- fn `add_swap()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_swap()`
-- fn `new()`
-- fn `swap_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-man-pages
 
 ## API surface
 
-- struct `Page`
-- struct `Event`
-- struct `ManPages`
-- enum `ManPagesError`
-- fn `add_event()`
-- fn `add_page()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_page()`
-- fn `new()`
-- fn `page_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

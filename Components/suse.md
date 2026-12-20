@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-suse
 
 ## API surface
 
-- struct `SuseItem`
-- struct `Event`
-- struct `Suse`
-- enum `SuseError`
-- fn `add_event()`
-- fn `add_suse_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_suse_item()`
-- fn `new()`
-- fn `suse_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

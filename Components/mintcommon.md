@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintcommon
 
 ## API surface
 
-- struct `MintcommonItem`
-- struct `Event`
-- struct `Mintcommon`
-- enum `MintcommonError`
-- fn `add_event()`
-- fn `add_mintcommon_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_mintcommon_item()`
-- fn `mintcommon_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

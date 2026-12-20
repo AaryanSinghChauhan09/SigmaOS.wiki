@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer
 
 ## API surface
 
-- struct `MinimizerItem`
-- struct `Event`
-- struct `Minimizer`
-- enum `MinimizerError`
-- fn `add_event()`
-- fn `add_minimizer_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_minimizer_item()`
-- fn `minimizer_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

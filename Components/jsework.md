@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jsework
 
 ## API surface
 
-- struct `JseworkItem`
-- struct `Event`
-- struct `Jsework`
-- enum `JseworkError`
-- fn `add_event()`
-- fn `add_jsework_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_jsework_item()`
-- fn `jsework_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

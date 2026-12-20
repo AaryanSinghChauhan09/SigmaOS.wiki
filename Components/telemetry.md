@@ -4,7 +4,7 @@
 **Category:** Debugging  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-metrics-collection (archived duplicate).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-telemetry
 

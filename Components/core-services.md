@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-core-services
 
 ## API surface
 
-- struct `Services`
-- struct `Event`
-- struct `CoreServices`
-- enum `CoreServicesError`
-- fn `add_event()`
-- fn `add_services()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_services()`
-- fn `new()`
-- fn `services_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

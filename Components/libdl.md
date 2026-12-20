@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libdl
 
 ## API surface
 
-- struct `LibdlItem`
-- struct `Event`
-- struct `Libdl`
-- enum `LibdlError`
-- fn `add_event()`
-- fn `add_libdl_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_libdl_item()`
-- fn `libdl_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

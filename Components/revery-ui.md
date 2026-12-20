@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-revery-ui
 
 ## API surface
 
-- struct `ReveryUiItem`
-- struct `Event`
-- struct `ReveryUi`
-- enum `ReveryUiError`
-- fn `add_event()`
-- fn `add_revery_ui_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_revery_ui_item()`
-- fn `new()`
-- fn `revery_ui_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

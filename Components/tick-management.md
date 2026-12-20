@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tick-management
 
 ## API surface
 
-- struct `Management`
-- struct `Event`
-- struct `TickManagement`
-- enum `TickManagementError`
-- fn `add_event()`
-- fn `add_management()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_management()`
-- fn `management_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

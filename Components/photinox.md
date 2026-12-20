@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-photinox
 
 ## API surface
 
-- struct `PhotinoxItem`
-- struct `Event`
-- struct `Photinox`
-- enum `PhotinoxError`
-- fn `add_event()`
-- fn `add_photinox_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_photinox_item()`
-- fn `new()`
-- fn `photinox_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

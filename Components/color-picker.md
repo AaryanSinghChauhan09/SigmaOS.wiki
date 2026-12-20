@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-color-picker
 
 ## API surface
 
-- struct `Color`
-- struct `Event`
-- struct `ColorPicker`
-- enum `ColorPickerError`
-- fn `add_color()`
-- fn `add_event()`
-- fn `color_count()`
-- fn `event_count()`
-- fn `get_color()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

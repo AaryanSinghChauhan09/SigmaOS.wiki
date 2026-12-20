@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-ld
 
 ## API surface
 
-- struct `GnuLdItem`
-- struct `Event`
-- struct `GnuLd`
-- enum `GnuLdError`
-- fn `add_event()`
-- fn `add_gnu_ld_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_gnu_ld_item()`
-- fn `gnu_ld_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

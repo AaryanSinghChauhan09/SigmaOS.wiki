@@ -4,7 +4,7 @@
 **Category:** Desktop Environment  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Consolidated into SigmaOS-desktop-environment (archived duplicate).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon
 

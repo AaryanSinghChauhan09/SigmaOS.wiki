@@ -10,12 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ardour
 
 ## API surface
 
-- struct `AudioTrack`
-- struct `AudioWorkstation`
-- enum `DAWError`
-- fn `add_recording()`
-- fn `add_track()`
-- fn `get_recording()`
-- fn `get_track()`
-- fn `new()`
-- fn `track_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

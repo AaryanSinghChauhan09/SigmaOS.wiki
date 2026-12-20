@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ld-so
 
 ## API surface
 
-- struct `LdSoItem`
-- struct `Event`
-- struct `LdSo`
-- enum `LdSoError`
-- fn `add_event()`
-- fn `add_ld_so_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_ld_so_item()`
-- fn `ld_so_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

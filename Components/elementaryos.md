@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-elementaryos
 
 ## API surface
 
-- struct `ElementaryosItem`
-- struct `Event`
-- struct `Elementaryos`
-- enum `ElementaryosError`
-- fn `add_elementaryos_item()`
-- fn `add_event()`
-- fn `elementaryos_item_count()`
-- fn `event_count()`
-- fn `get_elementaryos_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

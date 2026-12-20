@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-frameworks
 
 ## API surface
 
-- struct `Frameworks`
-- struct `Event`
-- struct `SystemFrameworks`
-- enum `SystemFrameworksError`
-- fn `add_event()`
-- fn `add_frameworks()`
-- fn `event_count()`
-- fn `frameworks_count()`
-- fn `get_event()`
-- fn `get_frameworks()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

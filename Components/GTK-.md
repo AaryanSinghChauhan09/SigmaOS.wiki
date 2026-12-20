@@ -4,7 +4,7 @@
 **Category:** GUI Frameworks  
 **Language:** unknown
 
-GitHub repository has no published branch; component scope remains unclassified.
+Consolidated into SigmaOS-gtk4 (archived duplicate).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-
 

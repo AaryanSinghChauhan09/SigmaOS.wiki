@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-photino-dotnet
 
 ## API surface
 
-- struct `Dotnet`
-- struct `Event`
-- struct `PhotinoDotnet`
-- enum `PhotinoDotnetError`
-- fn `add_dotnet()`
-- fn `add_event()`
-- fn `dotnet_count()`
-- fn `event_count()`
-- fn `get_dotnet()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma
 
 ## API surface
 
-- struct `Plasma`
-- struct `Event`
-- struct `KdePlasma`
-- enum `KdePlasmaError`
-- fn `add_event()`
-- fn `add_plasma()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_plasma()`
-- fn `new()`
-- fn `plasma_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

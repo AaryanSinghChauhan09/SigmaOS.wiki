@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cfs
 
 ## API surface
 
-- struct `CfsItem`
-- struct `Event`
-- struct `Cfs`
-- enum `CfsError`
-- fn `add_cfs_item()`
-- fn `add_event()`
-- fn `cfs_item_count()`
-- fn `event_count()`
-- fn `get_cfs_item()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

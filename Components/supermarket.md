@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-supermarket
 
 ## API surface
 
-- struct `SupermarketItem`
-- struct `Event`
-- struct `Supermarket`
-- enum `SupermarketError`
-- fn `add_event()`
-- fn `add_supermarket_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_supermarket_item()`
-- fn `new()`
-- fn `supermarket_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

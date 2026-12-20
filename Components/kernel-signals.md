@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals
 
 ## API surface
 
-- struct `Signal`
-- struct `Event`
-- struct `KernelSignals`
-- enum `KernelSignalsError`
-- fn `add_event()`
-- fn `add_signal()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_signal()`
-- fn `new()`
-- fn `signal_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pipes
 
 ## API surface
 
-- struct `Pipe`
-- struct `Event`
-- struct `Pipes`
-- enum `PipesError`
-- fn `add_event()`
-- fn `add_pipe()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_pipe()`
-- fn `new()`
-- fn `pipe_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

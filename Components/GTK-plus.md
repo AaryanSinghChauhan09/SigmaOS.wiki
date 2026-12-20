@@ -16,3 +16,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus
 - fn `parse_so_version()`
 - fn `scan_libs()`
 - fn `versions_present()`
+

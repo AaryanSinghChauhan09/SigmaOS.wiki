@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version
 
 ## API surface
 
-- struct `Version`
-- struct `Event`
-- struct `KernelVersion`
-- enum `KernelVersionError`
-- fn `add_event()`
-- fn `add_version()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_version()`
-- fn `new()`
-- fn `version_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

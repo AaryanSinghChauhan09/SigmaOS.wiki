@@ -10,9 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-service-manager
 
 ## API surface
 
-- struct `ServiceManagerComponent`
-- enum `ComponentStatus`
-- trait `Component`
-- fn `manager()`
-- fn `manager_mut()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

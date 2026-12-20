@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pharmacy
 
 ## API surface
 
-- struct `PharmacyItem`
-- struct `Event`
-- struct `Pharmacy`
-- enum `PharmacyError`
-- fn `add_event()`
-- fn `add_pharmacy_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_pharmacy_item()`
-- fn `new()`
-- fn `pharmacy_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

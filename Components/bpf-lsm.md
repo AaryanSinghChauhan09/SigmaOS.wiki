@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bpf-lsm
 
 ## API surface
 
-- struct `Lsm`
-- struct `Event`
-- struct `BpfLsm`
-- enum `BpfLsmError`
-- fn `add_event()`
-- fn `add_lsm()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_lsm()`
-- fn `lsm_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

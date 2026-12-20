@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-unityhub
 
 ## API surface
 
-- struct `UnityhubItem`
-- struct `Event`
-- struct `Unityhub`
-- enum `UnityhubError`
-- fn `add_event()`
-- fn `add_unityhub_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_unityhub_item()`
-- fn `new()`
-- fn `unityhub_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-integration
 
 ## API surface
 
-- struct `Integration`
-- struct `Event`
-- struct `SystemIntegration`
-- enum `SystemIntegrationError`
-- fn `add_event()`
-- fn `add_integration()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_integration()`
-- fn `integration_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

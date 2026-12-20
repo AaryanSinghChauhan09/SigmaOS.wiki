@@ -4,7 +4,7 @@
 **Category:** Graphics  
 **Language:** rust
 
-No GitHub description is set; component scope remains unclassified.
+Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08).
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-appimaged
 

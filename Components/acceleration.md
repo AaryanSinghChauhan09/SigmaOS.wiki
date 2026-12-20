@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration
 
 ## API surface
 
-- struct `ComputeDevice`
-- struct `HardwareAcceleration`
-- enum `AccelerationError`
-- fn `add_device()`
-- fn `device_count()`
-- fn `get_device()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

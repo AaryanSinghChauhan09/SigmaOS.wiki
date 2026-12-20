@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ship
 
 ## API surface
 
-- struct `ShipItem`
-- struct `Event`
-- struct `Ship`
-- enum `ShipError`
-- fn `add_event()`
-- fn `add_ship_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_ship_item()`
-- fn `new()`
-- fn `ship_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

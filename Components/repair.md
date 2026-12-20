@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repair
 
 ## API surface
 
-- struct `RepairItem`
-- struct `Event`
-- struct `Repair`
-- enum `RepairError`
-- fn `add_event()`
-- fn `add_repair_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_repair_item()`
-- fn `new()`
-- fn `repair_item_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

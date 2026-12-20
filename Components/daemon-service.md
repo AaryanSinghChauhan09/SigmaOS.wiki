@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-service
 
 ## API surface
 
-- struct `Daemon`
-- struct `Event`
-- struct `DaemonService`
-- enum `DaemonServiceError`
-- fn `add_daemon()`
-- fn `add_event()`
-- fn `daemon_count()`
-- fn `event_count()`
-- fn `get_daemon()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

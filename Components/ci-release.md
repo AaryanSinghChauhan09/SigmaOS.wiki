@@ -10,8 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ci-release
 
 ## API surface
 
-- struct `ReleaseArtifact`
-- struct `ReleaseToolchain`
-- fn `has_artifact()`
-- fn `new()`
-- fn `register_artifact()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

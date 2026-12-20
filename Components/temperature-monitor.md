@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-temperature-monitor
 
 ## API surface
 
-- struct `Monitor`
-- struct `Event`
-- struct `TemperatureMonitor`
-- enum `TemperatureMonitorError`
-- fn `add_event()`
-- fn `add_monitor()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_monitor()`
-- fn `monitor_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

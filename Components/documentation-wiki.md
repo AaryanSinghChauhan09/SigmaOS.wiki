@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-documentation-wiki
 
 ## API surface
 
-- struct `Wiki`
-- struct `Event`
-- struct `DocumentationWiki`
-- enum `DocumentationWikiError`
-- fn `add_event()`
-- fn `add_wiki()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_wiki()`
-- fn `new()`
-- fn `wiki_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

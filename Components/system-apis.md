@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-apis
 
 ## API surface
 
-- struct `Apis`
-- struct `Event`
-- struct `SystemApis`
-- enum `SystemApisError`
-- fn `add_apis()`
-- fn `add_event()`
-- fn `apis_count()`
-- fn `event_count()`
-- fn `get_apis()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

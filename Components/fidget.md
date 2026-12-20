@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fidget
 
 ## API surface
 
-- struct `FidgetItem`
-- struct `Event`
-- struct `Fidget`
-- enum `FidgetError`
-- fn `add_event()`
-- fn `add_fidget_item()`
-- fn `event_count()`
-- fn `fidget_item_count()`
-- fn `get_event()`
-- fn `get_fidget_item()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

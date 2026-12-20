@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-access-management-se
 
 ## API surface
 
-- struct `SecurityPolicy`
-- struct `AccessManagementSecurity`
-- enum `SecurityError`
-- fn `add_policy()`
-- fn `get_policy()`
-- fn `new()`
-- fn `policy_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

@@ -10,10 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-access-log
 
 ## API surface
 
-- struct `LogEntry`
-- struct `AccessLog`
-- enum `AccessLogError`
-- fn `add_entry()`
-- fn `entry_count()`
-- fn `get_entry()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

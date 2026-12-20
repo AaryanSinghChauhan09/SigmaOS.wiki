@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-configuratio
 
 ## API surface
 
-- struct `Configuration`
-- struct `Event`
-- struct `NetworkConfiguration`
-- enum `NetworkConfigurationError`
-- fn `add_configuration()`
-- fn `add_event()`
-- fn `configuration_count()`
-- fn `event_count()`
-- fn `get_configuration()`
-- fn `get_event()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

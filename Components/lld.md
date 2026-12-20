@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lld
 
 ## API surface
 
-- struct `LldItem`
-- struct `Event`
-- struct `Lld`
-- enum `LldError`
-- fn `add_event()`
-- fn `add_lld_item()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_lld_item()`
-- fn `lld_item_count()`
-- fn `new()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*

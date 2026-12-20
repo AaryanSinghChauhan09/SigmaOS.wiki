@@ -10,14 +10,4 @@ Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-threepenny-qui
 
 ## API surface
 
-- struct `Qui`
-- struct `Event`
-- struct `ThreepennyQui`
-- enum `ThreepennyQuiError`
-- fn `add_event()`
-- fn `add_qui()`
-- fn `event_count()`
-- fn `get_event()`
-- fn `get_qui()`
-- fn `new()`
-- fn `qui_count()`
+*No implementation is available to extract an API surface from (component is declared in the registry but has no published source).*
