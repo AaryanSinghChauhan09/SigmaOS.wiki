@@ -6,4 +6,3 @@ wxPython desktop GUI toolkit integration for SigmaOS
 
 ## See Also
 - [SigmaOS Home](../Home)
-- [Home](Home)
