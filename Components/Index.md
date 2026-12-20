@@ -1,6 +1,6 @@
 # SigmaOS Component Index
 
-Component API notes: 2,081 pages. API surfaces were re-extracted from source on 2026-12-20 for ~900 components with local Rust checkouts; the remainder is a 2026-11 snapshot. On 2026-12-20, 1,248 phantom pages for components absent from both the registry and GitHub were pruned, and fabricated API lists for ~1,160 components with no published source were replaced with an explicit availability note (tte-go's real Go API was extracted instead). Registry now tracks 4,328 components — see [Components](../Components.md) for the current generated index
+Component API notes: 2,081 pages. API surfaces were re-extracted from source on 2026-12-20 for ~900 components with local Rust checkouts; the remainder is a 2026-11 snapshot. On 2026-12-20, 1,248 phantom pages for components absent from both the registry and GitHub were pruned, and fabricated API lists for ~1,160 components with no published source were replaced with an explicit availability note (tte-go's real Go API was extracted instead). Registry now tracks 4,342 components — see [Components](../Components.md) for the current generated index
 
 - [Sigma](Sigma.md) — System Services (`substrate_core`)
 - [SigmaOS](SigmaOS.md) — Utilities (`os_root`)

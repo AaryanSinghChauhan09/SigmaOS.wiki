@@ -1,7 +1,7 @@
 ## SigmaOS
 
 - [[Home]]
-- [[Components]] — generated component index (4,328 entries)
+- [[Components]] — generated component index (4,342 entries)
 - [[Components/Index|Component API notes]] — per-component API surface pages
 - [[Component-Map]] — visual dependency map
 - [[Fleet-Status]] — dated fleet audit snapshot

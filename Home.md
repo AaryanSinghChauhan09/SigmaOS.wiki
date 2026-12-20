@@ -37,7 +37,7 @@ make verify
 - [User guide](User-Guide.md) — install, run, desktop, and distro-migration guides.
 - [Architecture](Architecture.md) — repository boundaries and integration guidance.
 - [Component index](Components.md) — generated from `COMPONENTS.toml` in the connector.
-- [Component API notes](Components/Index.md) — per-component API surface pages (3,330-page snapshot section).
+- [Component API notes](Components/Index.md) — per-component API surface pages (2,081-page API notes section).
 - [Fleet status](Fleet-Status.md) — dated local audit results and their limits.
 - [Principles](Principles.md) — engineering and collaboration guidance.
 - [Contribution guide](Contribution-Guide.md) — contribution steps, review, and repository conventions.
