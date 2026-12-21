@@ -6,7 +6,7 @@ The crate owns branding data only. It does not render graphics, install fonts or
 
 ## Build
 
-The manifest references the sibling [`SigmaOS-kernel`](../SigmaOS-kernel) crate. From the SigmaOS checkout:
+The manifest references the sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) crate. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-branding/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-branding/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-branding/blob/main/Cargo.toml).

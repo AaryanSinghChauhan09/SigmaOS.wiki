@@ -4,7 +4,7 @@ Colorized pacman for SigmaOS.
 
 ## Status
 
-This repository is a component scaffold. Its current behavior is limited to the code in [`src/lib.rs`](src/lib.rs); the registry description is intended scope, not a claim that the end-user feature is implemented.
+This repository is a component scaffold. Its current behavior is limited to the code in [`src/lib.rs`](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color/blob/main/src/lib.rs); the registry description is intended scope, not a claim that the end-user feature is implemented.
 
 ## Build
 
@@ -20,4 +20,4 @@ SigmaOS components aim to keep responsibilities explicit and integrations review
 
 ## License
 
-Apache-2.0. See [`LICENSE`](LICENSE).
+Apache-2.0. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color/tree/main/LICENSE).

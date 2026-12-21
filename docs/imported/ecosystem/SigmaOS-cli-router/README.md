@@ -6,7 +6,7 @@ Automatic directory discovery is currently a placeholder: `auto_register_from_di
 
 ## Build
 
-The manifest references sibling [`SigmaOS-kernel`](../SigmaOS-kernel). From the SigmaOS checkout:
+The manifest references sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel). From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-cli-router/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-cli-router/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router/blob/main/Cargo.toml).

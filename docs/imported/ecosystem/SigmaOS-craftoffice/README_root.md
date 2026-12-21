@@ -19,4 +19,4 @@ cargo test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/AaryanSinghChauhan09/SigmaOS-craftoffice/tree/main/LICENSE).

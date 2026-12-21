@@ -6,4 +6,4 @@ behavior; Xreader support is not implemented here.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-xreader/tree/main/LICENSE).

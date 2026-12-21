@@ -12,7 +12,7 @@ These APIs operate on raw memory and include unsafe initialization, allocation, 
 
 ## Build
 
-The manifest uses a sibling path dependency on [`SigmaOS-kernel`](../SigmaOS-kernel). From the SigmaOS checkout:
+The manifest uses a sibling path dependency on [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel). From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-allocators/Cargo.toml --lib
@@ -20,4 +20,4 @@ cargo check --manifest-path SigmaOS-allocators/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-allocators/blob/main/Cargo.toml).

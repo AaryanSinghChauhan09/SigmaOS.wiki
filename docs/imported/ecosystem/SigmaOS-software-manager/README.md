@@ -11,4 +11,4 @@ recovery before using this API to change a host.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager/blob/main/Cargo.toml).

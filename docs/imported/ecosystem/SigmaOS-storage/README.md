@@ -8,5 +8,5 @@ operations.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-storage/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-storage/blob/main/Cargo.toml).
 

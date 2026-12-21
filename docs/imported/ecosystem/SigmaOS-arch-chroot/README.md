@@ -12,5 +12,5 @@ cargo check --lib
 
 ## License
 
-See [`Cargo.toml`](Cargo.toml).
+See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-chroot/blob/main/Cargo.toml).
 

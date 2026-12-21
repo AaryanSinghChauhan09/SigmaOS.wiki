@@ -22,4 +22,4 @@ cargo test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-packages/tree/main/LICENSE).

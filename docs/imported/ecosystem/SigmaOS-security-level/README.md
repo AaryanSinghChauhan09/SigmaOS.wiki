@@ -20,7 +20,7 @@ Under active development.
 
 ## Contributing
 
-See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for contribution guidelines.
+See [CONTRIBUTING.md](https://github.com/AaryanSinghChauhan09/SigmaOS-security-level/blob/main/.github/CONTRIBUTING.md) for contribution guidelines.
 
 ## License
 

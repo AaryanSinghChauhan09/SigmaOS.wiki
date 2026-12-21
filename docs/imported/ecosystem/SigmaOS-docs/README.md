@@ -19,7 +19,7 @@ docs/
 
 ## Key Documents
 
-- **[Component Matrix](docs/components/COMPONENTS.md)** – Registry of all components (auto-generated)
+- **[Component Matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/blob/main/docs/components/COMPONENTS.md)** – Registry of all components (auto-generated)
 - **[Governance Policies](docs/governance/)** – Rules and standards for all subsystems
 - **[Architecture Overview](docs/architecture/)** – System design and patterns
 - **[Roadmap](docs/roadmap/)** – Project milestones and vision

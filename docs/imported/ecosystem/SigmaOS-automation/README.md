@@ -8,5 +8,5 @@ before connecting it to user input or a privileged service.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-automation/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-automation/blob/main/Cargo.toml).
 

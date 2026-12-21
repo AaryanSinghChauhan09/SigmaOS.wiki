@@ -9,5 +9,5 @@ those readiness claims.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-gaming/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-gaming/blob/main/Cargo.toml).
 

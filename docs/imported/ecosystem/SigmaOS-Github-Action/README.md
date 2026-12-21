@@ -39,4 +39,4 @@ unit suite on pushes and pull requests.
 
 ## License
 
-GPL-3.0-only. See [`LICENSE`](LICENSE).
+GPL-3.0-only. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action/tree/main/LICENSE).

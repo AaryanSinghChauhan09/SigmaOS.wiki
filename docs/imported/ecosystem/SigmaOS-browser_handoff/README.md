@@ -6,7 +6,7 @@ This crate does not spawn a browser or invoke operating-system URL handlers. Def
 
 ## Build
 
-The manifest references sibling [`SigmaOS-kernel`](../SigmaOS-kernel). From the SigmaOS checkout:
+The manifest references sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel). From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-browser_handoff/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-browser_handoff/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff/blob/main/Cargo.toml).

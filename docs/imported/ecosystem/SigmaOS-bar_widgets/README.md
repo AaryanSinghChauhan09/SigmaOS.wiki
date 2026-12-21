@@ -6,7 +6,7 @@ This library does not draw a panel or connect to a compositor or desktop event l
 
 ## Build
 
-The manifest uses the sibling [`SigmaOS-kernel`](../SigmaOS-kernel) path dependency. From the SigmaOS checkout:
+The manifest uses the sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) path dependency. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-bar_widgets/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-bar_widgets/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets/blob/main/Cargo.toml).

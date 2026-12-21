@@ -6,7 +6,7 @@ The current library reports which browser should handle a URL; it does not launc
 
 ## Build
 
-The manifest references sibling [`SigmaOS-kernel`](../SigmaOS-kernel). From the SigmaOS checkout:
+The manifest references sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel). From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-browser-handoff/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-browser-handoff/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-browser-handoff/blob/main/Cargo.toml).

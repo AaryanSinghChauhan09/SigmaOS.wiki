@@ -6,4 +6,4 @@ implementation; an Xorg server is not provided here.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-server/tree/main/LICENSE).

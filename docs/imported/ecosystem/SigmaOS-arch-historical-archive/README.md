@@ -22,4 +22,4 @@ cargo test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-historical-archive/tree/main/LICENSE).

@@ -6,7 +6,7 @@ This crate generates and validates configuration data in memory. It does not ins
 
 ## Build
 
-The manifest uses the sibling [`SigmaOS-kernel`](../SigmaOS-kernel) path dependency. From the SigmaOS checkout:
+The manifest uses the sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) path dependency. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-boot-config/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-boot-config/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-config/blob/main/Cargo.toml).

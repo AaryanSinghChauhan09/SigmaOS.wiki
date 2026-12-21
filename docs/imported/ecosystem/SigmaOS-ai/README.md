@@ -6,7 +6,7 @@ This repository is an evolving collection of integrations and prototypes. A modu
 
 ## Build
 
-The crate uses a sibling path dependency on [`SigmaOS-kernel`](../SigmaOS-kernel), so build it from the SigmaOS checkout with:
+The crate uses a sibling path dependency on [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel), so build it from the SigmaOS checkout with:
 
 ```sh
 cargo check --manifest-path SigmaOS-ai/Cargo.toml --lib
@@ -20,4 +20,4 @@ cargo check --manifest-path SigmaOS-ai/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-ai/blob/main/Cargo.toml).

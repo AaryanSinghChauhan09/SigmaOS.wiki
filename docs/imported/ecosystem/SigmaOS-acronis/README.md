@@ -10,4 +10,4 @@ cargo check --lib
 
 ## License
 
-The manifest declares `MIT OR Apache-2.0`; see [`Cargo.toml`](Cargo.toml).
+The manifest declares `MIT OR Apache-2.0`; see [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-acronis/blob/main/Cargo.toml).

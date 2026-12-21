@@ -6,7 +6,7 @@ The architecture tree also includes experimental and synthesis modules. Their pr
 
 ## Build
 
-This crate depends on the sibling [`SigmaOS-kernel`](../SigmaOS-kernel) checkout. From the SigmaOS checkout:
+This crate depends on the sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) checkout. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-arch/Cargo.toml --lib
@@ -20,4 +20,4 @@ cargo check --manifest-path SigmaOS-arch/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch/blob/main/Cargo.toml).

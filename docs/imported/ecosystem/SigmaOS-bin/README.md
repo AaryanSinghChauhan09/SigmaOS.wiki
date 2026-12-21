@@ -6,7 +6,7 @@ The commands are evolving prototypes. The presence of a command or help text doe
 
 ## Build
 
-The manifest references sibling [`SigmaOS-kernel`](../SigmaOS-kernel). From the SigmaOS checkout:
+The manifest references sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel). From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-bin/Cargo.toml --bins
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-bin/Cargo.toml --bins
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-bin/blob/main/Cargo.toml).

@@ -87,7 +87,7 @@ Scaffold the broad userland ecosystem as 146 independent component repos.
 - **Total project repos now 162:** 2 kernel, 3 core subsystems, 11 system/desktop,
   146 userland.
 
-Full component registry is in [Components](Components.md).
+Full component registry is in [Components](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/blob/main/docs/Components.md).
 
 ---
 
@@ -115,4 +115,4 @@ Phase 5 is the current active phase.
 | Phase 5 | (docs only) | 170 |
 
 (Counts overlap where Phase 1 scaffolds were formalized in Phase 2; the canonical tally
-of 162 distinct SigmaOS repos is recorded in [Components](Components.md).)
+of 162 distinct SigmaOS repos is recorded in [Components](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/blob/main/docs/Components.md).)

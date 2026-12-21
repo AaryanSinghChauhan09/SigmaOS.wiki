@@ -20,4 +20,4 @@ The component registry provides:
 
 The COMPONENTS.md matrix is auto-generated from the main repository's COMPONENTS.toml on each commit.
 
-See [COMPONENTS.md](./COMPONENTS.md) for the current component matrix.
+See [COMPONENTS.md](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/blob/main/docs/components/COMPONENTS.md) for the current component matrix.

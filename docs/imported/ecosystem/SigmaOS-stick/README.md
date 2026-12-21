@@ -14,4 +14,4 @@ The crate depends on the sibling `SigmaOS-kernel` checkout through a local path.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-stick/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-stick/blob/main/Cargo.toml).

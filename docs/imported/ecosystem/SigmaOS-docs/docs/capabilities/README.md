@@ -24,4 +24,4 @@ Feature statuses are tracked as:
 - **Planned**: Scheduled for future release
 - **Research**: Under investigation, not yet scheduled
 
-See [feature-status.md](./feature-status.md) for detailed status.
+See [feature-status.md](https://github.com/AaryanSinghChauhan09/SigmaOS-docs/blob/main/docs/capabilities/feature-status.md) for detailed status.

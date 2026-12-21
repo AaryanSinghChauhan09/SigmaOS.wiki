@@ -6,7 +6,7 @@ These are in-process models and prototypes. They are not a replacement for Linux
 
 ## Build
 
-The manifest references the sibling [`SigmaOS-kernel`](../SigmaOS-kernel) crate by path. From the SigmaOS checkout:
+The manifest references the sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) crate by path. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-arch-kernel/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-arch-kernel/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-kernel/blob/main/Cargo.toml).

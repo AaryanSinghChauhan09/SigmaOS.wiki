@@ -13,5 +13,5 @@ cargo check --lib
 
 ## License
 
-Apache-2.0. See [`Cargo.toml`](Cargo.toml).
+Apache-2.0. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-building/blob/main/Cargo.toml).
 

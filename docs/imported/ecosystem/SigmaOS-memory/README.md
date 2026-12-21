@@ -9,5 +9,5 @@ evidence before relying on it.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-memory/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-memory/blob/main/Cargo.toml).
 

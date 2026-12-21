@@ -8,5 +8,5 @@ collection path before relying on a diagnostic report.
 
 ## License
 
-See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostics/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostics/blob/main/Cargo.toml).
 

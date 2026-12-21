@@ -13,4 +13,4 @@ the model and state transitions, not filesystem backup or recovery.
 
 ## License
 
-Apache-2.0. See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+Apache-2.0. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift/blob/main/Cargo.toml).

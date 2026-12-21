@@ -7,5 +7,3 @@ For canonical and up-to-date documentation, refer to the root wiki pages:
 - [Architecture](../../Architecture.md)
 - [Principles](../../Principles.md)
 - [Components](../../Components.md)
-- [Inspirations](../../Inspirations.md)
-- [Roadmap](../../Roadmap.md)

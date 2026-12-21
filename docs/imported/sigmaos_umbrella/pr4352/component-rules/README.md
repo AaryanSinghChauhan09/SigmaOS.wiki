@@ -98,12 +98,12 @@ Every component follows this 12-step lifecycle:
 
 ## Component Rule Index
 
-- [Kernel Rules](kernel.md)
-- [Memory Rules](memory.md)
-- [VFS / Filesystem Rules](vfs.md)
-- [IPC Rules](ipc.md)
-- [Security Rules](security.md)
-- [Driver Rules](drivers.md)
-- [Packaging Rules](packaging.md)
-- [Desktop Rules](desktop.md)
-- [Installer and Update Rules](installer_update.md)
+- `Kernel Rules`
+- `Memory Rules`
+- `VFS / Filesystem Rules`
+- `IPC Rules`
+- `Security Rules`
+- `Driver Rules`
+- `Packaging Rules`
+- `Desktop Rules`
+- `Installer and Update Rules`

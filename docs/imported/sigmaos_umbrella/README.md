@@ -33,7 +33,7 @@ Architecture and design documentation live in
 ### Phase 4 — Components (146)
 
 Full list of 146 component repositories:
-[PHASE4-MANIFEST.md](.agents/tasks/phase4-components/PHASE4-MANIFEST.md)
+`PHASE4-MANIFEST.md`
 
 ### Docs (1)
 

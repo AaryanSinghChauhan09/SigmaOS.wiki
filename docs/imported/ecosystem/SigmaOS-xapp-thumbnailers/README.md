@@ -6,4 +6,4 @@ integration; thumbnail generation is not implemented here.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-xapp-thumbnailers/tree/main/LICENSE).

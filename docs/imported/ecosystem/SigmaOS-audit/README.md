@@ -6,7 +6,7 @@ The source alone does not establish complete page-table inspection, durable audi
 
 ## Build
 
-The manifest references sibling [`SigmaOS-kernel`](../SigmaOS-kernel) and [`SigmaOS-security`](../SigmaOS-security) crates. From the SigmaOS checkout:
+The manifest references sibling [`SigmaOS-kernel`](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) and [`SigmaOS-security`](https://github.com/AaryanSinghChauhan09/SigmaOS-security) crates. From the SigmaOS checkout:
 
 ```sh
 cargo check --manifest-path SigmaOS-audit/Cargo.toml --lib
@@ -14,4 +14,4 @@ cargo check --manifest-path SigmaOS-audit/Cargo.toml --lib
 
 ## License
 
-GPL-3.0-or-later. See [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-audit/blob/main/Cargo.toml).

@@ -9,4 +9,4 @@ The inline tests cover state transitions only, not media capture or encoding.
 
 ## License
 
-GPL-3.0-or-later. See [`LICENSE`](LICENSE) and [`Cargo.toml`](Cargo.toml).
+GPL-3.0-or-later. See [`LICENSE`](https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recorder/tree/main/LICENSE) and [`Cargo.toml`](https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recorder/blob/main/Cargo.toml).
