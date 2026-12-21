@@ -1,0 +1,137 @@
+# SigmaOS — Remaining Work & Next Steps
+
+> Single authoritative backlog for contributors and AI agents. Ordered by
+> release impact (Debian/Mint-style release criteria first, then parity
+> sweeps, then breadth). Each item names the owning repo and the
+> verification command — pick the top unchecked item and work it.
+>
+> Last refreshed: 2026-12-21. Regenerate rather than append; mark items
+> done by deleting them and noting the evidence in `Development-Log`.
+
+## How to use this page
+
+1. Take the first unchecked item in the highest priority section.
+2. Work in the named `SigmaOS-*` repo on `main` (feature branch only if
+   tests are needed; merge after green).
+3. Run that repo's gates before committing: `cargo build`, `cargo test`,
+   `cargo clippy --all-targets -- -D warnings`, `cargo fmt --check`
+   (or the repo's documented equivalents).
+4. For parity items, differential-test against the real upstream binary —
+   stdout/stderr/rc and generated artifacts must be byte-identical.
+5. Log the result in `Development-Log.md` and update this page.
+
+---
+
+## P0 — Debian-track release gates
+
+The Debian edition is the next shippable artifact. Gate order follows
+`SigmaOS-meta/STATUS.md` ("Debian-edition readiness"):
+
+- [ ] **ISO installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e`
+      QEMU job must pass unattended install → filesystem verify →
+      installed-system boot on `main`.
+- [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
+      + `-security` via reprepro with GPG-signed `InRelease`, served over
+      HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
+- [ ] **GPG custody + reproducibility** — release/signing keys held by
+      maintainers (not CI secrets alone); reproducible double-build
+      SHA-256 match verified.
+- [ ] **`.deb` lintian sweep stays green** — every `scripts/build-deb.sh`
+      repo passes lintian (changelog, conffiles, stripped binaries,
+      copyright `License-Reference`). Fleet sweep done 2026-12; keep it
+      green as components change.
+- [ ] **Upgrade path documented** — point-release/snapshot pinning story;
+      `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
+- [ ] **Arch-track ISO rebuild** — `SigmaOS-ISO` boot fixes (syslinux
+      COM32 paths, initramfs storage modules, pacman hooks) are committed
+      but the ISO has not been rebuilt since; run
+      `scripts/build_archiso.sh --docker` then QEMU-verify BIOS+UEFI.
+- [ ] **Secure Boot signing** — sign the live ISO's `efiboot.img` with the
+      release key (blocked on key custody, see above).
+
+## P1 — Debian userland parity sweep (active)
+
+Faithful ports of Debian tools, differential-verified against the real
+binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
+`Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
+copy the patterns, don't reinvent.
+
+**Verified vs upstream (18 components, byte-identical differential
+harnesses):**
+
+| Component | Reference | Scenarios |
+|---|---|---|
+| dpkg-architecture | dpkg-architecture 1.22.6 | 375/375 |
+| dpkg-buildapi | dpkg-buildapi 1.22.6 | 265/265 |
+| dpkg-buildflags | dpkg-buildflags 1.22.6 | 100/100 + 375 env/table cases |
+| dpkg-buildtree | dpkg-buildtree | verified |
+| dpkg-checkbuilddeps | dpkg-checkbuilddeps | 185/185 |
+| dpkg-deb | dpkg-deb 1.22.6 | verified |
+| dpkg-distaddfile | dpkg-distaddfile | 22/22 |
+| dpkg-divert | dpkg-divert | verified |
+| dpkg-gencontrol | dpkg-gencontrol | verified |
+| dpkg-name | dpkg-name | verified |
+| dpkg-realpath | dpkg-realpath | 51/51 |
+| dpkg-repack | dpkg-repack 1.52 | 113/114 (only `--version` branding) |
+| dpkg-scanpackages | dpkg-scanpackages 1.22.6 | ~200 scenarios |
+| dpkg-scansources | dpkg-scansources 1.22.6 | 118/118 |
+| dpkg-split | dpkg-split 1.22.6 | ~180 scenarios |
+| dpkg-statoverride | dpkg-statoverride | verified |
+| dpkg-trigger | dpkg-trigger | verified |
+| dpkg-vendor | dpkg-vendor | 37/37 |
+
+**Remaining queue** (pick in this order — smallest/most self-contained
+first; reuse sibling port patterns):
+
+- [ ] `SigmaOS-dpkg-genbuilddeps` — no upstream binary on this host;
+      verify against Debian source semantics.
+- [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
+      `dpkg-genchanges`-era fixtures.
+- [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
+- [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1183 LOC
+      already, needs differential pass.
+- [ ] `SigmaOS-dpkg-mergechangelogs` — 1653 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genchanges` — 969 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-gensymbols` — 629 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-buildpackage` — 557 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-source` — 798 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-scan` — 819 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-parsechangelog` — 3088 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-query` — 4487 LOC exists; needs pass (largest).
+- [ ] `SigmaOS-dpkg-shlibdeps` — 2258 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genbuildinfo` — 2277 LOC exists; needs pass.
+
+**apt family audit** — 30 `SigmaOS-apt-*`/`SigmaOS-aptdaemon` repos exist;
+verification status not yet swept. Audit each against the installed
+`apt`/`apt-cache`/`apt-get` tool it mirrors and record results here.
+
+## P2 — Fleet breadth
+
+- [ ] **Tests** — repos without `tests/` or with thin coverage; prioritize
+      components on the Debian-track release path (ISO, pkgs-deb,
+      changelog, live-installer).
+- [ ] **`.deb` overlay completeness** — every shipped component needs a
+      working `scripts/build-deb.sh` producing a lintian-clean package.
+- [ ] **Component `.wiki.git` bootstrap** — per-repo wiki git repos are
+      uninitialized fleet-wide; requires one-time GitHub web-UI wiki
+      creation per repo (maintainer action).
+- [ ] **Cross-compilation** — `SigmaOS-build-system` targets exist;
+      verify multi-arch package builds on the Debian track.
+- [ ] **Driver model** — plug-and-play driver architecture (long-term;
+      see `FUTURE_LINUX_BSD_PLAN`).
+
+## P3 — Long-term / research
+
+- Game engines (Unity/Unreal/Godot integration), specialized creative
+  tools, enterprise/BI tooling, IDE/debugger/profiler suite — see
+  `FUTURE_COMPONENT_PLAN` and `FUTURE_LINUX_BSD_PLAN`.
+- `sigpkg` and the custom microkernel remain research tracks — never the
+  host package authority or shipped kernel.
+
+## Superseded notes (2026-12-02 archive)
+
+Earlier items already resolved: GitHub account transfer, `oma-*` repo
+cleanup (13 deleted), empty-shell archival (6), rate-limit push backlog,
+`tools-sigmaos.sh` fleet interconnect, LICENSE/AGENTS/COMPONENT.toml
+boilerplate rollout, system-profile fallback resolution, mirror ranking,
+single-`main` branch hygiene. See `Development-Log-Archive` for detail.

@@ -48,6 +48,7 @@ make verify
 - [Documentation policy](Documentation-Policy.md) — source branch rules and Wiki update workflow.
 - [Component fleet implementation notes](Component-Fleet-Implementation-Status.md) — scope and evidence policy.
 - [Fleet Development Program](Fleet-Development-Program.md) — staged component, consolidation, parity, and Wiki work.
+- [Remaining Work & Next Steps](REMAINING_WORK.md) — prioritized backlog: Debian-track release gates, dpkg/apt parity queue, fleet breadth.
 - [Competitor Parity & Gap Matrix](Competitor-Parity-And-Gap-Matrix.md) — consolidated Linux/BSD/microkernel parity & quota-aware roadmap.
 - [Debian-Inspired Edition & Packaging Guide](Debian-Edition-And-Packaging-Guide.md) — `trixie` live/installer profile, `trixie-sigmaos` `.deb` overlay, toolchain crates, and `make debian-audit`.
 - [Coming from Debian](Coming-From-Debian.md) — migration/upgrade notes for Debian trixie users: install paths, point-release model, overlay differences, known gaps.
