@@ -2,16 +2,16 @@
 
 SigmaOS is a modular operating-system project coordinated through a connector repository and separate component repositories. Component implementation status must be established from each repository's source, CI, and release evidence.
 
-The current shipping target is an Arch-derived x86_64 distribution. Its ISO pipeline and signed package overlay are maintained in separate repositories. Experimental package-management and custom-kernel work do not replace the stock Arch kernel or `pacman`/`libalpm` in the shipped system.
+SigmaOS ships two x86_64 editions: an Arch-derived distribution (`pacman`/`libalpm` package authority, `repo.sigmaos` signed overlay) and a Debian trixie edition (apt/dpkg authority, `trixie-sigmaos` signed overlay via `SigmaOS-pkgs-deb`). Both ISO pipelines are maintained in [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO). Experimental package-management and custom-kernel work does not replace either shipped package authority or kernel.
 
 ## Product contract
 
-- **Base system:** official Arch Linux packages and repositories.
-- **Host package authority:** `pacman`/`libalpm`; SigmaOS additions use the signed `repo.sigmaos` overlay without shadowing Arch package names.
+- **Base system:** official Arch Linux packages and repositories (Arch edition); Debian trixie + `trixie-updates`/`trixie-backports` (Debian edition).
+- **Host package authority:** `pacman`/`libalpm` with the signed `repo.sigmaos` overlay (Arch edition); `apt`/`dpkg` with the signed `trixie-sigmaos` overlay (Debian edition) — neither shadows upstream package names.
 - **Bootable image:** built and released by [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO).
 - **Experimental tracks:** `sigpkg` and custom microkernel work are research components, not the host package authority or shipped kernel.
 
-The current shipping target is x86_64 with BIOS and UEFI paths tested in QEMU. Physical Secure Boot enforcement, end-to-end installation, snapshot rollback, and NVIDIA support remain experimental until their CI or hardware evidence is published.
+The shipping target is x86_64 with BIOS and UEFI paths tested in QEMU. End-to-end installation is CI-verified for both editions (unattended d-i preseed e2e green on the Debian track; Arch installer e2e in `SigmaOS-ISO`). Physical Secure Boot enforcement, snapshot rollback, and NVIDIA support remain experimental until their CI or hardware evidence is published.
 
 ## Quick start
 
