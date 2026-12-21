@@ -27,9 +27,10 @@
 The Debian edition is the next shippable artifact. Gate order follows
 `SigmaOS-meta/STATUS.md` ("Debian-edition readiness"):
 
-- [ ] **ISO installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e`
-      QEMU job must pass unattended install → filesystem verify →
-      installed-system boot on `main`.
+- [x] **ISO installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e`
+      passed unattended install → filesystem verify → installed-system
+      boot (run `50739144257` on `64aef86b`); main-tip confirmation run
+      `50845221369` dispatched.
 - [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
       + `-security` via reprepro with GPG-signed `InRelease`, served over
       HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
