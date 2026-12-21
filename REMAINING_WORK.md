@@ -27,10 +27,9 @@
 The Debian edition is the next shippable artifact. Gate order follows
 `SigmaOS-meta/STATUS.md` ("Debian-edition readiness"):
 
-- [x] **ISO installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e`
-      passed unattended install → filesystem verify → installed-system
-      boot (run `50739144257` on `64aef86b`); main-tip confirmation run
-      `50845221369` dispatched.
+- [x] **ISO installer e2e green** — PASSED 2026-12-21, run 50739144257
+      (`debian-installer-e2e` workflow_dispatch on `main`, 38m):
+      unattended install → filesystem verify → installed-system boot.
 - [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
       + `-security` via reprepro with GPG-signed `InRelease`, served over
       HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
@@ -41,12 +40,14 @@ The Debian edition is the next shippable artifact. Gate order follows
       repo passes lintian (changelog, conffiles, stripped binaries,
       copyright `License-Reference`). Fleet sweep done 2026-12; keep it
       green as components change.
-- [ ] **Upgrade path documented** — point-release/snapshot pinning story;
-      `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
-- [ ] **Arch-track ISO rebuild** — `SigmaOS-ISO` boot fixes (syslinux
-      COM32 paths, initramfs storage modules, pacman hooks) are committed
-      but the ISO has not been rebuilt since; run
-      `scripts/build_archiso.sh --docker` then QEMU-verify BIOS+UEFI.
+- [x] **Upgrade path documented** — `UPGRADE_PATH.md` (2026-12-21):
+      per-track upgrade models, Debian pocket/snapshot pinning,
+      unattended-upgrades security origin, changelog pipeline; remaining
+      mechanism gaps linked to `WAVE2_DISTRIBUTION_GAPS.md`.
+- [x] **Arch-track ISO rebuild** — DONE: `build-iso.yml` run
+      50652451618 (2026-12-20, `build_archiso.sh --docker` on `main`
+      post-boot-fixes) succeeded; `boot-smoke.yml` run 50655975017
+      QEMU-verified BIOS+UEFI green.
 - [ ] **Secure Boot signing** — sign the live ISO's `efiboot.img` with the
       release key (blocked on key custody, see above).
 
@@ -57,7 +58,7 @@ binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
 `Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
 copy the patterns, don't reinvent.
 
-**Verified vs upstream (19 components, byte-identical differential
+**Verified vs upstream (20 components, byte-identical differential
 harnesses):**
 
 | Component | Reference | Scenarios |
@@ -73,6 +74,7 @@ harnesses):**
 | dpkg-gencontrol | dpkg-gencontrol | verified |
 | dpkg-maintscript-helper | dpkg-maintscript-helper 1.22.6 | 103/103 |
 | dpkg-mergechangelogs | dpkg-mergechangelogs 1.22.6 | 60/60 |
+| dpkg-genchanges | dpkg-genchanges 1.22.6 | 75/75 |
 | dpkg-gensymbols | dpkg-gensymbols 1.22.6 | 82/82 |
 | dpkg-name | dpkg-name | verified |
 | dpkg-realpath | dpkg-realpath | 51/51 |
@@ -92,20 +94,22 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1183 LOC
-      already, needs differential pass.
-- [ ] `SigmaOS-dpkg-genchanges` — 969 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-buildpackage` — 557 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-source` — 798 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-scan` — 819 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-parsechangelog` — 3088 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-query` — 4487 LOC exists; needs pass (largest).
-- [ ] `SigmaOS-dpkg-shlibdeps` — 2258 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-genbuildinfo` — 2277 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-buildpackage` — 623 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
+- [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
-**apt family audit** — 30 `SigmaOS-apt-*`/`SigmaOS-aptdaemon` repos exist;
-verification status not yet swept. Audit each against the installed
-`apt`/`apt-cache`/`apt-get` tool it mirrors and record results here.
+**apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
+repos exist (365–3,652 src LOC each, all with unit tests). None has an
+upstream differential harness yet — `apt-cacher` and `apt-rdepends` ship
+the only harness-like test dirs. `apt-sortpkgs` (3,652 LOC) and `apt`
+(1,310 LOC) are the largest/most complete ports. Next step: pick the
+apt tools that shadow real Debian binaries (`apt-get`, `apt-cache`,
+`apt-mark`, `apt-sortpkgs`) and build byte-identical differential
+harnesses against the installed tools, reusing the dpkg port patterns.
 
 ## P2 — Fleet breadth
 
@@ -116,7 +120,15 @@ verification status not yet swept. Audit each against the installed
       working `scripts/build-deb.sh` producing a lintian-clean package.
 - [ ] **Component `.wiki.git` bootstrap** — per-repo wiki git repos are
       uninitialized fleet-wide; requires one-time GitHub web-UI wiki
-      creation per repo (maintainer action).
+      creation per repo (maintainer action). Verified 2026-12-21: even the
+      connector repo's own wiki (`SigmaOS.wiki.git`, 6,500+ pages pushed)
+      only partially serves — `Component-*`, `Components`, `CATEGORIES`,
+      `Competitor-*`, `Agent-*`, `Architecture` pages resolve, but
+      `SigmaOS-*` hand pages, `Fleet-Status`, `development-guidelines`,
+      `contributing`, `boot-loader`, `build-system` all redirect to the
+      wiki home. Opening the Wiki tab once in the web UI while logged in
+      is the known fix (GitHub lazy-materialises wikis); until then,
+      treat `sigmaos-wiki-staging` + repo `docs/` as canonical.
 - [ ] **Cross-compilation** — `SigmaOS-build-system` targets exist;
       verify multi-arch package builds on the Debian track.
 - [ ] **Driver model** — plug-and-play driver architecture (long-term;
