@@ -1,6 +1,6 @@
 # SigmaOS-bootloader
 
-- Full component guide: [SigmaOS-Bootloader](../SigmaOS-Bootloader)
+- Full component guide: [SigmaOS-bootloader](../SigmaOS-bootloader)
 
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 

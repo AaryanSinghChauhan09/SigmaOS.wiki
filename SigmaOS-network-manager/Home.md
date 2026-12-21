@@ -1,6 +1,6 @@
 # SigmaOS-network-manager
 
-- Full component guide: [SigmaOS-Network-Manager](../SigmaOS-Network-Manager)
+- Full component guide: [SigmaOS-network-manager](../SigmaOS-network-manager)
 
 > Enhanced network configuration for SigmaOS
 

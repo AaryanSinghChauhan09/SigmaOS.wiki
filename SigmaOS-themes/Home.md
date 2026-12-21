@@ -1,6 +1,6 @@
 # SigmaOS-themes
 
-- Full component guide: [SigmaOS-Themes](../SigmaOS-Themes)
+- Full component guide: [SigmaOS-themes](../SigmaOS-themes)
 
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 

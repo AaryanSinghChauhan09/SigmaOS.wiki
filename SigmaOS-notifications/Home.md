@@ -1,6 +1,6 @@
 # SigmaOS-notifications
 
-- Full component guide: [SigmaOS-Notifications](../SigmaOS-Notifications)
+- Full component guide: [SigmaOS-notifications](../SigmaOS-notifications)
 
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 

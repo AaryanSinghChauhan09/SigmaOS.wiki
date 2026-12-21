@@ -1,6 +1,6 @@
 # SigmaOS-utils
 
-- Full component guide: [SigmaOS-Utils](../SigmaOS-Utils)
+- Full component guide: [SigmaOS-utils](../SigmaOS-utils)
 
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
