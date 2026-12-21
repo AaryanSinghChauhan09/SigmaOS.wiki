@@ -56,7 +56,7 @@ binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
 `Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
 copy the patterns, don't reinvent.
 
-**Verified vs upstream (18 components, byte-identical differential
+**Verified vs upstream (19 components, byte-identical differential
 harnesses):**
 
 | Component | Reference | Scenarios |
@@ -70,6 +70,7 @@ harnesses):**
 | dpkg-distaddfile | dpkg-distaddfile | 22/22 |
 | dpkg-divert | dpkg-divert | verified |
 | dpkg-gencontrol | dpkg-gencontrol | verified |
+| dpkg-maintscript-helper | dpkg-maintscript-helper 1.22.6 | 103/103 |
 | dpkg-name | dpkg-name | verified |
 | dpkg-realpath | dpkg-realpath | 51/51 |
 | dpkg-repack | dpkg-repack 1.52 | 113/114 (only `--version` branding) |
