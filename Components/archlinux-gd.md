@@ -6,7 +6,7 @@
 
  archlinux gd component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

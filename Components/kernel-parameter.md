@@ -6,7 +6,7 @@
 
 kernel parameter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-parameter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-parameter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Part of SigmaOS multi-repository architecture.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintdrivers
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintdrivers` — declared in the registry; **repository pending publication**
 
 ## API surface
 

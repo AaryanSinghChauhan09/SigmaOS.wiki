@@ -6,7 +6,7 @@
 
 pacman frontend component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend` — declared in the registry; **repository pending publication**
 
 ## API surface
 

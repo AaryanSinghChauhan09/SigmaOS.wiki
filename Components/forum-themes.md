@@ -6,7 +6,7 @@
 
 Community forum theme pack
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-forum-themes
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-forum-themes` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Part of SigmaOS architecture: SigmaOS-community
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-community
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-community` — declared in the registry; **repository pending publication**
 
 ## API surface
 

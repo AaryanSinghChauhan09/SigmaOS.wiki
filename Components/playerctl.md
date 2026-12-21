@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-playerctl component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-playerctl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-playerctl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

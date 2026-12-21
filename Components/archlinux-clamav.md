@@ -6,7 +6,7 @@
 
  archlinux clamav component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clamav
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clamav` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux tweak tool component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tweak-tool
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tweak-tool` — declared in the registry; **repository pending publication**
 
 ## API surface
 

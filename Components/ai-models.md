@@ -6,7 +6,7 @@
 
 ai models component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ai-models
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ai-models` — declared in the registry; **repository pending publication**
 
 ## API surface
 

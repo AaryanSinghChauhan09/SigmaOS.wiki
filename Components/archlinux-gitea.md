@@ -6,7 +6,7 @@
 
  archlinux gitea component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitea
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitea` — declared in the registry; **repository pending publication**
 
 ## API surface
 

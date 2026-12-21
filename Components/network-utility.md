@@ -6,7 +6,7 @@
 
 Network utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

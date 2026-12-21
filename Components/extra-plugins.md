@@ -6,7 +6,7 @@
 
 Extra plugins component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-extra-plugins
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-extra-plugins` — declared in the registry; **repository pending publication**
 
 ## API surface
 

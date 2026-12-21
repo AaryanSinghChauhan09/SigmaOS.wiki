@@ -6,7 +6,7 @@
 
  archlinux zathura component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zathura
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zathura` — declared in the registry; **repository pending publication**
 
 ## API surface
 

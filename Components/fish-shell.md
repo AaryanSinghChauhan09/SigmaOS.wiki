@@ -6,7 +6,7 @@
 
 Fish Shell shell compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fish-shell
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-fish-shell` — declared in the registry; **repository pending publication**
 
 ## API surface
 

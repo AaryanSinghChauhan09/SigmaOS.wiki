@@ -6,7 +6,7 @@
 
 Part of SigmaOS architecture: SigmaOS-customization
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-customization
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-customization` — declared in the registry; **repository pending publication**
 
 ## API surface
 

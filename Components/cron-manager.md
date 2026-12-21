@@ -6,7 +6,7 @@
 
 Cron manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cron-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cron-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

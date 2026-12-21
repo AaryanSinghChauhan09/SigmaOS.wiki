@@ -6,7 +6,7 @@
 
 System integration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Input scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-input-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-input-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Oniguruma regex library compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-oniguruma
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-oniguruma` — declared in the registry; **repository pending publication**
 
 ## API surface
 

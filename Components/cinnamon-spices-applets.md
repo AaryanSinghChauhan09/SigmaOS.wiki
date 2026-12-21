@@ -6,7 +6,7 @@
 
 Cinnamon spices applets component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-applets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-applets` — declared in the registry; **repository pending publication**
 
 ## API surface
 

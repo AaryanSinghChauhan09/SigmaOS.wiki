@@ -6,7 +6,7 @@
 
  archlinux ima component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ima
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ima` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Quick panel applet
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-quickpanel
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-quickpanel` — declared in the registry; **repository pending publication**
 
 ## API surface
 

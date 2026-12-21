@@ -6,7 +6,7 @@
 
 Audio mixing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio-mixing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-audio-mixing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

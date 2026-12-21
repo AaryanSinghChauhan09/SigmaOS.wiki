@@ -6,7 +6,7 @@
 
 Sports component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sports
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sports` — declared in the registry; **repository pending publication**
 
 ## API surface
 

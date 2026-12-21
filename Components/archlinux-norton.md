@@ -6,7 +6,7 @@
 
  archlinux norton component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-norton
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-norton` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 System feature component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature` — declared in the registry; **repository pending publication**
 
 ## API surface
 

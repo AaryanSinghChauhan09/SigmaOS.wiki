@@ -6,7 +6,7 @@
 
  archlinux initialize component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initialize
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initialize` — declared in the registry; **repository pending publication**
 
 ## API surface
 

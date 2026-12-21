@@ -6,7 +6,7 @@
 
 webviewhs platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-webviewhs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-webviewhs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

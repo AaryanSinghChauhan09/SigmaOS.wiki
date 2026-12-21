@@ -6,7 +6,7 @@
 
  archlinux profile component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-profile
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-profile` — declared in the registry; **repository pending publication**
 
 ## API surface
 

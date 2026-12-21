@@ -6,7 +6,7 @@
 
 Screensaver package component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-screensaver-package
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-screensaver-package` — declared in the registry; **repository pending publication**
 
 ## API surface
 

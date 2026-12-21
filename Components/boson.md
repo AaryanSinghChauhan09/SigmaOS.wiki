@@ -6,7 +6,7 @@
 
 boson platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boson
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-boson` — declared in the registry; **repository pending publication**
 
 ## API surface
 

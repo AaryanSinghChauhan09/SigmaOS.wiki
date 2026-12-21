@@ -6,7 +6,7 @@
 
 qtbindings platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-qtbindings
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-qtbindings` — declared in the registry; **repository pending publication**
 
 ## API surface
 

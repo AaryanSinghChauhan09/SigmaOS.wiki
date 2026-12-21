@@ -6,7 +6,7 @@
 
 CI GitHub Actions collection
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action` — declared in the registry; **repository pending publication**
 
 ## API surface
 

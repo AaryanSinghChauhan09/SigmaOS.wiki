@@ -6,7 +6,7 @@
 
 Cinnamon Bluetooth component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-bluetooth
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-bluetooth` — declared in the registry; **repository pending publication**
 
 ## API surface
 

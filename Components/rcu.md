@@ -6,7 +6,7 @@
 
 RCU: read-copy-update grace period and callbacks
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-rcu
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-rcu` — declared in the registry; **repository pending publication**
 
 ## API surface
 

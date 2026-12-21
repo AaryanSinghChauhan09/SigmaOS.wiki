@@ -6,7 +6,7 @@
 
 Kernel live patching: atomic replace of kernel functions
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kpatch
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kpatch` — declared in the registry; **repository pending publication**
 
 ## API surface
 

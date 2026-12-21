@@ -6,7 +6,7 @@
 
 Framework APIs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-framework-apis
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-framework-apis` — declared in the registry; **repository pending publication**
 
 ## API surface
 

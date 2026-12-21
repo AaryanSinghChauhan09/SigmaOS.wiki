@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-cava component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cava
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cava` — declared in the registry; **repository pending publication**
 
 ## API surface
 

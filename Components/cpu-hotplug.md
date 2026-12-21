@@ -6,7 +6,7 @@
 
 cpu hotplug component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-hotplug
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-hotplug` — declared in the registry; **repository pending publication**
 
 ## API surface
 

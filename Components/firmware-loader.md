@@ -6,7 +6,7 @@
 
 Firmware loader: device firmware blob loading
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-loader
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-loader` — declared in the registry; **repository pending publication**
 
 ## API surface
 

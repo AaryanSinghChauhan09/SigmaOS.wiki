@@ -6,7 +6,7 @@
 
 pygui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pygui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pygui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

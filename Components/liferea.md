@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-liferea
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-liferea` — declared in the registry; **repository pending publication**
 
 ## API surface
 

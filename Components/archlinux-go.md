@@ -6,7 +6,7 @@
 
  archlinux go component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-go
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-go` — declared in the registry; **repository pending publication**
 
 ## API surface
 

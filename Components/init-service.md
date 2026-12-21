@@ -6,7 +6,7 @@
 
 Init service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-init-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-init-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

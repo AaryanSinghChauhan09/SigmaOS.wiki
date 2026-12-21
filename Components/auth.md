@@ -6,7 +6,7 @@
 
 Authentication and authorization framework for the SigmaOS project.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-auth
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-auth` — declared in the registry; **repository pending publication**
 
 ## API surface
 

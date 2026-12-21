@@ -6,7 +6,7 @@
 
 Documentation translation guide component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-doc-translation-guide
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-doc-translation-guide` — declared in the registry; **repository pending publication**
 
 ## API surface
 

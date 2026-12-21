@@ -6,7 +6,7 @@
 
 cfs component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cfs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cfs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

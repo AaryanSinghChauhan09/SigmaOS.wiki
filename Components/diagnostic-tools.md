@@ -6,7 +6,7 @@
 
 Diagnostic tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostic-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-diagnostic-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

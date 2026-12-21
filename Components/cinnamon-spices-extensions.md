@@ -6,7 +6,7 @@
 
 Cinnamon spices extensions component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-extensions
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-extensions` — declared in the registry; **repository pending publication**
 
 ## API surface
 

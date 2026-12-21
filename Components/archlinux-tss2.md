@@ -6,7 +6,7 @@
 
  archlinux tss2 component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tss2
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tss2` — declared in the registry; **repository pending publication**
 
 ## API surface
 

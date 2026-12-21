@@ -6,7 +6,7 @@
 
 runuser: run command as another user
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-runuser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-runuser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

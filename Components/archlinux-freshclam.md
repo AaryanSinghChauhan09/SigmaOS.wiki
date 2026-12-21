@@ -6,7 +6,7 @@
 
  archlinux freshclam component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freshclam
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freshclam` — declared in the registry; **repository pending publication**
 
 ## API surface
 

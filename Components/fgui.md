@@ -6,7 +6,7 @@
 
 fgui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fgui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-fgui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

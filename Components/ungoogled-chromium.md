@@ -6,7 +6,7 @@
 
 Ungoogled Chromium browser compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ungoogled-chromium
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ungoogled-chromium` — declared in the registry; **repository pending publication**
 
 ## API surface
 

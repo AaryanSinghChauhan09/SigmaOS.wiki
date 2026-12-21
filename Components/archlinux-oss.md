@@ -6,7 +6,7 @@
 
  archlinux oss component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-oss
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-oss` — declared in the registry; **repository pending publication**
 
 ## API surface
 

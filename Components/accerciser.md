@@ -6,7 +6,7 @@
 
 Accerciser accessibility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

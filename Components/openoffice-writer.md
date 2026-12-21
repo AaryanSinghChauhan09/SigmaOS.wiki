@@ -6,7 +6,7 @@
 
 openoffice writer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

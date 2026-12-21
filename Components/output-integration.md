@@ -6,7 +6,7 @@
 
 Output integration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-output-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-output-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

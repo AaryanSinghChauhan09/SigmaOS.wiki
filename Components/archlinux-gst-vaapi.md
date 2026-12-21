@@ -6,7 +6,7 @@
 
  archlinux gst vaapi component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vaapi
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vaapi` — declared in the registry; **repository pending publication**
 
 ## API surface
 

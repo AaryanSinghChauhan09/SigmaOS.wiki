@@ -6,7 +6,7 @@
 
 Part of SigmaOS architecture: SigmaOS-compatibility
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-compatibility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-compatibility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

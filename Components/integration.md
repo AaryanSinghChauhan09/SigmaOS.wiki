@@ -6,7 +6,7 @@
 
 SigmaOS component integration layer and glue code
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

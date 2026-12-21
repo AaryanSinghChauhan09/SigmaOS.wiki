@@ -6,7 +6,7 @@
 
  archlinux libav component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-libav
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-libav` — declared in the registry; **repository pending publication**
 
 ## API surface
 

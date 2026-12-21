@@ -6,7 +6,7 @@
 
  archlinux mcafee component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcafee
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcafee` — declared in the registry; **repository pending publication**
 
 ## API surface
 

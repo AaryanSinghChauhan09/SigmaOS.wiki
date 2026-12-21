@@ -6,7 +6,7 @@
 
 Mint desktop component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintdesktop
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintdesktop` — declared in the registry; **repository pending publication**
 
 ## API surface
 

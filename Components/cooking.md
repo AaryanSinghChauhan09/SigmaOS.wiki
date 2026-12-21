@@ -6,7 +6,7 @@
 
 Cooking component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cooking
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cooking` — declared in the registry; **repository pending publication**
 
 ## API surface
 

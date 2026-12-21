@@ -6,7 +6,7 @@
 
 SigmaOS launch readiness checks and startup validation
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-launch-ready
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-launch-ready` — declared in the registry; **repository pending publication**
 
 ## API surface
 

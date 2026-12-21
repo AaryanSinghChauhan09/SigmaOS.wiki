@@ -6,7 +6,7 @@
 
  archlinux fscrypt component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fscrypt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fscrypt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

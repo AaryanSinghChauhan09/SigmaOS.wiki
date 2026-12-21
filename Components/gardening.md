@@ -6,7 +6,7 @@
 
 Gardening component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gardening
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gardening` — declared in the registry; **repository pending publication**
 
 ## API surface
 

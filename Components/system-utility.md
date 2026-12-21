@@ -6,7 +6,7 @@
 
 System utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Package database: installed package tracking
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-package-db
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-package-db` — declared in the registry; **repository pending publication**
 
 ## API surface
 

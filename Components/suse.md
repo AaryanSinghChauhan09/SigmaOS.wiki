@@ -6,7 +6,7 @@
 
 SUSE distribution compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-suse
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-suse` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 kernel modules component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules` — declared in the registry; **repository pending publication**
 
 ## API surface
 

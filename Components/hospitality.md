@@ -6,7 +6,7 @@
 
 Hospitality component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hospitality
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-hospitality` — declared in the registry; **repository pending publication**
 
 ## API surface
 

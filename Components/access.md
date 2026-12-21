@@ -6,7 +6,7 @@
 
 Access control and permission primitives for SigmaOS.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-access
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-access` — declared in the registry; **repository pending publication**
 
 ## API surface
 

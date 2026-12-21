@@ -6,7 +6,7 @@
 
  archlinux tpm2 pkcs11 component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-pkcs11
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-pkcs11` — declared in the registry; **repository pending publication**
 
 ## API surface
 

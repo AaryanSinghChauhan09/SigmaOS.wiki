@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-bolt component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bolt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bolt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Void repos compatibility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-void-repos
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-void-repos` — declared in the registry; **repository pending publication**
 
 ## API surface
 

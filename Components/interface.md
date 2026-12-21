@@ -6,7 +6,7 @@
 
 Interface component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-interface
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-interface` — declared in the registry; **repository pending publication**
 
 ## API surface
 

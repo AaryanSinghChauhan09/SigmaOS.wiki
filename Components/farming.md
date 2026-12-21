@@ -6,7 +6,7 @@
 
 Farming component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-farming
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-farming` — declared in the registry; **repository pending publication**
 
 ## API surface
 

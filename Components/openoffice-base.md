@@ -6,7 +6,7 @@
 
 openoffice base component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base` — declared in the registry; **repository pending publication**
 
 ## API surface
 

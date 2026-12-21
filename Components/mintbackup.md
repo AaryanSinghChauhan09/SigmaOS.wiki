@@ -6,7 +6,7 @@
 
 mintbackup component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup` — declared in the registry; **repository pending publication**
 
 ## API surface
 

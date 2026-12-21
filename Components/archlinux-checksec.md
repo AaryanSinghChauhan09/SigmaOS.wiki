@@ -6,7 +6,7 @@
 
  archlinux checksec component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-checksec
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-checksec` — declared in the registry; **repository pending publication**
 
 ## API surface
 

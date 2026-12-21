@@ -6,7 +6,7 @@
 
 Pattern generator component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pattern-generator
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pattern-generator` — declared in the registry; **repository pending publication**
 
 ## API surface
 

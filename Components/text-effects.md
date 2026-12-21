@@ -6,7 +6,7 @@
 
 Text effects component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-text-effects
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-text-effects` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Conky system monitor for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-conky
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-conky` — declared in the registry; **repository pending publication**
 
 ## API surface
 

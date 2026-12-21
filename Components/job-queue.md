@@ -6,7 +6,7 @@
 
 Job queue component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-job-queue
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-job-queue` — declared in the registry; **repository pending publication**
 
 ## API surface
 

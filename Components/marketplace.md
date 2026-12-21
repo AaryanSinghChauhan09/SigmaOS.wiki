@@ -6,7 +6,7 @@
 
 Marketplace component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-marketplace
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-marketplace` — declared in the registry; **repository pending publication**
 
 ## API surface
 

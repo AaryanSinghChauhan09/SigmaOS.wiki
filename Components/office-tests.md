@@ -6,7 +6,7 @@
 
 office tests component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests` — declared in the registry; **repository pending publication**
 
 ## API surface
 

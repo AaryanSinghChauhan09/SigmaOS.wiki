@@ -6,7 +6,7 @@
 
  archlinux wallpaper component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-wallpaper
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-wallpaper` — declared in the registry; **repository pending publication**
 
 ## API surface
 

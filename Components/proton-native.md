@@ -6,7 +6,7 @@
 
 proton-native platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-proton-native
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-proton-native` — declared in the registry; **repository pending publication**
 
 ## API surface
 

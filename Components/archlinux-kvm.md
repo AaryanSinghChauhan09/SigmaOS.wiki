@@ -6,7 +6,7 @@
 
  archlinux kvm component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-kvm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-kvm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

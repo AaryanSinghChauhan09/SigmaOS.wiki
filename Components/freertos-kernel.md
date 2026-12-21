@@ -6,7 +6,7 @@
 
 FreeRTOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-freertos-kernel
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-freertos-kernel` — declared in the registry; **repository pending publication**
 
 ## API surface
 

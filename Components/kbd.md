@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-kbd component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kbd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kbd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

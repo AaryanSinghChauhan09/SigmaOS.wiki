@@ -6,7 +6,7 @@
 
  archlinux okular component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-okular
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-okular` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 photinox platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-photinox
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-photinox` — declared in the registry; **repository pending publication**
 
 ## API surface
 

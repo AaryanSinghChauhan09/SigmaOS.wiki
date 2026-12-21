@@ -6,7 +6,7 @@
 
  archlinux themes slim component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

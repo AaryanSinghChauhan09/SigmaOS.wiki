@@ -6,7 +6,7 @@
 
 Media player component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-media-player
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-media-player` — declared in the registry; **repository pending publication**
 
 ## API surface
 

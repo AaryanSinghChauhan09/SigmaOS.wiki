@@ -6,7 +6,7 @@
 
 Terminal launcher wrapper (foot/ghostty/kitty)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-term
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-term` — declared in the registry; **repository pending publication**
 
 ## API surface
 

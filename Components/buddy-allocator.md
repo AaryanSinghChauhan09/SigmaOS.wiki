@@ -6,7 +6,7 @@
 
 Buddy allocator: power-of-two page block allocator
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-buddy-allocator
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-buddy-allocator` — declared in the registry; **repository pending publication**
 
 ## API surface
 

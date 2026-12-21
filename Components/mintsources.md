@@ -6,7 +6,7 @@
 
 Mint sources component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintsources
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintsources` — declared in the registry; **repository pending publication**
 
 ## API surface
 

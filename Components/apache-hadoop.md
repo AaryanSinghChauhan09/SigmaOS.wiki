@@ -6,7 +6,7 @@
 
 Apache Hadoop distributed storage compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apache-hadoop
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-apache-hadoop` — declared in the registry; **repository pending publication**
 
 ## API surface
 

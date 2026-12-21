@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-jansson component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jansson
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jansson` — declared in the registry; **repository pending publication**
 
 ## API surface
 

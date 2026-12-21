@@ -6,7 +6,7 @@
 
 firemonkey platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-firemonkey
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-firemonkey` — declared in the registry; **repository pending publication**
 
 ## API surface
 

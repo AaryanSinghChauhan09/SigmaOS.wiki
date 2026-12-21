@@ -6,7 +6,7 @@
 
  archlinux fossil component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fossil
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fossil` — declared in the registry; **repository pending publication**
 
 ## API surface
 

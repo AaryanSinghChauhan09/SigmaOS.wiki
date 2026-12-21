@@ -6,7 +6,7 @@
 
 upgrade info component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Network controller component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-controller
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-controller` — declared in the registry; **repository pending publication**
 
 ## API surface
 

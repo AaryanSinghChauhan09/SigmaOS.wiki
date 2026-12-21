@@ -6,7 +6,7 @@
 
 initrd component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-initrd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-initrd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

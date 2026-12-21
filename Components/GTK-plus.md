@@ -6,7 +6,7 @@
 
 SigmaOS GTK+ application suite - Bluetooth manager and media player inspired by blueman and celluloid
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus
+Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-plus
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Boat component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boat
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-boat` — declared in the registry; **repository pending publication**
 
 ## API surface
 

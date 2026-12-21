@@ -6,7 +6,7 @@
 
 Futex: fast userspace mutex wait/wake primitives
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-futex
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-futex` — declared in the registry; **repository pending publication**
 
 ## API surface
 

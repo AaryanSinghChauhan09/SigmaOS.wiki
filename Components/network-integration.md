@@ -6,7 +6,7 @@
 
 Network integration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

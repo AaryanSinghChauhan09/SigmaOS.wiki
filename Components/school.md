@@ -6,7 +6,7 @@
 
 School component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-school
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-school` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 test
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-release
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-release` — declared in the registry; **repository pending publication**
 
 ## API surface
 

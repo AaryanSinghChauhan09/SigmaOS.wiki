@@ -6,7 +6,7 @@
 
 Cloud features component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cloud-features
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cloud-features` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-libsecret component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libsecret
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libsecret` — declared in the registry; **repository pending publication**
 
 ## API surface
 

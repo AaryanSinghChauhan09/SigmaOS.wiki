@@ -6,7 +6,7 @@
 
 newgrp: change primary group
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-newgrp
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-newgrp` — declared in the registry; **repository pending publication**
 
 ## API surface
 

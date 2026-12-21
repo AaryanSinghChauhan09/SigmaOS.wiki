@@ -6,7 +6,7 @@
 
 Gadget component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gadget
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gadget` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 pacman alternatives component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives` — declared in the registry; **repository pending publication**
 
 ## API surface
 

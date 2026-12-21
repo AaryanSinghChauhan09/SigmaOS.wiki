@@ -6,7 +6,7 @@
 
 Init scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-init-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-init-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

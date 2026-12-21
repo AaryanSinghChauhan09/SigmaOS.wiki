@@ -6,7 +6,7 @@
 
  archlinux dotfiles component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-dotfiles
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-dotfiles` — declared in the registry; **repository pending publication**
 
 ## API surface
 

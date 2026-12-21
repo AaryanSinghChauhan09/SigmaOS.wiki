@@ -6,7 +6,7 @@
 
 Netlink: kernel-userspace message socket
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-netlink
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-netlink` — declared in the registry; **repository pending publication**
 
 ## API surface
 

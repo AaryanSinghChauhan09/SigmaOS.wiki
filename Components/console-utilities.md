@@ -6,7 +6,7 @@
 
 Console utilities component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-console-utilities
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-console-utilities` — declared in the registry; **repository pending publication**
 
 ## API surface
 

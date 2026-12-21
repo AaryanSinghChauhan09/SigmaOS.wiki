@@ -6,7 +6,7 @@
 
 SigmaOS component repository
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-acpica
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-acpica` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Architecture documentation: system design, layer model, IPC, security model
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-architecture
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-architecture` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Token-bucket policer and strict-priority/DRR schedulers for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-qos
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-qos` — declared in the registry; **repository pending publication**
 
 ## API surface
 

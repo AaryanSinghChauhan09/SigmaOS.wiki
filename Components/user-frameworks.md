@@ -6,7 +6,7 @@
 
 User frameworks component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-user-frameworks
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-user-frameworks` — declared in the registry; **repository pending publication**
 
 ## API surface
 

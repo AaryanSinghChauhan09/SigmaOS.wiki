@@ -6,7 +6,7 @@
 
 avernakis platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-avernakis
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-avernakis` — declared in the registry; **repository pending publication**
 
 ## API surface
 

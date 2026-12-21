@@ -6,7 +6,7 @@
 
 Library component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-library
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-library` — declared in the registry; **repository pending publication**
 
 ## API surface
 

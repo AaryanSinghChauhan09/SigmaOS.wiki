@@ -6,7 +6,7 @@
 
 Car component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-car
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-car` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Caligula component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-caligula
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-caligula` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Network protocol component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-protocol
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-protocol` — declared in the registry; **repository pending publication**
 
 ## API surface
 

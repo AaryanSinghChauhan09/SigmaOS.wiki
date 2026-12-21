@@ -6,7 +6,7 @@
 
 memory reclaim component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-memory-reclaim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-memory-reclaim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux m codecs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-m-codecs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-m-codecs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

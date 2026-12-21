@@ -6,7 +6,7 @@
 
 Video player component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-video-player
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-video-player` — declared in the registry; **repository pending publication**
 
 ## API surface
 

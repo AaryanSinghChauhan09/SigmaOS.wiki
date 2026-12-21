@@ -6,7 +6,7 @@
 
 vi-v platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vi-v
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vi-v` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Drink component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drink
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-drink` — declared in the registry; **repository pending publication**
 
 ## API surface
 

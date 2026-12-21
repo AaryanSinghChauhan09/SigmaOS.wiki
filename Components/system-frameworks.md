@@ -6,7 +6,7 @@
 
 System frameworks component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-frameworks
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-frameworks` — declared in the registry; **repository pending publication**
 
 ## API surface
 

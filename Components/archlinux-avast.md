@@ -6,7 +6,7 @@
 
  archlinux avast component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-avast
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-avast` — declared in the registry; **repository pending publication**
 
 ## API surface
 

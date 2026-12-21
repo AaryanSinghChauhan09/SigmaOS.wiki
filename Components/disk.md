@@ -6,7 +6,7 @@
 
 Disk component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-disk
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-disk` — declared in the registry; **repository pending publication**
 
 ## API surface
 

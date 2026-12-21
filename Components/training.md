@@ -6,7 +6,7 @@
 
 Training component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-training
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-training` — declared in the registry; **repository pending publication**
 
 ## API surface
 

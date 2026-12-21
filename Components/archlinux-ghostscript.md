@@ -6,7 +6,7 @@
 
  archlinux ghostscript component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ghostscript
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ghostscript` — declared in the registry; **repository pending publication**
 
 ## API surface
 

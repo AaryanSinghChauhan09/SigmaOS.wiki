@@ -6,7 +6,7 @@
 
  archlinux enpass component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-enpass
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-enpass` — declared in the registry; **repository pending publication**
 
 ## API surface
 

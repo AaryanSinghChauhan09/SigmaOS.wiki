@@ -6,7 +6,7 @@
 
 Shell scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-shell-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-shell-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

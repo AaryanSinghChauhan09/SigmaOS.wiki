@@ -6,7 +6,7 @@
 
 GNU linker: object linking and symbol resolution
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-ld
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-ld` — declared in the registry; **repository pending publication**
 
 ## API surface
 

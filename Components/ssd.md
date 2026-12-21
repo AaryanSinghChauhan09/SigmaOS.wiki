@@ -6,7 +6,7 @@
 
 SSD component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ssd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ssd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

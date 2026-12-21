@@ -6,7 +6,7 @@
 
  archlinux themes lxqt component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxqt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxqt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

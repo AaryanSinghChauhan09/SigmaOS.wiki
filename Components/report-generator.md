@@ -6,7 +6,7 @@
 
 Report generator component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-report-generator
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-report-generator` — declared in the registry; **repository pending publication**
 
 ## API surface
 

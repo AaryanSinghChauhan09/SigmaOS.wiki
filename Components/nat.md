@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-nat component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nat
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nat` — declared in the registry; **repository pending publication**
 
 ## API surface
 

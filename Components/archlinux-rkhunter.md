@@ -6,7 +6,7 @@
 
  archlinux rkhunter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-rkhunter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-rkhunter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

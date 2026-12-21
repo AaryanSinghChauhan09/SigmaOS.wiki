@@ -6,7 +6,7 @@
 
 Helicopter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-helicopter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-helicopter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

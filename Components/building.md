@@ -6,7 +6,7 @@
 
 Building component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-building
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-building` — declared in the registry; **repository pending publication**
 
 ## API surface
 

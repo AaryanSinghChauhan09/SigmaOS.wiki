@@ -6,7 +6,7 @@
 
 gintro platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gintro
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gintro` — declared in the registry; **repository pending publication**
 
 ## API surface
 

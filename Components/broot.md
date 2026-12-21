@@ -6,7 +6,7 @@
 
 GitHub description is a placeholder; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-broot
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-broot` — declared in the registry; **repository pending publication**
 
 ## API surface
 

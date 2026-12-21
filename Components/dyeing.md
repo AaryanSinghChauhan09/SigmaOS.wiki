@@ -6,7 +6,7 @@
 
 Dyeing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dyeing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-dyeing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

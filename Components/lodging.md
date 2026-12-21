@@ -6,7 +6,7 @@
 
 Lodging component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lodging
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-lodging` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sieve
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sieve` — declared in the registry; **repository pending publication**
 
 ## API surface
 

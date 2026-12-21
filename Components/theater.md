@@ -6,7 +6,7 @@
 
 Theater component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theater
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-theater` — declared in the registry; **repository pending publication**
 
 ## API surface
 

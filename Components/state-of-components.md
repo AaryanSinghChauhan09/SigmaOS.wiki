@@ -6,7 +6,7 @@
 
 Dashboard of component health & parity gaps
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components` — declared in the registry; **repository pending publication**
 
 ## API surface
 

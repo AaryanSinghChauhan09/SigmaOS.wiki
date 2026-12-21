@@ -6,7 +6,7 @@
 
  archlinux bzr component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bzr
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bzr` — declared in the registry; **repository pending publication**
 
 ## API surface
 

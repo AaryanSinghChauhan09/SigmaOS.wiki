@@ -6,7 +6,7 @@
 
 PCIe: PCI Express bus enumeration and capability parsing
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pcie
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pcie` — declared in the registry; **repository pending publication**
 
 ## API surface
 

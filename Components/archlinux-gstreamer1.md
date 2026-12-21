@@ -6,7 +6,7 @@
 
  archlinux gstreamer1 component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer1
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer1` — declared in the registry; **repository pending publication**
 
 ## API surface
 

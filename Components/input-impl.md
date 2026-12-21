@@ -6,7 +6,7 @@
 
 Input device handling implementation with keyboard, mouse, touchpad, and tablet support
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-input-impl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-input-impl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

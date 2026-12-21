@@ -6,7 +6,7 @@
 
 active directory component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory` — declared in the registry; **repository pending publication**
 
 ## API surface
 

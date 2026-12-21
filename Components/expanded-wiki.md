@@ -6,7 +6,7 @@
 
 SigmaOS expanded documentation and wiki content
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-expanded-wiki
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-expanded-wiki` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 GRUB rescue component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-rescue
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-grub-rescue` — declared in the registry; **repository pending publication**
 
 ## API surface
 

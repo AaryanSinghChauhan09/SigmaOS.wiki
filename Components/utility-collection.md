@@ -6,7 +6,7 @@
 
 Utility collection component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-utility-collection
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-utility-collection` — declared in the registry; **repository pending publication**
 
 ## API surface
 

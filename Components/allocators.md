@@ -6,7 +6,7 @@
 
 Low-level Rust memory allocation primitives for SigmaOS, currently comprising a buddy frame allocator and slab allocation/cache code.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-allocators
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-allocators` — declared in the registry; **repository pending publication**
 
 ## API surface
 

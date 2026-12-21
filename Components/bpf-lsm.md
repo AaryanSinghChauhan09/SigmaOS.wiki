@@ -6,7 +6,7 @@
 
 BPF LSM: eBPF-based security hooks
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bpf-lsm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bpf-lsm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 LLD: LLVM linker
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lld
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-lld` — declared in the registry; **repository pending publication**
 
 ## API surface
 

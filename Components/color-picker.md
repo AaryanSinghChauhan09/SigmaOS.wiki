@@ -6,7 +6,7 @@
 
 Color picker component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-color-picker
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-color-picker` — declared in the registry; **repository pending publication**
 
 ## API surface
 

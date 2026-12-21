@@ -6,7 +6,7 @@
 
 VAR ports component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-var-ports
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-var-ports` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Input device management (keyboard, mouse, touch) for the SigmaOS project.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-input
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-input` — declared in the registry; **repository pending publication**
 
 ## API surface
 

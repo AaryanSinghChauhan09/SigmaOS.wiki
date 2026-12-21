@@ -6,7 +6,7 @@
 
 Cuisine component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cuisine
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cuisine` — declared in the registry; **repository pending publication**
 
 ## API surface
 

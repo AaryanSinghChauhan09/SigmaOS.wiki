@@ -6,7 +6,7 @@
 
 Tor Browser compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tor-browser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-tor-browser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

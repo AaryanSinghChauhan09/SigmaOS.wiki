@@ -6,7 +6,7 @@
 
 System APIs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-apis
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-apis` — declared in the registry; **repository pending publication**
 
 ## API surface
 

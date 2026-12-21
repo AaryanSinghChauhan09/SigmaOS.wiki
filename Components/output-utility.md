@@ -6,7 +6,7 @@
 
 Output utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-output-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-output-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

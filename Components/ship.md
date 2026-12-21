@@ -6,7 +6,7 @@
 
 Ship component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ship
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ship` — declared in the registry; **repository pending publication**
 
 ## API surface
 

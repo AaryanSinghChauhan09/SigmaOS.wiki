@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-avahi component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-avahi
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-avahi` — declared in the registry; **repository pending publication**
 
 ## API surface
 

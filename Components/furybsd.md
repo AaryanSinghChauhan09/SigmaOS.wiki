@@ -6,7 +6,7 @@
 
 FuryBSD distribution compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-furybsd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-furybsd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

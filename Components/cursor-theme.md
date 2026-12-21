@@ -6,7 +6,7 @@
 
 Cursor theme component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cursor-theme
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cursor-theme` — declared in the registry; **repository pending publication**
 
 ## API surface
 

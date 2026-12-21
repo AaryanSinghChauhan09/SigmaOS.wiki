@@ -6,7 +6,7 @@
 
 Run SigmaOS tooling on macOS host
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mac-run
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mac-run` — declared in the registry; **repository pending publication**
 
 ## API surface
 

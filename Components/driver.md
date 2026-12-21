@@ -6,7 +6,7 @@
 
 Driver component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-driver
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-driver` — declared in the registry; **repository pending publication**
 
 ## API surface
 

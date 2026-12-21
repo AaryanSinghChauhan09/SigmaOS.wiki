@@ -6,7 +6,7 @@
 
 UEFI boot manager
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-boot-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-boot-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

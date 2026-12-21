@@ -6,7 +6,7 @@
 
 Network stack component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-stack
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-stack` — declared in the registry; **repository pending publication**
 
 ## API surface
 

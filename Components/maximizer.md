@@ -6,7 +6,7 @@
 
 Window maximizer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-maximizer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

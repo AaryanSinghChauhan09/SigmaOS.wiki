@@ -6,7 +6,7 @@
 
 Job component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-job
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-job` — declared in the registry; **repository pending publication**
 
 ## API surface
 

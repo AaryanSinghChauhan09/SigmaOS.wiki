@@ -6,7 +6,7 @@
 
 Documentation hub: user guide, developer docs, API reference, troubleshooting
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-documentation
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-documentation` — declared in the registry; **repository pending publication**
 
 ## API surface
 

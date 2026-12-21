@@ -6,7 +6,7 @@
 
 IOMMU: device DMA isolation domains
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iommu
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-iommu` — declared in the registry; **repository pending publication**
 
 ## API surface
 

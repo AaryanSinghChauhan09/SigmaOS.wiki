@@ -6,7 +6,7 @@
 
 Dynamic memory ballooning and virtual memory management with page swapping and compression
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-memory-balloon
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-memory-balloon` — declared in the registry; **repository pending publication**
 
 ## API surface
 

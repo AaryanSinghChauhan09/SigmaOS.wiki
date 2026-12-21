@@ -6,7 +6,7 @@
 
  archlinux gcc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gcc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gcc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

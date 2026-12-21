@@ -6,7 +6,7 @@
 
 quile-webview platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-quile-webview
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-quile-webview` — declared in the registry; **repository pending publication**
 
 ## API surface
 

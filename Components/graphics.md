@@ -6,7 +6,7 @@
 
 SigmaOS graphics subsystem and rendering pipeline
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graphics
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-graphics` — declared in the registry; **repository pending publication**
 
 ## API surface
 

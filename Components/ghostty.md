@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-ghostty component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ghostty
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ghostty` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS interrupt handling and IRQ management
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-interrupt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-interrupt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

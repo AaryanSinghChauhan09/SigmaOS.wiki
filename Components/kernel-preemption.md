@@ -6,7 +6,7 @@
 
 kernel preemption component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption` — declared in the registry; **repository pending publication**
 
 ## API surface
 

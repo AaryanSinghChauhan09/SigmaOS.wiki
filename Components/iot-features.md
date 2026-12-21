@@ -6,7 +6,7 @@
 
 IoT features component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iot-features
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-iot-features` — declared in the registry; **repository pending publication**
 
 ## API surface
 

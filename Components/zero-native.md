@@ -6,7 +6,7 @@
 
 zero-native platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zero-native
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-zero-native` — declared in the registry; **repository pending publication**
 
 ## API surface
 

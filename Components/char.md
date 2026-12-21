@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-char component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-char
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-char` — declared in the registry; **repository pending publication**
 
 ## API surface
 

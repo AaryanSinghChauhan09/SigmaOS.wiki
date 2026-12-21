@@ -6,7 +6,7 @@
 
 Jargonaut component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jargonaut
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jargonaut` — declared in the registry; **repository pending publication**
 
 ## API surface
 

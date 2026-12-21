@@ -6,7 +6,7 @@
 
 SigmaOS core function library and utilities
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-functions
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-functions` — declared in the registry; **repository pending publication**
 
 ## API surface
 

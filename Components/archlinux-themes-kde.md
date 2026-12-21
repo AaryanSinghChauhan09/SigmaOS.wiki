@@ -6,7 +6,7 @@
 
  archlinux themes kde component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-kde
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-kde` — declared in the registry; **repository pending publication**
 
 ## API surface
 

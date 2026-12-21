@@ -6,7 +6,7 @@
 
 LibreOffice Mint style component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-style-mint
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-style-mint` — declared in the registry; **repository pending publication**
 
 ## API surface
 

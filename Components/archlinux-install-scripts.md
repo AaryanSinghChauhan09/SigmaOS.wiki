@@ -6,5 +6,5 @@
 
  archlinux install scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install-scripts` — declared in the registry; **repository pending publication**
 

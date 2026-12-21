@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nerdctl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nerdctl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

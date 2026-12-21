@@ -6,7 +6,7 @@
 
 Direct Rendering Manager implementation with GPU driver support, mode setting, and framebuffer management
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drm-impl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-drm-impl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

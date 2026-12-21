@@ -6,7 +6,7 @@
 
  archlinux grsec component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-grsec
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-grsec` — declared in the registry; **repository pending publication**
 
 ## API surface
 

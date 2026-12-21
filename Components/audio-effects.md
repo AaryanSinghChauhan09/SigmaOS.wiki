@@ -6,7 +6,7 @@
 
 Audio effects component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio-effects
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-audio-effects` — declared in the registry; **repository pending publication**
 
 ## API surface
 

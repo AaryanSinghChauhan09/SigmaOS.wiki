@@ -6,7 +6,7 @@
 
 Creative tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

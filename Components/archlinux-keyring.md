@@ -6,7 +6,7 @@
 
  archlinux keyring component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-keyring
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-keyring` — declared in the registry; **repository pending publication**
 
 ## API surface
 

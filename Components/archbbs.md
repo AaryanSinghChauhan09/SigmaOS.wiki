@@ -6,7 +6,7 @@
 
 SigmaOS archbbs component (Arch Linux inspired) (upstream: archlinux/archbbs)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Wallpaper themes component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-themes
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-themes` — declared in the registry; **repository pending publication**
 
 ## API surface
 

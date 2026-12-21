@@ -6,7 +6,7 @@
 
 FreeBSD kernel compatibility layer for SigmaOS with kernel abstractions and system calls
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-freebsd-kernel
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-freebsd-kernel` — declared in the registry; **repository pending publication**
 
 ## API surface
 

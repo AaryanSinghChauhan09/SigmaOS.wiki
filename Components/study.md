@@ -6,7 +6,7 @@
 
 Study component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-study
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-study` — declared in the registry; **repository pending publication**
 
 ## API surface
 

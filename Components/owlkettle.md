@@ -6,7 +6,7 @@
 
 owlkettle platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-owlkettle
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-owlkettle` — declared in the registry; **repository pending publication**
 
 ## API surface
 

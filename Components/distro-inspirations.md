@@ -6,7 +6,7 @@
 
 SigmaOS distro inspiration sources and comparisons
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-distro-inspirations
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-distro-inspirations` — declared in the registry; **repository pending publication**
 
 ## API surface
 

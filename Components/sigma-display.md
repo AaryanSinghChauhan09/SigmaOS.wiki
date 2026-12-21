@@ -6,7 +6,7 @@
 
 SigmaOS sigma-display - modular Rust crate for the SigmaOS system
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-display
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-display` — declared in the registry; **repository pending publication**
 
 ## API surface
 

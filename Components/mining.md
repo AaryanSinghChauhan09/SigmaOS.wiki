@@ -6,7 +6,7 @@
 
 Mining component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mining
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mining` — declared in the registry; **repository pending publication**
 
 ## API surface
 

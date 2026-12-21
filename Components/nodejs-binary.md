@@ -6,7 +6,7 @@
 
 nodejs binary component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary` — declared in the registry; **repository pending publication**
 
 ## API surface
 

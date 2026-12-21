@@ -6,7 +6,7 @@
 
 nimetry platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimetry
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nimetry` — declared in the registry; **repository pending publication**
 
 ## API surface
 

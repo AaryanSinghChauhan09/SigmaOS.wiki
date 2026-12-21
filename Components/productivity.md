@@ -6,7 +6,7 @@
 
 Productivity component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-productivity
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-productivity` — declared in the registry; **repository pending publication**
 
 ## API surface
 

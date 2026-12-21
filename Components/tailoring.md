@@ -6,7 +6,7 @@
 
 Tailoring component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tailoring
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-tailoring` — declared in the registry; **repository pending publication**
 
 ## API surface
 

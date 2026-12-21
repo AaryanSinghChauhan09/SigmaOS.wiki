@@ -6,7 +6,7 @@
 
 GPG keyserver component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keyserver
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-keyserver` — declared in the registry; **repository pending publication**
 
 ## API surface
 

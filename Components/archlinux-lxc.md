@@ -6,7 +6,7 @@
 
  archlinux lxc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

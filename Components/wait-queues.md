@@ -6,7 +6,7 @@
 
 wait queues component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wait-queues
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wait-queues` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux mascot component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mascot
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mascot` — declared in the registry; **repository pending publication**
 
 ## API surface
 

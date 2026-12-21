@@ -6,7 +6,7 @@
 
 Texture generator component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-texture-generator
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-texture-generator` — declared in the registry; **repository pending publication**
 
 ## API surface
 

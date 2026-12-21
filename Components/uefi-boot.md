@@ -6,7 +6,7 @@
 
 uefi boot component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-boot
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-boot` — declared in the registry; **repository pending publication**
 
 ## API surface
 

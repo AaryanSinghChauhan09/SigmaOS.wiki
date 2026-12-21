@@ -6,7 +6,7 @@
 
 UEFI runtime services: capsule updates and variables
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-runtime
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-runtime` — declared in the registry; **repository pending publication**
 
 ## API surface
 

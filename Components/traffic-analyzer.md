@@ -6,7 +6,7 @@
 
 Traffic analyzer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-traffic-analyzer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-traffic-analyzer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

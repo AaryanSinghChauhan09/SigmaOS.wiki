@@ -6,7 +6,7 @@
 
 Security integration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-security-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-security-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

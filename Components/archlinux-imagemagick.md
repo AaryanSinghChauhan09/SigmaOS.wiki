@@ -6,7 +6,7 @@
 
  archlinux imagemagick component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-imagemagick
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-imagemagick` — declared in the registry; **repository pending publication**
 
 ## API surface
 

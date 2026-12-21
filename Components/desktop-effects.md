@@ -6,7 +6,7 @@
 
 Desktop effects component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-effects
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-effects` — declared in the registry; **repository pending publication**
 
 ## API surface
 

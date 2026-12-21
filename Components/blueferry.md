@@ -6,7 +6,7 @@
 
 Blueberry fork component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-blueferry
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-blueferry` — declared in the registry; **repository pending publication**
 
 ## API surface
 

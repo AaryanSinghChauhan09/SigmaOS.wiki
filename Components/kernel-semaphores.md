@@ -6,7 +6,7 @@
 
 kernel semaphores component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores` — declared in the registry; **repository pending publication**
 
 ## API surface
 

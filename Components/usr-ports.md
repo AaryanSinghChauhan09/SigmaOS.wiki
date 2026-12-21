@@ -6,7 +6,7 @@
 
 USR ports component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-usr-ports
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-usr-ports` — declared in the registry; **repository pending publication**
 
 ## API surface
 

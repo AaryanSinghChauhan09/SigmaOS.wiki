@@ -6,7 +6,7 @@
 
 Pharmacy component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pharmacy
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pharmacy` — declared in the registry; **repository pending publication**
 
 ## API surface
 

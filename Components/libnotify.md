@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-libnotify component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify` — declared in the registry; **repository pending publication**
 
 ## API surface
 

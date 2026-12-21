@@ -6,7 +6,7 @@
 
 GRUB customizer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-customizer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-grub-customizer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

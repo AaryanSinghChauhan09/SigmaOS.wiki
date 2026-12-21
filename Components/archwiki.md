@@ -6,7 +6,7 @@
 
 SigmaOS archwiki component (Arch Linux inspired) (upstream: archlinux/archwiki)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki` — declared in the registry; **repository pending publication**
 
 ## API surface
 

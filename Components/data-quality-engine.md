@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-engine
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-engine` — declared in the registry; **repository pending publication**
 
 ## API surface
 

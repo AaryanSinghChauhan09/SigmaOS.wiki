@@ -6,7 +6,7 @@
 
  archlinux archiso component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-archiso
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-archiso` — declared in the registry; **repository pending publication**
 
 ## API surface
 

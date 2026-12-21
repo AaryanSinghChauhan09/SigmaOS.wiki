@@ -6,7 +6,7 @@
 
 Text editor for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mit-editor
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mit-editor` — declared in the registry; **repository pending publication**
 
 ## API surface
 

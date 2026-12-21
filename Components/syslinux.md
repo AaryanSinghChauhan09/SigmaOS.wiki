@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-syslinux component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 ELF binary loader: segment mapping and entry setup
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-elf-loader
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-elf-loader` — declared in the registry; **repository pending publication**
 
 ## API surface
 

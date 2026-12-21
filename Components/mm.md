@@ -6,7 +6,7 @@
 
 SigmaOS memory management and virtual memory subsystem
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

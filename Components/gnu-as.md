@@ -6,7 +6,7 @@
 
 GNU assembler: assembly source to object code
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-as
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-as` — declared in the registry; **repository pending publication**
 
 ## API surface
 

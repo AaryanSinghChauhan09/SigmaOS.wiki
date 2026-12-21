@@ -6,7 +6,7 @@
 
  archlinux cvs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cvs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cvs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Job manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-job-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-job-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

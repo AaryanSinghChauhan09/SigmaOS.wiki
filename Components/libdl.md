@@ -6,7 +6,7 @@
 
 libdl: dynamic loading and symbol resolution
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libdl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libdl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

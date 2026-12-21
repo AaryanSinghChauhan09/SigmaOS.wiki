@@ -6,7 +6,7 @@
 
 Live-session bootstrap for the try-before-install ISO
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-live-session
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-live-session` — declared in the registry; **repository pending publication**
 
 ## API surface
 

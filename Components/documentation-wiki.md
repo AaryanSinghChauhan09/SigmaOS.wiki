@@ -6,7 +6,7 @@
 
 Documentation wiki component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-documentation-wiki
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-documentation-wiki` — declared in the registry; **repository pending publication**
 
 ## API surface
 

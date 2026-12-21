@@ -6,5 +6,5 @@
 
 bar_widgets component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets` — declared in the registry; **repository pending publication**
 

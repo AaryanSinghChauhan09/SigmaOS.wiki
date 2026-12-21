@@ -6,7 +6,7 @@
 
 keera-hails platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-keera-hails
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-keera-hails` — declared in the registry; **repository pending publication**
 
 ## API surface
 

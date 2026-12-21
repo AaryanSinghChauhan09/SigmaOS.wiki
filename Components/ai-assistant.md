@@ -6,7 +6,7 @@
 
 ai assistant component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS language support and locale management
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lang
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-lang` — declared in the registry; **repository pending publication**
 
 ## API surface
 

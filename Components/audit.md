@@ -6,7 +6,7 @@
 
 An evolving no_std Rust library for audit-related data structures and policy prototypes. The crate exposes AuditManager; the audit module defines event and severity types and includes memory-audit and process-pledge code.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audit
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-audit` — declared in the registry; **repository pending publication**
 
 ## API surface
 

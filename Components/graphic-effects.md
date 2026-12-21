@@ -6,7 +6,7 @@
 
 Graphic effects component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graphic-effects
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-graphic-effects` — declared in the registry; **repository pending publication**
 
 ## API surface
 

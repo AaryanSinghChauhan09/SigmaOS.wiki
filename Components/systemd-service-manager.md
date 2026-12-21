@@ -6,7 +6,7 @@
 
 systemd service manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

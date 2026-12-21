@@ -6,7 +6,7 @@
 
  archlinux compile component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-compile
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-compile` — declared in the registry; **repository pending publication**
 
 ## API surface
 

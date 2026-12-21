@@ -6,7 +6,7 @@
 
 SigmaOS machine learning integration and AI subsystem
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ml
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ml` — declared in the registry; **repository pending publication**
 
 ## API surface
 

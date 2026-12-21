@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-archlinuxarm-keyring component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-eza component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-eza
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-eza` — declared in the registry; **repository pending publication**
 
 ## API surface
 

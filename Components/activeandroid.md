@@ -6,7 +6,7 @@
 
 This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activeandroid.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-activeandroid
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-activeandroid` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux settings component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-settings
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-settings` — declared in the registry; **repository pending publication**
 
 ## API surface
 

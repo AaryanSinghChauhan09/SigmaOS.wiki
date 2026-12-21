@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-hunspell component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hunspell
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-hunspell` — declared in the registry; **repository pending publication**
 
 ## API surface
 

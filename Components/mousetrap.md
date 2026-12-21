@@ -6,7 +6,7 @@
 
 mousetrap platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mousetrap
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mousetrap` — declared in the registry; **repository pending publication**
 
 ## API surface
 

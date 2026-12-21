@@ -6,7 +6,7 @@
 
 renweb platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-renweb
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-renweb` — declared in the registry; **repository pending publication**
 
 ## API surface
 

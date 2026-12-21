@@ -6,7 +6,7 @@
 
 Icon theme component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-icon-theme
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-icon-theme` — declared in the registry; **repository pending publication**
 
 ## API surface
 

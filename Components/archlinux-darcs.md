@@ -6,7 +6,7 @@
 
  archlinux darcs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-darcs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-darcs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

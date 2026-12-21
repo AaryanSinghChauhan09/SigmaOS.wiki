@@ -6,7 +6,7 @@
 
  archlinux haskell component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-haskell
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-haskell` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux pass component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pass
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pass` — declared in the registry; **repository pending publication**
 
 ## API surface
 

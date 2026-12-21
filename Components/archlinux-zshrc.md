@@ -6,7 +6,7 @@
 
  archlinux zshrc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zshrc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zshrc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

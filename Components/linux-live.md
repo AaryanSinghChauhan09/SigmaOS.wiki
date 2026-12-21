@@ -6,7 +6,7 @@
 
 Linux live component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-live
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-linux-live` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 uno-platforms platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-uno-platforms
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-uno-platforms` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-groff component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-groff
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-groff` — declared in the registry; **repository pending publication**
 
 ## API surface
 

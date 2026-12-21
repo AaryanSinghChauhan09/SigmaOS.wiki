@@ -6,7 +6,7 @@
 
 spreadsheet component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

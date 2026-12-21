@@ -6,7 +6,7 @@
 
 Audio converter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-audio-converter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-audio-converter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

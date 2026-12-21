@@ -6,7 +6,7 @@
 
 Daemon service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

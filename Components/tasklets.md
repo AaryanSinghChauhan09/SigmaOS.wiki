@@ -6,7 +6,7 @@
 
 tasklets component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tasklets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-tasklets` — declared in the registry; **repository pending publication**
 
 ## API surface
 

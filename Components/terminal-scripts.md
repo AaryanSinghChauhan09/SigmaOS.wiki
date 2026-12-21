@@ -6,7 +6,7 @@
 
 Terminal scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Mint common component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintcommon
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintcommon` — declared in the registry; **repository pending publication**
 
 ## API surface
 

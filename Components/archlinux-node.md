@@ -6,7 +6,7 @@
 
  archlinux node component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-node
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-node` — declared in the registry; **repository pending publication**
 
 ## API surface
 

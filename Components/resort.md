@@ -6,7 +6,7 @@
 
 Resort component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-resort
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-resort` — declared in the registry; **repository pending publication**
 
 ## API surface
 

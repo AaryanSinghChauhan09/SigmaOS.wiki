@@ -6,7 +6,7 @@
 
 Bus component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bus
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bus` — declared in the registry; **repository pending publication**
 
 ## API surface
 

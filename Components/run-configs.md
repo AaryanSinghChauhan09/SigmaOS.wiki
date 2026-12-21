@@ -6,7 +6,7 @@
 
 RUN configs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-run-configs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-run-configs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

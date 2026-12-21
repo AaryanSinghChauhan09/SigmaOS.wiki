@@ -6,7 +6,7 @@
 
 vDSO: kernel-exported userspace fast-path pages
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vdso
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vdso` — declared in the registry; **repository pending publication**
 
 ## API surface
 

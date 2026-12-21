@@ -6,7 +6,7 @@
 
 Boot service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-boot-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

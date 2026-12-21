@@ -6,7 +6,7 @@
 
 Library headers component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-library-headers
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-library-headers` — declared in the registry; **repository pending publication**
 
 ## API surface
 

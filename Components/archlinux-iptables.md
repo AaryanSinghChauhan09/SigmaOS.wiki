@@ -6,7 +6,7 @@
 
  archlinux iptables component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Linux Aurora component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aurora
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aurora` — declared in the registry; **repository pending publication**
 
 ## API surface
 

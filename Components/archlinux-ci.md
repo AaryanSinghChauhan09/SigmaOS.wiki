@@ -6,7 +6,7 @@
 
  archlinux ci component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ci
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ci` — declared in the registry; **repository pending publication**
 
 ## API surface
 

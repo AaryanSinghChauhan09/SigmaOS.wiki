@@ -6,7 +6,7 @@
 
 File decompressor component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-file-decompressor
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-file-decompressor` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 libnss: name service switch database lookup
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libnss
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libnss` — declared in the registry; **repository pending publication**
 
 ## API surface
 

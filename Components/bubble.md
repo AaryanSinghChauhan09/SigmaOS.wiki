@@ -6,7 +6,7 @@
 
 bubble platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bubble
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bubble` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Unix Shell shell compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-unix-shell
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-unix-shell` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Laboratory component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-laboratory
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-laboratory` — declared in the registry; **repository pending publication**
 
 ## API surface
 

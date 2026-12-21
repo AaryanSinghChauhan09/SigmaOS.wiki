@@ -6,7 +6,7 @@
 
 craft animation component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-craft-animation
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-craft-animation` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 continue check
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-continue-check
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-continue-check` — declared in the registry; **repository pending publication**
 
 ## API surface
 

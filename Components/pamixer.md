@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-pamixer component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pamixer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pamixer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

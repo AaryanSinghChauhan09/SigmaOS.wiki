@@ -6,7 +6,7 @@
 
 kernel panic handler component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler` — declared in the registry; **repository pending publication**
 
 ## API surface
 

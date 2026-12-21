@@ -6,7 +6,7 @@
 
 SigmaOS archivetools component (Arch Linux inspired) (upstream: archlinux/archivetools)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

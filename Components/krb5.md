@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-krb5 component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-krb5
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-krb5` — declared in the registry; **repository pending publication**
 
 ## API surface
 

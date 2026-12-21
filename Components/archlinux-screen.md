@@ -6,7 +6,7 @@
 
  archlinux screen component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-screen
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-screen` — declared in the registry; **repository pending publication**
 
 ## API surface
 

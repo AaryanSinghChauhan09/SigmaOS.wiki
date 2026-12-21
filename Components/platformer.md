@@ -6,7 +6,7 @@
 
 Platformer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-platformer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-platformer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

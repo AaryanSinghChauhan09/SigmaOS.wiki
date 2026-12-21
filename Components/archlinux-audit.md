@@ -6,7 +6,7 @@
 
  archlinux audit component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-audit
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-audit` — declared in the registry; **repository pending publication**
 
 ## API surface
 

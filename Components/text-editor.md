@@ -6,7 +6,7 @@
 
 Text editor component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor` — declared in the registry; **repository pending publication**
 
 ## API surface
 

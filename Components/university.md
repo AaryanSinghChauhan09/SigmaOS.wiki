@@ -6,7 +6,7 @@
 
 University component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-university
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-university` — declared in the registry; **repository pending publication**
 
 ## API surface
 

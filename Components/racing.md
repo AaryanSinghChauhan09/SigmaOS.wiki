@@ -6,7 +6,7 @@
 
 Racing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-racing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-racing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

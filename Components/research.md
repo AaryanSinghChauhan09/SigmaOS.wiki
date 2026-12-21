@@ -6,7 +6,7 @@
 
 Research component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-research
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-research` — declared in the registry; **repository pending publication**
 
 ## API surface
 

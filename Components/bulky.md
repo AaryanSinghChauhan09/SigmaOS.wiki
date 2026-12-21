@@ -6,7 +6,7 @@
 
 Bulk renamer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bulky
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bulky` — declared in the registry; **repository pending publication**
 
 ## API surface
 

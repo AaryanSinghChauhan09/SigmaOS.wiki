@@ -6,7 +6,7 @@
 
  archlinux aide component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-aide
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-aide` — declared in the registry; **repository pending publication**
 
 ## API surface
 

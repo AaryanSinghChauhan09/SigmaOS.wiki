@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-bluez-tools component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bluez-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bluez-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

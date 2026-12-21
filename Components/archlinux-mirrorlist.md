@@ -6,5 +6,5 @@
 
  archlinux mirrorlist component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mirrorlist
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mirrorlist` — declared in the registry; **repository pending publication**
 

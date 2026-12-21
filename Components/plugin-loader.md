@@ -6,7 +6,7 @@
 
 Plugin loader component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-loader
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-loader` — declared in the registry; **repository pending publication**
 
 ## API surface
 

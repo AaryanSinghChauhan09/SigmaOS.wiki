@@ -6,7 +6,7 @@
 
 Redirection: stdin/stdout/stderr stream routing
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-redirection
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-redirection` — declared in the registry; **repository pending publication**
 
 ## API surface
 

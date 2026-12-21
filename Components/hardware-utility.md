@@ -6,7 +6,7 @@
 
 Hardware utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

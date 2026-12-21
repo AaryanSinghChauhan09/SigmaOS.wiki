@@ -6,7 +6,7 @@
 
 cpu idle component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-idle
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-idle` — declared in the registry; **repository pending publication**
 
 ## API surface
 

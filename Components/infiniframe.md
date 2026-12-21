@@ -6,7 +6,7 @@
 
 infiniframe platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-infiniframe
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-infiniframe` — declared in the registry; **repository pending publication**
 
 ## API surface
 

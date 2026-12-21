@@ -6,7 +6,7 @@
 
 Opera browser compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-opera-browser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-opera-browser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 nimanttweakbar platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimanttweakbar
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nimanttweakbar` — declared in the registry; **repository pending publication**
 
 ## API surface
 

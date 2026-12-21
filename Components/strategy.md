@@ -6,7 +6,7 @@
 
 Strategy component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-strategy
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-strategy` — declared in the registry; **repository pending publication**
 
 ## API surface
 

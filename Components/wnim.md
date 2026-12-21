@@ -6,7 +6,7 @@
 
 wnim platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wnim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wnim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

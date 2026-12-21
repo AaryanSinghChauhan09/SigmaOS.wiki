@@ -6,7 +6,7 @@
 
 spidereye platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-spidereye
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-spidereye` — declared in the registry; **repository pending publication**
 
 ## API surface
 

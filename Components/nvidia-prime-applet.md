@@ -6,7 +6,7 @@
 
 Nvidia prime applet component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-prime-applet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-prime-applet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

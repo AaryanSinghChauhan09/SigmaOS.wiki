@@ -6,7 +6,7 @@
 
 thingy component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-thingy
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-thingy` — declared in the registry; **repository pending publication**
 
 ## API surface
 

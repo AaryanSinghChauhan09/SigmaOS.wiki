@@ -6,7 +6,7 @@
 
 Dock manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dock-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-dock-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

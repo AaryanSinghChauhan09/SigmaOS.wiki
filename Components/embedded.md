@@ -6,7 +6,7 @@
 
 Embedded component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-embedded
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-embedded` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 oom killer component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-oom-killer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-oom-killer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

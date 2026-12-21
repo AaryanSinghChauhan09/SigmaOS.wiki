@@ -6,7 +6,7 @@
 
 KWin: KDE window manager and compositor
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kwin
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kwin` — declared in the registry; **repository pending publication**
 
 ## API surface
 

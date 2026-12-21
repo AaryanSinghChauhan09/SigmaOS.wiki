@@ -6,7 +6,7 @@
 
  archlinux hardware component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardware
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardware` — declared in the registry; **repository pending publication**
 
 ## API surface
 

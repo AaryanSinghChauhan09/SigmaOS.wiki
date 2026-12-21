@@ -6,7 +6,7 @@
 
  archlinux workflows component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-workflows
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-workflows` — declared in the registry; **repository pending publication**
 
 ## API surface
 

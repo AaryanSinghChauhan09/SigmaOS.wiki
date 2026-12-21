@@ -6,7 +6,7 @@
 
 GIO library compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gio
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gio` — declared in the registry; **repository pending publication**
 
 ## API surface
 

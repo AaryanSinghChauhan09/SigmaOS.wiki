@@ -6,7 +6,7 @@
 
 Spaceship component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-spaceship
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-spaceship` — declared in the registry; **repository pending publication**
 
 ## API surface
 

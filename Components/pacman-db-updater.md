@@ -6,7 +6,7 @@
 
 pacman db updater component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Part of SigmaOS architecture: SigmaOS-creative
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-creative
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-creative` — declared in the registry; **repository pending publication**
 
 ## API surface
 

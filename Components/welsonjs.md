@@ -6,7 +6,7 @@
 
 welsonjs platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-welsonjs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-welsonjs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

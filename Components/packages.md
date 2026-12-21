@@ -6,7 +6,7 @@
 
 packages component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-packages
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-packages` — declared in the registry; **repository pending publication**
 
 ## API surface
 

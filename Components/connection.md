@@ -6,7 +6,7 @@
 
 Connection component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-connection
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-connection` — declared in the registry; **repository pending publication**
 
 ## API surface
 

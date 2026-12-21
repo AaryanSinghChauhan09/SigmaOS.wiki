@@ -6,7 +6,7 @@
 
 modern-hta platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-modern-hta
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-modern-hta` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 cpu affinity component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-affinity
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-affinity` — declared in the registry; **repository pending publication**
 
 ## API surface
 

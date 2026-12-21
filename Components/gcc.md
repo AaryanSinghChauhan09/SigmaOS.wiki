@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-gcc
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gcc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gcc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

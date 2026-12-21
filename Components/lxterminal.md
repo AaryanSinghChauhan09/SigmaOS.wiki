@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-lxterminal
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-lxterminal` — declared in the registry; **repository pending publication**
 
 ## API surface
 

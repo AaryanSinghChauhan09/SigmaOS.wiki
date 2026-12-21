@@ -6,7 +6,7 @@
 
 umask: file mode creation mask policy
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-umask
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-umask` — declared in the registry; **repository pending publication**
 
 ## API surface
 

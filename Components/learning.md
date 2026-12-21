@@ -6,7 +6,7 @@
 
 Learning component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-learning
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-learning` — declared in the registry; **repository pending publication**
 
 ## API surface
 

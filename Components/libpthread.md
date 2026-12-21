@@ -6,7 +6,7 @@
 
 libpthread: POSIX thread API compatibility
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libpthread
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libpthread` — declared in the registry; **repository pending publication**
 
 ## API surface
 

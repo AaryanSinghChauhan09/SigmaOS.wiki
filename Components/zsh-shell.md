@@ -6,7 +6,7 @@
 
 Zsh Shell shell compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-zsh-shell
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-zsh-shell` — declared in the registry; **repository pending publication**
 
 ## API surface
 

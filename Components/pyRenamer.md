@@ -6,7 +6,7 @@
 
 PyRenamer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

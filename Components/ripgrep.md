@@ -6,7 +6,7 @@
 
 Ripgrep component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ripgrep
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ripgrep` — declared in the registry; **repository pending publication**
 
 ## API surface
 

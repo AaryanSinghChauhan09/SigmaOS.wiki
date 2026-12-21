@@ -6,7 +6,7 @@
 
 Netfilter: packet filtering hook framework
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-netfilter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-netfilter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

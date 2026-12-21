@@ -6,7 +6,7 @@
 
 Framework call component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-framework-call
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-framework-call` — declared in the registry; **repository pending publication**
 
 ## API surface
 

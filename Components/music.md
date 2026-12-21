@@ -6,7 +6,7 @@
 
 Music component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-music
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-music` — declared in the registry; **repository pending publication**
 
 ## API surface
 

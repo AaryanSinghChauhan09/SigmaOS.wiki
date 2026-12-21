@@ -6,7 +6,7 @@
 
  archlinux evince component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evince
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evince` — declared in the registry; **repository pending publication**
 
 ## API surface
 

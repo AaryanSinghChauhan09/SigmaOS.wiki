@@ -6,7 +6,7 @@
 
 Screenshot tool component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot-tool
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot-tool` — declared in the registry; **repository pending publication**
 
 ## API surface
 

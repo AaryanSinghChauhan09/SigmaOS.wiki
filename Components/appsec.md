@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-appsec
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-appsec` — declared in the registry; **repository pending publication**
 
 ## API surface
 

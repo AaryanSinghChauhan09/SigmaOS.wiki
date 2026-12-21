@@ -6,7 +6,7 @@
 
 LibertyBSD distribution compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libertybsd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libertybsd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

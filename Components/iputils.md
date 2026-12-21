@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-iputils component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iputils
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-iputils` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Network tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

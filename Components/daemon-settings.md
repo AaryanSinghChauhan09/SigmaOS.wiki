@@ -6,7 +6,7 @@
 
 Settings daemon (fonts, theme, hotkeys)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-settings
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-settings` — declared in the registry; **repository pending publication**
 
 ## API surface
 

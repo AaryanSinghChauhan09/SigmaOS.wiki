@@ -6,7 +6,7 @@
 
  archlinux circleci component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-circleci
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-circleci` — declared in the registry; **repository pending publication**
 
 ## API surface
 

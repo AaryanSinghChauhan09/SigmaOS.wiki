@@ -6,7 +6,7 @@
 
  archlinux denyhosts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-denyhosts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-denyhosts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS location services and geolocation support
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-location
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-location` — declared in the registry; **repository pending publication**
 
 ## API surface
 

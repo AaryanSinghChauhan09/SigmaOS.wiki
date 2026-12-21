@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-fakeroot component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot` — declared in the registry; **repository pending publication**
 
 ## API surface
 

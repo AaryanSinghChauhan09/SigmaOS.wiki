@@ -6,7 +6,7 @@
 
  archlinux github actions component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github-actions
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github-actions` — declared in the registry; **repository pending publication**
 
 ## API surface
 

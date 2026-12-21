@@ -6,7 +6,7 @@
 
 Bike component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bike
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bike` — declared in the registry; **repository pending publication**
 
 ## API surface
 

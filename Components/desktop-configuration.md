@@ -6,7 +6,7 @@
 
 desktop configuration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

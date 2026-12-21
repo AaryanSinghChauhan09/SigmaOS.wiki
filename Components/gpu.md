@@ -6,7 +6,7 @@
 
 GPU component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gpu
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gpu` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Repolib component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repolib
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-repolib` — declared in the registry; **repository pending publication**
 
 ## API surface
 

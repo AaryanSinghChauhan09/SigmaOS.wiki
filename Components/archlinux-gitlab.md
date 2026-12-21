@@ -6,7 +6,7 @@
 
  archlinux gitlab component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab` — declared in the registry; **repository pending publication**
 
 ## API surface
 

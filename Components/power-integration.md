@@ -6,7 +6,7 @@
 
 Power integration component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-power-integration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-power-integration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

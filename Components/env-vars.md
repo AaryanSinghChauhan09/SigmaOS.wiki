@@ -6,7 +6,7 @@
 
 Environment variables: shell variable store
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-env-vars
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-env-vars` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Notification daemon (d-Bus org.freedesktop.Notifications)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-notification
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-notification` — declared in the registry; **repository pending publication**
 
 ## API surface
 

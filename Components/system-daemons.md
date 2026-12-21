@@ -6,7 +6,7 @@
 
 System daemons component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-daemons
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-daemons` — declared in the registry; **repository pending publication**
 
 ## API surface
 

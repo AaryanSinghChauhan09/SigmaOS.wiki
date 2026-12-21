@@ -6,7 +6,7 @@
 
 VAR configs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-var-configs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-var-configs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

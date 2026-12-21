@@ -6,7 +6,7 @@
 
 System V init model
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sysvinit
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sysvinit` — declared in the registry; **repository pending publication**
 
 ## API surface
 

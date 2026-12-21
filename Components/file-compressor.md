@@ -6,7 +6,7 @@
 
 File compressor component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-file-compressor
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-file-compressor` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 kernel security hooks component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks` — declared in the registry; **repository pending publication**
 
 ## API surface
 

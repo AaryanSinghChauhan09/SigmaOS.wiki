@@ -6,7 +6,7 @@
 
 Kernel workqueues: deferred work scheduling
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-workqueues
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-workqueues` — declared in the registry; **repository pending publication**
 
 ## API surface
 

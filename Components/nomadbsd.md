@@ -6,7 +6,7 @@
 
 NomadBSD distribution compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nomadbsd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nomadbsd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

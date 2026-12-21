@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-jq component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jq
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jq` — declared in the registry; **repository pending publication**
 
 ## API surface
 

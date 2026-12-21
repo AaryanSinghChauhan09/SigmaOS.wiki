@@ -6,7 +6,7 @@
 
 react-native-desktop platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-react-native-desktop
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-react-native-desktop` — declared in the registry; **repository pending publication**
 
 ## API surface
 

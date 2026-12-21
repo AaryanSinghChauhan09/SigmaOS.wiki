@@ -6,7 +6,7 @@
 
 foton platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-foton
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-foton` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 cpu frequency component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-frequency
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cpu-frequency` — declared in the registry; **repository pending publication**
 
 ## API surface
 

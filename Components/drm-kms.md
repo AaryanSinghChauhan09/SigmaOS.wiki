@@ -6,7 +6,7 @@
 
 DRM/KMS: kernel mode setting and atomic commits
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drm-kms
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-drm-kms` — declared in the registry; **repository pending publication**
 
 ## API surface
 

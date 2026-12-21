@@ -6,7 +6,7 @@
 
 Interface traffic counters and rate derivation for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-traffic
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-traffic` — declared in the registry; **repository pending publication**
 
 ## API surface
 

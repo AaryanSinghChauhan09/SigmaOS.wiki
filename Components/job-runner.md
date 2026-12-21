@@ -6,7 +6,7 @@
 
 Job runner component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-job-runner
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-job-runner` — declared in the registry; **repository pending publication**
 
 ## API surface
 

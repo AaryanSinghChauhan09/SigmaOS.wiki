@@ -6,7 +6,7 @@
 
 nimx platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimx
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nimx` — declared in the registry; **repository pending publication**
 
 ## API surface
 

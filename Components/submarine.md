@@ -6,7 +6,7 @@
 
 Submarine component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-submarine
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-submarine` — declared in the registry; **repository pending publication**
 
 ## API surface
 

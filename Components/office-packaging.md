@@ -6,7 +6,7 @@
 
 office packaging component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging` — declared in the registry; **repository pending publication**
 
 ## API surface
 

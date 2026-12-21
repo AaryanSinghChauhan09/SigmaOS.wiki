@@ -6,7 +6,7 @@
 
 Festival component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-festival
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-festival` — declared in the registry; **repository pending publication**
 
 ## API surface
 

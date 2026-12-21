@@ -6,7 +6,7 @@
 
  archlinux vlc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vlc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vlc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

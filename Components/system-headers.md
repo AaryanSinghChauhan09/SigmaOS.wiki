@@ -6,7 +6,7 @@
 
 System headers component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-headers
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-headers` — declared in the registry; **repository pending publication**
 
 ## API surface
 

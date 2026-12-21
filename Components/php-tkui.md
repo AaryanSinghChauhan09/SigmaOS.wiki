@@ -6,7 +6,7 @@
 
 php-tkui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-php-tkui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-php-tkui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

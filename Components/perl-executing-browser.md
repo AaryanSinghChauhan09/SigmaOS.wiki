@@ -6,7 +6,7 @@
 
 perl-executing-browser platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-perl-executing-browser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-perl-executing-browser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

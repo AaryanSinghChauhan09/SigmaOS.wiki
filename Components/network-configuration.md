@@ -6,7 +6,7 @@
 
 Interface IP config model: CIDR, gateways, render/parse for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-configuration
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-configuration` — declared in the registry; **repository pending publication**
 
 ## API surface
 

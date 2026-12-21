@@ -6,7 +6,7 @@
 
 libcrypt: password hashing and encryption
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libcrypt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libcrypt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

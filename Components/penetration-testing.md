@@ -6,7 +6,7 @@
 
 Penetration testing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-penetration-testing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-penetration-testing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

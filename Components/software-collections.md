@@ -6,7 +6,7 @@
 
 Software collections component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-software-collections
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-software-collections` — declared in the registry; **repository pending publication**
 
 ## API surface
 

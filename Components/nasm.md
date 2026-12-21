@@ -6,7 +6,7 @@
 
 NASM: Netwide assembler for x86
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nasm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nasm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

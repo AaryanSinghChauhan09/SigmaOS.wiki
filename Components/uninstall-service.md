@@ -6,7 +6,7 @@
 
 Uninstall service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-uninstall-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-uninstall-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

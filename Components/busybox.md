@@ -6,7 +6,7 @@
 
 BusyBox shell compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-busybox
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-busybox` — declared in the registry; **repository pending publication**
 
 ## API surface
 

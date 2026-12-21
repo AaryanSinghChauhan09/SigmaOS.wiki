@@ -6,7 +6,7 @@
 
 Profiling tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-profiling-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-profiling-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

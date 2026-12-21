@@ -6,7 +6,7 @@
 
 pacman color component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color` — declared in the registry; **repository pending publication**
 
 ## API surface
 

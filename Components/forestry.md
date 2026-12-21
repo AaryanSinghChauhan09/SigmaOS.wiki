@@ -6,7 +6,7 @@
 
 Forestry component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-forestry
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-forestry` — declared in the registry; **repository pending publication**
 
 ## API surface
 

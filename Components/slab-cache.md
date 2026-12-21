@@ -6,7 +6,7 @@
 
 slab cache component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-slab-cache
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-slab-cache` — declared in the registry; **repository pending publication**
 
 ## API surface
 

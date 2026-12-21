@@ -6,7 +6,7 @@
 
 librt: POSIX realtime extensions
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-librt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-librt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

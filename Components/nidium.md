@@ -6,7 +6,7 @@
 
 nidium platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nidium
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nidium` — declared in the registry; **repository pending publication**
 
 ## API surface
 

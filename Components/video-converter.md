@@ -6,7 +6,7 @@
 
 Video converter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-video-converter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-video-converter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

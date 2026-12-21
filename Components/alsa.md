@@ -6,7 +6,7 @@
 
 GitHub description is a placeholder; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-alsa
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-alsa` — declared in the registry; **repository pending publication**
 
 ## API surface
 

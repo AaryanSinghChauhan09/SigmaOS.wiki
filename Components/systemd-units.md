@@ -6,7 +6,7 @@
 
 systemd units component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units` — declared in the registry; **repository pending publication**
 
 ## API surface
 

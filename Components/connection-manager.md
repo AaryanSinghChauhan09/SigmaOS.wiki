@@ -6,7 +6,7 @@
 
 Connection manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-connection-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-connection-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

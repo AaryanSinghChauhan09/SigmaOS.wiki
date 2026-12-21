@@ -6,7 +6,7 @@
 
 ruby-gnome platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ruby-gnome
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ruby-gnome` — declared in the registry; **repository pending publication**
 
 ## API surface
 

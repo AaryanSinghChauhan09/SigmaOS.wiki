@@ -6,7 +6,7 @@
 
 Enchanting component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-enchanting
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-enchanting` — declared in the registry; **repository pending publication**
 
 ## API surface
 

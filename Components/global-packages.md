@@ -6,7 +6,7 @@
 
 Global packages component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-global-packages
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-global-packages` — declared in the registry; **repository pending publication**
 
 ## API surface
 

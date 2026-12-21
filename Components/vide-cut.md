@@ -6,7 +6,7 @@
 
 Video cut component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vide-cut
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vide-cut` — declared in the registry; **repository pending publication**
 
 ## API surface
 

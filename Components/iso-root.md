@@ -6,7 +6,7 @@
 
 SigmaOS ISO root filesystem structure and livecd builder
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-iso-root
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-iso-root` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 System updater for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-system-updater
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-system-updater` — declared in the registry; **repository pending publication**
 
 ## API surface
 

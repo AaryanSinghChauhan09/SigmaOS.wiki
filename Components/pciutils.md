@@ -6,7 +6,7 @@
 
  pciutils component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils` — declared in the registry; **repository pending publication**
 
 ## API surface
 

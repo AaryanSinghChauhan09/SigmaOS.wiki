@@ -6,7 +6,7 @@
 
 tick management component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tick-management
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-tick-management` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 butter platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-butter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-butter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

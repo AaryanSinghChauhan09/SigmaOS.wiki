@@ -6,7 +6,7 @@
 
 jrubyfx platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jrubyfx
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jrubyfx` — declared in the registry; **repository pending publication**
 
 ## API surface
 

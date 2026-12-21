@@ -6,7 +6,7 @@
 
 Power utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-power-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-power-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

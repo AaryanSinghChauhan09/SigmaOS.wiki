@@ -6,7 +6,7 @@
 
 softirq component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-softirq
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-softirq` — declared in the registry; **repository pending publication**
 
 ## API surface
 

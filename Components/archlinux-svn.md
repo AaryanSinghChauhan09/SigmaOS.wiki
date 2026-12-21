@@ -6,7 +6,7 @@
 
  archlinux svn component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-svn
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-svn` — declared in the registry; **repository pending publication**
 
 ## API surface
 

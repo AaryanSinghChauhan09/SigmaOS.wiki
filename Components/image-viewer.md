@@ -6,7 +6,7 @@
 
 Image viewer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

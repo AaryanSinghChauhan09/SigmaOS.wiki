@@ -6,7 +6,7 @@
 
 Cinnamon spices desklets component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-desklets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-desklets` — declared in the registry; **repository pending publication**
 
 ## API surface
 

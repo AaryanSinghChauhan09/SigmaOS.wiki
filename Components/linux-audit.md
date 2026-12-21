@@ -6,7 +6,7 @@
 
 Linux audit: syscall and event audit records
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linux-audit
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-linux-audit` — declared in the registry; **repository pending publication**
 
 ## API surface
 

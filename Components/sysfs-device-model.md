@@ -6,7 +6,7 @@
 
 sysfs device model component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sysfs-device-model
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sysfs-device-model` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Data science tools compatibility layer for SigmaOS with data analysis, visualization, and machine learning
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-data-science-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-data-science-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

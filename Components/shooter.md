@@ -6,7 +6,7 @@
 
 Shooter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-shooter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-shooter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-elfutils component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils` — declared in the registry; **repository pending publication**
 
 ## API surface
 

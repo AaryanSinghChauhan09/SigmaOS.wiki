@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-dmi component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dmi
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-dmi` — declared in the registry; **repository pending publication**
 
 ## API surface
 

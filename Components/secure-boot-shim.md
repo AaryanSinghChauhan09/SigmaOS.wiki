@@ -6,7 +6,7 @@
 
 secure boot shim component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-secure-boot-shim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-secure-boot-shim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-nss component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nss
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nss` — declared in the registry; **repository pending publication**
 
 ## API surface
 

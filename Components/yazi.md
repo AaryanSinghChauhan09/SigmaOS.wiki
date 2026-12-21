@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-yazi component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-yazi
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-yazi` — declared in the registry; **repository pending publication**
 
 ## API surface
 

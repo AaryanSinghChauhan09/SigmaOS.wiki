@@ -6,7 +6,7 @@
 
  archlinux artwork component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-artwork
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-artwork` — declared in the registry; **repository pending publication**
 
 ## API surface
 

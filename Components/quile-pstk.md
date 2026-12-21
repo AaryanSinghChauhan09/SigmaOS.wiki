@@ -6,7 +6,7 @@
 
 quile-pstk platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-quile-pstk
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-quile-pstk` — declared in the registry; **repository pending publication**
 
 ## API surface
 

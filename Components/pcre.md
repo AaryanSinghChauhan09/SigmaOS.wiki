@@ -6,7 +6,7 @@
 
 PCRE regex library compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pcre
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pcre` — declared in the registry; **repository pending publication**
 
 ## API surface
 

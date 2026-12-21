@@ -6,7 +6,7 @@
 
  archlinux landlock component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-landlock
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-landlock` — declared in the registry; **repository pending publication**
 
 ## API surface
 

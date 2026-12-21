@@ -6,7 +6,7 @@
 
  archlinux hsm keyring component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hsm-keyring
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hsm-keyring` — declared in the registry; **repository pending publication**
 
 ## API surface
 

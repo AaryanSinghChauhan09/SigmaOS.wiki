@@ -6,7 +6,7 @@
 
 Consolidated into SigmaOS-install (real installer implementation; stub removal pending).
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-installer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-installer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

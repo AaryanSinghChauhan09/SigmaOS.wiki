@@ -6,7 +6,7 @@
 
 SigmaOS svntogit-community component (Arch Linux inspired) (upstream: archlinux/svntogit-community)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community` — declared in the registry; **repository pending publication**
 
 ## API surface
 

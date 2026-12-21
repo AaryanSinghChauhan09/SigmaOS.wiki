@@ -6,7 +6,7 @@
 
  archlinux nvimrc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nvimrc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nvimrc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

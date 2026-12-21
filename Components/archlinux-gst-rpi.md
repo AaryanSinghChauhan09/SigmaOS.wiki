@@ -6,7 +6,7 @@
 
  archlinux gst rpi component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-rpi
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-rpi` — declared in the registry; **repository pending publication**
 
 ## API surface
 

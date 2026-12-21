@@ -6,7 +6,7 @@
 
  archlinux llvm component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-llvm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-llvm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

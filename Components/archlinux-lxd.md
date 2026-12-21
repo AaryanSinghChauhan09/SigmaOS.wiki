@@ -6,7 +6,7 @@
 
  archlinux lxd component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

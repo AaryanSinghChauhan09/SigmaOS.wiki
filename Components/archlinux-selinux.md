@@ -6,7 +6,7 @@
 
  archlinux selinux component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-selinux
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-selinux` — declared in the registry; **repository pending publication**
 
 ## API surface
 

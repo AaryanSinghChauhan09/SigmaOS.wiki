@@ -6,7 +6,7 @@
 
 Slackware distribution compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-slackware
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-slackware` — declared in the registry; **repository pending publication**
 
 ## API surface
 

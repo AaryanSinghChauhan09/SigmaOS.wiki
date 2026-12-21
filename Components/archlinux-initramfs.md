@@ -6,5 +6,5 @@
 
  archlinux initramfs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initramfs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initramfs` — declared in the registry; **repository pending publication**
 

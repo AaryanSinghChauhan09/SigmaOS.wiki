@@ -6,7 +6,7 @@
 
 Bluetooth pairing CLI/GUI (blueberry/blueferry)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-tool
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-tool` — declared in the registry; **repository pending publication**
 
 ## API surface
 

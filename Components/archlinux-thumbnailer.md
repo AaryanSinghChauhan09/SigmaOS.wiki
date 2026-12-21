@@ -6,7 +6,7 @@
 
  archlinux thumbnailer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-thumbnailer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-thumbnailer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

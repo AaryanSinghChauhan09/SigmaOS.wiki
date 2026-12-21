@@ -6,7 +6,7 @@
 
 libm: mathematical functions library
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 XDP: eXpress Data Path packet processing
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xdp
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-xdp` — declared in the registry; **repository pending publication**
 
 ## API surface
 

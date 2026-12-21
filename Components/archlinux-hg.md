@@ -6,7 +6,7 @@
 
  archlinux hg component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hg
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hg` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Workstation component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-workstation
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-workstation` — declared in the registry; **repository pending publication**
 
 ## API surface
 

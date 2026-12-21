@@ -6,7 +6,7 @@
 
 Monitoring tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

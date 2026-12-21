@@ -6,7 +6,7 @@
 
 Video editing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-video-editing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-video-editing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

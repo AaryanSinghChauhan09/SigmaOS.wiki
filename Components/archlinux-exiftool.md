@@ -6,7 +6,7 @@
 
  archlinux exiftool component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-exiftool
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-exiftool` — declared in the registry; **repository pending publication**
 
 ## API surface
 

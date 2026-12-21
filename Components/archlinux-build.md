@@ -6,7 +6,7 @@
 
  archlinux build component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build` — declared in the registry; **repository pending publication**
 
 ## API surface
 

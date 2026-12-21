@@ -6,7 +6,7 @@
 
 Image resizer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-image-resizer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-image-resizer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

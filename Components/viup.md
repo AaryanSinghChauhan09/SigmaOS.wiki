@@ -6,7 +6,7 @@
 
 viup platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-viup
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-viup` — declared in the registry; **repository pending publication**
 
 ## API surface
 

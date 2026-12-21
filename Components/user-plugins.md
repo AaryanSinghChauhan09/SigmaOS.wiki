@@ -6,7 +6,7 @@
 
 User plugins component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-user-plugins
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-user-plugins` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Shell scripts: script definition and execution
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-shell-script
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-shell-script` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Vivaldi browser compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vivaldi-browser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vivaldi-browser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux clang component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clang
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clang` — declared in the registry; **repository pending publication**
 
 ## API surface
 

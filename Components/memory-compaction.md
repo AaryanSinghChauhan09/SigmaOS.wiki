@@ -6,7 +6,7 @@
 
 memory compaction component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-memory-compaction
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-memory-compaction` — declared in the registry; **repository pending publication**
 
 ## API surface
 

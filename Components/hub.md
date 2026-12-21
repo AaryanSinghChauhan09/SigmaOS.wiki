@@ -6,7 +6,7 @@
 
 Consolidated into SigmaOS-meta (connector provides the fleet hub; stub removal pending).
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hub
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-hub` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 spinlocks component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-spinlocks
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-spinlocks` — declared in the registry; **repository pending publication**
 
 ## API surface
 

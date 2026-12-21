@@ -6,7 +6,7 @@
 
 SysV inittab parser and runlevel action dispatcher for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-inittab
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-inittab` — declared in the registry; **repository pending publication**
 
 ## API surface
 

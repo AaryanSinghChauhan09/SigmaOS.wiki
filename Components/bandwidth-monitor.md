@@ -6,7 +6,7 @@
 
 Bandwidth monitor component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bandwidth-monitor
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bandwidth-monitor` — declared in the registry; **repository pending publication**
 
 ## API surface
 

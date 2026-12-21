@@ -6,7 +6,7 @@
 
  archlinux truecrypt component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-truecrypt
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-truecrypt` — declared in the registry; **repository pending publication**
 
 ## API surface
 

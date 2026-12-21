@@ -6,7 +6,7 @@
 
 Window minimizer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-minimizer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 neel platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-neel
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-neel` — declared in the registry; **repository pending publication**
 
 ## API surface
 

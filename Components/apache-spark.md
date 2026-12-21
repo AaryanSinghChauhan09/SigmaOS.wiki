@@ -6,7 +6,7 @@
 
 Apache Spark big data processing compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-apache-spark
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-apache-spark` — declared in the registry; **repository pending publication**
 
 ## API surface
 

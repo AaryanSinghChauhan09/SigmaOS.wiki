@@ -6,7 +6,7 @@
 
 Daemon files component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-files
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-files` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Update service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-update-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-update-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

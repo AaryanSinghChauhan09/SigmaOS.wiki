@@ -6,7 +6,7 @@
 
 SpiderMonkey (mozjs) build wrapper
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mozjs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mozjs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-gpm component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gpm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gpm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux themes mate component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-mate
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-mate` — declared in the registry; **repository pending publication**
 
 ## API surface
 

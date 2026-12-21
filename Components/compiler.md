@@ -6,7 +6,7 @@
 
 SigmaOS Compiler Toolchain
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-compiler
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-compiler` — declared in the registry; **repository pending publication**
 
 ## API surface
 

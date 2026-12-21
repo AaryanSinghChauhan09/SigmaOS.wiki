@@ -6,7 +6,7 @@
 
 Output scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-output-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-output-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

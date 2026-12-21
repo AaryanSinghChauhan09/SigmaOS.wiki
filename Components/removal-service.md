@@ -6,7 +6,7 @@
 
 Removal service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-removal-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-removal-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Etcher component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-etcher
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-etcher` — declared in the registry; **repository pending publication**
 
 ## API surface
 

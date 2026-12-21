@@ -6,7 +6,7 @@
 
 kernel timer component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer` — declared in the registry; **repository pending publication**
 
 ## API surface
 

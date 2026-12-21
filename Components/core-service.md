@@ -6,7 +6,7 @@
 
 Core service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-core-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-core-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

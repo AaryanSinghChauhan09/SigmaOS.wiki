@@ -6,7 +6,7 @@
 
 kernel signals component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals` — declared in the registry; **repository pending publication**
 
 ## API surface
 

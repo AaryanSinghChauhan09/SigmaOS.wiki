@@ -6,7 +6,7 @@
 
  archlinux freetype component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freetype
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freetype` — declared in the registry; **repository pending publication**
 
 ## API surface
 

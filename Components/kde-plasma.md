@@ -6,7 +6,7 @@
 
 KDE Plasma component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma` — declared in the registry; **repository pending publication**
 
 ## API surface
 

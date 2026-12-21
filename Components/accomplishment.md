@@ -6,7 +6,7 @@
 
 This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-accomplishment.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-accomplishment
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-accomplishment` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Drawing component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drawing
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-drawing` — declared in the registry; **repository pending publication**
 
 ## API surface
 

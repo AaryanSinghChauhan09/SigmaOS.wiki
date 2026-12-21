@@ -6,7 +6,7 @@
 
 OpenRC init system compatibility layer with service management, runlevels, dependency resolution, and service scripts
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-openrc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-openrc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

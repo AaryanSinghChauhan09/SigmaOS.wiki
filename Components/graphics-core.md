@@ -6,7 +6,7 @@
 
 Graphics core component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-graphics-core
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-graphics-core` — declared in the registry; **repository pending publication**
 
 ## API surface
 

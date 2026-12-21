@@ -6,7 +6,7 @@
 
 SigmaOS Kernel Library and Core Utilities
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-klib
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-klib` — declared in the registry; **repository pending publication**
 
 ## API surface
 

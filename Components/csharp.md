@@ -6,7 +6,7 @@
 
 C# runtime compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-csharp
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-csharp` — declared in the registry; **repository pending publication**
 
 ## API surface
 

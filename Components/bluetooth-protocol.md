@@ -6,7 +6,7 @@
 
 Bluetooth protocol stack: L2CAP channels
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-protocol
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-protocol` — declared in the registry; **repository pending publication**
 
 ## API surface
 

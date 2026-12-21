@@ -6,7 +6,7 @@
 
 unityhub platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-unityhub
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-unityhub` — declared in the registry; **repository pending publication**
 
 ## API surface
 

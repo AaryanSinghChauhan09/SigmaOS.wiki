@@ -6,7 +6,7 @@
 
 Kernel module loader: load/unload/loadable modules
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-module-loader
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-module-loader` — declared in the registry; **repository pending publication**
 
 ## API surface
 

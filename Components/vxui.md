@@ -6,7 +6,7 @@
 
 vxui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vxui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vxui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

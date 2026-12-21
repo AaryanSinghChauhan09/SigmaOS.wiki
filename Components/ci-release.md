@@ -6,7 +6,7 @@
 
 CI/CD release pipeline: reproducible builds, artifact publishing, mirror sync
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ci-release
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ci-release` — declared in the registry; **repository pending publication**
 
 ## API surface
 

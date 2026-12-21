@@ -6,5 +6,5 @@
 
 boot_config component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config` — declared in the registry; **repository pending publication**
 

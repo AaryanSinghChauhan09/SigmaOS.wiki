@@ -6,7 +6,7 @@
 
 nimview platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimview
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nimview` — declared in the registry; **repository pending publication**
 
 ## API surface
 

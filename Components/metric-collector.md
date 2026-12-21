@@ -6,7 +6,7 @@
 
 Metric collector component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-metric-collector
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-metric-collector` — declared in the registry; **repository pending publication**
 
 ## API surface
 

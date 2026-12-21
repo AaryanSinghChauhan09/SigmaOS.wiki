@@ -6,7 +6,7 @@
 
  archlinux patch component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-patch
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-patch` — declared in the registry; **repository pending publication**
 
 ## API surface
 

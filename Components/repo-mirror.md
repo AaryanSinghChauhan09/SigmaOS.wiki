@@ -6,7 +6,7 @@
 
 Repository mirror component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror` — declared in the registry; **repository pending publication**
 
 ## API surface
 

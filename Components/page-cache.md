@@ -6,7 +6,7 @@
 
 page cache component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-page-cache
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-page-cache` — declared in the registry; **repository pending publication**
 
 ## API surface
 

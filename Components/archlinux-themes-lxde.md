@@ -6,7 +6,7 @@
 
  archlinux themes lxde component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxde
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxde` — declared in the registry; **repository pending publication**
 
 ## API surface
 

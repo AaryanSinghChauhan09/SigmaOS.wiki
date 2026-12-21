@@ -6,7 +6,7 @@
 
 SigmaOS system monitoring metrics and telemetry
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring` — declared in the registry; **repository pending publication**
 
 ## API surface
 

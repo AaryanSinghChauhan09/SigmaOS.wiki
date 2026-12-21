@@ -6,7 +6,7 @@
 
  archlinux php component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-php
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-php` — declared in the registry; **repository pending publication**
 
 ## API surface
 

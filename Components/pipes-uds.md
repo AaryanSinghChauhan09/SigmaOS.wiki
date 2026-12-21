@@ -6,7 +6,7 @@
 
 pipes uds component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pipes-uds
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pipes-uds` — declared in the registry; **repository pending publication**
 
 ## API surface
 

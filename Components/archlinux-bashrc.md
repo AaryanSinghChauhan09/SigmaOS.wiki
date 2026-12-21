@@ -6,7 +6,7 @@
 
  archlinux bashrc component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bashrc
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bashrc` — declared in the registry; **repository pending publication**
 
 ## API surface
 

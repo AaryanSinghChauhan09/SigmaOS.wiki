@@ -6,7 +6,7 @@
 
 Mint install component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 kernel call component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call` — declared in the registry; **repository pending publication**
 
 ## API surface
 

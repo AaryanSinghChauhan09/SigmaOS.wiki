@@ -6,7 +6,7 @@
 
 Bevy game engine runtime compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bevy
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bevy` — declared in the registry; **repository pending publication**
 
 ## API surface
 

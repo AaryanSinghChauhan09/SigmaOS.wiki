@@ -6,7 +6,7 @@
 
 GitHub description is a placeholder; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-amber
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-amber` — declared in the registry; **repository pending publication**
 
 ## API surface
 

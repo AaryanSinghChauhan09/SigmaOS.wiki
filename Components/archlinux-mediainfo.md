@@ -6,7 +6,7 @@
 
  archlinux mediainfo component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mediainfo
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mediainfo` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Upgrade service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

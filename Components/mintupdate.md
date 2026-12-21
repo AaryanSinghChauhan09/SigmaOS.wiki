@@ -6,7 +6,7 @@
 
 mintupdate component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate` — declared in the registry; **repository pending publication**
 
 ## API surface
 

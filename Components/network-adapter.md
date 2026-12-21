@@ -6,7 +6,7 @@
 
 Network adapter component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-adapter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-adapter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

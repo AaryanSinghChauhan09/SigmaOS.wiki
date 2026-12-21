@@ -6,7 +6,7 @@
 
  archlinux cairo component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo` — declared in the registry; **repository pending publication**
 
 ## API surface
 

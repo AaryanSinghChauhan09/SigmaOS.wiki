@@ -6,7 +6,7 @@
 
 FreeBSD Capsicum capability-based sandboxing implementation with process isolation and resource restriction
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-capsicum-impl
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-capsicum-impl` — declared in the registry; **repository pending publication**
 
 ## API surface
 

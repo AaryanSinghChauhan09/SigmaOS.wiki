@@ -6,5 +6,5 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-app-menu
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-app-menu` — declared in the registry; **repository pending publication**
 

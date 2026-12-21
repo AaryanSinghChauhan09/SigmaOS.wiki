@@ -6,7 +6,7 @@
 
 Reader component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-reader
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-reader` — declared in the registry; **repository pending publication**
 
 ## API surface
 

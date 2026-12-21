@@ -6,7 +6,7 @@
 
 kernel headers component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers` — declared in the registry; **repository pending publication**
 
 ## API surface
 

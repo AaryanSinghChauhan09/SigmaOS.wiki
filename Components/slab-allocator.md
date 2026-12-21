@@ -6,7 +6,7 @@
 
 Slab allocator: per-cache object allocators
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-slab-allocator
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-slab-allocator` — declared in the registry; **repository pending publication**
 
 ## API surface
 

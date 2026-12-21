@@ -6,7 +6,7 @@
 
 systemd presets component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets` — declared in the registry; **repository pending publication**
 
 ## API surface
 

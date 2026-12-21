@@ -6,7 +6,7 @@
 
 BSPWM window manager for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bspwm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bspwm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

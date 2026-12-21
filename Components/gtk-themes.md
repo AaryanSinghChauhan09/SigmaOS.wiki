@@ -6,7 +6,7 @@
 
 GTK themes component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-themes
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-themes` — declared in the registry; **repository pending publication**
 
 ## API surface
 

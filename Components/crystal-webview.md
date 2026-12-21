@@ -6,7 +6,7 @@
 
 crystal-webview platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-crystal-webview
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-crystal-webview` — declared in the registry; **repository pending publication**
 
 ## API surface
 

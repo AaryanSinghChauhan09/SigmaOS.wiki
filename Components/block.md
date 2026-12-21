@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-block component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-block
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-block` — declared in the registry; **repository pending publication**
 
 ## API surface
 

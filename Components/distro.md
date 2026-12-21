@@ -6,7 +6,7 @@
 
 SigmaOS distribution configuration and identity layer
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-distro
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-distro` — declared in the registry; **repository pending publication**
 
 ## API surface
 

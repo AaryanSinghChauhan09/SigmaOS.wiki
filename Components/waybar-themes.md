@@ -6,7 +6,7 @@
 
 Waybar status bar themes for SigmaOS persona with system monitoring, workspace management, and aesthetic design
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-waybar-themes` — declared in the registry; **repository pending publication**
 
 ## API surface
 

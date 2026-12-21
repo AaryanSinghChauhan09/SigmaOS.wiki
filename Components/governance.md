@@ -6,7 +6,7 @@
 
 SigmaOS project governance, do-ocracy, and community rules
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-governance
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-governance` — declared in the registry; **repository pending publication**
 
 ## API surface
 

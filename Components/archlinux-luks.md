@@ -6,7 +6,7 @@
 
  archlinux luks component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-luks
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-luks` — declared in the registry; **repository pending publication**
 
 ## API surface
 

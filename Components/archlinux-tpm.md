@@ -6,7 +6,7 @@
 
  archlinux tpm component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm` — declared in the registry; **repository pending publication**
 
 ## API surface
 

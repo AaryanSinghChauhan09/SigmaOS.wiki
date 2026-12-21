@@ -6,7 +6,7 @@
 
 Gaming component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gaming
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gaming` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-libxkbcommon component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon` — declared in the registry; **repository pending publication**
 
 ## API surface
 

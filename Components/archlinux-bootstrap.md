@@ -6,7 +6,7 @@
 
  archlinux bootstrap component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bootstrap
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bootstrap` — declared in the registry; **repository pending publication**
 
 ## API surface
 

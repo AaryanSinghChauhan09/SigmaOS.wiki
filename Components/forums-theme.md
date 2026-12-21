@@ -6,7 +6,7 @@
 
 Forums theme component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-forums-theme
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-forums-theme` — declared in the registry; **repository pending publication**
 
 ## API surface
 

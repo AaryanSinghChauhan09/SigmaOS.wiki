@@ -6,7 +6,7 @@
 
 Editor config (xed + lazyvim)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-vim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-vim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

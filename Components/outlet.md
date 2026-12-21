@@ -6,7 +6,7 @@
 
 Outlet component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-outlet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-outlet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

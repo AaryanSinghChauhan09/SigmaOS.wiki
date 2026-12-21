@@ -6,7 +6,7 @@
 
 Framework bridge component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-framework-bridge
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-framework-bridge` — declared in the registry; **repository pending publication**
 
 ## API surface
 

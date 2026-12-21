@@ -6,7 +6,7 @@
 
 Bluetooth component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-bluez
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-bluez` — declared in the registry; **repository pending publication**
 
 ## API surface
 

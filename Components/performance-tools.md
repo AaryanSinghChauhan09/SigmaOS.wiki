@@ -6,7 +6,7 @@
 
 Performance tools component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-performance-tools
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-performance-tools` — declared in the registry; **repository pending publication**
 
 ## API surface
 

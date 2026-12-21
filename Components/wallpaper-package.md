@@ -6,7 +6,7 @@
 
 Wallpaper package component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-package
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-package` — declared in the registry; **repository pending publication**
 
 ## API surface
 

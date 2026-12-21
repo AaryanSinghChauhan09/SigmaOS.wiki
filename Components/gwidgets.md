@@ -6,7 +6,7 @@
 
 gwidgets platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gwidgets
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gwidgets` — declared in the registry; **repository pending publication**
 
 ## API surface
 

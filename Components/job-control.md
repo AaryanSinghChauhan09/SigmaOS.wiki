@@ -6,7 +6,7 @@
 
 POSIX job-control table: fg/bg/stopped jobs and signals for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-job-control
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-job-control` — declared in the registry; **repository pending publication**
 
 ## API surface
 

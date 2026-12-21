@@ -6,7 +6,7 @@
 
 genoffice tests component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-tests
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-tests` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 eBPF subsystem: verified program loading, maps, and attachment points
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ebpf
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ebpf` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Display utility component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-display-utility
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-display-utility` — declared in the registry; **repository pending publication**
 
 ## API surface
 

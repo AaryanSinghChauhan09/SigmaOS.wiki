@@ -6,7 +6,7 @@
 
 SigmaOS component repository
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call` — declared in the registry; **repository pending publication**
 
 ## API surface
 

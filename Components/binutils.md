@@ -6,7 +6,7 @@
 
 SigmaOS binutils: ar archives, ELF inspection
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-binutils
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-binutils` — declared in the registry; **repository pending publication**
 
 ## API surface
 

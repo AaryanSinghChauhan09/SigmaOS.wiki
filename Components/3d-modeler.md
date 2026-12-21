@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler` — declared in the registry; **repository pending publication**
 
 ## API surface
 

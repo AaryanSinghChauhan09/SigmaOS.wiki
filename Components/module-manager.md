@@ -6,7 +6,7 @@
 
 Module manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-module-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-module-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

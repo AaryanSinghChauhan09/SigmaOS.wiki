@@ -6,7 +6,7 @@
 
 SigmaOS archmanweb component (Arch Linux inspired) (upstream: archlinux/archmanweb)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb` — declared in the registry; **repository pending publication**
 
 ## API surface
 

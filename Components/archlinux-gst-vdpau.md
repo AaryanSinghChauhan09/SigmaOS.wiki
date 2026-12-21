@@ -6,7 +6,7 @@
 
  archlinux gst vdpau component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vdpau
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vdpau` — declared in the registry; **repository pending publication**
 
 ## API surface
 

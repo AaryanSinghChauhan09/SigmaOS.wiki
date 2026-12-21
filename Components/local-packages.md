@@ -6,7 +6,7 @@
 
 Local packages component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-local-packages
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-local-packages` — declared in the registry; **repository pending publication**
 
 ## API surface
 

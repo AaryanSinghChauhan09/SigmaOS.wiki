@@ -6,7 +6,7 @@
 
 Jewelry working component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jsework
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jsework` — declared in the registry; **repository pending publication**
 
 ## API surface
 

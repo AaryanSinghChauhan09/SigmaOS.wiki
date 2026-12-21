@@ -6,7 +6,7 @@
 
 Guided fix-it support workflows
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-we-can-fix-everything
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-we-can-fix-everything` — declared in the registry; **repository pending publication**
 
 ## API surface
 

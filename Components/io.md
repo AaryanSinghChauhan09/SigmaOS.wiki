@@ -6,7 +6,7 @@
 
 SigmaOS I/O subsystem, drivers, and device interfaces
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-io
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-io` — declared in the registry; **repository pending publication**
 
 ## API surface
 

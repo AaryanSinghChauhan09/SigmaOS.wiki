@@ -6,7 +6,7 @@
 
 User service component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-user-service
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-user-service` — declared in the registry; **repository pending publication**
 
 ## API surface
 

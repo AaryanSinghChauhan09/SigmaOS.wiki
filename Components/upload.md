@@ -6,7 +6,7 @@
 
 File upload / share service client
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-upload
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-upload` — declared in the registry; **repository pending publication**
 
 ## API surface
 

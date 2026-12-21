@@ -6,7 +6,7 @@
 
 Cinema component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinema
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinema` — declared in the registry; **repository pending publication**
 
 ## API surface
 

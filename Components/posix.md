@@ -6,7 +6,7 @@
 
 GitHub description is a placeholder; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-posix
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-posix` — declared in the registry; **repository pending publication**
 
 ## API surface
 

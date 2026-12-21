@@ -6,7 +6,7 @@
 
  archlinux lockdown component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lockdown
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lockdown` — declared in the registry; **repository pending publication**
 
 ## API surface
 

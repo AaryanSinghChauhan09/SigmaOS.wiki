@@ -6,7 +6,7 @@
 
 systemd compat component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat` — declared in the registry; **repository pending publication**
 
 ## API surface
 

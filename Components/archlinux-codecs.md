@@ -6,7 +6,7 @@
 
  archlinux codecs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-codecs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-codecs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Networking stack implementation for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-netstack
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-netstack` — declared in the registry; **repository pending publication**
 
 ## API surface
 

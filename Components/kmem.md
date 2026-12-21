@@ -6,7 +6,7 @@
 
 Kernel memory allocator with slab allocation, page management, and memory statistics
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kmem
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kmem` — declared in the registry; **repository pending publication**
 
 ## API surface
 

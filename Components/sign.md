@@ -6,7 +6,7 @@
 
 SigmaOS digital signature and code signing tool
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-sign
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-sign` — declared in the registry; **repository pending publication**
 
 ## API surface
 

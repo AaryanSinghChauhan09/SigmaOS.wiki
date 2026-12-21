@@ -6,7 +6,7 @@
 
 Safari browser compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser` — declared in the registry; **repository pending publication**
 
 ## API surface
 

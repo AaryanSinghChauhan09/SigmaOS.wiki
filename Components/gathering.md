@@ -6,7 +6,7 @@
 
 Gathering component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gathering
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gathering` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Desktop core component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-core
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-core` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux emacs component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-emacs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-emacs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

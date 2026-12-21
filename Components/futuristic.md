@@ -6,7 +6,7 @@
 
 SigmaOS futuristic features and experimental components
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-futuristic
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-futuristic` — declared in the registry; **repository pending publication**
 
 ## API surface
 

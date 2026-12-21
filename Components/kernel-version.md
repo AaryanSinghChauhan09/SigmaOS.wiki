@@ -6,7 +6,7 @@
 
 kernel version component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version` — declared in the registry; **repository pending publication**
 
 ## API surface
 

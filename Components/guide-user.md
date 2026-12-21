@@ -6,7 +6,7 @@
 
 guide user component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user` — declared in the registry; **repository pending publication**
 
 ## API surface
 

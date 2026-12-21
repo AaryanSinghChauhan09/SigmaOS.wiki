@@ -6,7 +6,7 @@
 
 GRUB configuration manager
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-grub-config-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-grub-config-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

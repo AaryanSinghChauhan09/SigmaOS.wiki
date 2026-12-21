@@ -6,7 +6,7 @@
 
 Linux-distro-inspired component for SigmaOS.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-access-log
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-access-log` — declared in the registry; **repository pending publication**
 
 ## API surface
 

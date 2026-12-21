@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-nspr component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nspr
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nspr` — declared in the registry; **repository pending publication**
 
 ## API surface
 

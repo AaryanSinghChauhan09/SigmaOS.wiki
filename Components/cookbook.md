@@ -6,7 +6,7 @@
 
 Cookbook component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cookbook
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cookbook` — declared in the registry; **repository pending publication**
 
 ## API surface
 

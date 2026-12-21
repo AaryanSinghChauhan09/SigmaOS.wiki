@@ -6,7 +6,7 @@
 
 Network scripts component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-network-scripts
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-network-scripts` — declared in the registry; **repository pending publication**
 
 ## API surface
 

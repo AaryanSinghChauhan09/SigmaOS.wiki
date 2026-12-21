@@ -6,7 +6,7 @@
 
 webgui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-webgui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-webgui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

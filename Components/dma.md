@@ -6,7 +6,7 @@
 
 DMA: direct memory access buffer management
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dma
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-dma` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Repair component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-repair
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-repair` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 core dump component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-core-dump
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-core-dump` — declared in the registry; **repository pending publication**
 
 ## API surface
 

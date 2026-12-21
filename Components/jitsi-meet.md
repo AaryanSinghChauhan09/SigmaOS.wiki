@@ -6,7 +6,7 @@
 
 No GitHub description is set; component scope remains unclassified.
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-jitsi-meet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-jitsi-meet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

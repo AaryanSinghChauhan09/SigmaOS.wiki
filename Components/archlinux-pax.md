@@ -6,7 +6,7 @@
 
  archlinux pax component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pax
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pax` — declared in the registry; **repository pending publication**
 
 ## API surface
 

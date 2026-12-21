@@ -6,7 +6,7 @@
 
 Neovim distribution (aether/lumon/pixel)
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nvim
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nvim` — declared in the registry; **repository pending publication**
 
 ## API surface
 

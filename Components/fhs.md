@@ -6,7 +6,7 @@
 
 Filesystem Hierarchy Standard: root directory layout
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fhs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-fhs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

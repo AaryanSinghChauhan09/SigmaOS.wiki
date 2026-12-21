@@ -6,7 +6,7 @@
 
 Dynamic linker/loader: symbol resolution and relocation
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ld-so
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ld-so` — declared in the registry; **repository pending publication**
 
 ## API surface
 

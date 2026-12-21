@@ -6,7 +6,7 @@
 
  archlinux fail2ban component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fail2ban
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fail2ban` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 threepenny-qui platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-threepenny-qui
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-threepenny-qui` — declared in the registry; **repository pending publication**
 
 ## API surface
 

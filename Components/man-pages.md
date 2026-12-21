@@ -6,7 +6,7 @@
 
 Manual pages component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-man-pages
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-man-pages` — declared in the registry; **repository pending publication**
 
 ## API surface
 

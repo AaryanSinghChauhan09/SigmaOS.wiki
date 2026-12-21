@@ -6,7 +6,7 @@
 
  archlinux alsa component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-alsa
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-alsa` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Native (CSD-less) theming engine
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-theming-native
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-theming-native` — declared in the registry; **repository pending publication**
 
 ## API surface
 

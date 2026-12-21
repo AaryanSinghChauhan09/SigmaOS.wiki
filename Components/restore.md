@@ -6,7 +6,7 @@
 
 restore component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-restore
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-restore` — declared in the registry; **repository pending publication**
 
 ## API surface
 

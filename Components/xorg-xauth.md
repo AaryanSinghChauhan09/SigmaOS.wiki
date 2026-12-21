@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-xorg-xauth component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth` — declared in the registry; **repository pending publication**
 
 ## API surface
 

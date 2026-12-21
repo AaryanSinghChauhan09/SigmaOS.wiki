@@ -6,7 +6,7 @@
 
 Opt packages component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-opt-packages
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-opt-packages` — declared in the registry; **repository pending publication**
 
 ## API surface
 

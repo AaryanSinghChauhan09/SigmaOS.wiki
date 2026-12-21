@@ -6,7 +6,7 @@
 
 Captain component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-captain
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-captain` — declared in the registry; **repository pending publication**
 
 ## API surface
 

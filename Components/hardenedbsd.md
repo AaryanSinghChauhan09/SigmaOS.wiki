@@ -6,7 +6,7 @@
 
 HardenedBSD distribution: security-focused BSD reference
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-hardenedbsd
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-hardenedbsd` — declared in the registry; **repository pending publication**
 
 ## API surface
 

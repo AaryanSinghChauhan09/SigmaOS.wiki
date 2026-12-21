@@ -6,7 +6,7 @@
 
 cinnamon session component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-session
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-session` — declared in the registry; **repository pending publication**
 
 ## API surface
 

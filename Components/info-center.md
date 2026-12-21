@@ -6,7 +6,7 @@
 
 Info center component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-info-center
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-info-center` — declared in the registry; **repository pending publication**
 
 ## API surface
 

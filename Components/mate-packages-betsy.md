@@ -6,7 +6,7 @@
 
 Mate packages betsy component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mate-packages-betsy
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mate-packages-betsy` — declared in the registry; **repository pending publication**
 
 ## API surface
 

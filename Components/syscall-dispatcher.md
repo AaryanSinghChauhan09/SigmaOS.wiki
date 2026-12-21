@@ -6,7 +6,7 @@
 
 System call dispatcher: table-driven syscall routing
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher` — declared in the registry; **repository pending publication**
 
 ## API surface
 

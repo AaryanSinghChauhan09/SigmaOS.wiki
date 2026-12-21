@@ -6,7 +6,7 @@
 
  archlinux bitdefender component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitdefender
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitdefender` — declared in the registry; **repository pending publication**
 
 ## API surface
 

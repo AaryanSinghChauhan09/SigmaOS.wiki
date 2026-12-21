@@ -6,7 +6,7 @@
 
 Markdown slide presenter
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter` — declared in the registry; **repository pending publication**
 
 ## API surface
 

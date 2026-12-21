@@ -6,7 +6,7 @@
 
 Shared helpers + policy kit used by every applet
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-common
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-common` — declared in the registry; **repository pending publication**
 
 ## API surface
 

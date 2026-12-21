@@ -6,7 +6,7 @@
 
 Mate desktop component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mate
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mate` — declared in the registry; **repository pending publication**
 
 ## API surface
 

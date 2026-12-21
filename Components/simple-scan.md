@@ -6,7 +6,7 @@
 
 Scanner (SANE) frontend
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan` — declared in the registry; **repository pending publication**
 
 ## API surface
 

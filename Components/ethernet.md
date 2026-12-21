@@ -6,7 +6,7 @@
 
 Ethernet II frame codec and ARP packet encode/decode for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

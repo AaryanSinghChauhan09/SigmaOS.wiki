@@ -6,7 +6,7 @@
 
 Core daemon component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-core-daemon
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-core-daemon` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 kernel optimization component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization` — declared in the registry; **repository pending publication**
 
 ## API surface
 

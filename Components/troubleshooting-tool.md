@@ -6,7 +6,7 @@
 
 System report & troubleshooting generator
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-troubleshooting-tool
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-troubleshooting-tool` — declared in the registry; **repository pending publication**
 
 ## API surface
 

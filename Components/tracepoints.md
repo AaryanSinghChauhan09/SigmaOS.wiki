@@ -6,7 +6,7 @@
 
 Kernel tracepoints: static instrumentation probes
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tracepoints
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-tracepoints` — declared in the registry; **repository pending publication**
 
 ## API surface
 

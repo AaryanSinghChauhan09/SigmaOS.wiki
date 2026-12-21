@@ -6,7 +6,7 @@
 
 Documentation troubleshooting guide component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-doc-troubleshooting-guide
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-doc-troubleshooting-guide` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Pipes: inter-process data channels
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pipes
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pipes` — declared in the registry; **repository pending publication**
 
 ## API surface
 

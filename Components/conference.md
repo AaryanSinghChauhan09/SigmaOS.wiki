@@ -6,7 +6,7 @@
 
 Conference component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-conference
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-conference` — declared in the registry; **repository pending publication**
 
 ## API surface
 

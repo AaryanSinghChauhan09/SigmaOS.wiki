@@ -6,7 +6,7 @@
 
 Drive component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-drive
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-drive` — declared in the registry; **repository pending publication**
 
 ## API surface
 

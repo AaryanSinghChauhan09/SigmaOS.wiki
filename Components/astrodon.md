@@ -6,7 +6,7 @@
 
 Astrodon platform compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon` — declared in the registry; **repository pending publication**
 
 ## API surface
 

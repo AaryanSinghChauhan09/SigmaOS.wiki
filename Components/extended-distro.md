@@ -6,7 +6,7 @@
 
 SigmaOS extended distribution features
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-extended-distro
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-extended-distro` — declared in the registry; **repository pending publication**
 
 ## API surface
 

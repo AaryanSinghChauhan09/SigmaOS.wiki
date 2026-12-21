@@ -6,7 +6,7 @@
 
 Wayland Display Server display server compatibility layer for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-display-server
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-display-server` — declared in the registry; **repository pending publication**
 
 ## API surface
 

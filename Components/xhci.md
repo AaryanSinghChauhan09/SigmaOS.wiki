@@ -6,7 +6,7 @@
 
 xHCI: USB 3.0 extensible host controller driver
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-xhci
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-xhci` — declared in the registry; **repository pending publication**
 
 ## API surface
 

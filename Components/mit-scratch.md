@@ -6,7 +6,7 @@
 
 MIT Scratch: visual block programming environment
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-mit-scratch
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-mit-scratch` — declared in the registry; **repository pending publication**
 
 ## API surface
 

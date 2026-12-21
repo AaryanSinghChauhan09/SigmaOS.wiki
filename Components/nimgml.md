@@ -6,7 +6,7 @@
 
 nimgml platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-nimgml
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-nimgml` — declared in the registry; **repository pending publication**
 
 ## API surface
 

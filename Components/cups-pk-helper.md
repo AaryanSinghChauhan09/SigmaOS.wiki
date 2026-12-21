@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-cups-pk-helper component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper` — declared in the registry; **repository pending publication**
 
 ## API surface
 

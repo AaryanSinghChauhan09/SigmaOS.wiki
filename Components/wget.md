@@ -6,7 +6,7 @@
 
 SigmaOS wget HTTP client model
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-wget
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-wget` — declared in the registry; **repository pending publication**
 
 ## API surface
 

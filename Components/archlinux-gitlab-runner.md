@@ -6,7 +6,7 @@
 
  archlinux gitlab runner component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab-runner
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab-runner` — declared in the registry; **repository pending publication**
 
 ## API surface
 

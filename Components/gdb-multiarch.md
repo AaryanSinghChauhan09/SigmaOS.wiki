@@ -6,7 +6,7 @@
 
 SigmaOS SigmaOS-gdb-multiarch component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch` — declared in the registry; **repository pending publication**
 
 ## API surface
 

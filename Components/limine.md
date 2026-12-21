@@ -6,7 +6,7 @@
 
 limine component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-limine
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-limine` — declared in the registry; **repository pending publication**
 
 ## API surface
 

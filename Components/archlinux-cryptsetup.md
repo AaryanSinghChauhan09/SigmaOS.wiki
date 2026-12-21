@@ -6,7 +6,7 @@
 
  archlinux cryptsetup component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cryptsetup
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cryptsetup` — declared in the registry; **repository pending publication**
 
 ## API surface
 

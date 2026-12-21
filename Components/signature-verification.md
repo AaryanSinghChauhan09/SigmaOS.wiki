@@ -6,7 +6,7 @@
 
 Package signature verification: authenticity checks
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-signature-verification
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-signature-verification` — declared in the registry; **repository pending publication**
 
 ## API surface
 

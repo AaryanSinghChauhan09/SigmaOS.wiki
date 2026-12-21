@@ -6,7 +6,7 @@
 
 Store component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-store
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-store` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
 Pix component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pix
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pix` — declared in the registry; **repository pending publication**
 
 ## API surface
 

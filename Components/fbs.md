@@ -6,7 +6,7 @@
 
 fbs platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-fbs
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-fbs` — declared in the registry; **repository pending publication**
 
 ## API surface
 

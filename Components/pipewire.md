@@ -6,7 +6,7 @@
 
 Pipewire audio/server component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire` — declared in the registry; **repository pending publication**
 
 ## API surface
 

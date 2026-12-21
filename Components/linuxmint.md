@@ -6,5 +6,5 @@
 
 SigmaOS Linux Mint compatibility and integration layer
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-linuxmint
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-linuxmint` — declared in the registry; **repository pending publication**
 

@@ -6,7 +6,7 @@
 
 Linux team driver model: runners, ports, link-watch failover for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-team
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-team` — declared in the registry; **repository pending publication**
 
 ## API surface
 

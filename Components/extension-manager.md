@@ -6,7 +6,7 @@
 
 Extension manager component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-extension-manager
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-extension-manager` — declared in the registry; **repository pending publication**
 
 ## API surface
 

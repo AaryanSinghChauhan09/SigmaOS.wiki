@@ -6,7 +6,7 @@
 
 SysV runlevel state machine and transition rules for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-runlevel
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-runlevel` — declared in the registry; **repository pending publication**
 
 ## API surface
 

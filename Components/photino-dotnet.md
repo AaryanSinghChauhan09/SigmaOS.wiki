@@ -6,7 +6,7 @@
 
 photino-dotnet platform GUI toolkit component
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-photino-dotnet
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-photino-dotnet` — declared in the registry; **repository pending publication**
 
 ## API surface
 

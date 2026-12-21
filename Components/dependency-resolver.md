@@ -6,7 +6,7 @@
 
 Dependency resolution component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-resolver
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-resolver` — declared in the registry; **repository pending publication**
 
 ## API surface
 

@@ -6,7 +6,7 @@
 
  archlinux themes xfce component for SigmaOS
 
-Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-xfce
+Repository: `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-xfce` — declared in the registry; **repository pending publication**
 
 ## API surface
 
