@@ -73,6 +73,7 @@ harnesses):**
 | dpkg-gencontrol | dpkg-gencontrol | verified |
 | dpkg-maintscript-helper | dpkg-maintscript-helper 1.22.6 | 103/103 |
 | dpkg-mergechangelogs | dpkg-mergechangelogs 1.22.6 | 60/60 |
+| dpkg-gensymbols | dpkg-gensymbols 1.22.6 | 82/82 |
 | dpkg-name | dpkg-name | verified |
 | dpkg-realpath | dpkg-realpath | 51/51 |
 | dpkg-repack | dpkg-repack 1.52 | 113/114 (only `--version` branding) |
@@ -94,7 +95,6 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1183 LOC
       already, needs differential pass.
 - [ ] `SigmaOS-dpkg-genchanges` — 969 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-gensymbols` — 629 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-buildpackage` — 557 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-source` — 798 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-scan` — 819 LOC exists; needs pass.
