@@ -51,7 +51,7 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Capability | Status |
 |---|---|
 | Live USB → install | 🔶 d-i preseed path (Path B); Calamares Path A spike pending |
-| Unattended install | 🔶 preseed answers all but user password |
+| Unattended install | ✅ d-i preseed e2e green (run `50739144257`): zero prompts through GRUB install + reboot; installed-system boot verified |
 | UEFI + BIOS | 🔶 iso-hybrid; QEMU smoke in CI |
 | LUKS | 🔶 manual via partman-crypto prompts; not default |
 | Point-release upgrade | 🔶 CI upgrade-path test pending first point release |
