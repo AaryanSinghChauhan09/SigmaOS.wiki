@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-Snapshot-Manager)
+- [Component guide](SigmaOS-snapshot-manager)
 - [Component sub-wiki](SigmaOS-snapshot-manager/Home)
 
 ## Change and integration guidance

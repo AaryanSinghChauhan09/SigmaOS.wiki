@@ -2,7 +2,7 @@
 
 X11 clipboard
 
-Part of the SigmaOS component ecosystem (repo: `SigmaOS-xclip`).
+Part of the SigmaOS component ecosystem (component `SigmaOS-xclip` — repository pending publication).
 Rust implementation following Arch Linux conventions.
 
 ## Key features
@@ -12,4 +12,4 @@ Rust implementation following Arch Linux conventions.
 
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
-- Repository: github.com/AaryanSinghChauhan09/SigmaOS-xclip
+- Repository: repository pending publication

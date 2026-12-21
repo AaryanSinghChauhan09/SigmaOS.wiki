@@ -1,6 +1,6 @@
 # sigmaos-theme-core
 
-**Subcomponent of:** [SigmaOS-Themes](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)
+**Subcomponent of:** [SigmaOS-themes](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)
 
 ## Overview
 
@@ -186,7 +186,7 @@ MIT OR Apache-2.0
 
 ## See Also
 
-- [SigmaOS-Themes](SigmaOS-Themes.md) - Parent repository
+- [SigmaOS-themes](SigmaOS-themes.md) - Parent repository
 - [sigmaos-theme-icons](sigmaos-theme-icons.md) - Icon theme component
 - [sigmaos-theme-gtk3](sigmaos-theme-gtk3.md) - GTK3 theme component
 - [sigmaos-theme-desktop](sigmaos-theme-desktop.md) - Desktop theme component

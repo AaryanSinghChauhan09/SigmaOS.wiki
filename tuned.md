@@ -24,4 +24,4 @@ Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Repository
 
-`github.com/AaryanSinghChauhan09/SigmaOS-tuned`
+`[Component-SigmaOS-tuned.md](Component-SigmaOS-tuned.md)`

@@ -12,4 +12,4 @@ Rust implementation following Arch Linux conventions.
 
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
-- Repository: github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb
+- Repository: [Component-SigmaOS-gvfs-smb.md](Component-SigmaOS-gvfs-smb.md)

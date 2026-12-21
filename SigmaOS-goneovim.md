@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goneovim](https://github.com/AaryanSinghChauhan09/SigmaOS-goneovim)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goneovim](Component-SigmaOS-go.mdneovim)
 
 ## See Also
 

@@ -1,10 +1,10 @@
-# SigmaOS-Utils
+# SigmaOS-utils
 
 **Repository:** https://github.com/AaryanSinghChauhan09/SigmaOS-utils
 
 ## Overview
 
-SigmaOS-Utils is a unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 8 separate utility repositories into one cohesive workspace.
+SigmaOS-utils is a unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 8 separate utility repositories into one cohesive workspace.
 
 ## Components
 

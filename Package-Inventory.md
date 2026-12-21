@@ -22,5 +22,5 @@ those capabilities require separate backends and trust policy.
 The next integration boundary is an injected package backend with explicit
 transaction, signature-verification, and rollback contracts.
 
-See [SigmaOS-packages](https://github.com/AaryanSinghChauhan09/SigmaOS-packages)
+See [SigmaOS-packages](Component-SigmaOS-packages.md)
 and its [component registry entry](Component-SigmaOS-packages.md).

@@ -13,7 +13,7 @@ cargo test
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration](https://github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration](SigmaOS-hostname-configuration)
 
 ## See Also
 

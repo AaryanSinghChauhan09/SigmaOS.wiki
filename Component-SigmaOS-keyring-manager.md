@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-Keyring-Manager)
+- [Component guide](SigmaOS-keyring-manager)
 - [Component sub-wiki](SigmaOS-keyring-manager/Home)
 
 ## Change and integration guidance

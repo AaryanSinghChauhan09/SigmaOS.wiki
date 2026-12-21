@@ -1,6 +1,6 @@
 # sigmaos-theme-desktop
 
-**Subcomponent of:** [SigmaOS-Themes](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)
+**Subcomponent of:** [SigmaOS-themes](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)
 
 ## Overview
 
@@ -211,6 +211,6 @@ MIT OR Apache-2.0
 
 ## See Also
 
-- [SigmaOS-Themes](SigmaOS-Themes.md) - Parent repository
+- [SigmaOS-themes](SigmaOS-themes.md) - Parent repository
 - [sigmaos-theme-core](sigmaos-theme-core.md) - Core theming engine
 - [Hyprland-Configuration](Hyprland-Configuration.md) - Hyprland setup

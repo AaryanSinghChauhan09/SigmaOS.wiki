@@ -40,18 +40,18 @@ cd /home/aaryansinghchauhan/SigmaOS
    - Security-Audit-Report.md
    - Final-Implementation-Report.md
    - WIKI-SETUP.md
-   - SigmaOS-Bootloader.md
-   - SigmaOS-Dev.md
-   - SigmaOS-Keyring-Manager.md
-   - SigmaOS-Network-Manager.md
-   - SigmaOS-Notifications.md
-   - SigmaOS-Package-Manager.md
-   - SigmaOS-Power-Manager.md
+   - SigmaOS-bootloader.md
+   - SigmaOS-dev.md
+   - SigmaOS-keyring-manager.md
+   - SigmaOS-network-manager.md
+   - SigmaOS-notifications.md
+   - SigmaOS-package-manager.md
+   - SigmaOS-power-manager.md
    - SigmaOS-Security-Manager.md
-   - SigmaOS-Snapshot-Manager.md
-   - SigmaOS-Themes.md
-   - SigmaOS-Update-Manager.md
-   - SigmaOS-Utils.md
+   - SigmaOS-snapshot-manager.md
+   - SigmaOS-themes.md
+   - SigmaOS-update-manager.md
+   - SigmaOS-utils.md
    - sigmaos-theme-core.md
    - sigmaos-theme-desktop.md
    - sigmaos-theme-gtk3.md

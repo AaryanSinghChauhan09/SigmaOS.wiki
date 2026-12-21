@@ -1,10 +1,10 @@
-# SigmaOS-Dev
+# SigmaOS-dev
 
 **Repository:** https://github.com/AaryanSinghChauhan09/SigmaOS-dev
 
 ## Overview
 
-SigmaOS-Dev is a unified development tools collection for SigmaOS, providing toolchain helpers, shell configurations, agent CLI, quick shell runner, and workspace management in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 5 separate development tool repositories into one cohesive workspace.
+SigmaOS-dev is a unified development tools collection for SigmaOS, providing toolchain helpers, shell configurations, agent CLI, quick shell runner, and workspace management in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 5 separate development tool repositories into one cohesive workspace.
 
 ## Components
 

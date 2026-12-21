@@ -14,5 +14,5 @@ rebuilding its applets.
 This crate does not install input hooks or choose a reveal policy; those remain
 owned by the compositor/session integration.
 
-See [SigmaOS-quickpanel](https://github.com/AaryanSinghChauhan09/SigmaOS-quickpanel)
+See [SigmaOS-quickpanel](Component-SigmaOS-quickpanel.md)
 and its [component registry entry](Component-SigmaOS-quickpanel.md).

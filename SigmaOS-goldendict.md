@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goldendict](https://github.com/AaryanSinghChauhan09/SigmaOS-goldendict)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goldendict](Component-SigmaOS-go.mdldendict)
 
 ## See Also
 

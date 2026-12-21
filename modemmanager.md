@@ -4,7 +4,7 @@ Cellular modem daemon
 
 ## Overview
 
-Part of the SigmaOS component ecosystem (repo: `SigmaOS-modemmanager`).
+Part of the SigmaOS component ecosystem (component `SigmaOS-modemmanager` — repository pending publication).
 Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Key features
@@ -25,4 +25,4 @@ Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Repository
 
-`github.com/AaryanSinghChauhan09/SigmaOS-modemmanager`
+`repository pending publication`

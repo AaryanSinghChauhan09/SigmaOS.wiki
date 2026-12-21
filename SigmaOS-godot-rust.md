@@ -13,7 +13,7 @@ cargo test
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-godot-rust](https://github.com/AaryanSinghChauhan09/SigmaOS-godot-rust)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-godot-rust](Component-SigmaOS-go.mddot-rust)
 
 ## See Also
 

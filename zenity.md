@@ -14,4 +14,4 @@ Rust implementation following Arch Linux conventions.
 
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
-- Repository: github.com/AaryanSinghChauhan09/SigmaOS-zenity
+- Repository: [Component-SigmaOS-zenity.md](Component-SigmaOS-zenity.md)

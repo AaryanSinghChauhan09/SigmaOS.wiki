@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
-- [Component guide](SigmaOS-Notifications)
+- [Component guide](SigmaOS-notifications)
 - [Component sub-wiki](SigmaOS-notifications/Home)
 
 ## Change and integration guidance

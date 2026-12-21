@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goland](https://github.com/AaryanSinghChauhan09/SigmaOS-goland)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goland](Component-SigmaOS-go.mdland)
 
 ## See Also
 

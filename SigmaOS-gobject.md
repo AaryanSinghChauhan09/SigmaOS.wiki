@@ -13,7 +13,7 @@ cargo test
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gobject](https://github.com/AaryanSinghChauhan09/SigmaOS-gobject)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gobject](Component-SigmaOS-go.mdbject)
 
 ## See Also
 

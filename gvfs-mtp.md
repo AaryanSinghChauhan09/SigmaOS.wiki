@@ -12,4 +12,4 @@ Rust implementation following Arch Linux conventions.
 
 ## Design
 - KISS, SOLID, defensive programming, AAA tests
-- Repository: github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp
+- Repository: [Component-SigmaOS-gvfs-mtp.md](Component-SigmaOS-gvfs-mtp.md)

@@ -4,7 +4,7 @@ Compressed swap generator
 
 ## Overview
 
-Part of the SigmaOS component ecosystem (repo: `SigmaOS-zram-generator`).
+Part of the SigmaOS component ecosystem (component `SigmaOS-zram-generator` — repository pending publication).
 Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Key features
@@ -23,4 +23,4 @@ Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Repository
 
-`github.com/AaryanSinghChauhan09/SigmaOS-zram-generator`
+`repository pending publication`

@@ -1,10 +1,10 @@
-# SigmaOS-Themes
+# SigmaOS-themes
 
 **Repository:** https://github.com/AaryanSinghChauhan09/SigmaOS-themes
 
 ## Overview
 
-SigmaOS-Themes is a unified theming system for SigmaOS, providing icons, GTK3 themes, desktop themes, and design tokens in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 4 separate theming repositories into one cohesive workspace.
+SigmaOS-themes is a unified theming system for SigmaOS, providing icons, GTK3 themes, desktop themes, and design tokens in a monorepo structure. Following **CONSOLIDATE GITHUB REPOS** and **MODULARITY** principles, it consolidates 4 separate theming repositories into one cohesive workspace.
 
 ## Components
 

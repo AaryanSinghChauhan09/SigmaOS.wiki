@@ -18,7 +18,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-udisks2](https://github.com/AaryanSinghChauhan09/SigmaOS-udisks2)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-udisks2](SigmaOS-udisks2)
 
 ## See Also
 

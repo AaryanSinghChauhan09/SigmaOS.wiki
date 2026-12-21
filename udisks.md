@@ -4,7 +4,7 @@ Storage management daemon
 
 ## Overview
 
-Part of the SigmaOS component ecosystem (repo: `SigmaOS-udisks`).
+Part of the SigmaOS component ecosystem (component `SigmaOS-udisks` — repository pending publication).
 Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Key features
@@ -25,4 +25,4 @@ Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Repository
 
-`github.com/AaryanSinghChauhan09/SigmaOS-udisks`
+`repository pending publication`

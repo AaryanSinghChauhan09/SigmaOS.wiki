@@ -4,7 +4,7 @@ Auto security updater
 
 ## Overview
 
-Part of the SigmaOS component ecosystem (repo: `SigmaOS-unattended-upgrades`).
+Part of the SigmaOS component ecosystem (component `SigmaOS-unattended-upgrades` — repository pending publication).
 Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Key features
@@ -23,4 +23,4 @@ Implemented in Rust following Arch Linux packaging/service conventions.
 
 ## Repository
 
-`github.com/AaryanSinghChauhan09/SigmaOS-unattended-upgrades`
+`repository pending publication`
