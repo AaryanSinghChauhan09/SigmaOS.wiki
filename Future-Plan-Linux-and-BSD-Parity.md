@@ -1,6 +1,6 @@
 # Future Plan: Linux & BSD Distro Parity and Swappable Stack
 
-> **Repo Creation & Quota Note (2026-12-09):** `gh` CLI is not authenticated in the current environment and GitHub repository creation quota has been constrained at 1,693+ public repositories. Per SigmaOS policy, missing standalone components are documented in this consolidated Linux & BSD future plan and implemented/consolidated inside existing canonical fleet repositories until `gh auth` / creation quota is available.
+> **Repo Creation Note (updated 2026-12-21):** GitHub repo-creation quota has recovered and `gh` is authenticated — previously queued repositories have been published. Remaining planned components below are blocked on implementation, not quota.
 
 ## 1. Verified Fleet & Recent Debian Parity Deliveries
 - **Registry Snapshot (`make verify` 2026-12-09):** `COMPONENTS.toml` declares **4,067** entries; **1,818** `SigmaOS-*` sibling directories (**1,663** local git checkouts); **150** consolidated suite constituents (0 missing from registry, 0 self-references, 0 multi-suite conflicts); `make verify` **29 pass / 2 expected warns / 0 fail**.
@@ -43,7 +43,7 @@ Audit against Debian, Ubuntu, and Linux Mint core tooling (2026-12-09):
 | **Arch & Omarchy** | Live ISO, `.theme` engine, fuzzy launcher, update/overlay parity | `SigmaOS-ISO`, `SigmaOS-omarchy-menu`, `SigmaOS-theme-set` |
 | **NixOS** | Declarative system config & generation rollback | `SigmaOS-declarative-operating-system-configuration`, `SigmaOS-nixos-configuration` |
 | **Debian / Mint / Ubuntu** | `apt`/`dpkg` compat, PAM/nsswitch/sysctl parity, fallback boot | `SigmaOS-apt`, `SigmaOS-apt-sortpkgs`, `SigmaOS-debian-compat`, `SigmaOS-fallback-boot` |
-| **openSUSE Slowroll** | `zypper` + `transactional-update` atomic snapshot bridge | Planned: `SigmaOS-slowroll-compat` (staged after quota reset) |
+| **openSUSE Slowroll** | `zypper` + `transactional-update` atomic snapshot bridge | Planned: `SigmaOS-slowroll-compat` (not yet implemented) |
 | **RHEL / Rocky Linux** | `dnf`/RPM spec parity, SELinux policy profiles | `SigmaOS-dnf`, `SigmaOS-kernel-rhel`, `SigmaOS-kernel-rocky` |
 
 ## 5. BSD Family Roadmap

@@ -1,6 +1,6 @@
 # Competitor Parity & Gap Matrix
 
-> **Last Updated:** 2026-12-17 | **Scope:** SigmaOS Fleet (1,945 local `SigmaOS-*` repositories, 1,939 on GitHub)
+> **Last Updated:** 2026-12-21 | **Scope:** SigmaOS Fleet (1,954 local `SigmaOS-*` checkouts, 1,942 `SigmaOS-*` repositories on GitHub)
 
 This page consolidates SigmaOS parity and known gaps against major Linux distributions, BSD operating systems, and capability/microkernel research systems. External projects are referenced strictly as engineering benchmarks; shipped SigmaOS code and UI remain 100% SigmaOS-branded (`GPL-3.0-or-later`).
 
@@ -10,21 +10,21 @@ This page consolidates SigmaOS parity and known gaps against major Linux distrib
 |---|---|---|---|
 | **Arch Linux & Omarchy** | Rolling `pacman`/`libalpm`, signed overlay, AUR, Hyprland/waybar/theming, Btrfs snapshots | `SigmaOS-ISO`, `SigmaOS-repo`, `SigmaOS-pacman`, `SigmaOS-aur-helper`, `SigmaOS-yay`, `SigmaOS-paru`, `SigmaOS-mkinitcpio`, `SigmaOS-btrfs`, `SigmaOS-theme-*` | Expand `repo.sigmaos` signed binary coverage; end-to-end Calamares-style GUI installer wiring in `SigmaOS-live-installer` |
 | **NixOS** | Declarative system configuration, atomic generations/rollback | `SigmaOS-nixos-configuration`, `SigmaOS-declarative-operating-system-configuration` | Full generation switching & store-gc integration with `sigmaos-snapshot` |
-| **Debian, Linux Mint, Ubuntu, Pop!_OS, Devuan, Tails, MX** | `trixie` pinning, `deb822` + `signed-by=`, `unattended-upgrades`, `debian/changelog`, `dpkg`, `apt`, `debconf`, `mmdebstrap`, `mint-*`, `ufw`, `apparmor` | `SigmaOS-ISO` (`trixie`, `deb822`, `unattended-upgrades`, `SOURCE_DATE_EPOCH`, PipeWire, ephemeral `/run` creds), `SigmaOS-dpkg*`, `SigmaOS-apt*`, `SigmaOS-debconf`, `SigmaOS-mmdebstrap`, `SigmaOS-live-installer`, `SigmaOS-mint-*`, `SigmaOS-timeshift`, `SigmaOS-changelog` (`render-debian`), `SigmaOS-udev`, `SigmaOS-apparmor` | Add `SigmaOS-ufw` (queued for repo creation when GitHub quota refills); `sbuild`/`lintian`/`piuparts` `.deb` overlay (`trixie-sigmaos`) + QEMU Debian full-install-to-first-boot CI |
+| **Debian, Linux Mint, Ubuntu, Pop!_OS, Devuan, Tails, MX** | `trixie` pinning, `deb822` + `signed-by=`, `unattended-upgrades`, `debian/changelog`, `dpkg`, `apt`, `debconf`, `mmdebstrap`, `mint-*`, `ufw`, `apparmor` | `SigmaOS-ISO` (`trixie`, `deb822`, `unattended-upgrades`, `SOURCE_DATE_EPOCH`, PipeWire, ephemeral `/run` creds), `SigmaOS-dpkg*`, `SigmaOS-apt*`, `SigmaOS-debconf`, `SigmaOS-mmdebstrap`, `SigmaOS-live-installer`, `SigmaOS-mint-*`, `SigmaOS-timeshift`, `SigmaOS-changelog` (`render-debian`), `SigmaOS-udev`, `SigmaOS-apparmor` | Plan and implement `SigmaOS-ufw` (not yet created); `sbuild`/`lintian`/`piuparts` `.deb` overlay (`trixie-sigmaos`) + QEMU Debian full-install-to-first-boot CI |
 | **openSUSE Slowroll, RHEL, Rocky** | `dnf`, `zypper`, `dracut`, `snapper`, `selinux`, `ostree` | `SigmaOS-dnf`, `SigmaOS-zypper`, `SigmaOS-dracut`, `SigmaOS-snapper`, `SigmaOS-archlinux-selinux`, `SigmaOS-ostree`, `SigmaOS-rpm-ostree` | Unify `sigmaos-pm` fallback integration tests across `dnf`/`zypper` |
-| **Swappable Init & Seat Mgmt** | `systemd`, `OpenRC`, `runit`, `s6`, `seatd`, `elogind`, `udev` | `SigmaOS-init-systemd`, `SigmaOS-init-openrc`, `SigmaOS-init-runit`, `SigmaOS-udev` (implemented Rust rules engine + CLI) | Add `SigmaOS-seatd` & `SigmaOS-elogind` (queued for repo creation when GitHub quota refills) |
-| **BSD Family** (FreeBSD, OpenBSD, DragonFlyBSD, GhostBSD, HardenedBSD, MidnightBSD, NomadBSD) | `pkg`/`pkgsrc`, `pf`, `mandoc`, `pledge`/`unveil`/Capsicum isolation | `SigmaOS-pkgsrc`, `SigmaOS-pf-firewall`, `SigmaOS-freebsd-kernel`, `SigmaOS-openbsd-kernel`, `SigmaOS-netbsd-kernel`, `SigmaOS-bsd-dragonfly`, `SigmaOS-ghostbsd` | Add `SigmaOS-mandoc` (queued for repo creation); cross-platform BSD kernel/userland CI |
+| **Swappable Init & Seat Mgmt** | `systemd`, `OpenRC`, `runit`, `s6`, `seatd`, `elogind`, `udev` | `SigmaOS-init-systemd`, `SigmaOS-init-openrc`, `SigmaOS-init-runit`, `SigmaOS-udev` (implemented Rust rules engine + CLI) | Plan and implement `SigmaOS-seatd` & `SigmaOS-elogind` (not yet created) |
+| **BSD Family** (FreeBSD, OpenBSD, DragonFlyBSD, GhostBSD, HardenedBSD, MidnightBSD, NomadBSD) | `pkg`/`pkgsrc`, `pf`, `mandoc`, `pledge`/`unveil`/Capsicum isolation | `SigmaOS-pkgsrc`, `SigmaOS-pf-firewall`, `SigmaOS-freebsd-kernel`, `SigmaOS-openbsd-kernel`, `SigmaOS-netbsd-kernel`, `SigmaOS-bsd-dragonfly`, `SigmaOS-ghostbsd` | Plan and implement `SigmaOS-mandoc` (not yet created); cross-platform BSD kernel/userland CI |
 | **Microkernel & Capability OSes** (Redox, seL4, Tock, Fuchsia, WASI) | Userspace drivers, scheme IPC, capability tokens, WASI sandboxing | `SigmaOS-kernel`, `SigmaOS-wasm`, `SigmaOS-container-runtime` | Capability token revocation proofs & WASI 0.2 component sandboxing |
 | **Offline-First Web Suite** | Office, BI, Craft, ETL, Notebooks, App Environments | `SigmaOS-office-web`, `SigmaOS-office`, `SigmaOS-betteroffice`, `SigmaOS-genoffice`, `SigmaOS-ilovepdf`, `SigmaOS-webapp-manager` | IndexedDB large-attachment storage & offline WASM workers |
 
-## 2. GitHub Quota & Pending Repository Queue
+## 2. Repository Publication Status
 
-GitHub's content-creation secondary rate limit (`403`) is currently active on `AaryanSinghChauhan09`. Per SigmaOS fleet policy:
-1. All private `SigmaOS-*` repositories (`SigmaOS-dpkg-deb`, `SigmaOS-chsh`) were made **public** with Wikis enabled.
-2. Implementations for existing placeholder repos are being delivered in-place (e.g., `SigmaOS-udev` upgraded from placeholder to a tested Rust `#![forbid(unsafe_code)]` crate).
-3. The following local/planned repositories are queued for GitHub creation once quota refills:
-   - **Local implemented repos pending GitHub remote creation (6):** `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-pinky`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall` (`SigmaOS-chfn` created & pushed to `origin/main`).
-   - **Missing Linux/BSD distro components queued (4):** `SigmaOS-seatd`, `SigmaOS-elogind`, `SigmaOS-ufw`, `SigmaOS-mandoc`
+The earlier GitHub content-creation rate limit (`403`) has been resolved; all previously queued repositories are now published:
+
+1. All `SigmaOS-*` repositories are **public** with Wikis enabled (private repos were normalized fleet-wide on 2026-12-19).
+2. Formerly queued local implementations are live on GitHub: `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall`, `SigmaOS-chfn`.
+3. `SigmaOS-pinky` is implemented locally with commits ready; GitHub repository creation is pending the next API rate window (creator script running).
+4. Genuinely unimplemented planning gaps remain: `SigmaOS-seatd`, `SigmaOS-elogind`, `SigmaOS-ufw`, `SigmaOS-mandoc` — no local checkout or registry entry yet; see `DISTRO_INSPIRATION_PLAN.md` for the wave-2 gap analysis.
 
 ## 3. User-Journey Release Gates & Hardware Compatibility
 

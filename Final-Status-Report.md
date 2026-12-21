@@ -224,6 +224,8 @@ This requires GitHub account-level quota management. The user mentioned: "TURN A
 
 This must be done manually when/if GitHub quota is available, as it requires account-level permissions that cannot be automated via the GitHub CLI with standard repository tokens.
 
+> **Resolved 2026-12-19:** quota recovered; all private `SigmaOS-*` repos were flipped public fleet-wide and queued repo creation completed (only `SigmaOS-pinky` remains pending its rate window).
+
 ---
 
 ### 3. ISO Build (Requires Sudo and Docker)

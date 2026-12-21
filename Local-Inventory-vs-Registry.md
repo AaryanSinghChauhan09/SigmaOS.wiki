@@ -34,11 +34,13 @@ These directories are local-only generated inventory (bulk component
 families, kernel experiments, Arch package builds). They are **not**
 registered in `COMPONENTS.toml` and have no GitHub remote because:
 
-1. GitHub repo-creation quota is exhausted (secondary rate limit).
-2. Many are experimental/research variants intentionally separated from
+1. Many are experimental/research variants intentionally separated from
    the stable distribution registry.
-3. Registration requires per-family review for meaningful consolidation
+2. Registration requires per-family review for meaningful consolidation
    before creating remote repositories.
 
-Registration is queued behind: GitHub quota recovery → consolidation
-audit → classification → `COMPONENTS.toml` update → repo creation.
+(GitHub repo-creation quota has since recovered — publication is no
+longer the blocker; consolidation review is.)
+
+Registration is queued behind: consolidation audit → classification →
+`COMPONENTS.toml` update → repo creation.

@@ -96,9 +96,8 @@ Work in dependency order: (1) correct registry and connection data, (2) repair
 existing implementations and their tests, (3) consolidate proven duplicates,
 (4) fill essential OS installation, update, recovery, and security gaps, (5)
 expand optional desktop and professional-tool suites. New Linux or BSD targets
-that cannot be created because of account quota remain explicit roadmap items
-and are implemented in an existing canonical repository only when ownership
-fits.
+that are not yet implemented remain explicit roadmap items and are implemented
+in an existing canonical repository only when ownership fits.
 
 A component is complete for a work item when its behavior is real, its
 interface and dependencies are recorded, relevant checks pass, its security
