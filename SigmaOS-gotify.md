@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gotify](Component-SigmaOS-go.mdtify)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gotify](Component-SigmaOS-gotify.md)
 
 ## See Also
 

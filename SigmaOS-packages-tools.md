@@ -13,7 +13,7 @@ cargo test
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-packages-tools](Component-SigmaOS-packages.md-tools)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-packages-tools](Component-SigmaOS-packages-tools.md)
 
 ## See Also
 

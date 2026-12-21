@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gogcom](Component-SigmaOS-go.mdgcom)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gogcom](Component-SigmaOS-gogcom.md)
 
 ## See Also
 

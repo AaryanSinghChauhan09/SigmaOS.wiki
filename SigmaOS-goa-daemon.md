@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goa-daemon](Component-SigmaOS-go.mda-daemon)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goa-daemon](Component-SigmaOS-goa-daemon.md)
 
 ## See Also
 

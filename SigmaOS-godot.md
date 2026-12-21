@@ -13,7 +13,7 @@ bash -n tools-sigmaos.sh
 
 ---
 
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-godot](Component-SigmaOS-go.mddot)
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-godot](Component-SigmaOS-godot.md)
 
 ## See Also
 

@@ -165,7 +165,7 @@
 - **[Heroic](https://github.com/AaryanSinghChauhan09/SigmaOS-heroic)** - Game launcher
 - **[Battle.net](https://github.com/AaryanSinghChauhan09/SigmaOS-battlenet)** - Blizzard
 - **[Epic Games](https://github.com/AaryanSinghChauhan09/SigmaOS-epic-games)** - Epic launcher
-- **[GOG](Component-SigmaOS-go.mdg)** - GOG Galaxy
+- **[GOG](Component-SigmaOS-gog.md)** - GOG Galaxy
 - **[Playnite](https://github.com/AaryanSinghChauhan09/SigmaOS-playnite)** - Game library
 - **[RetroArch](https://github.com/AaryanSinghChauhan09/SigmaOS-retroarch)** - Retro emulator
 
