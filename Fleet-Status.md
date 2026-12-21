@@ -35,6 +35,12 @@ Second wiki pass after the morning registry sync — focus on link integrity, na
 - **Sub-wiki interconnect**: ~3,300 thin `SigmaOS-*/Home.md` stubs now link to their `Component-*` registry page (or flat guide when no registry page exists).
 - **Known remaining**: `docs/imported/` archive (~11.5k README snapshots, 182 MB) intentionally kept — scope note corrected; per-repo `.wiki.git` push verified impossible without first web-UI wiki edit (clone → "Repository not found"), still maintainer-gated.
 
+## Audit snapshot: 2026-12-21 (installer e2e green; docs sweep)
+
+- **Installer e2e green end-to-end**: `debian-installer-e2e` run `50739144257` passed Phase A (unattended d-i install, zero prompts), Phase B (installed-fs verification with LVM/btrfs/subvol-aware rootfs detection), and Phase C (installed system boots to login). Fix chain: preseed owner fields (#10), grub bootdev cmdline preseed, serial completion signals (#13), `/boot` mount + rootfs detection (#14). Confirmation run on main tip dispatched (`50845221369`).
+- **Placeholder descriptions eliminated**: every placeholder variant across `STATUS.md`, `COMPONENT.toml`, `README.md`, `wiki/Home.md`, and `wiki/*_Wiki.md` (~400 repos) replaced with real registry/crate-doc/README-sourced descriptions; honest "(declared scaffold)" fallbacks where no source exists.
+- **ISO wiki Debian coverage**: Home/Installation/Package-Management/Updates-and-Rollback/Security all document the trixie edition; parity checklist marks unattended install ✅.
+
 ## Audit snapshot: 2026-12-20 (Debian gap-closing)
 
 Progress against `SIGMAOS_DEBIAN_GAP_PLAN.md` (LMDE-style Debian trixie edition):
