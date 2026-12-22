@@ -328,9 +328,8 @@ creation + first signed publish, pushes to origin.
   (installed-filesystem verification — LVM activation, fs-type and
   subvolume-aware rootfs detection, separate `/boot` mount), and
   Phase C (installed system boots to login on serial). Follow-up fixes
-  landed via PRs #13/#14 and `64aef86`. A confirmation run on main tip
-  `b2e5f1a` (adds a QEMU-exit/serial-flush race guard) is dispatched as
-  `50845221369`.
+  landed via PRs #13/#14 and `64aef86`. Confirmation run `50845221369` on main tip
+  `b2e5f1a` also green — installer e2e fully verified on `main`.
 - **Placeholder descriptions eliminated fleet-wide**: every
   `STATUS.md`, `COMPONENT.toml`, `README.md`, `wiki/Home.md`, and
   `wiki/*_Wiki.md` placeholder variant ("GitHub description is a
