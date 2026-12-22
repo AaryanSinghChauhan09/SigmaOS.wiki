@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the pytest-pacman component |
+| `description` | pytest-pacman port — fixture library generating pacman localdb/syncdb trees from package specs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pytest-pacman |
 | `engine` | package_manager |
 | `category` | Package Management |

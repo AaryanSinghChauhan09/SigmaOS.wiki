@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Gliff component for SigmaOS |
+| `description` | Remote desktop for Hyprland — streams the local Wayland session to a client |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gliff |
 | `engine` | common_lib |
 | `category` | Developer Tools |
