@@ -50,7 +50,7 @@ jobs:
           CHANGED_BOOT_FILES=$(git diff --name-only origin/main...HEAD | grep -E '^(src/boot|kernel/|src/kernel/boot)' || true)
           if [ -n "$CHANGED_BOOT_FILES" ]; then
             echo "Boot or kernel initialization files changed. Triggering quick boot smoke test..."
-            python3 scripts/qemu_smoke_test.py || exit 1
+            bash scripts/qemu_smoke_test.sh || exit 1
           else
             echo "No core boot files modified. Skipping full QEMU smoke test for fast check PR lane."
           fi
