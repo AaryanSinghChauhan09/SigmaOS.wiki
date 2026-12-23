@@ -1,6 +1,6 @@
 # Coming from Debian to SigmaOS (Debian Trixie Edition)
 
-> **Last Updated:** 2026-12-20 | **Audience:** Debian trixie users evaluating or migrating to SigmaOS Debian Edition | **Component:** `SigmaOS-ISO` (`iso/debian-live/`)
+> **Last Updated:** 2026-12-23 | **Audience:** Debian trixie users evaluating or migrating to SigmaOS Debian Edition | **Component:** `SigmaOS-ISO` (`iso/debian-live/`)
 
 SigmaOS Debian Edition is a Debian trixie derivative: it uses the stock Debian kernel, `apt`, `systemd`, and the Debian archive — plus a SigmaOS overlay (`trixie-sigmaos`) of SigmaOS-native tools and an XFCE desktop session. It is **not** a Debian rebase of the Arch flagship; the two editions share components but differ in session defaults.
 
@@ -36,7 +36,7 @@ SigmaOS Debian Edition is a Debian trixie derivative: it uses the stock Debian k
 
 ## Known differences & gaps
 
-- `sigmaos-base` is installed on first boot by `sigmaos-debian-extras.service` once the overlay source exists; until the `trixie-sigmaos` repo is published, installed systems are plain Debian + live tooling.
+- The `trixie-sigmaos` overlay **is published** (unsigned dev publish on GitHub Pages: `https://aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb/`); `sigmaos-base` and suite debs install on first boot via `sigmaos-debian-extras.service`. Signed publishes are pending maintainer GPG key custody — see `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`.
 - Wayland session is not the default on this edition (stability choice); see the parity checklist in `Debian-Trixie-Parity`.
 - arm64 and other architectures are not supported yet — amd64 only.
 
