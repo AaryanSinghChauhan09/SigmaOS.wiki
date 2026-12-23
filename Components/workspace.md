@@ -4,7 +4,7 @@
 **Category:** Desktop  
 **Language:** rust
 
-SigmaOS-workspace — Cargo workspace consolidation for core components.
+Cargo workspace consolidation for core components.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-workspace
 

@@ -4,7 +4,7 @@
 **Category:** Data Engineering  
 **Language:** rust
 
-SigmaOS-airflow — minimal DAG runner for SigmaOS.
+Minimal DAG runner for SigmaOS.
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-airflow
 
