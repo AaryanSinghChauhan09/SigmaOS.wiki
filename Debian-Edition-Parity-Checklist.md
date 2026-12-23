@@ -1,6 +1,6 @@
 # Debian Edition Parity Checklist
 
-> **Last Updated:** 2026-12-20 | **Scope:** live image vs installed system vs Arch flagship | **Component:** `SigmaOS-ISO`
+> **Last Updated:** 2026-12-23 | **Scope:** live image vs installed system vs Arch flagship | **Component:** `SigmaOS-ISO`
 
 Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differences are intentional where noted; silent divergence is a bug.
 
@@ -13,7 +13,7 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Package manager | apt + `sigmaos-base` overlay | apt + `trixie-sigmaos` overlay | pacman | ✅ documented difference |
 | Sources | trixie + trixie-updates + trixie-security (+sigmaos suites when `SIGMAOS_DEB_REPO_URL` set) | same via `sigmaos-debian-trixie.sources`/`sigmaos-overlay.sources` | Arch repos | ✅ |
 | Unattended security updates | `unattended-upgrades` + `needrestart`, auto-reboot off | same | `sigmaos-update` | ✅ |
-| SigmaOS tools | `sigmaos-doctor` + `sigmaos-welcome` + live-credentials service in image; `sigmaos-changelog` via `sigmaos-base` overlay once published | same | fleet components | 🔶 image parity done; changelog pending overlay publish |
+| SigmaOS tools | `sigmaos-doctor` + `sigmaos-welcome` + live-credentials service in image; `sigmaos-changelog` via `sigmaos-base` overlay | same | fleet components | ✅ overlay published on Pages (unsigned dev); signing pending key custody |
 
 ## Desktop & session
 
@@ -50,9 +50,9 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 
 | Capability | Status |
 |---|---|
-| Live USB → install | 🔶 d-i preseed path (Path B); Calamares Path A spike pending |
+| Live USB → install | ✅ d-i preseed path (Path B) green on BIOS+UEFI; Calamares Path A spike still pending |
 | Unattended install | ✅ d-i preseed e2e green (run `50739144257`): zero prompts through GRUB install + reboot; installed-system boot verified |
-| UEFI + BIOS | 🔶 iso-hybrid; QEMU smoke in CI |
+| UEFI + BIOS | ✅ installer e2e green both paths (BIOS `50845221369`, UEFI `51259805934` under OVMF) |
 | LUKS | 🔶 manual via partman-crypto prompts; not default |
 | Point-release upgrade | 🔶 CI upgrade-path test pending first point release |
 | Codename migration (trixie→forky) | ⬜ documented reinstall/migration window |
@@ -64,8 +64,8 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 |---|---|
 | Signed ISO (detached GPG) | 🔶 CI job staged; needs `SIGMAOS_GPG_KEY_FILE` secret |
 | Signed SHA256SUMS / release page | 🔶 `sigmaos-debian-rolling` release live (parts + sha256 + manifest); GPG signature pending key custody |
-| Reproducible builds | 🔶 dispatch-only double-build SHA-256 gate; `SOURCE_DATE_EPOCH` + squashfs timestamp clamping merged, validation run in progress |
-| `trixie-sigmaos` signed repo | 🔶 reprepro tooling + keyring deb ready; first publish pending |
+| Reproducible builds | ✅ verified byte-identical SHA-256 across pinned-snapshot double build (run `51010218156`) |
+| `trixie-sigmaos` repo | 🔶 live unsigned dev publish on GitHub Pages (`aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb`); signed publish pending GPG key custody |
 | lintian / autopkgtest gates | ✅ pkgs-deb + sigmaos-changelog |
 | piuparts install/upgrade | ⬜ needs published point-release debs |
 | Public CVE→package tracker | ⬜ Phase 4.3 follow-up |

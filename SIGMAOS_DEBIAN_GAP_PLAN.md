@@ -341,3 +341,95 @@ creation + first signed publish, pushes to origin.
 - **ISO wiki Debian coverage completed**: `Updates-and-Rollback.md`
   and `Security.md` now document the trixie edition (unattended-upgrades,
   LVM/ext4 rollback story, signed `trixie-sigmaos` overlay trust).
+
+## 17. Status update — 2026-12-22 (reproducibility VERIFIED byte-identical)
+
+- **Reproducibility gate solved**: run `51010218156` built the Debian
+  trixie ISO twice from the pinned snapshot and produced identical
+  SHA-256 `da2239a327022bd9cc0925024b9b43fef13ddb4b86f447d2f6731d2f7cdf8c1d`.
+  All three jobs green (build, reproducibility, publish-debian-release);
+  `sigmaos-debian-rolling` release refreshed with the reproducible ISO.
+- **Final root causes** (each found via the repro job's byte-level
+  diagnostics): squashfs built *inside the chroot* so host `-ef` never
+  applied — fixed via live-build's native `config/rootfs/excludes`
+  (`pkgcache.bin`/`srcpkgcache.bin`); cpio listing identical but stream
+  differed at inode fields — fixed with `cpio --reproducible` (normalizes
+  st_ino/st_dev). Earlier chain: `cpio -i -m` + `touch -h -d @SDE` on all
+  entries (directory mtimes reset on extraction), `gzip -n` wrapper for
+  `Repack_initrd`, `-mkfs-time`/`-all-time` squashfs clamps, SDE pinned
+  to HEAD commit time, `includes.installer` mtime clamp.
+- **STATUS.md** updated (`2f75c7c`): readiness item 4 marked VERIFIED
+  with the full fix chain recorded.
+- **Remaining gates**: `SigmaOS-pkgs-deb` GitHub repo creation still
+  rate-limited (all local tests pass — keyring/metapackage/suite/overlay/
+  publish dry-run); first signed overlay publish; GPG custody
+  (`SIGMAOS_GPG_KEY_FILE`); BIOS install coverage; upgrade path.
+
+## 18. Status update — 2026-12-22 (overlay repo LIVE on GitHub Pages)
+
+- **First real publish done (unsigned dev):** `SigmaOS-pkgs-deb` run
+  `51041204229` built all component + suite debs, ran reprepro, and
+  deployed `repo/` to GitHub Pages. Live URL:
+  `https://aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb/` serving
+  `trixie-sigmaos` with 6 packages (sigmaos-base, -desktop-xfce,
+  -changelog, -doctor, -welcome, -live-credentials).
+- **End-to-end verified:** clean `debian:trixie` container ran
+  `apt-get update` + `apt-cache policy` against the Pages URL —
+  candidates resolve correctly.
+- **Bugs fixed en route:** `UtbComponents` unsupported by stock reprepro
+  (dropped from distributions.in); wrong deploy-pages SHA corrected.
+- **ISO side wired:** `SIGMAOS_DEB_REPO_URL` repo variable set to the
+  Pages URL; `debian-live-build.yml` forwards it +
+  `SIGMAOS_ARCHIVE_KEYRING_B64` secret into the docker build
+  (`5efd329`). Overlay activates automatically once the keyring secret
+  exists.
+- **Remaining (user key custody):** generate offline master + CI signing
+  subkey; set `SIGMAOS_DEB_SIGN_KEY` + `SIGMAOS_ARCHIVE_PUBKEY` on
+  SigmaOS-pkgs-deb, `SIGMAOS_ARCHIVE_KEYRING_B64` + `SIGMAOS_GPG_KEY_FILE`
+  on SigmaOS-ISO; re-run publish + ISO build for signed repo + signed ISO.
+
+## 19. Status update — 2026-12-22 (signed-publish pipeline + UEFI e2e)
+
+- **Signed publish is now possible:** `publish-repo.yml` gained an
+  optional `SIGMAOS_DEB_GPG_KEY` secret (base64 armored secret key)
+  imported into an ephemeral `GNUPGHOME` before reprepro runs
+  (`0b45b67`). Also fixed a `PAGES_URL` typo (missing 'a') that would
+  have embedded a dead repo URL in the keyring deb.
+- **Maintainer runbook written** (`SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`
+  "Maintainer runbook: signing keys & secrets"): offline certify-only
+  master → passphrase-less RSA-4096 signing subkey → exact export
+  commands for all five secrets across both repos.
+- **UEFI installer e2e implemented:** `debian-installer-e2e.yml`
+  `firmware=uefi` extracts the ISO, patches the on-medium split GRUB
+  config (`install_start.cfg` linux line gets CI preseed before ` --- `;
+  `grub.cfg` gets serial console + `set default=N` where N is computed
+  recursively through `source` lines), rebuilds via `xorriso
+  -boot_image any replay -map`, and runs Phase A/B/C under OVMF.
+- **UEFI bugs fixed pre-validation** (`602a2af`): single-level menuentry
+  count could pick the wrong default when live entries live in a sourced
+  file; Phase C reset OVMF_VARS to pristine, discarding the efibootmgr
+  entry d-i's grub-efi wrote in Phase A (no EFI/BOOT fallback exists).
+- **In flight:** UEFI e2e validation run `51111833713`.
+- **Remaining:** maintainer executes the key-custody runbook (only
+  user-blocked item left); BIOS weekly e2e stays green; upgrade-path
+  documentation once overlay signing lands.
+
+## 20. Status update — 2026-12-23 (UEFI installer e2e GREEN)
+
+- **UEFI path verified end-to-end:** run `51259805934` passed Phase A
+  (unattended d-i install under OVMF on the patched ISO), Phase B
+  (installed filesystem: Debian userland, sigmaos user, kernel, dpkg
+  DB, trixie sources), and Phase C (installed system boots to serial
+  login under OVMF). Both BIOS and UEFI firmware coverage now exist.
+- **Final fixes that got it green** (`39b6383`): `set timeout=10`
+  injection (config.cfg sets no timeout — GRUB parked at the menu
+  forever in run `51111833713`) + patch every `linux` line in every
+  `install_start*.cfg` (gui variant has two entries). Earlier fixes:
+  recursive `default=` index through `source` lines (`602a2af`), OVMF
+  vars reuse in Phase C so the efibootmgr entry survives.
+- **STATUS.md** updated: readiness item 1 now records both firmware
+  paths green; item 5 marked verified.
+- **Remaining gates:** maintainer GPG key custody (runbook in
+  `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`) → signed overlay publish +
+  signed ISO + keyring-activated overlay in the image; upgrade-path
+  documentation; optional aarch64 coverage.
