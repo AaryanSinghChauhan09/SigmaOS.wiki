@@ -10,9 +10,9 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 | Capability | Debian Standard | Current SigmaOS State | Gap / Recommended Action |
 |---|---|---|---|
-| Clean-room package builder | `sbuild` / `pbuilder` | Missing (`SigmaOS-sbuild`, `SigmaOS-pbuilder` not in registry or local checkouts) | Create `SigmaOS-sbuild` chroot/schroot clean-room `.deb` builder integrated with `SigmaOS-pkgs-deb` |
-| Install / upgrade / purge QA | `piuparts` | Missing (`SigmaOS-piuparts` not in registry or local checkouts) | Add `SigmaOS-piuparts` to verify clean install, upgrade, and purge on `trixie` |
-| Package-level CI runner | `autopkgtest` (`DEP-8`) | Missing (`SigmaOS-autopkgtest` not in registry or local checkouts) | Add `SigmaOS-autopkgtest` runner executing `debian/tests/control` in QEMU/container sandboxes |
+| Clean-room package builder | `sbuild` / `pbuilder` | **Implemented (`SigmaOS-sbuild`)**: suite pinning, `.dsc` safety, `SOURCE_DATE_EPOCH`, `unshare`/`schroot` planner (`3/3` AAA tests pass; GitHub push pending `createRepository` quota cooldown) | Add `SigmaOS-pbuilder` alias if needed |
+| Install / upgrade / purge QA | `piuparts` | **Implemented (`SigmaOS-piuparts`)**: rootfs snapshot diffing, leftover/modified/broken-symlink detection (`2/2` AAA tests pass; GitHub push pending quota cooldown) | Wire into `SigmaOS-pkgs-deb` CI |
+| Package-level CI runner | `autopkgtest` (`DEP-8`) | **Implemented (`SigmaOS-autopkgtest`)**: RFC822 `debian/tests/control` parser, restriction/arch evaluator, DEP-8 exit codes (`2/2` AAA tests pass; GitHub push pending quota cooldown) | Wire into `SigmaOS-ISO` CI |
 | Source & maintainer scripts | `dpkg-dev`, `devscripts` | `SigmaOS-dpkg-source`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-maintscript-helper`, `SigmaOS-dpkg-mergechangelogs`, `SigmaOS-dep3changelog` present; `SigmaOS-dpkg-dev` & `SigmaOS-devscripts` meta-wrappers missing | Consolidate meta-CLI dispatchers or add `SigmaOS-devscripts` parity |
 | Archive proxy / local cache | `apt-cacher-ng` | Missing | Add `SigmaOS-apt-cacher-ng` for fast offline/LAN fleet `.deb` builds |
 | GPG-signed `.deb` overlay & ISO | Signed `InRelease` + `SHA256SUMS.gpg` | `SigmaOS-pkgs-deb` ships `reprepro` config (`trixie-sigmaos`) + `build-keyring-deb.sh`; unsigned Pages publish | Provision offline/HSM GPG key custody in CI to sign `trixie-sigmaos` and ISO `SHA256SUMS.gpg` |
@@ -47,14 +47,15 @@ These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the 
 
 | Derivative Inspiration | Missing Component(s) | Purpose |
 |---|---|---|
-| **Debian / Ubuntu / Mint** | `SigmaOS-ufw`, `SigmaOS-unattended-upgrades` | Dedicated `ufw` frontend crate (`nftables` backend) and standalone unattended security-upgrade daemon (`SigmaOS-ISO` currently ships only `50sigmaos-unattended-upgrades` config) |
+| **Debian / Ubuntu / Mint** | `SigmaOS-unattended-upgrades` | Dedicated standalone unattended security-upgrade daemon (`SigmaOS-ISO` ships `50sigmaos-unattended-upgrades` config; **`SigmaOS-ufw`** is now implemented locally with `nftables` compiler & `2/2` AAA tests) |
 | **Debian / LMDE / MX** | `SigmaOS-live-build`, `SigmaOS-debian-installer`, `SigmaOS-calamares`, `SigmaOS-mx-tools` | Modularize `SigmaOS-ISO`'s `live-build` + `preseed.cfg` pipeline and add graphical Calamares / MX-style live USB & repair utilities |
 | **Tails / Parrot / Kali** | `SigmaOS-firejail`, `SigmaOS-bubblewrap`, `SigmaOS-tor`, `SigmaOS-macchanger` | Userspace application sandboxing (`bwrap`/seccomp), Tor stream isolation, and MAC randomization |
 | **Proxmox VE** | `SigmaOS-pve-manager` | Unified KVM + LXC + ZFS/Btrfs cluster & backup management plane |
 
 ---
 
-## 5. Post-Install Upgrade & Rollback Loop
+## 5. Post-Install Upgrade & Rollback Loop (Filled in `SigmaOS-ISO`)
 
-- Wire `SigmaOS-timeshift` / `SigmaOS-btrfs` `DPkg::Pre-Invoke` hooks into `SigmaOS-apt` / `SigmaOS-apt-mint` so upgrades automatically take atomic pre-upgrade snapshots (matching Linux Mint / LMDE Timeshift ergonomics).
-- Connect `SigmaOS-needrestart` into `apt` `DPkg::Post-Invoke` to flag services and kernels needing restart after security updates.
+- `SigmaOS-ISO/iso/debian-live/config/includes.chroot/etc/apt/apt.conf.d/80sigmaos-timeshift-snapshot` wires `DPkg::Pre-Invoke` to create non-fatal `timeshift` pre-upgrade snapshots on configured installed systems.
+- `SigmaOS-ISO/iso/debian-live/config/includes.chroot/etc/apt/apt.conf.d/90sigmaos-needrestart` wires `DPkg::Post-Invoke` to list services/kernels needing restart after upgrades on installed targets.
+- `SigmaOS-ISO/iso/debian-live/config/package-lists/sigmaos.list.chroot` includes `shim-signed`, `grub-efi-amd64-signed`, and `timeshift`.
