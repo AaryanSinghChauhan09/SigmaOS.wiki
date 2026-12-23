@@ -109,7 +109,7 @@ first; reuse sibling port patterns):
 - [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
 - [x] `SigmaOS-dpkg-query` — DONE: 496/504 differential vs dpkg-query 1.22.6, sole diffs intentional `--version` branding (verified 2026-12-23).
 - [x] `SigmaOS-dpkg-shlibdeps` — DONE 2026-12-23: re-verified vs dpkg-shlibdeps 1.22.6 on synthetic ELF+shlibs fixtures; joined-option scenarios byte-identical; edges: --version branding, -v stream interleave, perl-hash order.
-- [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-genbuildinfo` — DONE 2026-12-23: re-verified vs dpkg-genbuildinfo 1.22.6 on synthetic build tree; all scenarios byte-identical incl. full .buildinfo; fixed eval-N diag + empty -c/-u edges.
 
 **apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
 repos exist (365–3,652 src LOC each, all with unit tests). `apt-config`
