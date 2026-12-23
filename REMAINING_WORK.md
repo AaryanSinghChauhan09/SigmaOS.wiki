@@ -98,7 +98,9 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: ~50 scenarios byte-identical
+      vs dpkg-source 1.22.6 (all formats, compressions, overrides, hooks,
+      extraction, error paths, SDE).
 - [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
