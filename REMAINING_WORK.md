@@ -61,7 +61,7 @@ binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
 `Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
 copy the patterns, don't reinvent.
 
-**Verified vs upstream (21 components, byte-identical differential
+**Verified vs upstream (22 components, byte-identical differential
 harnesses):**
 
 | Component | Reference | Scenarios |
@@ -93,6 +93,7 @@ harnesses):**
 | apt-extracttemplates | apt-extracttemplates 2.8.4 | ~30 scenarios byte-identical |
 | dpkg-parsechangelog | dpkg-parsechangelog 1.22.6 | 14,088 comparisons byte-identical |
 | dpkg-query | dpkg-query 1.22.6 | 496/504 (only --version branding) |
+| dpkg-source | dpkg-source 1.22.6 | 26/27 CLI + byte-identical -b/-x artifacts |
 
 **Remaining queue** (pick in this order — smallest/most self-contained
 first; reuse sibling port patterns):
@@ -102,9 +103,12 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: ~50 scenarios byte-identical
-      vs dpkg-source 1.22.6 (all formats, compressions, overrides, hooks,
-      extraction, error paths, SDE).
+- [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: faithful port of
+      dpkg-source 1.22.6 (full module chain + perl `$!`/`$?`/`$@`
+      exit-status model); 26/27 CLI scenarios byte-identical (sole diff
+      = tempfile-name readdir nondeterminism), `-b` artifacts
+      byte-identical for 1.0/3.0-native/3.0-quilt, `-x` .dsc trees+streams
+      identical.
 - [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
 - [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
 - [x] `SigmaOS-dpkg-query` — DONE: 496/504 differential vs dpkg-query 1.22.6, sole diffs intentional `--version` branding (verified 2026-12-23).
