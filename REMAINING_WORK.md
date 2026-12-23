@@ -89,6 +89,8 @@ harnesses):**
 | dpkg-statoverride | dpkg-statoverride | verified |
 | dpkg-trigger | dpkg-trigger | verified |
 | dpkg-vendor | dpkg-vendor | 37/37 |
+| apt-config | apt-config 2.8.4 | ~90 scenarios byte-identical |
+| apt-extracttemplates | apt-extracttemplates 2.8.4 | ~30 scenarios byte-identical |
 
 **Remaining queue** (pick in this order — smallest/most self-contained
 first; reuse sibling port patterns):
@@ -101,20 +103,21 @@ first; reuse sibling port patterns):
 - [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: ~50 scenarios byte-identical
       vs dpkg-source 1.22.6 (all formats, compressions, overrides, hooks,
       extraction, error paths, SDE).
-- [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
 - [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
 - [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
 **apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
-repos exist (365–3,652 src LOC each, all with unit tests). None has an
-upstream differential harness yet — `apt-cacher` and `apt-rdepends` ship
-the only harness-like test dirs. `apt-sortpkgs` (3,652 LOC) and `apt`
-(1,310 LOC) are the largest/most complete ports. Next step: pick the
-apt tools that shadow real Debian binaries (`apt-get`, `apt-cache`,
-`apt-mark`, `apt-sortpkgs`) and build byte-identical differential
-harnesses against the installed tools, reusing the dpkg port patterns.
+repos exist (365–3,652 src LOC each, all with unit tests). `apt-config`
+(~90 scenarios) and `apt-extracttemplates` (~30 scenarios) are now
+differential-verified byte-identical vs apt 2.8.4, and `apt-sortpkgs`
+ships its own harness; `apt-cacher` and `apt-rdepends` have harness-like
+test dirs. `apt` (1,310 LOC) and `apt-sortpkgs` (3,652 LOC) are the
+largest ports. Next step: `apt-get`, `apt-cache`, `apt-mark`,
+`aptitude`-class tools — build byte-identical differential harnesses
+against the installed tools, reusing the dpkg/apt port patterns.
 
 ## P2 — Fleet breadth
 
