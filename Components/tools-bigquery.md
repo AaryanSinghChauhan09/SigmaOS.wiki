@@ -4,7 +4,7 @@
 **Category:** Components  
 **Language:** rust
 
-SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+Columnar SQL query planner and cost estimator
 
 Repository: https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery
 
