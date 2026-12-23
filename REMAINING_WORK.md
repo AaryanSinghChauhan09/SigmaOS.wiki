@@ -5,7 +5,7 @@
 > sweeps, then breadth). Each item names the owning repo and the
 > verification command — pick the top unchecked item and work it.
 >
-> Last refreshed: 2026-12-21. Regenerate rather than append; mark items
+> Last refreshed: 2026-12-23. Regenerate rather than append; mark items
 > done by deleting them and noting the evidence in `Development-Log`.
 
 ## How to use this page
@@ -30,12 +30,15 @@ The Debian edition is the next shippable artifact. Gate order follows
 - [x] **ISO installer e2e green** — PASSED 2026-12-21, run 50739144257
       (`debian-installer-e2e` workflow_dispatch on `main`, 38m):
       unattended install → filesystem verify → installed-system boot.
-- [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
-      + `-security` via reprepro with GPG-signed `InRelease`, served over
-      HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
-- [ ] **GPG custody + reproducibility** — release/signing keys held by
-      maintainers (not CI secrets alone); reproducible double-build
-      SHA-256 match verified.
+- [~] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
+      via reprepro to GitHub Pages
+      (`https://aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb/`, verified
+      apt-consumable, run `51041204229`); `SIGMAOS_DEB_REPO_URL` set.
+      Remaining: GPG-signed `InRelease` once key custody lands.
+- [ ] **GPG custody** — release/signing keys held by maintainers (not CI
+      secrets alone). Runbook: `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`.
+      ~~reproducible double-build SHA-256 match~~ — VERIFIED 2026-12-22,
+      run `51010218156` byte-identical.
 - [ ] **`.deb` lintian sweep stays green** — every `scripts/build-deb.sh`
       repo passes lintian (changelog, conffiles, stripped binaries,
       copyright `License-Reference`). Fleet sweep done 2026-12; keep it
