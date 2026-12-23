@@ -91,6 +91,8 @@ harnesses):**
 | dpkg-vendor | dpkg-vendor | 37/37 |
 | apt-config | apt-config 2.8.4 | ~90 scenarios byte-identical |
 | apt-extracttemplates | apt-extracttemplates 2.8.4 | ~30 scenarios byte-identical |
+| dpkg-parsechangelog | dpkg-parsechangelog 1.22.6 | 14,088 comparisons byte-identical |
+| dpkg-query | dpkg-query 1.22.6 | 496/504 (only --version branding) |
 
 **Remaining queue** (pick in this order — smallest/most self-contained
 first; reuse sibling port patterns):
@@ -105,7 +107,7 @@ first; reuse sibling port patterns):
       extraction, error paths, SDE).
 - [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
 - [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
-- [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
+- [x] `SigmaOS-dpkg-query` — DONE: 496/504 differential vs dpkg-query 1.22.6, sole diffs intentional `--version` branding (verified 2026-12-23).
 - [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
