@@ -108,7 +108,7 @@ first; reuse sibling port patterns):
 - [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
 - [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
 - [x] `SigmaOS-dpkg-query` — DONE: 496/504 differential vs dpkg-query 1.22.6, sole diffs intentional `--version` branding (verified 2026-12-23).
-- [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-shlibdeps` — DONE 2026-12-23: re-verified vs dpkg-shlibdeps 1.22.6 on synthetic ELF+shlibs fixtures; joined-option scenarios byte-identical; edges: --version branding, -v stream interleave, perl-hash order.
 - [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
 **apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
