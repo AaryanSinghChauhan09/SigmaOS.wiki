@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-ninja` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ninja](https://github.com/AaryanSinghChauhan09/SigmaOS-ninja)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-ninja component |
+| `description` | ninja-build integration for SigmaOS (ninja-build inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ninja |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

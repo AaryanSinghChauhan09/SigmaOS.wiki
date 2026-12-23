@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-perl` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-perl](https://github.com/AaryanSinghChauhan09/SigmaOS-perl)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-perl component |
+| `description` | perl integration for SigmaOS (Debian perl inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-perl |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

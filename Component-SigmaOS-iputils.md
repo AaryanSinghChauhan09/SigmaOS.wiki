@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-iputils` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-iputils](https://github.com/AaryanSinghChauhan09/SigmaOS-iputils)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-iputils component |
+| `description` | iputils-ping integration for SigmaOS (iputils-ping inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iputils |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

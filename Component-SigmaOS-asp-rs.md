@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs](https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-asp-rs component |
+| `description` | asp-rs ASP runtime component for SigmaOS (Rust) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

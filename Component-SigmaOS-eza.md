@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-eza` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-eza](https://github.com/AaryanSinghChauhan09/SigmaOS-eza)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-eza component |
+| `description` | eza integration for SigmaOS (Debian eza inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eza |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

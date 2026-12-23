@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux](https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-syslinux component |
+| `description` | syslinux integration for SigmaOS (Debian syslinux inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

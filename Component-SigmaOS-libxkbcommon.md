@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon](https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-libxkbcommon component |
+| `description` | libxkbcommon integration for SigmaOS (libxkbcommon inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

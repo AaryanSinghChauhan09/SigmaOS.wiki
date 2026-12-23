@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-rate-mirrors` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-rate-mirrors](https://github.com/AaryanSinghChauhan09/SigmaOS-rate-mirrors)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-rate-mirrors component |
+| `description` | apt-mirror integration for SigmaOS (Debian apt-mirror inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rate-mirrors |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-archlinuxarm-keyring component |
+| `description` | gnome-keyring integration for SigmaOS (Debian gnome-keyring inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

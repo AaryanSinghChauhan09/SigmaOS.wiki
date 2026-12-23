@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call](https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | acpi-call ACPI helper integration for SigmaOS (acpi-call inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

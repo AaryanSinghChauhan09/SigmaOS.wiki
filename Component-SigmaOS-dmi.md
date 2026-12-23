@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-dmi` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dmi](https://github.com/AaryanSinghChauhan09/SigmaOS-dmi)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-dmi component |
+| `description` | dmidecode integration for SigmaOS (dmidecode inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dmi |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

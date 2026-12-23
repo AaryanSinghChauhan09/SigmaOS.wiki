@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn](https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-nspawn component |
+| `description` | systemd-nspawn integration for SigmaOS (systemd-nspawn inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

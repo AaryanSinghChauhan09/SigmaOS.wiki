@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-gcc` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-gcc](https://github.com/AaryanSinghChauhan09/SigmaOS-gcc)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-gcc |
+| `description` | gcc integration for SigmaOS (Debian gcc inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gcc |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

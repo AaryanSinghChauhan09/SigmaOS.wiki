@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-bolt` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-bolt](https://github.com/AaryanSinghChauhan09/SigmaOS-bolt)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-bolt component |
+| `description` | bolt integration for SigmaOS (Debian bolt inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bolt |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-upower.git](https://github.com/AaryanSinghChauhan09/SigmaOS-upower.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-upower](https://github.com/AaryanSinghChauhan09/SigmaOS-upower)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Power management daemon for SigmaOS — battery, power source, and device power monitoring |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upower.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upower |
 | `engine` | service_daemon |
 | `category` | System Services |
 | `language` | rust |
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- upower
-- systemd-logind
+- upower; systemd-logind
 
 ## Change and integration guidance
 

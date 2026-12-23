@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils](https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-elfutils component |
+| `description` | elfutils integration for SigmaOS (Debian elfutils inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

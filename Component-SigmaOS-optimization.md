@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-optimization` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-optimization](https://github.com/AaryanSinghChauhan09/SigmaOS-optimization)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-optimization component |
+| `description` | Arch Linux integration for SigmaOS (Arch Linux inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-optimization |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

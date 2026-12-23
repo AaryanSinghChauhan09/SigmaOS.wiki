@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui](https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-btop-gui component |
+| `description` | btop integration for SigmaOS (Debian btop inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

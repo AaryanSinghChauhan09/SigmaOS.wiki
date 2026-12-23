@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch](https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-gdb-multiarch component |
+| `description` | gdb-multiarch integration for SigmaOS (Debian gdb-multiarch inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

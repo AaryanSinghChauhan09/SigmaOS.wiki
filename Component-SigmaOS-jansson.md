@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-jansson` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-jansson](https://github.com/AaryanSinghChauhan09/SigmaOS-jansson)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-jansson component |
+| `description` | jansson integration for SigmaOS (jansson inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jansson |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

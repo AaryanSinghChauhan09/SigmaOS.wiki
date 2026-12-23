@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot](https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-fakeroot component |
+| `description` | fakeroot integration for SigmaOS (Debian fakeroot inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

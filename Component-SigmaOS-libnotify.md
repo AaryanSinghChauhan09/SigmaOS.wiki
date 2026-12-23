@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify](https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-libnotify component |
+| `description` | libnotify integration for SigmaOS (libnotify inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

@@ -5,18 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-avahi` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-avahi](https://github.com/AaryanSinghChauhan09/SigmaOS-avahi)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-avahi component |
+| `description` | Avahi integration for SigmaOS (Debian Avahi inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avahi |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 
