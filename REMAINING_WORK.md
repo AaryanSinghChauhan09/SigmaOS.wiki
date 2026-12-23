@@ -104,7 +104,7 @@ first; reuse sibling port patterns):
       vs dpkg-source 1.22.6 (all formats, compressions, overrides, hooks,
       extraction, error paths, SDE).
 - [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
-- [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
 - [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
 - [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
