@@ -1,13 +1,13 @@
 # SigmaOS — Debian Trixie (13) Parity
 
-> **Status:** 🔄 Development | **Module:** `src/distro/debian_bookworm_parity_v2.rs`  
-> **Inspiration:** Debian GNU/Linux 13 "Trixie"
+> **Status:** ✅ Implemented & Audited (`make debian-audit`) | **Last Updated:** 2026-12-23  
+> **Target Base:** Debian GNU/Linux 13 (`trixie`) | **See also:** [Debian-Edition-And-Packaging-Guide](Debian-Edition-And-Packaging-Guide)
 
 ---
 
 ## Overview
 
-Debian 13 "Trixie" (expected 2025) brings several key improvements SigmaOS is tracking:
+SigmaOS tracks Debian 13 (`trixie`) across its live ISO profile (`SigmaOS-ISO/iso/debian-live`), `.deb` repository overlay (`SigmaOS-pkgs` & `SigmaOS-pkgs-deb` targeting `trixie-sigmaos`), and canonical Debian-inspired toolchain crates (`dpkg*`, `apt*`, `debconf`, `debootstrap`, `mmdebstrap`, `reprepro`, `preseed`, `tasksel`, `update-alternatives`):
 
 - **APT 3.0** with parallel downloads, improved solver (EDSP v3)
 - **Bookworm → Trixie upgrade path** (`do-release-upgrade` equivalent)

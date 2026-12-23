@@ -1,6 +1,6 @@
 # Per-Repo Skills & AI Agent Governance
 
-> **Last Updated:** 2026-12-17 | **Coverage:** 1,945 `SigmaOS-*` repositories + `SigmaOS` connector
+> **Last Updated:** 2026-12-23 | **Coverage:** 1,955 `SigmaOS-*` repositories + `SigmaOS` connector
 
 Every SigmaOS repository now carries a dedicated, repository-scoped maintenance skill and an `AGENTS.md` directive requiring AI agents to read and uphold it.
 
@@ -17,5 +17,5 @@ Each repository skill records:
 
 - `AGENTS.md` in every repository directs automated agents to `.agents/skills/<repo>-maintenance/SKILL.md`.
 - Generator & audit tool: `SigmaOS/scripts/generate_fleet_skills.py` (idempotent, preserves hand-crafted custom skills).
-- Global cross-cutting skills live in `~/.gemini/skills/sigmaos-*` and `SigmaOS/skills/` (`sigmaos-debian-derivative-development`, `sigmaos-debian-parity-and-packaging`, `sigmaos-engineering-principles`, `sigmaos-fleet-and-wiki-sync`, `sigmaos-security-and-hygiene`, `sigmaos-distro-parity-and-swapping`, `sigmaos-web-suite-standards`).
+- Global cross-cutting skills live in `~/.gemini/skills/sigmaos-*` and `SigmaOS/skills/` (`sigmaos-component-skill-scaffold`, `sigmaos-debian-derivative-development`, `sigmaos-debian-parity-and-packaging`, `sigmaos-distro-parity-and-swapping`, `sigmaos-engineering-principles`, `sigmaos-fleet-and-wiki-sync`, `sigmaos-security-and-hygiene`, `sigmaos-swappable-components`, `sigmaos-web-suite-standards`), alongside domain skills in `~/.agents/skills/sigmaos-*`.
 - Debian & derivative parity audit: `make debian-audit` (`SigmaOS/scripts/audit_debian_derivative_parity.py`).
