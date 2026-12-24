@@ -91,6 +91,7 @@ harnesses):**
 | dpkg-vendor | dpkg-vendor | 37/37 |
 | apt-config | apt-config 2.8.4 | ~90 scenarios byte-identical |
 | apt-extracttemplates | apt-extracttemplates 2.8.4 | ~30 scenarios byte-identical |
+| apt-mark | apt-mark 2.8.4 | all show*/mark/minimize + failure paths byte-identical |
 | dpkg-parsechangelog | dpkg-parsechangelog 1.22.6 | 14,088 comparisons byte-identical |
 | dpkg-query | dpkg-query 1.22.6 | 496/504 (only --version branding) |
 | dpkg-source | dpkg-source 1.22.6 | 26/27 CLI + byte-identical -b/-x artifacts |
@@ -120,8 +121,11 @@ repos exist (365–3,652 src LOC each, all with unit tests). `apt-config`
 (~90 scenarios) and `apt-extracttemplates` (~30 scenarios) are now
 differential-verified byte-identical vs apt 2.8.4, and `apt-sortpkgs`
 ships its own harness; `apt-cacher` and `apt-rdepends` have harness-like
-test dirs. `apt` (1,310 LOC) and `apt-sortpkgs` (3,652 LOC) are the
-largest ports. Next step: `apt-get`, `apt-cache`, `apt-mark`,
+test dirs, and `apt-mark` is now differential-verified byte-identical
+vs apt-mark 2.8.4 (full pkgcache.bin v16 decoder + depcache
+minimize-manual + StateChanges::Save dpkg paths). `apt` (1,310 LOC)
+and `apt-sortpkgs` (3,652 LOC) are the
+largest ports. Next step: `apt-get`, `apt-cache`,
 `aptitude`-class tools — build byte-identical differential harnesses
 against the installed tools, reusing the dpkg/apt port patterns.
 
