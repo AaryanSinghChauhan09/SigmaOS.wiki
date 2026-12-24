@@ -24,7 +24,7 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 | Capability | Debian / Derivative Benchmark | Current SigmaOS State | Gap / Recommended Action |
 |---|---|---|---|
 | UEFI Secure Boot | Debian `shim-signed` + `grub-efi-amd64-signed` | `SigmaOS-ISO` boots UEFI/BIOS in QEMU, but lacks signed `shim` MOK/SB chain | Integrate signed `shim` + kernel signing workflow for installed `trixie` targets |
-| Multi-architecture builds | Debian `amd64`, `arm64`, `armhf`, `riscv64`; Raspberry Pi OS `arm64` | `SigmaOS-ISO` Debian live profile targets `amd64` only | Add `arm64` and `riscv64` `mmdebstrap` / `live-build` profiles and QEMU `aarch64` boot-smoke |
+| Multi-architecture builds | Debian `amd64`, `arm64`, `armhf`, `riscv64`; Raspberry Pi OS `arm64` | `SigmaOS-ISO/scripts/build_debian_live.sh` now supports `SIGMAOS_DEBIAN_ARCH=amd64\|arm64` | Add `riscv64` profile and QEMU `aarch64` boot-smoke in CI |
 | Reproducible ISO gate | Debian `reproducible-builds` (`SOURCE_DATE_EPOCH`) | `SOURCE_DATE_EPOCH` pinned in build scripts | Add double-build SHA-256 comparison gate in CI |
 | GPU / Power / Cloud-init | Ubuntu/Pop!_OS (`nvidia-settings`, `system76-power`, `cloud-init`), Mint (`mintdrivers`) | `SigmaOS-dkms`, `SigmaOS-fwupd`, `SigmaOS-mint-drivers` present; `SigmaOS-nvidia-settings`, `SigmaOS-system76-power`, `SigmaOS-cloud-init` missing | Add `SigmaOS-system76-power` (hybrid GPU/power profiles) and `SigmaOS-cloud-init` (VM/cloud provisioning) |
 
@@ -34,12 +34,13 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the `2,391` registry entries without local checkouts) and should be prioritized for full implementation and local checkout:
 
-- **`SigmaOS-apparmor`** — Mandatory Access Control profiles (Debian/Ubuntu/Mint default MAC).
 - **`SigmaOS-mintupdate`** — Level-classified, snapshot-integrated update manager UX (Linux Mint).
 - **`SigmaOS-mintinstall`** — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
 - **`SigmaOS-mintsources`** — Mirror-speed selector and `deb822` `.sources` editor (Linux Mint).
 - **`SigmaOS-mintbackup`** — User home & package-selection backup/restore tool (Linux Mint).
 - **`SigmaOS-lxc`** — Unprivileged system container management (Debian / Proxmox).
+
+*(Note: **`SigmaOS-apparmor`** and **`SigmaOS-unattended-upgrades`** are now implemented locally, tested with AAA suites, and pushed to `origin/main`.)*
 
 ---
 

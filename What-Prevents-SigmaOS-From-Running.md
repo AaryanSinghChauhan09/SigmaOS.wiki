@@ -20,7 +20,7 @@ SigmaOS **does boot and pass automated QEMU smoke & installer tests in CI** (`De
 | Blocker | Observed Evidence | How to Fix |
 |---|---|---|
 | **UEFI Secure Boot requires manual cert enrollment** | Arch `*-secureboot.iso` uses a custom `SigmaOS-SecureBoot-CA.crt` requiring per-machine MOK/firmware `db` enrollment; standard ISOs are unsigned | Enrol `SigmaOS-SecureBoot-CA.crt` in firmware/MOK for Arch ISOs, or build Debian ISOs in `debian:trixie-slim` with `shim-signed` + `grub-efi-amd64-signed` |
-| **`amd64` (`x86_64`) architecture only** | `build_archiso.sh` and `build_debian_live.sh` only target `x86_64`/`amd64` | Add `arm64` and `riscv64` `mmdebstrap`/`live-build` profiles and QEMU `aarch64` smoke tests |
+| **`arm64` & `riscv64` bare-metal** | `build_archiso.sh` targets `x86_64` only; `build_debian_live.sh` now supports `SIGMAOS_DEBIAN_ARCH=amd64\|arm64` (`riscv64` still missing) | Wire `arm64` QEMU boot-smoke into CI and add `riscv64` profile |
 | **No out-of-tree GPU / proprietary DKMS pre-seeded** | `sigmaos.list.chroot` includes generic `firmware-*` packages, not proprietary NVIDIA/DKMS driver bundles | Wire `SigmaOS-mint-drivers` / `SigmaOS-dkms` post-install hardware detection into first-boot setup |
 
 ---
