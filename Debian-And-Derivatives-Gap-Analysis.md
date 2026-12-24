@@ -2,7 +2,7 @@
 
 > **Last Updated:** 2026-12-24 | **Audit Baseline:** `make debian-audit` (`177/177` passing), `SigmaOS/COMPONENTS.toml` (`4,349` entries), `1,958` `SigmaOS-*` repos (`4–7` AI agent skills per repo). See also: [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
-This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)** plus its major derivatives (**Linux Mint / LMDE**, **Ubuntu**, **Pop!_OS**, **Devuan**, **MX Linux**, **Tails**, **Kali**, **Raspberry Pi OS**, **PureOS**, **Parrot**, **Proxmox**), verified directly against the SigmaOS fleet and registry.
+This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)** plus its major derivatives (**Linux Mint / LMDE**, **Ubuntu**, **Pop!_OS**, **Devuan**, **MX Linux**, **Tails**, **Kali**, **Raspberry Pi OS**, **PureOS**, **Parrot**, **Proxmox**), verified directly against the SigmaOS fleet and registry. See [Pop-OS-Parity-And-Gaps](Pop-OS-Parity-And-Gaps) for dedicated Pop!_OS workstation/laptop details (`COSMIC`, `system76-power`, `kernelstub`, `popsicle`, `repoman`, recovery refresh).
 
 ---
 
