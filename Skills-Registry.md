@@ -53,7 +53,8 @@ The registry indexes and supports community and standard agent skills including:
 Cross-cutting skills in `SigmaOS/skills/` and `~/.gemini/skills/`:
 - `sigmaos-debian-derivative-development` — Debian & derivative-inspired component rules, SigmaOS identity, security, and verification gates.
 - `sigmaos-debian-parity-and-packaging` — Debian `trixie` parity, `dpkg`/`apt`/`debconf`/`debootstrap`/`reprepro` tooling, deb822 `signed-by=` formats, and `.deb` overlay integration.
-- `sigmaos-component-skill-scaffold` — Standard template for per-repo `.agents/skills/<repo>-maintenance/SKILL.md` files across all 1,955 `SigmaOS-*` repositories.
+- `sigmaos-component-skill-scaffold` — Standard template for per-repo `.agents/skills/*/SKILL.md` files across all `SigmaOS-*` repositories.
+- `sigmaos-missing-component-development` — End-to-end workflow for discovering, scaffolding, implementing, testing, and documenting both missing and existing SigmaOS components across 11 distro benchmarks.
 - `sigmaos-swappable-components` — Swappable stack architecture (`SWAP.toml`) for kernel, init, display, desktop, WM, package manager, bootloader, config, and software stacks.
 - `sigmaos-engineering-principles`, `sigmaos-fleet-and-wiki-sync`, `sigmaos-security-and-hygiene`, `sigmaos-distro-parity-and-swapping`, `sigmaos-web-suite-standards`.
 
