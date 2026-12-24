@@ -10,9 +10,9 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 | Capability | Debian Standard | Current SigmaOS State | Gap / Recommended Action |
 |---|---|---|---|
-| Clean-room package builder | `sbuild` / `pbuilder` | **Implemented (`SigmaOS-sbuild`)**: suite pinning, `.dsc` safety, `SOURCE_DATE_EPOCH`, `unshare`/`schroot` planner (`3/3` AAA tests pass; GitHub push pending `createRepository` quota cooldown) | Add `SigmaOS-pbuilder` alias if needed |
-| Install / upgrade / purge QA | `piuparts` | **Implemented (`SigmaOS-piuparts`)**: rootfs snapshot diffing, leftover/modified/broken-symlink detection (`2/2` AAA tests pass; GitHub push pending quota cooldown) | Wire into `SigmaOS-pkgs-deb` CI |
-| Package-level CI runner | `autopkgtest` (`DEP-8`) | **Implemented (`SigmaOS-autopkgtest`)**: RFC822 `debian/tests/control` parser, restriction/arch evaluator, DEP-8 exit codes (`2/2` AAA tests pass; GitHub push pending quota cooldown) | Wire into `SigmaOS-ISO` CI |
+| Clean-room package builder | `sbuild` / `pbuilder` | **Implemented & Pushed (`SigmaOS-sbuild`)**: suite pinning, `.dsc` safety, `SOURCE_DATE_EPOCH`, `unshare`/`schroot` planner (`3/3` AAA tests pass) | Add `SigmaOS-pbuilder` alias if needed |
+| Install / upgrade / purge QA | `piuparts` | **Implemented & Pushed (`SigmaOS-piuparts`)**: rootfs snapshot diffing, leftover/modified/broken-symlink detection (`2/2` AAA tests pass) | Wire into `SigmaOS-pkgs-deb` CI |
+| Package-level CI runner | `autopkgtest` (`DEP-8`) | **Implemented & Pushed (`SigmaOS-autopkgtest`)**: RFC822 `debian/tests/control` parser, restriction/arch evaluator, DEP-8 exit codes (`2/2` AAA tests pass) | Wire into `SigmaOS-ISO` CI |
 | Source & maintainer scripts | `dpkg-dev`, `devscripts` | `SigmaOS-dpkg-source`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-maintscript-helper`, `SigmaOS-dpkg-mergechangelogs`, `SigmaOS-dep3changelog` present; `SigmaOS-dpkg-dev` & `SigmaOS-devscripts` meta-wrappers missing | Consolidate meta-CLI dispatchers or add `SigmaOS-devscripts` parity |
 | Archive proxy / local cache | `apt-cacher-ng` | Missing | Add `SigmaOS-apt-cacher-ng` for fast offline/LAN fleet `.deb` builds |
 | GPG-signed `.deb` overlay & ISO | Signed `InRelease` + `SHA256SUMS.gpg` | `SigmaOS-pkgs-deb` ships `reprepro` config (`trixie-sigmaos`) + `build-keyring-deb.sh`; unsigned Pages publish | Provision offline/HSM GPG key custody in CI to sign `trixie-sigmaos` and ISO `SHA256SUMS.gpg` |
