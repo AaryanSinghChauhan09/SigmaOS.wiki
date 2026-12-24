@@ -1,6 +1,6 @@
 # Debian & Derivatives — Verified Gap Analysis
 
-> **Last Updated:** 2026-12-23 | **Audit Baseline:** `make debian-audit` (`173/173` passing), `SigmaOS/COMPONENTS.toml` (`4,355` entries), `1,954` local `SigmaOS-*` checkouts (`4–7` AI agent skills per repo)
+> **Last Updated:** 2026-12-24 | **Audit Baseline:** `make debian-audit` (`177/177` passing), `SigmaOS/COMPONENTS.toml` (`4,349` entries), `1,958` `SigmaOS-*` repos (`4–7` AI agent skills per repo). See also: [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
 This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)** plus its major derivatives (**Linux Mint / LMDE**, **Ubuntu**, **Pop!_OS**, **Devuan**, **MX Linux**, **Tails**, **Kali**, **Raspberry Pi OS**, **PureOS**, **Parrot**, **Proxmox**), verified directly against the SigmaOS fleet and registry.
 
