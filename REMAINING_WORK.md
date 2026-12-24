@@ -99,11 +99,20 @@ harnesses):**
 **Remaining queue** (pick in this order — smallest/most self-contained
 first; reuse sibling port patterns):
 
-- [ ] `SigmaOS-dpkg-genbuilddeps` — no upstream binary on this host;
-      verify against Debian source semantics.
-- [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
-      `dpkg-genchanges`-era fixtures.
-- [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
+- [x] `SigmaOS-dpkg-genbuilddeps` — DONE 2026-12-24: re-verified
+      byte-identical vs devscripts 2.26.18 `dpkg-genbuilddeps.sh` across
+      ~15 stubbed scenarios (depcheck arg pass-through, exit-3
+      propagation, command-not-found 127 + bash line diagnostics,
+      argv[0] messages); fixed `--help`/`--version` exit codes (were 1,
+      upstream `exit 0`).
+- [x] `SigmaOS-dpkg-md5sums` — DONE 2026-12-24: gates green (fmt/clippy/
+      7 tests). SigmaOS-native — upstream `dpkg-md5sums` was removed
+      from dpkg before 1.21; no live reference exists to diff against.
+- [x] `SigmaOS-dpkg-shlibs` — DONE 2026-12-24: gates green after
+      MSRV fix (LazyLock→OnceLock, `4c1f4c8`). SigmaOS-native port of
+      the `Dpkg::Shlibs` perl module internals (still shipped inside
+      dpkg 1.23.x for dpkg-shlibdeps/dpkg-gensymbols); custom CLI, no
+      upstream binary to diff.
 - [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: faithful port of
       dpkg-source 1.22.6 (full module chain + perl `$!`/`$?`/`$@`
       exit-status model); 26/27 CLI scenarios byte-identical (sole diff
