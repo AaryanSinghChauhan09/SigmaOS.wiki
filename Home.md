@@ -53,7 +53,7 @@ make verify
 - [Debian & Derivatives Gap Analysis](Debian-And-Derivatives-Gap-Analysis.md) — verified gaps vs. stable Debian (`trixie`), Linux Mint, Ubuntu, Devuan, Tails, MX, Proxmox.
 - [Pop!_OS Parity & Gap Analysis](Pop-OS-Parity-And-Gaps.md) — workstation/laptop parity (`COSMIC`, `system76-power`, `kernelstub`, `popsicle`, `repoman`, recovery refresh).
 - [Bodhi Linux Parity & Gap Analysis](Bodhi-Linux-Parity-And-Gaps.md) — minimalist low-RAM desktop parity (`Moksha`/`EFL`, `zram`, minimal ISO profile, curated AppPack).
-- [Multi-Distro Parity & Gap Analysis](Multi-Distro-Parity-And-Gaps.md) — Arch, CachyOS, elementary OS, Fedora, Gentoo, and Qubes OS benchmarks & AI-agent roadmap.
+- [Multi-Distro Parity & Gap Analysis](Multi-Distro-Parity-And-Gaps.md) — Arch, CachyOS, elementary OS, Fedora, Gentoo, Kali Linux, and Qubes OS benchmarks & AI-agent roadmap.
 - [What Prevents SigmaOS From Running](What-Prevents-SigmaOS-From-Running.md) — host build, bare-metal Secure Boot/multi-arch, and post-install runtime blockers & fixes.
 - [Debian-Inspired Edition & Packaging Guide](Debian-Edition-And-Packaging-Guide.md) — `trixie` live/installer profile, `trixie-sigmaos` `.deb` overlay, toolchain crates, and `make debian-audit`.
 - [Coming from Debian](Coming-From-Debian.md) — migration/upgrade notes for Debian trixie users: install paths, point-release model, overlay differences, known gaps.
