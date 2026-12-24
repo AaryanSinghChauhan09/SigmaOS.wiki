@@ -5,13 +5,13 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor](https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-apparmor — Security component for SigmaOS, inspired by Debian apparmor. Declared scope; repository pending publication. |
+| `description` | Apparmor — Security component for SigmaOS, inspired by Debian apparmor. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor |
 | `engine` | security |
 | `category` | Security |

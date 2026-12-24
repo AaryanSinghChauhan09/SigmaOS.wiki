@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4353 declarations**, **4353 distinct component names**, **0 names with repeated declarations**, and **4353 distinct repository URLs**.
+Registry snapshot: **4355 declarations**, **4355 distinct component names**, **0 names with repeated declarations**, and **4355 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3298,6 +3298,7 @@ Registry snapshot: **4353 declarations**, **4353 distinct component names**, **0
 - [SigmaOS-aptitude-states](Component-SigmaOS-aptitude-states.md)
 - [SigmaOS-aptkit](Component-SigmaOS-aptkit.md)
 - [SigmaOS-apturl](Component-SigmaOS-apturl.md)
+- [SigmaOS-archpath](Component-SigmaOS-archpath.md)
 - [SigmaOS-aur-helper](Component-SigmaOS-aur-helper.md)
 - [SigmaOS-auracle](Component-SigmaOS-auracle.md)
 - [SigmaOS-aurutils](Component-SigmaOS-aurutils.md)
@@ -3392,6 +3393,7 @@ Registry snapshot: **4353 declarations**, **4353 distinct component names**, **0
 - [SigmaOS-upgrade-legacy](Component-SigmaOS-upgrade-legacy.md)
 - [SigmaOS-upgrade-service](Component-SigmaOS-upgrade-service.md)
 - [SigmaOS-wallpaper-package](Component-SigmaOS-wallpaper-package.md)
+- [SigmaOS-whodepends](Component-SigmaOS-whodepends.md)
 - [SigmaOS-xbps](Component-SigmaOS-xbps.md)
 - [SigmaOS-zypper](Component-SigmaOS-zypper.md)
 
