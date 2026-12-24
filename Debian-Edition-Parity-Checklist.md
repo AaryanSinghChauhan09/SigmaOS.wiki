@@ -1,6 +1,6 @@
 # Debian Edition Parity Checklist
 
-> **Last Updated:** 2026-12-23 | **Scope:** live image vs installed system vs Arch flagship | **Component:** `SigmaOS-ISO`
+> **Last Updated:** 2026-12-24 | **Scope:** live image vs installed system vs Arch flagship | **Component:** `SigmaOS-ISO`
 
 Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differences are intentional where noted; silent divergence is a bug.
 
@@ -11,7 +11,7 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Kernel | Debian trixie `linux-image` (signed chain) | same | Arch `linux` | ✅ documented difference |
 | Init | systemd | systemd | systemd | ✅ |
 | Package manager | apt + `sigmaos-base` overlay | apt + `trixie-sigmaos` overlay | pacman | ✅ documented difference |
-| Sources | trixie + trixie-updates + trixie-security (+sigmaos suites when `SIGMAOS_DEB_REPO_URL` set) | same via `sigmaos-debian-trixie.sources`/`sigmaos-overlay.sources` | Arch repos | ✅ |
+| Sources | trixie + trixie-updates + trixie-security + trixie-sigmaos + trixie-sigmaos-security (when `SIGMAOS_DEB_REPO_URL` set; security suite added 2026-12-24) | same via `sigmaos-debian-trixie.sources`/`sigmaos-overlay.sources` | Arch repos | ✅ |
 | Unattended security updates | `unattended-upgrades` + `needrestart`, auto-reboot off | same | `sigmaos-update` | ✅ |
 | SigmaOS tools | `sigmaos-doctor` + `sigmaos-welcome` + live-credentials service in image; `sigmaos-changelog` via `sigmaos-base` overlay | same | fleet components | ✅ overlay published on Pages (unsigned dev); signing pending key custody |
 
@@ -66,8 +66,8 @@ Every row is ✅ shipped, 🔶 partial/documented-difference, or ⬜ gap. Differ
 | Signed SHA256SUMS / release page | 🔶 `sigmaos-debian-rolling` release live (parts + sha256 + manifest); GPG signature pending key custody |
 | Reproducible builds | ✅ verified byte-identical SHA-256 across pinned-snapshot double build (run `51010218156`) |
 | `trixie-sigmaos` repo | 🔶 live unsigned dev publish on GitHub Pages (`aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb`); signed publish pending GPG key custody |
-| lintian / autopkgtest gates | ✅ pkgs-deb + sigmaos-changelog |
-| piuparts install/upgrade | ⬜ needs published point-release debs |
+| lintian / autopkgtest gates | ✅ pkgs-deb + sigmaos-changelog + component-debs lintian/smoke job (2026-12-24) |
+| piuparts install/upgrade | 🔶 component debs gated in CI via digest-pinned `debian:trixie-slim` container (all 4 PASS, 2026-12-24); published point-release debs still pending |
 | Public CVE→package tracker | ⬜ Phase 4.3 follow-up |
 
 ## See Also
