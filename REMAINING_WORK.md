@@ -5,8 +5,9 @@
 > sweeps, then breadth). Each item names the owning repo and the
 > verification command — pick the top unchecked item and work it.
 >
-> Last refreshed: 2026-12-23. Regenerate rather than append; mark items
+> Last refreshed: 2026-12-24. Regenerate rather than append; mark items
 > done by deleting them and noting the evidence in `Development-Log`.
+> See also: [Debian-And-Derivatives-Gap-Analysis](Debian-And-Derivatives-Gap-Analysis), [Pop-OS-Parity-And-Gaps](Pop-OS-Parity-And-Gaps), and [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
 ## How to use this page
 
