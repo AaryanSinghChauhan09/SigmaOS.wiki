@@ -34,13 +34,10 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the `2,391` registry entries without local checkouts) and should be prioritized for full implementation and local checkout:
 
-- **`SigmaOS-mintupdate`** — Level-classified, snapshot-integrated update manager UX (Linux Mint).
 - **`SigmaOS-mintinstall`** — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
-- **`SigmaOS-mintsources`** — Mirror-speed selector and `deb822` `.sources` editor (Linux Mint).
-- **`SigmaOS-mintbackup`** — User home & package-selection backup/restore tool (Linux Mint).
 - **`SigmaOS-lxc`** — Unprivileged system container management (Debian / Proxmox).
 
-*(Note: **`SigmaOS-apparmor`** and **`SigmaOS-unattended-upgrades`** are now implemented locally, tested with AAA suites, and pushed to `origin/main`.)*
+*(Note: **`SigmaOS-apparmor`**, **`SigmaOS-unattended-upgrades`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), and **`SigmaOS-mintupdate`** (`14` tests) are now implemented locally with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
 
 ---
 
