@@ -40,3 +40,17 @@ Every component page, `STATUS.md`, and `COMPONENTS.toml` review must distinguish
 5. Add reproducible-release and upgrade-path CI gates on every ISO change.
 6. Deprecate components that do not run in the shipped ISO.
 7. Consolidate overlapping registry entries before adding new repositories.
+
+---
+
+## 4. Debian Release-Discipline Baseline vs. SigmaOS Gaps
+
+| Area | Debian Baseline | SigmaOS Gap / Priority Action |
+|---|---|---|
+| **Release model** | Stable points, freeze cycles, security updates | Add point-release & upgrade guarantees for Debian `trixie` track |
+| **Package repositories** | Curated, cryptographically signed archive | Finish `trixie-sigmaos` key rotation, snapshot policy, and package coverage |
+| **Package quality** | Debian Policy, `lintian`, `piuparts`, archive rebuilds | Gate every `.deb` build with `SigmaOS-sbuild`, `SigmaOS-piuparts`, `SigmaOS-autopkgtest`, and `lintian` |
+| **Upgrades** | Tested major and point-release upgrades | Add repeated and cross-point-release upgrade CI beyond fresh `d-i` installs |
+| **Hardware & Server** | Broad firmware, ARM64, headless server/cloud images | Add physical-hardware matrix, ARM64 QEMU smoke, and server/cloud-image profiles |
+| **Desktop & i18n** | Cohesive DE, accessibility, locales, input methods, fonts | Complete daily-desktop control center, screen-reader/a11y, and localization pass |
+| **Security & Governance** | Security team, CVE SLAs, maintainer/deprecation policy | Productionize GPG signing, security disclosure SLA, and component deprecation policy |
