@@ -18,7 +18,7 @@
 | `aptkit` | `SigmaOS-aptkit` | `8/8` | `[PASS] compliant` |
 | `webapp-manager` | `SigmaOS-webapp-manager` | `6/6` | `[PASS] compliant` |
 | `lightdm-settings` / `lightdm` | `SigmaOS-lightdm-settings`, `SigmaOS-lightdm` | `5/5` (`lightdm-settings`), `1/1` (`lightdm`) | `[PASS] compliant` |
-| `cinnamon` | `SigmaOS-cinnamon` (plus control-center, desktop, menus, screensaver, settings-daemon, themes) | `5/5` (`cinnamon`) | `[PASS] compliant` |
+| `cinnamon` | `SigmaOS-cinnamon` (`5/5`), `SigmaOS-cinnamon-menus` (`9/9`), `SigmaOS-cinnamon-desktop` (`6/6`), `SigmaOS-cinnamon-control-center` (`5/5`), `SigmaOS-cinnamon-screensaver` (`5/5`), `SigmaOS-cinnamon-settings-daemon` (`5/5`), `SigmaOS-cinnamon-themes` (`5/5`) | **35/35** across 7 crates | `[PASS] compliant` |
 | `mintinstall` | `SigmaOS-mintinstall` | `4/4` | `[PASS] compliant` |
 | `timeshift` | `SigmaOS-timeshift` | `1/1` | `[PASS] compliant` |
 | `boot-repair` / `live-installer` | `SigmaOS-mx-tools`, `SigmaOS-debian-installer`, `SigmaOS-calamares` | `2/2` (`mx-tools`), `3/3` (`debian-installer`), `2/2` (`calamares`) | `[PASS] compliant` |
