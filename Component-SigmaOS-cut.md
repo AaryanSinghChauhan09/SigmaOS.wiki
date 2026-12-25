@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -cut component |
+| `description` | cut(1)-compatible selection of bytes, characters and fields |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cut |
-| `engine` | -cut |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | media_player |
+| `category` | Multimedia |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- coreutils
 
 ## Wiki pages
 

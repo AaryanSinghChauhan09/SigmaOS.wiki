@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System services component for SigmaOS |
+| `description` | SysV init script catalog and status |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-services |
 | `engine` | system_core |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- systemd
 
 ## Wiki pages
 

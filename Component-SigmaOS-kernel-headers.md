@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel headers component for SigmaOS |
+| `description` | Kernel-headers — System Services component for SigmaOS, inspired by Debian linux-libc-dev. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers |
 | `engine` | kernel_core |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian linux-libc-dev
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS binary overlay repository — pacman repo-add layout, GPG signing, and publish tooling for repo.sigmaos |
+| `description` | Signed pacman overlay repository for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo |
-| `engine` | -repo |
-| `category` | sigmaos |
-| `language` | other |
+| `engine` | vcs |
+| `category` | Version Control |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian repo
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -rebuild component |
+| `description` | Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild |
-| `engine` | -rebuild |
-| `category` | sigmaos |
+| `engine` | build_ci |
+| `category` | DevOps |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian makepkg
 
 ## Wiki pages
 

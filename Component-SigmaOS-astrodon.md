@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Astrodon platform compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Platform |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- AstroBSD
 
 ## Change and integration guidance
 

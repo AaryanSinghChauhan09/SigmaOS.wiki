@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kerberos |
+| `description` | Kerberos authentication — tickets, principals, and keytab handling for SigmaOS services |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kerberos |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian krb5
 
 ## Wiki pages
 

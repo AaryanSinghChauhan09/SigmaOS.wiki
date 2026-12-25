@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-sshuttle — Networking component for SigmaOS, inspired by Debian sshuttle. Declared scope; repository pending publication. |
+| `description` | Sshuttle — Networking component for SigmaOS, inspired by Debian sshuttle. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sshuttle |
 | `engine` | vpn_tool |
 | `category` | Networking |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian sshuttle
 
 ## Change and integration guidance
 

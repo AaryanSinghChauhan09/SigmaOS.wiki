@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for gvfs virtual filesystem: package management, config deployment, and CLI helpers. |
+| `description` | GVFS mount manager — smb/sftp/nfs/mtp/afc locations. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- gvfs virtual filesystem
+- Debian gvfs
 
 ## Wiki pages
 

@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Waterfox browser compatibility layer for SigmaOS |
+| `description` | Waterfox hardened profile manager in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-waterfox |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Browser |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Waterfox
 
 ## Wiki pages
 

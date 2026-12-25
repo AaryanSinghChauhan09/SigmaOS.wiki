@@ -15,9 +15,8 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pci |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pciutils
 
 ## Wiki pages
 

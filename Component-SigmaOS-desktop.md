@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wayland compositor shell & desktop primitives |
+| `description` | Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -27,7 +27,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian desktop
 
 ## Wiki pages
 

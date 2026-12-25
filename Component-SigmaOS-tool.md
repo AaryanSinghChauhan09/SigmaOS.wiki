@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tool component for SigmaOS |
+| `description` | PATH executable inventory and classification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tool |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

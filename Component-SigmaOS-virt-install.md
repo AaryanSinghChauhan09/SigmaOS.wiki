@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | virt-install |
+| `description` | virt-install multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virt-install |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian libvirt
 
 ## Wiki pages
 

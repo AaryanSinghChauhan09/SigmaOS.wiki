@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Encryption tool for SigmaOS SigmaOS-native component |
+| `description` | LUKS management CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool |
-| `engine` | -mint-encryption-tool |
-| `category` | sigmaos |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- cryptsetup
 
 ## Wiki pages
 

@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel io_uring
 
 ## Change and integration guidance
 

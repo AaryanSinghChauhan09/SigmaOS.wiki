@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian vulkan-validationlayers
 
 ## Change and integration guidance
 

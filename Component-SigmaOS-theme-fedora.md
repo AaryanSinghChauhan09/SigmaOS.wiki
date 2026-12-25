@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS visual theme for fedora-based systems |
+| `description` | Visual theme for fedora-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-fedora |
-| `engine` | -theme-fedora |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | theme_engine |
+| `category` | Desktop/UI |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Fedora themes
 
 ## Wiki pages
 

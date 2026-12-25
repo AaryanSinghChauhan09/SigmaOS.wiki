@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS idle daemon config tool |
+| `description` | Idle daemon config tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hypridle |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Omarchy hypridle idle management
 
 ## Wiki pages
 

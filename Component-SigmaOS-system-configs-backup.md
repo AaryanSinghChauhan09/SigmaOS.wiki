@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System configs backup for SigmaOS |
+| `description` | Tar-based system config backup CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-configs-backup |
 | `engine` | config_backup |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Deja Dup
 
 ## Wiki pages
 

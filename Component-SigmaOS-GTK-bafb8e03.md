@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GTK integration scaffold; planned build patches and theming glue |
+| `description` | GTK native toolkit integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-GTK |
 | `engine` | gtk_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GTK
 
 ## Wiki pages
 

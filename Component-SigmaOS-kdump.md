@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kdump component |
+| `description` | kdump/kexec crash kernel inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdump |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- kdump-tools
 
 ## Wiki pages
 

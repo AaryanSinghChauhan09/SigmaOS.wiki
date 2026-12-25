@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian hicolor-icon-theme
 
 ## Change and integration guidance
 

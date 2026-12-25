@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Animation tool component for SigmaOS |
+| `description` | real desktop animation settings |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-animation-tool |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Synfig
 
 ## Wiki pages
 

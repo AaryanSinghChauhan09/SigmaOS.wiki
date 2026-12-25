@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -bigdata component |
+| `description` | Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata |
-| `engine` | -bigdata |
-| `category` | sigmaos |
+| `engine` | data_engineering |
+| `category` | Big Data |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Apache Hadoop
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | betteroffice docs component |
+| `description` | BetterOffice Docs: document model with paragraphs, inline styles, export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-docs |
-| `engine` | -betteroffice-docs |
-| `category` | sigmaos |
+| `engine` | office |
+| `category` | Office |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian LibreOffice
 
 ## Wiki pages
 

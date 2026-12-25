@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Metabase business intelligence compatibility layer for SigmaOS |
+| `description` | Metabase BI integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-metabase |
 | `engine` | app_integration |
 | `category` | Data Tools |
+| `language` | unknown |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Metabase
 
 ## Wiki pages
 

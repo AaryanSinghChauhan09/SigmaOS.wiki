@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | service_daemon |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- upower
-- systemd-logind
+- upower; systemd-logind
 
 ## Change and integration guidance
 

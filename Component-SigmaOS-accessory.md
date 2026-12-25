@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessory component for SigmaOS |
+| `description` | USB/HID accessory device inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessory |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

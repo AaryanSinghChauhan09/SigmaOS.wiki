@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer |
+| `description` | Netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netcat |
-| `engine` | -netcat |
-| `category` | network |
+| `engine` | network_tool |
+| `category` | Network |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian netcat-openbsd
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for gvfs MTP backend: package management, config deployment, and CLI helpers. |
+| `description` | Gvfs-mtp — Applications component for SigmaOS, inspired by gvfs MTP backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | hrtimer component |
+| `description` | high-resolution timer diagnostics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hrtimer |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Wiki pages
 

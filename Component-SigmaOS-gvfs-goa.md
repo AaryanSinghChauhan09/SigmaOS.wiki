@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for gvfs GNOME Online Accounts: package management, config deployment, and CLI helpers. |
+| `description` | Gvfs-goa — Applications component for SigmaOS, inspired by gvfs GNOME Online Accounts. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-goa |
 | `engine` | app_integration |
 | `category` | Applications |

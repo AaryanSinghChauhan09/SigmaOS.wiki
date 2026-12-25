@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System resource/load probe for workload pre-flight checks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207 |
-| `engine` | -rl-probe-2207 |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | system_tool |
+| `category` | System Utilities |
+| `language` | source |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- sysstat
 
 ## Wiki pages
 

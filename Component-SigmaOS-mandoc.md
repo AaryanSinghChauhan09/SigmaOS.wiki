@@ -21,7 +21,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 

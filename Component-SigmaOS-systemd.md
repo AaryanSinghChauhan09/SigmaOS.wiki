@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Per-store unit manager with real simple-service start/stop, dependency ordering, enablement links, status, and logs |
+| `description` | Per-store service manager for unit enablement and simple process lifecycle management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd |
 | `engine` | unit_manager |
 | `category` | System Services |
-| `language` | python |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | extlinux component |
+| `description` | extlinux/syslinux boot config parser |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-extlinux |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian extlinux
 
 ## Wiki pages
 

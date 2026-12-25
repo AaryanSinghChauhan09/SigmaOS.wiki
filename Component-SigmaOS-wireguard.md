@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration component |
+| `description` | WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard |
-| `engine` | -wireguard |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | vpn_manager |
+| `category` | Network |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian wireguard
 
 ## Wiki pages
 

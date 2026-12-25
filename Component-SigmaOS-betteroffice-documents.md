@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BetterOffice — Document editor component |
+| `description` | BetterOffice document editor model and exporters for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-documents |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LibreOffice Writer
 
 ## Wiki pages
 

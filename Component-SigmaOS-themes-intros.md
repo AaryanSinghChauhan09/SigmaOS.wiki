@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -themes-intros component |
+| `description` | **This repository is archived.** |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes-intros |
-| `engine` | -themes-intros |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | dev_tools |
+| `category` | Developer Tools |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

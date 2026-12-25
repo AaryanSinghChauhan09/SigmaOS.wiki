@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Device component for SigmaOS |
+| `description` | Device manager — USB/PCI list/info, driver unbind/bind via sysfs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-device |
 | `engine` | dev_tools |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pciutils + usbutils
 
 ## Wiki pages
 

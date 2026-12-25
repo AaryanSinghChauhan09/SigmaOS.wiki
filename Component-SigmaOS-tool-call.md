@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tool call component for SigmaOS |
+| `description` | pluggable tool registry and dispatcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian strace
 
 ## Wiki pages
 

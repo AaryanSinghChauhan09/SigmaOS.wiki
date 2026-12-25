@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ipc shm component |
+| `description` | SysV/POSIX shared memory inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel IPC
 
 ## Wiki pages
 

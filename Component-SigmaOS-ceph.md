@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ceph |
+| `description` | ceph.conf parser and cluster config manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ceph |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ceph
 
 ## Wiki pages
 

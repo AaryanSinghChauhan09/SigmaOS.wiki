@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-refind — Boot component for SigmaOS, inspired by Debian refind. Declared scope; repository pending publication. |
+| `description` | Refind — Boot component for SigmaOS, inspired by Debian refind. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-refind |
 | `engine` | bootloader |
 | `category` | Boot |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian refind
 
 ## Change and integration guidance
 

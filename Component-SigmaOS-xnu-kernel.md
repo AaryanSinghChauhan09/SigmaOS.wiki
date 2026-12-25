@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | XNU kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xnu-kernel |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Kernel |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- XNU
 
 ## Change and integration guidance
 

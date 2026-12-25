@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS core function library and utilities |
+| `description` | Core function library and utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-functions |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- coreutils
 
 ## Change and integration guidance
 

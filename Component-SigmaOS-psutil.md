@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system resource monitoring tool with CPU, memory, and disk information |
+| `description` | System resource monitoring tool with CPU, memory, and disk information |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-psutil |
-| `engine` | -psutil |
-| `category` | system |
+| `engine` | system_monitor |
+| `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian volatility3
 
 ## Wiki pages
 

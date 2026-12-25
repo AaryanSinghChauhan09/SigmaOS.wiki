@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -owe component |
+| `description` | Animated desktop wallpaper player for Hyprland - mpv-rendered video, GIF, and still-image backgrounds with daemon/renderer split |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-owe |
-| `engine` | -owe |
-| `category` | sigmaos |
+| `engine` | media_player |
+| `category` | Multimedia |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

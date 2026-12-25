@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System adjustments component for SigmaOS |
+| `description` | Kernel sysctl manager — get/set/persist/profiles. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments |
-| `engine` | config_manager |
+| `engine` | system_tuning |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian procps
 
 ## Wiki pages
 

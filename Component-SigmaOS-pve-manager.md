@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- proxmox-ve
+- Proxmox VE
 
 ## Change and integration guidance
 

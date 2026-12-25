@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | screen recording component for SigmaOS |
+| `description` | Omareel - native screen recorder/editor for SigmaOS and Hyprland: synthetic cursor, click effects, rounded framing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-video |
 | `engine` | reel |
 | `category` | Creative |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mpv
 
 ## Wiki pages
 

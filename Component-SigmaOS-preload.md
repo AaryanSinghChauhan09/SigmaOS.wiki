@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application preloading manager extracted from SigmaOS-system |
+| `description` | Component extracted from SigmaOS-system monolith |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-preload |
 | `engine` | common_lib |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian preload
 
 ## Wiki pages
 

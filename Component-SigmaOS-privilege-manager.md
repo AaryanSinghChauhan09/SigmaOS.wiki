@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-privilege-manager component |
+| `description` | Privilege manager for sudo/doas-like privilege escalation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager |
-| `engine` | -privilege-manager |
-| `category` | sigmaos |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian sudo
 
 ## Wiki pages
 

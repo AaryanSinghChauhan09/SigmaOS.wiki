@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debug Symbol Management |
+| `description` | Debug symbol inventory & lookup. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debug-symbol-management |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- debuginfod
 
 ## Wiki pages
 

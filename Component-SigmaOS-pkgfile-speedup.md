@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS pkgfile-speedup component - pacman package file lookup speedup service |
+| `description` | Pkgfile-speedup - pacman package file lookup speedup service |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup |
-| `engine` | -pkgfile-speedup |
-| `category` | Packaging |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian pkgfile
 
 ## Wiki pages
 

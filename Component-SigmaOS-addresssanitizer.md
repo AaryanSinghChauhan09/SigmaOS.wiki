@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AddressSanitizer |
+| `description` | ASan options & report parsing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-addresssanitizer |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- AddressSanitizer
 
 ## Wiki pages
 

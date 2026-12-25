@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -flowtunes component |
+| `description` | Local-model generative music — endless genre mixes rendered on-device |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flowtunes |
-| `engine` | -flowtunes |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | app_integration |
+| `category` | Creative |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

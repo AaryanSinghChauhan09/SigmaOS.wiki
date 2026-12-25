@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | numa management component |
+| `description` | NUMA topology inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-numa-management |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian numactl
 
 ## Wiki pages
 

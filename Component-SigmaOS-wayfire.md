@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  wayfire |
+| `description` | Wayfire — Desktop component for SigmaOS, inspired by Debian wayfire. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wayfire |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian wayfire
 
 ## Change and integration guidance
 

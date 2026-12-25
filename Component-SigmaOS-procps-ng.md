@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Procps-ng |
+| `description` | Procps output parsers (ps, free, uptime, w, pidof/pgrep) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-procps-ng |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian procps
 
 ## Wiki pages
 

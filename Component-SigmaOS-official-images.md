@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS official-images component (Arch Linux inspired) (upstream: archlinux/official-images) |
+| `description` | Arch official-images port — official container image definitions and release tag plan |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-official-images |
 | `engine` | image_graphics |
 | `category` | Graphics |

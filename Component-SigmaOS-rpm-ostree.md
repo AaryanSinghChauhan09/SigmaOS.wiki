@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rpm-ostree |
+| `description` | Ostree deployment model + backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rpm-ostree |
 | `engine` | declarative_config |
 | `category` | Declarative Config |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian rpm-ostree
 
 ## Wiki pages
 

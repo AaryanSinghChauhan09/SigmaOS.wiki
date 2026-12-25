@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Alternate installer (ubiquity-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install2 |
-| `engine` | -install2 |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | installer |
+| `category` | Installer |
+| `language` | python |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian gdm3
 
 ## Wiki pages
 

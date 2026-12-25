@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cline AI coding assistant compatibility layer for SigmaOS |
+| `description` | AI-powered code editor integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cline |
 | `engine` | app_integration |
 | `category` | AI Tool |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Cline
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Help center for SigmaOS |
+| `description` | System help-content index |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-help |
 | `engine` | support_system |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- yelp
 
 ## Wiki pages
 

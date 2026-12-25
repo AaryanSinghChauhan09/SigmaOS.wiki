@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | QEMU virtualization compatibility layer for SigmaOS |
+| `description` | QEMU disk image helper — create/info/convert/resize/check/list via qemu-img. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-qemu |
 | `engine` | app_integration |
 | `category` | Virtualization |
+| `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian QEMU
 
 ## Wiki pages
 

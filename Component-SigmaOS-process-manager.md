@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Process manager component for SigmaOS |
+| `description` | Process lifecycle supervision with restart policies |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager |
 | `engine` | sysadmin |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian procps
 
 ## Wiki pages
 

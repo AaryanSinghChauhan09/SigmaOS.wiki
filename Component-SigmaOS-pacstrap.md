@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Install packages to new system during installation |
+| `description` | Install packages to new system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacstrap |
-| `engine` | -pacstrap |
-| `category` | sigmaos |
+| `engine` | package_manager |
+| `category` | Userland |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian pacstrap
 
 ## Wiki pages
 

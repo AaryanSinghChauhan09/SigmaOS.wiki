@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for lm_sensors: package management, config deployment, and CLI helpers. |
+| `description` | lm-sensors wrapper — temps/fans/volts per chip, hottest-first. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- lm_sensors
+- Debian lm-sensors
 
 ## Wiki pages
 

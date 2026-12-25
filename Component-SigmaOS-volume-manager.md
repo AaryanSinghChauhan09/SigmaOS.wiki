@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Volume manager component for SigmaOS |
+| `description` | volume-manager backend-dispatch wrapper - disk/volume CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager |
 | `engine` | sysadmin |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pavucontrol
 
 ## Wiki pages
 
