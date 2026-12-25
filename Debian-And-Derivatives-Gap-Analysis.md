@@ -1,6 +1,6 @@
 # Debian & Derivatives — Verified Gap Analysis
 
-> **Last Updated:** 2026-12-24 | **Audit Baseline:** `make debian-audit` (`177/177` passing), `SigmaOS/COMPONENTS.toml` (`4,349` entries), `1,958` `SigmaOS-*` repos (`4–7` AI agent skills per repo). See also: [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
+> **Last Updated:** 2026-12-25 | **Audit Baseline:** `audit_debian_derivative_parity.py` (**`205/205` passing, `0` failed**; `SigmaOS-ISO/scripts/build_debian_live.sh --validate-only` passing on `amd64` & `arm64`), `SigmaOS/COMPONENTS.toml` (`4,375+` entries), **218/218** checked-out Rust `SigmaOS-*` crates passing `cargo test --offline` (`4–7` AI agent skills per repo). See also: [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
 This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)** plus its major derivatives (**Linux Mint / LMDE**, **Ubuntu**, **Pop!_OS**, **Devuan**, **MX Linux**, **Tails**, **Kali**, **Raspberry Pi OS**, **PureOS**, **Parrot**, **Proxmox**), verified directly against the SigmaOS fleet and registry. See [Pop-OS-Parity-And-Gaps](Pop-OS-Parity-And-Gaps) for dedicated Pop!_OS workstation/laptop details (`COSMIC`, `system76-power`, `kernelstub`, `popsicle`, `repoman`, recovery refresh).
 
