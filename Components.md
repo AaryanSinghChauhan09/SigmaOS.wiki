@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4355 declarations**, **4355 distinct component names**, **0 names with repeated declarations**, and **4355 distinct repository URLs**.
+Registry snapshot: **4357 declarations**, **4357 distinct component names**, **0 names with repeated declarations**, and **4357 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3557,6 +3557,7 @@ Registry snapshot: **4355 declarations**, **4355 distinct component names**, **0
 - [SigmaOS-auditd](Component-SigmaOS-auditd.md)
 - [SigmaOS-authentication](Component-SigmaOS-authentication.md)
 - [SigmaOS-bpf-lsm](Component-SigmaOS-bpf-lsm.md)
+- [SigmaOS-bubblewrap](Component-SigmaOS-bubblewrap.md)
 - [SigmaOS-burp](Component-SigmaOS-burp.md)
 - [SigmaOS-capsicum-impl](Component-SigmaOS-capsicum-impl.md)
 - [SigmaOS-certificate-authority-management](Component-SigmaOS-certificate-authority-management.md)
@@ -4603,6 +4604,7 @@ Registry snapshot: **4355 declarations**, **4355 distinct component names**, **0
 - [SigmaOS-repo-delta](Component-SigmaOS-repo-delta.md)
 - [SigmaOS-repo-remove](Component-SigmaOS-repo-remove.md)
 - [SigmaOS-repod](Component-SigmaOS-repod.md)
+- [SigmaOS-svnpath](Component-SigmaOS-svnpath.md)
 
 ## Virtualization
 
