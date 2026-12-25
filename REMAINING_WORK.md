@@ -7,6 +7,7 @@
 >
 > Last refreshed: 2026-12-25. Regenerate rather than append; mark items
 > done by deleting them and noting the evidence in `Development-Log`.
+> Verified core Rust suites (2026-12-25): `SigmaOS-apt-cache` (`86/86`), `SigmaOS-packages` (`20/20`), `SigmaOS-network-setup` (`17/17`), `SigmaOS-pacman-alternatives` (`17/17`), `SigmaOS-waybar-themes` (`17/17`), `SigmaOS-binutils` (`7/7`), `SigmaOS-sbuild` (`3/3`), `SigmaOS-piuparts` (`2/2`), `SigmaOS-autopkgtest` (`2/2`), `SigmaOS-ufw` (`2/2`), `SigmaOS-apparmor` (`2/2`), `SigmaOS-unattended-upgrades` (`2/2`).
 > See also: [Debian-And-Derivatives-Gap-Analysis](Debian-And-Derivatives-Gap-Analysis), [Pop-OS-Parity-And-Gaps](Pop-OS-Parity-And-Gaps), [Bodhi-Linux-Parity-And-Gaps](Bodhi-Linux-Parity-And-Gaps), [Multi-Distro-Parity-And-Gaps](Multi-Distro-Parity-And-Gaps), and [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
 ## How to use this page
