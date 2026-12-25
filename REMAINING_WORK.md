@@ -5,7 +5,7 @@
 > sweeps, then breadth). Each item names the owning repo and the
 > verification command — pick the top unchecked item and work it.
 >
-> Last refreshed: 2026-12-24. Regenerate rather than append; mark items
+> Last refreshed: 2026-12-25. Regenerate rather than append; mark items
 > done by deleting them and noting the evidence in `Development-Log`.
 > See also: [Debian-And-Derivatives-Gap-Analysis](Debian-And-Derivatives-Gap-Analysis), [Pop-OS-Parity-And-Gaps](Pop-OS-Parity-And-Gaps), [Bodhi-Linux-Parity-And-Gaps](Bodhi-Linux-Parity-And-Gaps), [Multi-Distro-Parity-And-Gaps](Multi-Distro-Parity-And-Gaps), and [What-Prevents-SigmaOS-From-Running](What-Prevents-SigmaOS-From-Running).
 
@@ -138,6 +138,72 @@ and `apt-sortpkgs` (3,652 LOC) are the
 largest ports. Next step: `apt-get`, `apt-cache`,
 `aptitude`-class tools — build byte-identical differential harnesses
 against the installed tools, reusing the dpkg/apt port patterns.
+
+## P1.5 — GNU coreutils CLI fidelity port (active, 2026-12-25 audit)
+
+Fleet-wide program porting each `SigmaOS-<tool>` repo to a faithful
+reimplementation of the corresponding GNU coreutils 9.x utility —
+byte-identical stdout/stderr/exit-code, including getopt permutation,
+quoting, errno text, and help/version output.
+
+**Method (proven, reuse for every remaining item):**
+
+1. Build the reference from the GNU coreutils 9.4 tarball
+   (`./configure && make src/<tool>`) — distro `kill`-class tools may be
+   shadowed by procps/busybox, so always build from source.
+2. Create argv[0]-normalized PATH shims (`exec -a <tool>`) for both
+   binaries so diagnostics compare cleanly.
+3. Differential matrix: option matrix + randomized argv-permutation fuzz
+   (thousands of cases) + `POSIXLY_CORRECT` variants + real-error paths
+   (ESRCH/EPERM/EINVAL). Mask only inherently nondeterministic output
+   (timing, uninitialized-memory reads in the reference).
+4. Gates per repo: `cargo build`, `cargo test`,
+   `cargo clippy --all-targets --all-features -- -D warnings`,
+   `cargo fmt --check`; binary-level AAA tests in `tests/`.
+5. Known-tricky semantics already solved and documented in the ported
+   repos: glibc `getopt_long` PERMUTE/`exchange()` state machine
+   (`SigmaOS-kill/src/lib.rs`), gnulib `fts` trailing-slash + inode-sort
+   (`SigmaOS-rm`, `SigmaOS-chown`), `xstrtol`/`argmatch`/`human_readable`
+   (`SigmaOS-dd`, `SigmaOS-split`, `SigmaOS-cksum`), digest.c check-mode
+   (`SigmaOS-md5sum`, `SigmaOS-sum`, `SigmaOS-cksum`).
+
+**Verified byte-identical vs GNU coreutils (this program):**
+`cat`, `chgrp`, `chmod`, `chown`, `chroot`, `cksum`, `cut`, `dd`,
+`echo`, `expand`, `false`, `fold`, `join`, `kill`, `md5sum`, `nl`,
+`od`, `paste`, `realpath`, `rm`, `split`, `sum`, `true`, `unexpand`,
+`comm` — plus the small/no-op family (`yes`, `basename`, `dirname`,
+`printenv`, `tty`, `logname`, `hostid`, `nproc`, `uname`,
+`whoami`, `users`, `groups`, `id`, `sleep`, `sync`, `unlink`,
+`mkdir`, `rmdir`, `mkfifo`, `mknod`, `mktemp`, `ln`, `readlink`,
+`pwd`, `test`, `expr`, `factor`, `seq`, `shuf`, `tsort`, `ptx`,
+`printf`, `wc`, `head`, `tr`, `uniq`, `fmt`, `numfmt`)
+ported in earlier sweeps — spot-check
+STATUS.md "Test evidence" per repo before claiming.
+
+**Remaining naive-stub queue** (audited 2026-12-25 via `src/main.rs`
+scan — all share the same tell-tale: hardcoded `Usage:` help,
+`(SigmaOS) 0.1.0` version, ad-hoc `match` arg parsing, no getopt):
+
+| Repo | GNU spec size | Notes |
+|---|---|---|
+| `SigmaOS-cp` | copy.c ~2.6k lines | pairs with `mv` — port `copy.c`/`copy-internal.c` once, share |
+| `SigmaOS-mv` | mv.c ~1.1k + copy.c | same shared engine as cp |
+| `SigmaOS-sort` | sort.c ~5k lines | largest remaining; needs `keycompare`, `fillbuf`, temp files |
+| `SigmaOS-tail` | tail.c ~2.7k lines | `-f` follow + `--pid` + inotify-free polling semantics |
+| `SigmaOS-pr` | pr.c ~2k lines | page formatting, columns, headers |
+| `SigmaOS-stat` | stat.c ~1.5k lines | `stat`/`statx` formatting, `--printf`/`--file-system` |
+| `SigmaOS-df` | df.c ~1.4k + mountlist.c | `/proc/self/mountinfo` decode, `-P`/`-T`/human-readable |
+| `SigmaOS-du` | du.c ~1.6k + fts | hardlinks, `--apparent-size`, exclude patterns |
+| `SigmaOS-date` | date.c ~3k lines | `parse_datetime` is gnulib `parse-datetime.y` — biggest single lift |
+| `SigmaOS-stty` | stty.c ~1.8k lines | termios get/set, `stty -a` canonical output |
+| `SigmaOS-timeout` | timeout.c ~600 lines | signal forwarding, `--kill-after`, exit 124/137 |
+| `SigmaOS-env` | env.c ~800 lines | `-i`/`-u`/`-C`/`-S` split-string, `--` handling |
+| `SigmaOS-touch` | touch.c ~700 lines | `-d`/`--date` needs gnulib parse-datetime subset |
+| `SigmaOS-dircolors` | dircolors.c ~700 lines | LS_COLORS db parse + `-p` database dump |
+
+Pick order suggestion (smallest blast radius first): `timeout`,
+`env`, `touch`, `dircolors`, then `stat`, `df`, `du`, `pr`,
+`tail`, `stty`, `cp`+`mv` (shared), `sort`, `date` last.
 
 ## P2 — Fleet breadth
 
