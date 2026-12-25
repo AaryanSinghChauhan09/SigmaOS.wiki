@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mkfifo(1)-compatible filesystem operation |
+| `description` | mkfifo(1)-compatible FIFO creator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkfifo |
 | `engine` | system_tool |
 | `category` | System Utilities |

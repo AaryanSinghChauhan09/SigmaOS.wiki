@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap |
+| `description` | > SigmaOS tooling suite for SigmaOS — pacman, mkinitcpio, archinstall, AUR, namcap. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux
+- None declared.
 
 ## Wiki pages
 

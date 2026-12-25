@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08) |
+| `description` | Consolidated into SigmaOS-theme-manager (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth-themes |
 | `engine` | boot_theme |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian plymouth-themes
+- None declared.
 
 ## Wiki pages
 

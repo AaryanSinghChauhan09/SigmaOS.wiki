@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Syscall inspection and tracing summaries |
+| `description` | System call component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-call |
 | `engine` | system_core |
 | `category` | System Services |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian strace
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sieve — System Services component for SigmaOS, inspired by Debian sieve. Declared scope; repository pending publication. |
+| `description` | SigmaOS-sieve — System Services component for SigmaOS, inspired by Debian sieve. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sieve |
 | `engine` | mail_filter |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sieve
+- None declared.
 
 ## Change and integration guidance
 

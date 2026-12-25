@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release |
+| `description` | SigmaOS -platform component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-platform |
-| `engine` | hardware |
-| `category` | Hardware |
+| `engine` | -platform |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

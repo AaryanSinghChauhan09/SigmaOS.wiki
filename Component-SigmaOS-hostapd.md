@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | hostapd multicall CLI - backend dispatch over system tools |
+| `description` | Hostapd |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hostapd |
 | `engine` | networking |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian hostapd
+- None declared.
 
 ## Wiki pages
 

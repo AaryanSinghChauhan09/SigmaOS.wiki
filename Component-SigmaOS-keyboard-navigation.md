@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Keyboard layout & navigation audit. |
+| `description` | Keyboard Navigation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-navigation |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian keyboard-configuration
+- None declared.
 
 ## Wiki pages
 

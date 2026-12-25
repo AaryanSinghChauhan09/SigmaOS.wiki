@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fast native file manager (AaryanSinghChauhan09/folio parity) |
+| `description` | SigmaOS Tools folio - Fast native file manager (omacom/folio parity) (upstream: omacom/folio) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio |
 | `engine` | component |
 | `category` | Components |

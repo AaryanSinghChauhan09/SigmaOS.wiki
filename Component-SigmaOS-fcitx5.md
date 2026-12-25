@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fcitx5 input-method framework inspector |
+| `description` | Fcitx5 |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fcitx5 |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fcitx5
+- None declared.
 
 ## Wiki pages
 

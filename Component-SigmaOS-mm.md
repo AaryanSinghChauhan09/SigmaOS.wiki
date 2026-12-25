@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Memory management and virtual memory subsystem |
+| `description` | SigmaOS memory management and virtual memory subsystem |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mm |
 | `engine` | system_core |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian volatility3
+- None declared.
 
 ## Change and integration guidance
 

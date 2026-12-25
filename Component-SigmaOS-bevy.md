@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Bevy game engine runtime compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bevy |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Runtime |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Bevy
+- None declared.
 
 ## Change and integration guidance
 

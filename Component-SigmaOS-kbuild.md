@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kbuild multicall CLI - backend dispatch over system tools |
+| `description` | kbuild component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian kbuild
+- None declared.
 
 ## Wiki pages
 

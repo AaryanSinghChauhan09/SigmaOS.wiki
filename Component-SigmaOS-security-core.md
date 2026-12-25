@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | security posture assessment |
+| `description` | Security core component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-core |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- AppArmor
+- None declared.
 
 ## Wiki pages
 

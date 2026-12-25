@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Front-end over the `SigmaOS_impress` integration library |
+| `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-impress |
-| `engine` | office |
-| `category` | Office |
-| `language` | toml |
+| `engine` | -impress |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice Impress
+- native
 
 ## Wiki pages
 

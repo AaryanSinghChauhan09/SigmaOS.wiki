@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Looker LookML Dimension & Measure Resolver for SigmaOS |
+| `description` | tools looker component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-looker |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Looker
+- None declared.
 
 ## Wiki pages
 

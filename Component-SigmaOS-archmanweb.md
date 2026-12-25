@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archmanweb component (Arch Linux inspired) |
+| `description` | SigmaOS archmanweb component (Arch Linux inspired) (upstream: archlinux/archmanweb) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb |
 | `engine` | messaging |
 | `category` | Messaging |

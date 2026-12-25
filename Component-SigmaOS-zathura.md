@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Zathura — Printing component for SigmaOS, inspired by Debian zathura. Declared scope; repository pending publication. |
+| `description` | SigmaOS-zathura — Printing component for SigmaOS, inspired by Debian zathura. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zathura |
 | `engine` | printing |
 | `category` | Printing |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian zathura
+- None declared.
 
 ## Wiki pages
 

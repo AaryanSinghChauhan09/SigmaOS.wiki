@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Papirus — Desktop component for SigmaOS, inspired by Papirus icon theme. Declared scope; repository pending publication. |
+| `description` | SigmaOS-papirus — Desktop component for SigmaOS, inspired by Papirus icon theme. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-papirus |
 | `engine` | icon_theme |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Papirus icon theme
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Postfix — System Services component for SigmaOS, inspired by Debian postfix. Declared scope; repository pending publication. |
+| `description` | SigmaOS-postfix — System Services component for SigmaOS, inspired by Debian postfix. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-postfix |
 | `engine` | mail_server |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian postfix
+- None declared.
 
 ## Change and integration guidance
 

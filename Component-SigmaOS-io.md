@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | I/O subsystem, drivers, and device interfaces |
+| `description` | SigmaOS I/O subsystem, drivers, and device interfaces |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-io |
 | `engine` | system_core |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH |
+| `description` | GNU Coreutils compatibility layer with file, text, system, archive, process, network, and terminal utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Utilities |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian coreutils
+- None declared.
 
 ## Wiki pages
 

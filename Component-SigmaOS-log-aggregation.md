@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Journal log aggregation and analysis. |
+| `description` | Log Aggregation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log-aggregation |
 | `engine` | observability |
 | `category` | Observability |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- rsyslog
+- None declared.
 
 ## Wiki pages
 

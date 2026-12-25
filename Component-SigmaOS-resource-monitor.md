@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | htop/btop-style system resource monitor — CPU, memory, swap, load, uptime, disk, network, temperature, and battery stats collected from /proc and /sys |
+| `description` | Resource monitor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-resource-monitor |
 | `engine` | resource_monitor |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian arandr
+- None declared.
 
 ## Wiki pages
 

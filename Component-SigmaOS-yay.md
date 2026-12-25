@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Enhanced AUR helper for SigmaOS with yay/paru-style features |
+| `description` | SigmaOS integration for yay AUR helper: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-yay |
 | `engine` | app_integration |
 | `category` | Applications |

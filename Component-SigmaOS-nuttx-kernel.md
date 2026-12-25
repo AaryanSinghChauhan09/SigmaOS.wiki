@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | NuttX kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nuttx-kernel |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Kernel |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NuttX
+- None declared.
 
 ## Change and integration guidance
 

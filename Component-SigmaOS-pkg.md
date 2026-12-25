@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package management component for SigmaOS — package database, install, remove, and dependency resolution (consolidated into SigmaOS-packages; pkg-core/pkg-solver cover format+solver) |
+| `description` | Package management component for SigmaOS — consolidated into SigmaOS-packages (pkg-core/pkg-solver cover format+solver) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg |
 | `engine` | component |
 | `category` | System Services |

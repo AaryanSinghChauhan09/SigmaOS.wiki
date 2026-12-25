@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd service health monitoring |
+| `description` |  service health |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-health |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd
+- None declared.
 
 ## Wiki pages
 

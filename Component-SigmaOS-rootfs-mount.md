@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rootfs-mount multicall CLI - backend dispatch over system tools |
+| `description` | rootfs mount component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-mount |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dracut
+- None declared.
 
 ## Wiki pages
 

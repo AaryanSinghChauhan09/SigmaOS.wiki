@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Generate SysV/systemd service wrappers |
+| `description` | Service wrapper for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-wrapper |
 | `engine` | service_wrapper |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian service-wrapper
+- None declared.
 
 ## Wiki pages
 

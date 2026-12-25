@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LibreOffice Writer document processor integration for SigmaOS |
+| `description` | LibreOffice Writer ODF document processor & markdown export engine for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-writer |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libreoffice-writer
+- None declared.
 
 ## Wiki pages
 

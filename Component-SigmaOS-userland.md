@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Userland — the user-space layer of the sovereign, auditable Arch-based distribution |
+| `description` | SigmaOS userland component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-userland |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian userland
+- None declared.
 
 ## Wiki pages
 

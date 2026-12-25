@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rclone backend-dispatch wrapper - cloud storage sync CLI |
+| `description` | Rclone |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rclone |
 | `engine` | backup |
 | `category` | Backup |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rclone
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Darcs — Version Control component for SigmaOS, inspired by Darcs. Declared scope; repository pending publication. |
+| `description` | SigmaOS-darcs — Version Control component for SigmaOS, inspired by Darcs. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-darcs |
 | `engine` | vcs |
 | `category` | Version Control |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Darcs
+- None declared.
 
 ## Change and integration guidance
 

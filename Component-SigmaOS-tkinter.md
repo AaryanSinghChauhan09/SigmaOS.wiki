@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Primary interpreter/launcher present |
+| `description` | Tkinter Python GUI toolkit integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tkinter |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -tkinter |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Python
+- native
 
 ## Wiki pages
 

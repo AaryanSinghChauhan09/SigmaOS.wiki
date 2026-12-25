@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PostHog product analytics management for SigmaOS |
+| `description` | SigmaOS integration for PostHog: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-posthog |
 | `engine` | app_integration |
 | `category` | Applications |

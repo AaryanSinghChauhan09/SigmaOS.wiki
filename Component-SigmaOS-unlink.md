@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | unlink(1)-compatible filesystem operation |
+| `description` | unlink(1)-compatible single-link remover |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unlink |
 | `engine` | system_tool |
 | `category` | System Utilities |

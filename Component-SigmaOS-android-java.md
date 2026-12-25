@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Android-java — Languages component for SigmaOS, inspired by Android SDK. Declared scope; repository pending publication. |
+| `description` | SigmaOS-android-java — Languages component for SigmaOS, inspired by Android SDK. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-java |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Android SDK
+- None declared.
 
 ## Change and integration guidance
 

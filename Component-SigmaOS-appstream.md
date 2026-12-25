@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Query the installed application catalog |
+| `description` | AppStream for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-appstream |
 | `engine` | appstream |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian appstream
+- None declared.
 
 ## Wiki pages
 

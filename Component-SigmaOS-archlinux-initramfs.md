@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-initramfs — Components component for SigmaOS, inspired by Debian initramfs-tools. |
+| `description` | SigmaOS-archlinux-initramfs — Components component for SigmaOS, inspired by Debian initramfs-tools. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initramfs |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian initramfs-tools
+- None declared.
 
 ## Change and integration guidance
 

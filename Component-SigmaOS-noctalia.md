@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprland-style desktop config tool |
+| `description` | SigmaOS/Hyprland-style desktop config tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-noctalia |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Noctalia shell (quickshell, Omarchy-adjacent)
+- None declared.
 
 ## Wiki pages
 

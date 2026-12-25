@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nemo file manager component port |
+| `description` | Nemo file manager component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nemo |
 | `engine` | sysadmin |
 | `category` | System Services |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian nemo
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | moreutils multicall CLI - backend dispatch over system tools |
+| `description` | Moreutils |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-moreutils |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian moreutils
+- None declared.
 
 ## Wiki pages
 

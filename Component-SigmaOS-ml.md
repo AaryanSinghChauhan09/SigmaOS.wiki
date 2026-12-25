@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Machine learning integration and AI subsystem |
+| `description` | SigmaOS machine learning integration and AI subsystem |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ml |
 | `engine` | ml |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- scikit-learn
+- None declared.
 
 ## Change and integration guidance
 

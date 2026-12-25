@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System information display — OS, kernel, session, CPU, memory, disk, GPU, theme (fastfetch/neofetch-style, SigmaOS-native). |
+| `description` | System info component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-info |
 | `engine` | system_core |
 | `category` | System Services |
-| `language` | bash |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fastfetch
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Okular document viewer: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for Okular document viewer: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-okular |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian okular
+- Okular document viewer
 
 ## Wiki pages
 

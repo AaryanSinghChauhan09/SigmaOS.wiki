@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Generic desktop theme |
+| `description` | SigmaOS generic desktop theme |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
-| `language` | markdown |
+| `engine` | -theme-generic |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Adwaita
+- native
 
 ## Wiki pages
 

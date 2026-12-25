@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Jupyter notebook (.ipynb) handling — parses notebook JSON into structured cells; includes a Jupyter launcher |
+| `description` | SigmaOS -notebooks component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks |
-| `engine` | office |
-| `category` | Office |
+| `engine` | -notebooks |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Jupyter
+- native
 
 ## Wiki pages
 

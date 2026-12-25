@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history |
+| `description` | Clipboard management for the SigmaOS project. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard |
 | `engine` | sysadmin |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian clipman
+- None declared.
 
 ## Wiki pages
 

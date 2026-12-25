@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- 7 Days to Die
+- None declared.
 
 ## Wiki pages
 

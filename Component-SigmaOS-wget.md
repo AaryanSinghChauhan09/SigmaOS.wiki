@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wget HTTP client model |
+| `description` | SigmaOS wget HTTP client model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wget |
 | `engine` | network_tool |
 | `category` | Networking |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wget
+- None declared.
 
 ## Wiki pages
 

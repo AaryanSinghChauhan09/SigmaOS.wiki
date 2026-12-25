@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Atril — Office component for SigmaOS, inspired by Debian atril. Declared scope; repository pending publication. |
+| `description` | SigmaOS-atril — Office component for SigmaOS, inspired by Debian atril. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-atril |
 | `engine` | document_viewer |
 | `category` | Office |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian atril
+- None declared.
 
 ## Change and integration guidance
 

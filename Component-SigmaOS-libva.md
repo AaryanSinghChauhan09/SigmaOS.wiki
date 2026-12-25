@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libva
+- None declared.
 
 ## Wiki pages
 

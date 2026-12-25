@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Primary interpreter/launcher present |
+| `description` | PySide6 Qt for Python integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyside |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -pyside |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Python
+- native
 
 ## Wiki pages
 

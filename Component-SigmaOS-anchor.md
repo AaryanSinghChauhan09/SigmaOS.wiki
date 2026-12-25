@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Anchor — Components component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | SigmaOS-anchor — Components component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anchor |
-| `engine` | component |
-| `category` | Components |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |

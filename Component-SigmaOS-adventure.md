@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | text-adventure world model |
+| `description` | Adventure component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adventure |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies

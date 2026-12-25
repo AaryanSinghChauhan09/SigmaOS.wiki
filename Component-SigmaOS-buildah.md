@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Buildah — DevOps component for SigmaOS, inspired by Debian buildah. Declared scope; repository pending publication. |
+| `description` | SigmaOS-buildah — DevOps component for SigmaOS, inspired by Debian buildah. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-buildah |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian buildah
+- None declared.
 
 ## Change and integration guidance
 

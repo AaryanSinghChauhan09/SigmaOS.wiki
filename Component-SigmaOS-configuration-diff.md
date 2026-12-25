@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real file and directory diffing. |
+| `description` | Configuration Diff |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-diff |
 | `engine` | declarative_config |
 | `category` | Declarative Config |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- diffutils
+- None declared.
 
 ## Wiki pages
 

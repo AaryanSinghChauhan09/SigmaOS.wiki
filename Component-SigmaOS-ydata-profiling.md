@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | ydata-profiling automated dataset profiling for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -ydata-profiling |
+| `category` | eda |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ydata-profiling
+- native
 
 ## Wiki pages
 

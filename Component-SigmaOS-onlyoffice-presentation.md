@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OnlyOffice presentation library |
+| `description` | onlyoffice presentation component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-presentation |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ONLYOFFICE
+- None declared.
 
 ## Wiki pages
 

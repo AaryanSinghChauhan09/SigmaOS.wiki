@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apm-server — System Services component for SigmaOS, inspired by Debian APM Server. Declared scope; repository pending publication. |
+| `description` | SigmaOS-apm-server — System Services component for SigmaOS, inspired by Debian APM Server. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apm-server |
 | `engine` | service_daemon |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian APM Server
+- None declared.
 
 ## Change and integration guidance
 

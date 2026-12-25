@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Live USB writer (mintstick model) - device detection and image-write planning |
+| `description` | Mint stick component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintstick |
 | `engine` | image_writer |
 | `category` | Utilities |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mintstick
+- None declared.
 
 ## Wiki pages
 

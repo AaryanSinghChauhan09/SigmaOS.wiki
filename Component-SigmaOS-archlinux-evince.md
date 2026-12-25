@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-evince — Components component for SigmaOS, inspired by Debian Evince. |
+| `description` | SigmaOS-archlinux-evince — Components component for SigmaOS, inspired by Debian Evince. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evince |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Evince
+- None declared.
 
 ## Change and integration guidance
 

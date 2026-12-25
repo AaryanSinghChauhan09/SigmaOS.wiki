@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sandbox manager |
+| `description` | SigmaOS sigmaos-sandbox component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sandbox |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -sandbox |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian bubblewrap
+- native
 
 ## Wiki pages
 

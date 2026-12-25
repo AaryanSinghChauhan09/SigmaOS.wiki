@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Build-scripts — DevOps component for SigmaOS, inspired by Debian debhelper. Declared scope; repository pending publication. |
+| `description` | SigmaOS-build-scripts — DevOps component for SigmaOS, inspired by Debian debhelper. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-build-scripts |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debhelper
+- None declared.
 
 ## Change and integration guidance
 

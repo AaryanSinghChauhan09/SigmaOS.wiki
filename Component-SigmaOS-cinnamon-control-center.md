@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon control-center settings modules port |
+| `description` | Cinnamon control center component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center |
 | `engine` | configurator |
 | `category` | System Services |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cinnamon-control-center
+- None declared.
 
 ## Wiki pages
 

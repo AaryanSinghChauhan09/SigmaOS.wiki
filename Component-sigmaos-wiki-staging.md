@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Centralized wiki staging repository for SigmaOS component documentation — 260+ component wiki pages. |
 | `repo` | https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging |
-| `engine` | docs |
-| `category` | Documentation |
-| `language` | markdown |
+| `engine` | sigmaos-wiki-staging |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

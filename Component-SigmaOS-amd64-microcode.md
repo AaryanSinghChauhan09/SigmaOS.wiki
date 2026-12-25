@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Amd64-microcode — Text Editors component for SigmaOS, inspired by Debian amd64-microcode. Declared scope; repository pending publication. |
+| `description` | SigmaOS-amd64-microcode — Text Editors component for SigmaOS, inspired by Debian amd64-microcode. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amd64-microcode |
 | `engine` | text_editor |
 | `category` | Text Editors |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian amd64-microcode
+- None declared.
 
 ## Change and integration guidance
 

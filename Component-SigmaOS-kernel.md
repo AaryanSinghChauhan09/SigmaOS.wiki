@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel interface for SigmaOS userspace — read-only inspection: release/version, boot cmdline, loaded modules, sysctl params, feature probes (namespaces, cgroups, eBPF, io_uring, LSM) |
+| `description` | SigmaOS microkernel core (scheduler, VFS, syscall gate, memory) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel |
 | `engine` | kernel_core |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | public |
+| `visibility` | private |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Wiki pages
 

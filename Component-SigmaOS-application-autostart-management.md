@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | XDG autostart control. |
+| `description` | Application Autostart Management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-autostart-management |
 | `engine` | deployment |
 | `category` | Deployment |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- xdg-utils
+- None declared.
 
 ## Wiki pages
 

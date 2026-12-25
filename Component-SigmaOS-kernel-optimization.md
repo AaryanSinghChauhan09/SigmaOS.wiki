@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel-optimization — System Services component for SigmaOS, inspired by Debian sysctl. |
+| `description` | Kernel optimization component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization |
 | `engine` | kernel_optimization |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sysctl
+- None declared.
 
 ## Change and integration guidance
 

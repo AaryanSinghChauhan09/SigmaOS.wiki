@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-repro — Messaging component for SigmaOS, inspired by archlinux/archlinux-repro. |
+| `description` | SigmaOS archlinux-repro component (Arch Linux inspired) (upstream: archlinux/archlinux-repro) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-repro |
 | `engine` | messaging |
 | `category` | Messaging |

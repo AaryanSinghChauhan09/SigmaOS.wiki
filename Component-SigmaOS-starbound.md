@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Starbound — Games component for SigmaOS, inspired by Starbound. Declared scope; repository pending publication. |
+| `description` | SigmaOS-starbound — Games component for SigmaOS, inspired by Starbound. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-starbound |
 | `engine` | game |
 | `category` | Games |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Starbound
+- None declared.
 
 ## Change and integration guidance
 

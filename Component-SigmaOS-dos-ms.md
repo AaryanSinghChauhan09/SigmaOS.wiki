@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | MS-DOS execution and interrupt vector bridge for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos-ms |
-| `engine` | compatibility |
-| `category` | Compatibility |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian userland
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-gitlab — Components component for SigmaOS, inspired by Debian GitLab. |
+| `description` | SigmaOS-archlinux-gitlab — Components component for SigmaOS, inspired by Debian GitLab. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GitLab
+- None declared.
 
 ## Change and integration guidance
 

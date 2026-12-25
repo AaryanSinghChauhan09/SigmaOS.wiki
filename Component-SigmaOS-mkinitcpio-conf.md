@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mkinitcpio-conf - mkinitcpio configuration management |
+| `description` | SigmaOS mkinitcpio-conf component - mkinitcpio configuration management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf |
-| `engine` | init_system |
-| `category` | Init System |
+| `engine` | -mkinitcpio-conf |
+| `category` | System |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mkinitcpio
+- native
 
 ## Wiki pages
 

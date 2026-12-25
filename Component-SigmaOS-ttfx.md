@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal text effects - pipe text through a single static binary and pick an effect |
+| `description` | SigmaOS -ttfx component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx |
-| `engine` | terminal_tool |
-| `category` | Terminal |
+| `engine` | -ttfx |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ttfx
+- native
 
 ## Wiki pages
 

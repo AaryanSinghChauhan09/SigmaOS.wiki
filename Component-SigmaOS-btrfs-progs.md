@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Btrfs-progs — Filesystems component for SigmaOS, inspired by Debian btrfs-progs. Declared scope; repository pending publication. |
+| `description` | SigmaOS-btrfs-progs — Filesystems component for SigmaOS, inspired by Debian btrfs-progs. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-progs |
 | `engine` | filesystem |
 | `category` | Filesystems |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian btrfs-progs
+- None declared.
 
 ## Change and integration guidance
 

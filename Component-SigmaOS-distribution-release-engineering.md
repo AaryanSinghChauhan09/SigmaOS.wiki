@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Distro release metadata. |
+| `description` | Distribution Release Engineering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-release-engineering |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- debhelper
+- None declared.
 
 ## Wiki pages
 

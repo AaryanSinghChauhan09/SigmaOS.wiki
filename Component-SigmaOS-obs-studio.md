@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for OBS — defaults, config templates, MIME associations, and CLI helpers. |
+| `description` | SigmaOS integration for OBS Studio screen recording: default configs, MIME associations, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian obs-studio
+- OBS Studio screen recording
 
 ## Wiki pages
 

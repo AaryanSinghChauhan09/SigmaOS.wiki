@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DeskGap — desktop app framework using system WebView |
+| `description` | SigmaOS DeskGap — desktop app framework using system WebView |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -deskgap |
+| `category` | gui-platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- DeskGap
+- native
 
 ## Wiki pages
 

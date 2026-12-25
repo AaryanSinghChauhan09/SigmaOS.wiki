@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Redis — Databases component for SigmaOS, inspired by Debian redis. Declared scope; repository pending publication. |
+| `description` | SigmaOS-redis — Databases component for SigmaOS, inspired by Debian redis. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-redis |
 | `engine` | database |
 | `category` | Databases |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian redis
+- None declared.
 
 ## Wiki pages
 

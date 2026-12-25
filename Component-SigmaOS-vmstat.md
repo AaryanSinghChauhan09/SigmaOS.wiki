@@ -15,8 +15,9 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vmstat |
 | `engine` | system_monitor |
 | `category` | System Utilities |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sysstat
+- None declared.
 
 ## Wiki pages
 

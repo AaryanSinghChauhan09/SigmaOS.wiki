@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LibreWolf hardened Firefox profile manager and policy auditor in Rust |
+| `description` | LibreWolf browser compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-librewolf |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Browser |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreWolf
+- None declared.
 
 ## Wiki pages
 

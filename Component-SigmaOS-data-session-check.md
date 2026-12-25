@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ordered execution-plan CLI — validated steps run fail-fast (add/list/validate/run/clear/stats) |
+| `description` | > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-logind
+- None declared.
 
 ## Wiki pages
 

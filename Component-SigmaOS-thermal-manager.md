@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Thermal management and fan control |
+| `description` | Thermal Manager thermal manager compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager |
 | `engine` | app_integration |
 | `category` | System |
-| `language` | unknown |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian thermald
+- None declared.
 
 ## Wiki pages
 

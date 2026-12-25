@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | MS Excel workbook and formula engine bridge for SigmaOS |
+| `description` | MS Excel spreadsheet compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ms-excel |
 | `engine` | app_integration |
 | `category` | Data Tools |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice Calc
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | terminal getty — spawns a login session on a tty |
+| `description` |  agetty |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-agetty |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian util-linux
+- None declared.
 
 ## Wiki pages
 

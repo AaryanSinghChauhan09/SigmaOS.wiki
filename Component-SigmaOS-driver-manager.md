@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GPU driver detection and management — lists hardware, kernel driver in use, and recommended Arch packages; installs via pacman. Inspired by ubuntu-drivers / Pop!_OS driver manager. |
+| `description` | Validated device-driver registration, exact PCI matching, and in-memory lifecycle state |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-driver-manager |
 | `engine` | driver_manager |
 | `category` | Drivers & Hardware |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ubuntu-drivers
+- None declared.
 
 ## Wiki pages
 

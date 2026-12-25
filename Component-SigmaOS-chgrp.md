@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chgrp(1)-compatible group ownership changer |
+| `description` | chgrp: change group ownership of files |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chgrp |
 | `engine` | cli |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian coreutils
+- None declared.
 
 ## Wiki pages
 

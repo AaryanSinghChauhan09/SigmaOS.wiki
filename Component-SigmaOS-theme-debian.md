@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Visual theme for debian-based systems |
+| `description` | SigmaOS visual theme for debian-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
-| `language` | markdown |
+| `engine` | -theme-debian |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian themes
+- native
 
 ## Wiki pages
 

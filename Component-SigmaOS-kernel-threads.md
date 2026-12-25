@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel-threads — Kernel component for SigmaOS, inspired by Linux kernel. |
+| `description` | kernel threads component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Change and integration guidance
 

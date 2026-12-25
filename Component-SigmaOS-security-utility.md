@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | credential-hash inspection utilities |
+| `description` | Security utility component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-utility |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian hardening-check
+- None declared.
 
 ## Wiki pages
 

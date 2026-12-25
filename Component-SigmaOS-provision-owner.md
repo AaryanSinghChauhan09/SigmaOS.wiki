@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | First-boot provisioning — keyboard, user account, hostname, and timezone setup |
+| `description` | SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner |
-| `engine` | installer |
-| `category` | Installer |
-| `language` | bash |
+| `engine` | -provision-owner |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian adduser
+- native
 
 ## Wiki pages
 

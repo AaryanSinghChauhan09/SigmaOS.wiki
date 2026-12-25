@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot-path dependency audit |
+| `description` | boot dependency component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Wiki pages
 

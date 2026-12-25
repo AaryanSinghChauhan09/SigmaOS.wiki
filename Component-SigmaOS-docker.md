@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Docker
+- None declared.
 
 ## Wiki pages
 

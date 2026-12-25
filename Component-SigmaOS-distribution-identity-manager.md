@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OS & machine identity. |
+| `description` | Distribution Identity Manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-identity-manager |
 | `engine` | distribution |
 | `category` | Distribution |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- lsb-release
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Standard-notes — Applications component for SigmaOS, inspired by Debian Standard Notes. Declared scope; repository pending publication. |
+| `description` | SigmaOS-standard-notes — Applications component for SigmaOS, inspired by Debian Standard Notes. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-standard-notes |
 | `engine` | note_app |
 | `category` | Applications |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Standard Notes
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emacs configuration CLI |
+| `description` | SigmaOS component SigmaOS-emacs-config-directory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-directory |
 | `engine` | text_editor |
 | `category` | Text Editors |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Emacs
+- None declared.
 
 ## Wiki pages
 

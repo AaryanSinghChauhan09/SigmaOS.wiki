@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux distribution persona for SigmaOS |
+| `description` | SigmaOS component: SigmaOS-linux-redoxos |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-redoxos |
 | `engine` | distro_reference |
 | `category` | Linux |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Redox
+- None declared.
 
 ## Wiki pages
 

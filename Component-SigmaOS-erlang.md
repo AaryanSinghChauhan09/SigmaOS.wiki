@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Erlang — Languages component for SigmaOS, inspired by Debian erlang. Declared scope; repository pending publication. |
+| `description` | SigmaOS-erlang — Languages component for SigmaOS, inspired by Debian erlang. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-erlang |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian erlang
+- None declared.
 
 ## Change and integration guidance
 

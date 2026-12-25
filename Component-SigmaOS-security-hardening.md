@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security hardening, vulnerability auditing, and CIS/STIG compliance |
+| `description` | SigmaOS security hardening system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -security-hardening |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debian-hardening
+- native
 
 ## Wiki pages
 

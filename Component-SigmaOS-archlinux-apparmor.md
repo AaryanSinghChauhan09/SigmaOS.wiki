@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-apparmor — Components component for SigmaOS, inspired by Debian apparmor. |
+| `description` | SigmaOS-archlinux-apparmor — Components component for SigmaOS, inspired by Debian apparmor. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-apparmor |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian apparmor
+- None declared.
 
 ## Change and integration guidance
 

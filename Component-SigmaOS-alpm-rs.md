@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ALPM algorithms toolkit |
+| `description` | SigmaOS alpm-rs component (Arch Linux inspired) (upstream: archlinux/alpm.rs) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-rs |
 | `engine` | package_manager |
 | `category` | Package Management |

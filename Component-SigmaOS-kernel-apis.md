@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel-apis — System Services component for SigmaOS, inspired by Debian linux-libc-dev. |
+| `description` | Kernel APIs component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-apis |
 | `engine` | kernel_core |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian linux-libc-dev
+- None declared.
 
 ## Change and integration guidance
 

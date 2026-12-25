@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network filesystem inventory. |
+| `description` | Distributed Storage |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distributed-storage |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Ceph
+- None declared.
 
 ## Wiki pages
 

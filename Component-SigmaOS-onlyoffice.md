@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers. |
+| `description` | onlyoffice component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ONLYOFFICE
+- None declared.
 
 ## Wiki pages
 

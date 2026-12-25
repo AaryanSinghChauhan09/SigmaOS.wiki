@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel module & DKMS management. |
+| `description` | Driver Installation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-driver-installation |
 | `engine` | installer |
 | `category` | Installer |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- fwupd
+- None declared.
 
 ## Wiki pages
 

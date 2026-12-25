@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Electrobun — ultra-fast Bun-powered desktop app framework |
+| `description` | SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -electrobun |
+| `category` | gui-platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Electrobun
+- native
 
 ## Wiki pages
 

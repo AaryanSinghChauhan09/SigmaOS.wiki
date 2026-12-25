@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI command surface, keybindings, theme orchestration |
+| `description` | SigmaOS component SigmaOS-linux-userland |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-userland |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux userland
+- None declared.
 
 ## Wiki pages
 

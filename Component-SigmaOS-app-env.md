@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands |
+| `description` | SigmaOS -app-env component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-env |
-| `engine` | messaging |
-| `category` | Messaging |
+| `engine` | -app-env |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- environment-modules
+- native
 
 ## Wiki pages
 

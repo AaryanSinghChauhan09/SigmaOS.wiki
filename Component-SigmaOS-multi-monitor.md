@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | xrandr output/mode inventory |
+| `description` |  multi monitor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-multi-monitor |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xrandr
+- None declared.
 
 ## Wiki pages
 

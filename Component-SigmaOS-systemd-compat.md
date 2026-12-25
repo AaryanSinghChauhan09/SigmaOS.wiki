@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd-compat — Init System component for SigmaOS, inspired by Debian systemd. |
+| `description` | systemd compatibility layer with service management, unit file parsing, target management, journal logging, and cgroup support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Init System |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

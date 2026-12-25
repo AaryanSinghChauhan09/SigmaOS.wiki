@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust implementation of `archlinux/state`: the git packaging repository |
+| `description` | SigmaOS state component (Arch Linux inspired) (upstream: archlinux/state) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state |
 | `engine` | meta_concept |
 | `category` | Documentation |

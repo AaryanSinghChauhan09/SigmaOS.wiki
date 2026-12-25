@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Office-packaging — Office component for SigmaOS, inspired by LibreOffice. |
+| `description` | SigmaOS-office-packaging — Office component for SigmaOS, inspired by LibreOffice. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging |
 | `engine` | office |
 | `category` | Office |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hardware inventory — system summary, USB/PCI trees, battery health (lshw/lsusb/lspci). |
+| `description` | Hardware component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardware |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | bash |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian TLP
+- None declared.
 
 ## Wiki pages
 

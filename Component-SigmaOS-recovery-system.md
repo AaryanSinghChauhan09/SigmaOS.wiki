@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System recovery and rollback system |
+| `description` | SigmaOS system recovery and rollback system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system |
-| `engine` | backup |
-| `category` | Backup |
+| `engine` | -recovery-system |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Timeshift
+- native
 
 ## Wiki pages
 

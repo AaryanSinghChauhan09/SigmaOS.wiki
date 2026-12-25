@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Evolution email client integration for SigmaOS |
+| `description` | Evolution email client compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-evolution |
 | `engine` | app_integration |
 | `category` | Collaboration |
-| `language` | unknown |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian evolution
+- None declared.
 
 ## Wiki pages
 

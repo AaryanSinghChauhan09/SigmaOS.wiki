@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth Hands-Free/Headset profile audit |
+| `description` | HFP/HSP |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hfp-hsp |
 | `engine` | multimedia |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- BlueZ
+- None declared.
 
 ## Wiki pages
 

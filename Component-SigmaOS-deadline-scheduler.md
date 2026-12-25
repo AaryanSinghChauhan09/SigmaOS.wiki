@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SCHED_DEADLINE admission control |
+| `description` | deadline scheduler component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deadline-scheduler |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Wiki pages
 

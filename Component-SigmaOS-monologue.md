@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export |
+| `description` | SigmaOS -monologue component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monologue |
-| `engine` | multimedia |
-| `category` | Multimedia |
+| `engine` | -monologue |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

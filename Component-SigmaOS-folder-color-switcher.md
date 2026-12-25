@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian folder-color-switcher
+- None declared.
 
 ## Wiki pages
 

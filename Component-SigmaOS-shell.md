@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Desktop shell — Quickshell/QML bar, dock, launcher, and notification center with Rust IPC bindings |
+| `description` | Shell component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shell |
 | `engine` | shell_config |
 | `category` | Developer Tools |
-| `language` | rust+qml |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- bash
+- None declared.
 
 ## Wiki pages
 

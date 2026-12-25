@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting |
+| `description` | sosreport: system diagnostic report collection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sosreport |
 | `engine` | diagnostics |
 | `category` | Diagnostics |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sosreport
+- None declared.
 
 ## Change and integration guidance
 

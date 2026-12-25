@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fontconfig manager — list, install, remove, refresh font cache. |
+| `description` | Fonts component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fonts |
-| `engine` | fonts |
+| `engine` | font_manager |
 | `category` | Utilities |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fontconfig
+- None declared.
 
 ## Wiki pages
 

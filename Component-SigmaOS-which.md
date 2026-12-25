@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | which(1)-compatible PATH search: first/all matches, -s silent, slash-path direct check, executability test |
+| `description` | which(1)-compatible PATH search: first/all matches, -s silent, slash-path direct check, executability test (verified vs debianutils which 2.23) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-which |
 | `engine` | system |
 | `category` | System |

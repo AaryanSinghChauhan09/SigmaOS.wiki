@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth A2DP codec and profile management |
+| `description` | A2DP |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2dp |
 | `engine` | multimedia |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- PipeWire
+- None declared.
 
 ## Wiki pages
 

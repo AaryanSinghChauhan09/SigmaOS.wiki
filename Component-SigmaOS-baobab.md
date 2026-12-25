@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Baobab — System Utilities component for SigmaOS, inspired by Debian baobab. Declared scope; repository pending publication. |
+| `description` | SigmaOS-baobab — System Utilities component for SigmaOS, inspired by Debian baobab. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-baobab |
 | `engine` | disk_analyzer |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian baobab
+- None declared.
 
 ## Change and integration guidance
 

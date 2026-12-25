@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Data-change-log — Storage component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | SigmaOS-data-change-log — Storage component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-change-log |
 | `engine` | storage |
 | `category` | Storage |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Locale entry parser and generator (mintlocale locale.list model) |
+| `description` | Part of SigmaOS multi-repository architecture. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale |
 | `engine` | locale_manager |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mintlocale
+- None declared.
 
 ## Wiki pages
 

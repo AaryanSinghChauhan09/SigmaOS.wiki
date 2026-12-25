@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Zookeeper — System Services component for SigmaOS, inspired by Debian zookeeper. Declared scope; repository pending publication. |
+| `description` | SigmaOS-zookeeper — System Services component for SigmaOS, inspired by Debian zookeeper. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zookeeper |
 | `engine` | coordination_service |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian zookeeper
+- None declared.
 
 ## Wiki pages
 

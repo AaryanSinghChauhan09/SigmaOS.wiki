@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports |
+| `description` | SigmaOS -port-forward component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward |
-| `engine` | network_tool |
-| `category` | Network |
-| `language` | qml |
+| `engine` | -port-forward |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenSSH
+- native
 
 ## Wiki pages
 

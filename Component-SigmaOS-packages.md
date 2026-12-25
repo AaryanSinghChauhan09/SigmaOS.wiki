@@ -29,7 +29,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- apt, pacman, Debian archive
+- apt, pacman
 
 ## Change and integration guidance
 

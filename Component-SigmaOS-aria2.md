@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for aria2 download accelerator: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aria2 |
 | `engine` | network_tool |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian aria2
+- None declared.
 
 ## Wiki pages
 

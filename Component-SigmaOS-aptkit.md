@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt transaction engine |
+| `description` | APT kit component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aptkit |
 | `engine` | sources_manager |
 | `category` | Package Management |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian aptkit
+- None declared.
 
 ## Wiki pages
 

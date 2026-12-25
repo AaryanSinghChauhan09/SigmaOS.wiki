@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real `ip(8)`-backed interface management |
+| `description` | Network interface component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-interface |
 | `engine` | net_core |
 | `category` | Network |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian iproute2
+- None declared.
 
 ## Wiki pages
 

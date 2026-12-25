@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A/B boot slot management |
+| `description` | ab boot slot component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot-slot |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Android A/B
+- None declared.
 
 ## Wiki pages
 

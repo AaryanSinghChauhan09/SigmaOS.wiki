@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata |
+| `description` | SigmaOS -dos component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos |
-| `engine` | compatibility |
-| `category` | Compatibility |
+| `engine` | -dos |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeDOS
+- native
 
 ## Wiki pages
 

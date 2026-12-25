@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Desktop panel/taskbar with app launcher, system tray, and workspace indicator |
+| `description` | Taskbar / panel applet host |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-panel |
 | `engine` | panel |
 | `category` | Desktop/UI |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- xfce4-panel
+- None declared.
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Monomer — cross-platform Haskell-inspired declarative GUI |
+| `description` | SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monomer |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -monomer |
+| `category` | gui-platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian CopyQ
+- native
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apache NiFi — automated dataflow management & routing |
+| `description` | SigmaOS integration for Apache NiFi: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nifi |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SysV message queue inspection |
+| `description` | msg queues component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-msg-queues |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel IPC
+- None declared.
 
 ## Wiki pages
 

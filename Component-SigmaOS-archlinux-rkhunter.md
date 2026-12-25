@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-rkhunter — Components component for SigmaOS, inspired by Debian rkhunter. |
+| `description` | SigmaOS-archlinux-rkhunter — Components component for SigmaOS, inspired by Debian rkhunter. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-rkhunter |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rkhunter
+- None declared.
 
 ## Change and integration guidance
 

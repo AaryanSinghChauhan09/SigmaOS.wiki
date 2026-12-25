@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dust — System Utilities component for SigmaOS, inspired by dust. Declared scope; repository pending publication. |
+| `description` | SigmaOS-dust — System Utilities component for SigmaOS, inspired by dust. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dust |
 | `engine` | disk_usage_tool |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dust
+- None declared.
 
 ## Change and integration guidance
 

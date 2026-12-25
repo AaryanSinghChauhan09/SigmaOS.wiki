@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme-cursor — Desktop/UI component for SigmaOS, inspired by Debian xcursor-themes. |
+| `description` | Cursor theme pack & switcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-cursor |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xcursor-themes
+- None declared.
 
 ## Wiki pages
 

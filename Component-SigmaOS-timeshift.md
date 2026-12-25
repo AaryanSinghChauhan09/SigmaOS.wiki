@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System snapshot and restore tool using rsync-style and Btrfs snapshot modes for SigmaOS |
+| `description` | System snapshot and restore tool using rsync-style and Btrfs snapshot modes, |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift |
 | `engine` | snapshot |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian timeshift
+- None declared.
 
 ## Wiki pages
 

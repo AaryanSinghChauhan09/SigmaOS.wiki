@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RDBMS — Apache Superset BI on relational data |
+| `description` | SigmaOS RDBMS Superset - Apache Superset dashboard and chart engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Apache Superset
+- None declared.
 
 ## Wiki pages
 

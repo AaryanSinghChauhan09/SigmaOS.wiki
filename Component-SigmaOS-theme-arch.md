@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Visual theme for arch-based systems |
+| `description` | SigmaOS visual theme for arch-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch |
-| `engine` | messaging |
-| `category` | Messaging |
-| `language` | markdown |
+| `engine` | -theme-arch |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux themes
+- native
 
 ## Wiki pages
 

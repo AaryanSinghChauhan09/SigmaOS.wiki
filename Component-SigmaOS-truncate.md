@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | truncate(1)-compatible utility |
+| `description` | truncate(1)-compatible file size setter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-truncate |
 | `engine` | system_tool |
 | `category` | System Utilities |

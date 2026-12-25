@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | arch(1)-compatible machine hardware name printer |
+| `description` | Architecture and hardware abstraction code for SigmaOS. The crate exposes arch and re-exports its Arch interface. The current module tree contains shared HAL and portability code, x86_64 support, and target-gated AArch64 and RISC-V modules. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch |
 | `engine` | plugin_registry |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux
+- None declared.
 
 ## Wiki pages
 

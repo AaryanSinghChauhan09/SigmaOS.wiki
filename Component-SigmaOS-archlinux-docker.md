@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-docker — Components component for SigmaOS, inspired by Debian Docker. |
+| `description` | SigmaOS-archlinux-docker — Components component for SigmaOS, inspired by Debian Docker. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-docker |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Docker
+- None declared.
 
 ## Change and integration guidance
 

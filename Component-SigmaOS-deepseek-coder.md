@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DeepSeek Coder AI integration for SigmaOS |
+| `description` | DeepSeek Coder AI model compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | AI Framework |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- DeepSeek Coder
+- None declared.
 
 ## Wiki pages
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Runtime services and component lifecycle model |
+| `description` | Runtime component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-runtime |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- glibc
+- None declared.
 
 ## Wiki pages
 

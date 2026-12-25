@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | touch(1)-compatible filesystem operation |
+| `description` | touch(1)-compatible file timestamp updater |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-touch |
 | `engine` | system_tool |
 | `category` | System Utilities |

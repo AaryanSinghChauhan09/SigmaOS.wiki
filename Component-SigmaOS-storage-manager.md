@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Storage device and filesystem management |
+| `description` | Storage Manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-storage-manager |
 | `engine` | storage_manager |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian udisks2
+- None declared.
 
 ## Wiki pages
 

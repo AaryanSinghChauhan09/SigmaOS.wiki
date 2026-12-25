@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprland remote desktop protocol and stream orchestrator |
+| `description` | tools gliff component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-gliff |
 | `engine` | component |
 | `category` | Components |

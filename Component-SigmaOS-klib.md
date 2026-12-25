@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel Library and Core Utilities |
+| `description` | SigmaOS Kernel Library and Core Utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-klib |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- klibc
+- None declared.
 
 ## Change and integration guidance
 

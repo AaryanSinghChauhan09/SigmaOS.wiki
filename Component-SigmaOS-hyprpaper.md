@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprpaper — Desktop component for SigmaOS, inspired by hyprpaper. Declared scope; repository pending publication. |
+| `description` | SigmaOS-hyprpaper — Desktop component for SigmaOS, inspired by hyprpaper. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpaper |
 | `engine` | wallpaper_daemon |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- hyprpaper
+- None declared.
 
 ## Change and integration guidance
 

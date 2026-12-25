@@ -21,11 +21,11 @@ The linked component repository owns implementation details; this page records i
 ## Dependencies
 
 - [SigmaOS-theme-engine](Component-SigmaOS-theme-engine.md)
-- [SigmaOS-desktop-environment](Component-SigmaOS-desktop-environment.md)
+- [SigmaOS-compositor](Component-SigmaOS-compositor.md)
 
 ## Inspirations
 
-- Electron
+- None declared.
 
 ## Wiki pages
 

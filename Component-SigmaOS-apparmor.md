@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apparmor — Security component for SigmaOS, inspired by Debian apparmor. Implemented and published to GitHub. |
+| `description` | SigmaOS-apparmor — Security component for SigmaOS, inspired by Debian apparmor. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor |
 | `engine` | security |
 | `category` | Security |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian apparmor
+- None declared.
 
 ## Change and integration guidance
 

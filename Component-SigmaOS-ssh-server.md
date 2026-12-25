@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for OpenSSH server: package management, config deployment, and CLI helpers. |
+| `description` | SSH Server ssh server compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server |
 | `engine` | app_integration |
 | `category` | Network |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenSSH
+- None declared.
 
 ## Wiki pages
 

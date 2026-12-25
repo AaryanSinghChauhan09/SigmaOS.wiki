@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System configuration editor — structured config file editing |
+| `description` | System Configuration Editor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-configuration-editor |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mousepad
+- None declared.
 
 ## Wiki pages
 

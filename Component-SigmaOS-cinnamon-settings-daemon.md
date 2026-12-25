@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop |
+| `description` | Part of SigmaOS multi-repository architecture. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon |
 | `engine` | configurator |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cinnamon-settings-daemon
+- None declared.
 
 ## Wiki pages
 
