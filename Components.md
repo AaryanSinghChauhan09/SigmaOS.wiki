@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4361 declarations**, **4361 distinct component names**, **0 names with repeated declarations**, and **4361 distinct repository URLs**.
+Registry snapshot: **4362 declarations**, **4362 distinct component names**, **0 names with repeated declarations**, and **4362 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3736,6 +3736,7 @@ Registry snapshot: **4361 declarations**, **4361 distinct component names**, **0
 - [SigmaOS-expand](Component-SigmaOS-expand.md)
 - [SigmaOS-findmnt](Component-SigmaOS-findmnt.md)
 - [SigmaOS-finger](Component-SigmaOS-finger.md)
+- [SigmaOS-firejail](Component-SigmaOS-firejail.md)
 - [SigmaOS-firmware-manager](Component-SigmaOS-firmware-manager.md)
 - [SigmaOS-fwupd](Component-SigmaOS-fwupd.md)
 - [SigmaOS-gpu-manager](Component-SigmaOS-gpu-manager.md)
