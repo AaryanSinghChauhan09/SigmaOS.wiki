@@ -30,14 +30,14 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 ---
 
-## 3. Registered in `COMPONENTS.toml` but Not Checked Out / Implemented Locally
+## 3. Registered in `COMPONENTS.toml` — Implemented Locally (Pending GitHub Cooldown)
 
-These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the `2,391` registry entries without local checkouts) and should be prioritized for full implementation and local checkout:
+Previously registry-only entries now implemented with full `.md` docs, 4 AI agent skills, `#![forbid(unsafe_code)]`, and passing AAA test suites (GitHub repo creation pending `createRepository` rate-limit cooldown):
 
-- **`SigmaOS-mintinstall`** — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
-- **`SigmaOS-lxc`** — Unprivileged system container management (Debian / Proxmox).
+- **`SigmaOS-mintinstall`** (`4/4` tests) — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
+- **`SigmaOS-lxc`** (`4/4` tests) — Unprivileged system container management (Debian / Proxmox).
 
-*(Note: **`SigmaOS-apparmor`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), **`SigmaOS-unattended-upgrades`** (`35` tests, published to GitHub), and **`SigmaOS-mintupdate`** (`14` tests) are now implemented with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
+*(Note: **`SigmaOS-apparmor`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), **`SigmaOS-unattended-upgrades`** (`35` tests, published to GitHub), and **`SigmaOS-mintupdate`** (`14` tests) are also implemented with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
 
 ---
 
@@ -48,7 +48,7 @@ These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the 
 | **Debian / Ubuntu / Mint** | ~~`SigmaOS-unattended-upgrades`~~ — **implemented & published** (`35` tests; origin allow-lists, floating-codename guard, phased apt-get, JSONL journal) | Remaining: systemd/cron timer unit, mail-on-error reporting, phased upgrades (`MinimalSteps`), apt-history candidate feed (`SigmaOS-ufw` is implemented locally with `nftables` compiler & `2/2` AAA tests) |
 | **Debian / LMDE / MX** | `SigmaOS-live-build`, `SigmaOS-debian-installer`, `SigmaOS-calamares`, `SigmaOS-mx-tools` | Modularize `SigmaOS-ISO`'s `live-build` + `preseed.cfg` pipeline and add graphical Calamares / MX-style live USB & repair utilities |
 | **Tails / Parrot / Kali** | **`SigmaOS-firejail` (`16/16` tests)**, **`SigmaOS-tor` (`15/15` tests)**, **`SigmaOS-macchanger` (`16/16` tests)**, and **`SigmaOS-bubblewrap` (`28/28` tests)** all **implemented & published** | Remaining: seccomp/Landlock enforcement inside `SigmaOS-firejail`, live `ControlPort` / `tor` daemon wiring, and `SigmaOS-ISO` forensic live no-automount profile |
-| **Proxmox VE** | **`SigmaOS-pve-manager` (`8/8` tests, published)** | Remaining: `SigmaOS-lxc` local checkout and live QEMU/ZFS/Btrfs cluster integration |
+| **Proxmox VE** | **`SigmaOS-pve-manager` (`9/9` tests, published)**, **`SigmaOS-lxc` (`4/4` tests, implemented locally)** | Remaining: live QEMU/ZFS/Btrfs cluster & `userns-exec` integration |
 
 ---
 
