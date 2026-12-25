@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4358 declarations**, **4358 distinct component names**, **0 names with repeated declarations**, and **4358 distinct repository URLs**.
+Registry snapshot: **4359 declarations**, **4359 distinct component names**, **0 names with repeated declarations**, and **4359 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3744,6 +3744,7 @@ Registry snapshot: **4358 declarations**, **4358 distinct component names**, **0
 - [SigmaOS-inittab](Component-SigmaOS-inittab.md)
 - [SigmaOS-install-info](Component-SigmaOS-install-info.md)
 - [SigmaOS-job-control](Component-SigmaOS-job-control.md)
+- [SigmaOS-kernelstub](Component-SigmaOS-kernelstub.md)
 - [SigmaOS-last](Component-SigmaOS-last.md)
 - [SigmaOS-lintian](Component-SigmaOS-lintian.md)
 - [SigmaOS-list-unreleased](Component-SigmaOS-list-unreleased.md)
