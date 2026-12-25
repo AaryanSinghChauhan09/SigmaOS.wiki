@@ -17,7 +17,7 @@ This page tracks concrete engineering lessons and gaps between SigmaOS and **Pop
 | **`repoman`** | Clean GUI/CLI for APT/PPA/`deb822` sources and Flatpak remotes | `SigmaOS-mintsources` (`21` tests) + `SigmaOS-apt-mint` present | Unify `deb822` + Flatpak source management and wire into `SigmaOS-debian-compat` |
 | **`hidpi-daemon`** | Mixed-DPI Wayland/X11 per-display scaling & fractional scaling | Static compositor config in `SigmaOS-desktop` | Add per-monitor DPI auto-detection & scaling hooks |
 | **Recovery Partition (`systemd-boot` + squashfs)** | Boot-time refresh-install recovery partition preserving `/home` | `SigmaOS-recovery` (`local=True`) + `SigmaOS-recovery-boot` present | Wire `SigmaOS-recovery` into `SigmaOS-ISO` Debian/Arch installers with non-destructive refresh mode |
-| **`fwupd` + `firmware-manager`** | UEFI capsule / LVFS firmware updates | `SigmaOS-fwupd` (`local=True`), `SigmaOS-firmware-manager` (registry only) | Check out & implement `SigmaOS-firmware-manager` locally and integrate with `SigmaOS-fwupd` |
+| **`fwupd` + `firmware-manager`** | UEFI capsule / LVFS firmware updates | `SigmaOS-fwupd`, `SigmaOS-firmware-manager` (implemented locally; GitHub repo pending rate-limit cooldown) | Next: LVFS metadata cache, scheduled auto-update mode, GUI/TUI frontend |
 
 ---
 
