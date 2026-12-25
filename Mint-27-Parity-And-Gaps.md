@@ -1,0 +1,33 @@
+# Mint 27 / Debian-Derivative Parity & Gap Analysis
+
+> **Last Updated:** 2026-12-25 | **Scope:** SigmaOS-native equivalents for the Mint 27 (`noble`/Debian-derived) package manifest, keeping strict **SigmaOS identity** in all code and user-facing outputs.
+
+---
+
+## 1. Verified Implemented & Tested SigmaOS Equivalents
+
+| Benchmark Package | SigmaOS Component | Verified Test Suite (`cargo test --offline`) | Audit Status |
+|---|---|---|---|
+| `mintsources` / `repolib` | `SigmaOS-mintsources`, `SigmaOS-repoman` | `22/22` (`mintsources`), `2/2` (`repoman`) | `[PASS] compliant` |
+| `mintnanny` | `SigmaOS-mintnanny` | `18/18` | `[PASS] compliant` |
+| `mintbackup` | `SigmaOS-mintbackup` | `17/17` | `[PASS] compliant` |
+| `mintupdate` | `SigmaOS-mintupdate` | `14/14` | `[PASS] compliant` |
+| `mintstick` | `SigmaOS-mintstick`, `SigmaOS-popsicle` | `12/12` (`mintstick`), `2/2` (`popsicle`) | `[PASS] compliant` |
+| `mintlocale` | `SigmaOS-mintlocale` | `11/11` | `[PASS] compliant` |
+| `mintdrivers` | `SigmaOS-mint-drivers`, `SigmaOS-nvidia-settings` | `9/9` (`mint-drivers`), `3/3` (`nvidia-settings`) | `[PASS] compliant` |
+| `aptkit` | `SigmaOS-aptkit` | `8/8` | `[PASS] compliant` |
+| `webapp-manager` | `SigmaOS-webapp-manager` | `6/6` | `[PASS] compliant` |
+| `lightdm-settings` / `lightdm` | `SigmaOS-lightdm-settings`, `SigmaOS-lightdm` | `5/5` (`lightdm-settings`), `1/1` (`lightdm`) | `[PASS] compliant` |
+| `cinnamon` | `SigmaOS-cinnamon` (plus control-center, desktop, menus, screensaver, settings-daemon, themes) | `5/5` (`cinnamon`) | `[PASS] compliant` |
+| `mintinstall` | `SigmaOS-mintinstall` | `4/4` | `[PASS] compliant` |
+| `timeshift` | `SigmaOS-timeshift` | `1/1` | `[PASS] compliant` |
+| `boot-repair` / `live-installer` | `SigmaOS-mx-tools`, `SigmaOS-debian-installer`, `SigmaOS-calamares` | `2/2` (`mx-tools`), `3/3` (`debian-installer`), `2/2` (`calamares`) | `[PASS] compliant` |
+| `linuxmint-keyring` / `mint-mirrors` / `mint-common` | `SigmaOS-pkgs-deb` (`trixie-sigmaos` + keyring builder), `SigmaOS-apt`, `SigmaOS-dpkg` | `29/29` (`apt`), `66/66` (`dpkg`) | `[PASS] compliant` |
+
+---
+
+## 2. Remaining Mint 27 Capabilities & Next Targets for SigmaOS
+
+- **Upgrade & System Admin Utilities:** `mintupgrade` (major release upgrade assistant), `mintreport` (crash/system diagnostic reporter — consolidate with `SigmaOS-doctor`), `mintsysadm`, `captain` (single-`.deb`/flatpak installer — consolidate with `SigmaOS-mintinstall`).
+- **Desktop Productivity & Media:** `bulky` (batch file renamer), `warpinator` (LAN peer-to-peer file transfer), `sticky` (desktop notes), `hypnotix` (IPTV/media player — consolidate with `SigmaOS-media-player`), `xreader`/`xviewer`/`xed`/`pix`/`nemo`/`thingy` (document/image/text/file-manager integration in `SigmaOS-desktop` and `SigmaOS-file-manager-system`).
+- **Artwork & Themes:** `mint-artwork`, `mint-themes`, `mint-l-theme`, `mint-x-icons`, `mint-y-icons`, `mint-cursor-themes`, `grub2-theme-mint`, `slick-greeter` — consolidate into `SigmaOS-bootloader-theme`, `SigmaOS-waybar-themes`, and `SigmaOS-desktop` with strict SigmaOS branding.
