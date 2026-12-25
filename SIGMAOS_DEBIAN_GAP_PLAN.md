@@ -433,3 +433,22 @@ creation + first signed publish, pushes to origin.
   `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`) → signed overlay publish +
   signed ISO + keyring-activated overlay in the image; upgrade-path
   documentation; optional aarch64 coverage.
+
+## 21. Final validation sweep — 2026-12-23
+
+- **Firmware matrix validated**: dispatch `51264858658` ran both
+  `debian-installer-e2e (bios)` and `(uefi)` legs green in one run —
+  the `firmwares` JSON matrix input is proven for scheduled coverage.
+  `STATUS.md` item 5 updated (`c3528e9`).
+- **SigmaOS.wiki synced**: `SIGMAOS_DEBIAN_GAP_PLAN.md` copy refreshed
+  to §20, `Debian-Edition-Parity-Checklist.md` rows updated to verified
+  state (repro ✅, UEFI+BIOS ✅, overlay published 🔶, sigmaos tools ✅),
+  `Coming-From-Debian.md` corrected (overlay is published; signed
+  pending key custody). Commits `240e653`, `3ae5799`.
+- **Fleet wiki `debian.md` rewritten** (`sigmaos-work/wiki/debian.md`)
+  from aspirational persona notes to verified state: reproducible ISO,
+  d-i preseed e2e (BIOS+UEFI), trixie-sigmaos overlay on Pages, systemd
+  default, honest snapshot gap.
+- **Remaining gates (all maintainer-blocked)**: GPG/archive signing
+  secrets per `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md` runbook, then
+  signed publish + ISO rebuild with keyring, then upgrade-path docs.
