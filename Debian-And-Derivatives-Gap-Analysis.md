@@ -47,7 +47,7 @@ These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the 
 |---|---|---|
 | **Debian / Ubuntu / Mint** | `SigmaOS-unattended-upgrades` | Dedicated standalone unattended security-upgrade daemon (`SigmaOS-ISO` ships `50sigmaos-unattended-upgrades` config; **`SigmaOS-ufw`** is now implemented locally with `nftables` compiler & `2/2` AAA tests) |
 | **Debian / LMDE / MX** | `SigmaOS-live-build`, `SigmaOS-debian-installer`, `SigmaOS-calamares`, `SigmaOS-mx-tools` | Modularize `SigmaOS-ISO`'s `live-build` + `preseed.cfg` pipeline and add graphical Calamares / MX-style live USB & repair utilities |
-| **Tails / Parrot / Kali** | `SigmaOS-firejail`, `SigmaOS-tor` (`SigmaOS-macchanger` implemented locally; GitHub repo pending rate-limit cooldown) | Userspace application sandboxing (seccomp profiles), Tor stream isolation, and MAC randomization — `SigmaOS-bubblewrap` now covers the namespace/mount sandbox layer (implemented; seccomp/caps are its next milestone) |
+| **Tails / Parrot / Kali** | `SigmaOS-firejail` (`SigmaOS-tor`, `SigmaOS-macchanger`, `SigmaOS-bubblewrap` implemented locally; GitHub repos pending rate-limit cooldown) | Userspace application sandboxing (seccomp profiles), Tor stream isolation, and MAC randomization — `SigmaOS-bubblewrap` now covers the namespace/mount sandbox layer (implemented; seccomp/caps are its next milestone) |
 | **Proxmox VE** | `SigmaOS-pve-manager` | Unified KVM + LXC + ZFS/Btrfs cluster & backup management plane |
 
 ---
