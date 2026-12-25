@@ -14,7 +14,7 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 | Install / upgrade / purge QA | `piuparts` | **Implemented & Pushed (`SigmaOS-piuparts`)**: rootfs snapshot diffing, leftover/modified/broken-symlink detection (`2/2` AAA tests pass) | Wire into `SigmaOS-pkgs-deb` CI |
 | Package-level CI runner | `autopkgtest` (`DEP-8`) | **Implemented & Pushed (`SigmaOS-autopkgtest`)**: RFC822 `debian/tests/control` parser, restriction/arch evaluator, DEP-8 exit codes (`2/2` AAA tests pass) | Wire into `SigmaOS-ISO` CI |
 | Source & maintainer scripts | `dpkg-dev`, `devscripts` | `SigmaOS-dpkg-source`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-maintscript-helper`, `SigmaOS-dpkg-mergechangelogs`, `SigmaOS-dep3changelog` present; `SigmaOS-dpkg-dev` & `SigmaOS-devscripts` meta-wrappers missing | Consolidate meta-CLI dispatchers or add `SigmaOS-devscripts` parity |
-| Archive proxy / local cache | `apt-cacher-ng` | Missing | Add `SigmaOS-apt-cacher-ng` for fast offline/LAN fleet `.deb` builds |
+| Archive proxy / local cache | `apt-cacher-ng` | **Implemented locally (`SigmaOS-apt-cacher-ng`)**: pull-through HTTP cache with ETag/Last-Modified revalidation, Remap + AllowedHosts, atomic `.acngmeta` sidecars (`17` tests green; GitHub repo pending rate-limit cooldown) | Range/206 responses, expiry sweeper, stats endpoint; wire into `SigmaOS-ISO`/`SigmaOS-pkgs-deb` builds |
 | GPG-signed `.deb` overlay & ISO | Signed `InRelease` + `SHA256SUMS.gpg` | `SigmaOS-pkgs-deb` ships `reprepro` config (`trixie-sigmaos`) + `build-keyring-deb.sh`; unsigned Pages publish | Provision offline/HSM GPG key custody in CI to sign `trixie-sigmaos` and ISO `SHA256SUMS.gpg` |
 
 ---
