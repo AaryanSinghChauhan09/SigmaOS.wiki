@@ -33,6 +33,7 @@ Distro-inspiration roadmap: [docs/FUTURE_PLAN_DISTROS.md](https://github.com/Aar
 - [API](API.md) — system-library API surface
 - [Architecture](Core-Library-Architecture.md) — module layout & design
 - [5-Layer OS Architecture & Repo Mapping](OS-Layer-Architecture-Mapping.md) — `/boot`, `/kernel`, `/lib`, `/user`, `/build` mapping across the SigmaOS fleet
+- [SigmaOS 1.0 Product Integration & 90-Day Roadmap](SigmaOS-1.0-Product-Integration-Roadmap.md) — hardware certification, unified installer/recovery, package coherence, and fleet consolidation
 - [ISO Build](ISO-Build.md) — image pipeline
 - [Development](Development.md) · [Contributing](Contributing.md) ·
   [Testing](Testing.md) · [Security](Security.md)
