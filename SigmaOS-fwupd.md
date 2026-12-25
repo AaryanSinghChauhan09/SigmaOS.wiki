@@ -1,27 +1,11 @@
 # SigmaOS-fwupd
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+> **Status:** Implemented & Published (`3/3` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
 
-## Overview
-SigmaOS component fwupd — Firmware update daemon: device enumeration, firmware metadata parsing (.cab/.bin/.efi), GPG signature verification, atomic flash with rollback
+`SigmaOS-fwupd` (`fwupd` / `sigmaos_fwupd`) manages device firmware enumeration, CAB/BIN/EFI metadata parsing, signature verification, atomic flash, and rollback on failure.
 
-## Usage
-```bash
-cargo build --release
-```
+## Verification
 
-## Build & Test
-```sh
-cargo build
-cargo test
-```
-
----
-
-Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fwupd](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd)
-
-## See Also
-
-- [Registry entry](Component-SigmaOS-fwupd.md)
-- [Sub-wiki home](SigmaOS-fwupd/Home)
-- [SigmaOS Home](Home)
+- `cargo fmt --check` — passing
+- `cargo clippy --offline --all-targets -- -D warnings` — passing
+- `cargo test --offline` — `3/3` AAA integration tests passing
