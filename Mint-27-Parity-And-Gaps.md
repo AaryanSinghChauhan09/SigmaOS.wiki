@@ -19,7 +19,7 @@
 | `webapp-manager` | `SigmaOS-webapp-manager` | `6/6` | `[PASS] compliant` |
 | `lightdm-settings` / `lightdm` | `SigmaOS-lightdm-settings`, `SigmaOS-lightdm` | `5/5` (`lightdm-settings`), `1/1` (`lightdm`) | `[PASS] compliant` |
 | `cinnamon` | `SigmaOS-cinnamon` (`5/5`), `SigmaOS-cinnamon-menus` (`9/9`), `SigmaOS-cinnamon-desktop` (`6/6`), `SigmaOS-cinnamon-control-center` (`5/5`), `SigmaOS-cinnamon-screensaver` (`5/5`), `SigmaOS-cinnamon-settings-daemon` (`5/5`), `SigmaOS-cinnamon-themes` (`5/5`) | **35/35** across 7 crates | `[PASS] compliant` |
-| `mintinstall` | `SigmaOS-mintinstall` | `4/4` | `[PASS] compliant` |
+| `mintinstall` / `captain` | `SigmaOS-mintinstall` (includes local `.deb` / `.flatpakref` handler) | `5/5` | `[PASS] compliant` |
 | `timeshift` | `SigmaOS-timeshift` | `1/1` | `[PASS] compliant` |
 | `boot-repair` / `live-installer` | `SigmaOS-mx-tools`, `SigmaOS-debian-installer`, `SigmaOS-calamares` | `2/2` (`mx-tools`), `3/3` (`debian-installer`), `2/2` (`calamares`) | `[PASS] compliant` |
 | `linuxmint-keyring` / `mint-mirrors` / `mint-common` | `SigmaOS-pkgs-deb` (`trixie-sigmaos` + keyring builder), `SigmaOS-apt`, `SigmaOS-dpkg` | `29/29` (`apt`), `66/66` (`dpkg`) | `[PASS] compliant` |
@@ -28,6 +28,6 @@
 
 ## 2. Remaining Mint 27 Capabilities & Next Targets for SigmaOS
 
-- **Upgrade & System Admin Utilities:** `mintupgrade` (major release upgrade assistant), `mintreport` (crash/system diagnostic reporter — consolidate with `SigmaOS-doctor`), `mintsysadm`, `captain` (single-`.deb`/flatpak installer — consolidate with `SigmaOS-mintinstall`).
+- **Upgrade & System Admin Utilities:** `mintupgrade` (major release upgrade assistant), `mintsysadm`; note `SigmaOS-doctor` (`smoke.sh` passing; `[PASS] compliant`) covers crash/diagnostic reporting (`mintreport`) and `SigmaOS-mintinstall` (`5/5` tests) covers `captain` local `.deb`/`.flatpakref` handling.
 - **Desktop Productivity & Media:** `bulky` (batch file renamer), `warpinator` (LAN peer-to-peer file transfer), `sticky` (desktop notes), `hypnotix` (IPTV/media player — consolidate with `SigmaOS-media-player`), `xreader`/`xviewer`/`xed`/`pix`/`nemo`/`thingy` (document/image/text/file-manager integration in `SigmaOS-desktop` and `SigmaOS-file-manager-system`).
 - **Artwork & Themes:** `mint-artwork`, `mint-themes`, `mint-l-theme`, `mint-x-icons`, `mint-y-icons`, `mint-cursor-themes`, `grub2-theme-mint`, `slick-greeter` — consolidate into `SigmaOS-bootloader-theme`, `SigmaOS-waybar-themes`, and `SigmaOS-desktop` with strict SigmaOS branding.
