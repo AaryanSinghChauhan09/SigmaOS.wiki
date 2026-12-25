@@ -2,7 +2,7 @@
 
 ## Component model
 
-The SigmaOS umbrella repository is the coordination point for component metadata. Each record in `COMPONENTS.toml` identifies a component and its repository. The generated [component index](Components.md) and individual component pages are derived from that registry; the linked repository remains the authority for source code and implementation behavior.
+The SigmaOS umbrella repository is the coordination point for component metadata. Each record in `COMPONENTS.toml` identifies a component and its repository. The generated [component index](Components.md) and individual component pages are derived from that registry; the linked repository remains the authority for source code and implementation behavior. See [5-Layer OS Architecture & Repo Mapping](OS-Layer-Architecture-Mapping.md) for the mapping from `/boot`, `/kernel`, `/lib`, `/user`, and `/build` layers to SigmaOS repositories.
 
 The registry groups components by category and records optional `depends_on` relationships. Those declarations describe intended integration boundaries. They do not by themselves prove that a dependency is implemented, that two repositories interoperate, or that an API is stable.
 
