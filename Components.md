@@ -1210,7 +1210,6 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 
 ## Components
 
-- [SigmaOS-about](Component-SigmaOS-about.md)
 - [SigmaOS-absvolume](Component-SigmaOS-absvolume.md)
 - [SigmaOS-acpi-call](Component-SigmaOS-acpi-call.md)
 - [SigmaOS-acpica](Component-SigmaOS-acpica.md)
@@ -3676,6 +3675,7 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 
 ## System
 
+- [SigmaOS-about](Component-SigmaOS-about.md)
 - [SigmaOS-annotate-output](Component-SigmaOS-annotate-output.md)
 - [SigmaOS-apt-cacher](Component-SigmaOS-apt-cacher.md)
 - [SigmaOS-apt-cacher-ng](Component-SigmaOS-apt-cacher-ng.md)
