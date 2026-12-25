@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Alchemy component for SigmaOS |
+| `description` | unit conversion engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alchemy |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

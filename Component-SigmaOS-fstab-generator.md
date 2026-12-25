@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fstab generator for SigmaOS |
+| `description` | fstab(5)-compatible filesystem table generator and validator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fstab-generator |
 | `engine` | fstab_generator |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian util-linux
 
 ## Wiki pages
 

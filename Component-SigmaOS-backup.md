@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup component for SigmaOS |
+| `description` | Backup/snapshot manager for SigmaOS user data |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup |
 | `engine` | backup |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian timeshift
 
 ## Wiki pages
 

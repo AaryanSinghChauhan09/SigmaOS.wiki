@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS buildbtw component (Arch Linux inspired) (upstream: archlinux/buildbtw) |
+| `description` | Rust implementation of `archlinux/buildbtw`: the service that builds new |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-buildbtw |
 | `engine` | build_ci |
 | `category` | DevOps |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-list — Messaging component for SigmaOS, inspired by coreutils ls. Declared scope; repository pending publication. |
+| `description` | List — Messaging component for SigmaOS, inspired by coreutils ls. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-list |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- coreutils ls
 
 ## Change and integration guidance
 

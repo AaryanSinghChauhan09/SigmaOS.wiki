@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | libubsan |
+| `description` | Libubsan — Development component for SigmaOS, inspired by libubsan1. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libubsan |
 | `engine` | development |
 | `category` | Development |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- libubsan1
 
 ## Change and integration guidance
 

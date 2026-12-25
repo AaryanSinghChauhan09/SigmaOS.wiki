@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printer Sharing |
+| `description` | Printer sharing — backend-dispatch library for SigmaOS print components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing |
 | `engine` | printing |
 | `category` | Printing |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- CUPS
 
 ## Wiki pages
 

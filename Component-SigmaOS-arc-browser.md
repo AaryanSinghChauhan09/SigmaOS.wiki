@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Arc browser compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Browser |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Arc browser
 
 ## Wiki pages
 

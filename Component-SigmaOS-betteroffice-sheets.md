@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | betteroffice sheets component |
+| `description` | BetterOffice Sheets: sparse cell grid with formula evaluation stubs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-sheets |
-| `engine` | -betteroffice-sheets |
-| `category` | sigmaos |
+| `engine` | office |
+| `category` | Office |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- LibreOffice Calc
 
 ## Wiki pages
 

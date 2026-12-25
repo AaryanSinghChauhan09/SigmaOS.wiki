@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Slackware distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-slackware) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-slackware |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Distribution |
+| `language` | rust |
+| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Slackware
 
 ## Change and integration guidance
 

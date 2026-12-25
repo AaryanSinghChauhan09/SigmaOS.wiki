@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-autotools — Messaging component for SigmaOS, inspired by Debian autotools-dev. Declared scope; repository pending publication. |
+| `description` | Autotools — Messaging component for SigmaOS, inspired by Debian autotools-dev. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-autotools |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian autotools-dev
 
 ## Change and integration guidance
 

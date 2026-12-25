@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -eda component |
+| `description` | Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eda |
-| `engine` | -eda |
-| `category` | sigmaos |
+| `engine` | data_engineering |
+| `category` | Data Science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- KiCad
 
 ## Wiki pages
 

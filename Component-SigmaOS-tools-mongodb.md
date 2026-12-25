@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools mongodb component |
+| `description` | MongoDB Document Store Engine for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-mongodb |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian MongoDB
 
 ## Wiki pages
 

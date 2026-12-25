@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | APT daemon component for SigmaOS |
+| `description` | APT package-management backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aptdaemon |
 | `engine` | daemon |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian aptdaemon
 
 ## Wiki pages
 

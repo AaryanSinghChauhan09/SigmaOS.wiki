@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Command Code AI tool compatibility layer for SigmaOS |
+| `description` | Command Code — terminal AI coding assistant & runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-command-code |
 | `engine` | app_integration |
 | `category` | AI Tool |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 

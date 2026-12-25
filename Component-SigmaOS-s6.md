@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | s6 init system compatibility layer with service management, supervision trees, dependency resolution, and service supervision |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-s6 |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Init System |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian s6
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel memory accounting component |
+| `description` | real kernel memory accounting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-memory-accounting |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian volatility3
 
 ## Wiki pages
 

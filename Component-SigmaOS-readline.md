@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Readline library compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-readline |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Library |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian readline
 
 ## Change and integration guidance
 

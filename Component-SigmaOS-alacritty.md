@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-alacritty — Terminal component for SigmaOS, inspired by Debian alacritty. Declared scope; repository pending publication. |
+| `description` | Alacritty — Terminal component for SigmaOS, inspired by Debian alacritty. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alacritty |
 | `engine` | terminal_emulator |
 | `category` | Terminal |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian alacritty
 
 ## Change and integration guidance
 

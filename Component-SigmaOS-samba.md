@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Samba |
+| `description` | SMB/CIFS file and printer sharing for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-samba |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian samba
 
 ## Wiki pages
 

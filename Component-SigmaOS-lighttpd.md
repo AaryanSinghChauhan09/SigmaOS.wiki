@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-lighttpd — Web Services component for SigmaOS, inspired by Debian lighttpd. Declared scope; repository pending publication. |
+| `description` | Lighttpd — Web Services component for SigmaOS, inspired by Debian lighttpd. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lighttpd |
 | `engine` | web_server |
 | `category` | Web Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian lighttpd
 
 ## Change and integration guidance
 

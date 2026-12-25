@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firejail-compatible application sandbox — profile parser, sandbox plan IR, sigmaos-bwrap argv lowering, list/check/explain CLI |
+| `description` | Firejail-compatible application sandbox — seccomp-bpf profiles, mount/PID/namespace isolation, protocol whitelists, profile DB |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firejail |
 | `engine` | firejail |
 | `category` | System |

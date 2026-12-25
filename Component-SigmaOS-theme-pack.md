@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme manager |
+| `description` | Wallust-style dynamic theme engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-pack |
-| `engine` | -theme-pack |
-| `category` | sigmaos |
+| `engine` | theme_engine |
+| `category` | Desktop/UI |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian lxappearance
 
 ## Wiki pages
 

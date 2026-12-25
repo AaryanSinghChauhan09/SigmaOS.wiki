@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tableau data visualization compatibility layer for SigmaOS |
+| `description` | Tableau workbook and extract management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tableau |
 | `engine` | app_integration |
 | `category` | Data Tools |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Tableau
 
 ## Wiki pages
 

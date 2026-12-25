@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application Crash Reporting |
+| `description` | Crash/coredump reporting via `coredumpctl` (systemd-coredump). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-crash-reporting |
 | `engine` | deployment |
 | `category` | Deployment |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- apport
 
 ## Wiki pages
 

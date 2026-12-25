@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -bin-cache component |
+| `description` | Content-addressed binary package cache with SHA-256 verification. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bin-cache |
-| `engine` | -bin-cache |
-| `category` | sigmaos |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- pacman
 
 ## Wiki pages
 

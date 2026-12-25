@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Thin Provisioning |
+| `description` | Thin provisioning — backend-dispatch library for SigmaOS storage components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thin-provisioning |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LVM2
 
 ## Wiki pages
 

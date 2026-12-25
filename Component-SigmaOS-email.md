@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -email component |
+| `description` | Local mail reader for SigmaOS — maildir + mbox list/read/count with MIME text/plain extraction (QP + base64) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-email |
-| `engine` | -email |
-| `category` | sigmaos |
+| `engine` | messaging |
+| `category` | Messaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Thunderbird
 
 ## Wiki pages
 

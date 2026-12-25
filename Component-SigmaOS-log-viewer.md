@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log viewer component for SigmaOS |
+| `description` | structured log viewer & query engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log-viewer |
 | `engine` | media_player |
 | `category` | Creative |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian lnav
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Regional Format Management |
+| `description` | Locale & regional format audit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-regional-format-management |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-swap-manager component |
+| `description` | Swap manager for swap device and swappiness management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager |
-| `engine` | -swap-manager |
-| `category` | sigmaos |
+| `engine` | memory_manager |
+| `category` | Memory |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian swapon
 
 ## Wiki pages
 

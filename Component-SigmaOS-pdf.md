@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PDF reader component for SigmaOS |
+| `description` | PDF inspection & text extraction |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pdf |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Evince
 
 ## Wiki pages
 

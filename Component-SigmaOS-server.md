@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Server component for SigmaOS |
+| `description` | systemd service inventory and health report |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-server |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Live Environment |
+| `description` | Live environment — archiso/live-boot environment detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-environment |
 | `engine` | installer |
 | `category` | Installer |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian xorriso
 
 ## Wiki pages
 

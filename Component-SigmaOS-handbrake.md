@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for HandBrake video transcoder: default configs, MIME associations, and CLI helpers. |
+| `description` | HandBrake video transcoder launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-handbrake |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- HandBrake video transcoder
+- Debian handbrake
 
 ## Wiki pages
 

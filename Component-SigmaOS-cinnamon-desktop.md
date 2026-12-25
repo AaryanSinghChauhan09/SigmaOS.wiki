@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon desktop component for SigmaOS |
+| `description` | Provides desktop environment functionality following SOLID principles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Cinnamon
 
 ## Wiki pages
 

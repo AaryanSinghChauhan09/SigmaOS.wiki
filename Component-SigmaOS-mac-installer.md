@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -mac-installer component |
+| `description` | macOS installer for SigmaOS — bootable image build, board qualification catalog, signing pipeline |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer |
-| `engine` | -mac-installer |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | messaging |
+| `category` | Messaging |
+| `language` | c |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display Hotplug |
+| `description` | DRM connector enumeration and udev hotplug event parsing. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display-hotplug |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- udev
 
 ## Wiki pages
 

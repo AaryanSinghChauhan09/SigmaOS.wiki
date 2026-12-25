@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS NodeGUI — Node.js native Qt desktop GUI framework |
+| `description` | NodeGUI — Node.js native Qt desktop GUI framework |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nodegui |
-| `engine` | -nodegui |
-| `category` | gui-platform |
+| `engine` | language_runtime |
+| `category` | Languages |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- NodeGUI
 
 ## Wiki pages
 

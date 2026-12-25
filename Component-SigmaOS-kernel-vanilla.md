@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS kernel meta‑component for SigmaOS. Installs linux from the SigmaOS repository and applies the default SigmaOS boot‑parameters. |
+| `description` | Kernel meta‑component for SigmaOS. Installs linux from the SigmaOS repository and applies the default SigmaOS boot‑parameters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-vanilla |
-| `engine` | -kernel-vanilla |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Linux kernel
 
 ## Wiki pages
 

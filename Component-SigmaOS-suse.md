@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SUSE distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-suse) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-suse |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Distribution |
+| `language` | rust |
+| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- SUSE
 
 ## Change and integration guidance
 

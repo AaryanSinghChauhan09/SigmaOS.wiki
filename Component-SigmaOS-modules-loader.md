@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Modules loader for SigmaOS |
+| `description` | Kernel module manager — list/avail/info/load/unload/deps. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-modules-loader |
-| `engine` | modules_loader |
+| `engine` | kernel_modules |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian kmod
 
 ## Wiki pages
 

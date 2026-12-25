@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Atom text editor compatibility layer for SigmaOS |
+| `description` | Integration for Atom editor: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-atom-editor |
 | `engine` | app_integration |
 | `category` | Dev Tools |
+| `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mousepad
 
 ## Wiki pages
 

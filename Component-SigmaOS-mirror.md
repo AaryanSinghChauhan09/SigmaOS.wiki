@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mirror speed tester & automatic selector |
+| `description` | Mirror speed tester and automatic selector for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mirror |
 | `engine` | mirror |
 | `category` | Network |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian netselect
 
 ## Wiki pages
 

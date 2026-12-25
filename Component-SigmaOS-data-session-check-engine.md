@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Execution-plan engine + CLI — ordered validated steps, fail-fast run (add/list/validate/run/clear/stats) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check-engine |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd-logind
 
 ## Wiki pages
 

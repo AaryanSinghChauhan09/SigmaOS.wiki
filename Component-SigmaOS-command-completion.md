@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Command Completion |
+| `description` | Shell completion generation and install. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-command-completion |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- bash-completion
 
 ## Wiki pages
 

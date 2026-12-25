@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A Rust status-bar widget state model. The crate exposes widget positions and interaction metadata, widget configuration and visibility state, and a manager for organizing widgets in left, center, and right groups. (consolidated into SigmaOS-bar-widgets) |
+| `description` | Bar_widgets — Utilities component for SigmaOS, inspired by polybar. (consolidated into SigmaOS-bar-widgets) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets |
 | `engine` | plugin_registry |
 | `category` | Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- polybar
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printing system and printer management for the SigmaOS project. |
+| `description` | CUPS printer management — list printers, default queue, jobs, add IPP/IPLS/LPD printers, cancel jobs (system-config-printer-style). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printing |
 | `engine` | printing |
 | `category` | Drivers & Hardware |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cups
 
 ## Wiki pages
 

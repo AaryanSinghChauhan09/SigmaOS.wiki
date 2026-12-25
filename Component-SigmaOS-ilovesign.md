@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS iLoveSign — Digital signature component |
+| `description` | iLoveSign digital signature library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ilovesign |
-| `engine` | -ilovesign |
-| `category` | pdf-tools |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rofi
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fan Control |
+| `description` | real fan control via hwmon sysfs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fan-control |
 | `engine` | hardware |
 | `category` | Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian fancontrol
 
 ## Wiki pages
 

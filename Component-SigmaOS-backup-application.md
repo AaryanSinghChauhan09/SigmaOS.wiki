@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup Application |
+| `description` | Profile-driven backup/restore. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup-application |
 | `engine` | desktop_applications |
 | `category` | Desktop Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Deja Dup
 
 ## Wiki pages
 

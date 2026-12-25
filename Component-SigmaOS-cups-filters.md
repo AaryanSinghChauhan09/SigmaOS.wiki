@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CUPS Filters |
+| `description` | real CUPS filter-chain engine data + runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cups-filters |
 | `engine` | printing |
 | `category` | Printing |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cups-filters
 
 ## Wiki pages
 

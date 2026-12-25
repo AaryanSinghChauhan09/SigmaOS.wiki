@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text converter component for SigmaOS |
+| `description` | text-converter backend-dispatch wrapper - document conversion CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pandoc
 
 ## Wiki pages
 

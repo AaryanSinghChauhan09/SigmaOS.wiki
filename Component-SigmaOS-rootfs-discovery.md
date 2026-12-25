@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rootfs discovery component |
+| `description` | root filesystem identification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-discovery |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- dracut
 
 ## Wiki pages
 

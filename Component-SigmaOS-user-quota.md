@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  user quota |
+| `description` | Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-quota |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian quota
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -wiki-hub component |
+| `description` | Fleet wiki aggregator — page index build, search, browse by category, table of contents |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-hub |
-| `engine` | -wiki-hub |
-| `category` | sigmaos |
+| `engine` | documentation |
+| `category` | Documentation |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

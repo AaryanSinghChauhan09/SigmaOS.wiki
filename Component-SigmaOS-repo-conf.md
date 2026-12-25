@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Add SigmaOS repositories to pacman.conf |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-conf |
-| `engine` | -repo-conf |
-| `category` | sigmaos |
+| `engine` | vcs |
+| `category` | Version Control |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- apt
 
 ## Wiki pages
 

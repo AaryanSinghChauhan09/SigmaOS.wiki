@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Differential Backup |
+| `description` | Full + differential snapshots. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-differential-backup |
 | `engine` | backup |
 | `category` | Backup |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Deja Dup
 
 ## Wiki pages
 

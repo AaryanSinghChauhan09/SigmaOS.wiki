@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system logging daemon with severity levels and facility codes |
+| `description` | System logging daemon with severity levels and facility codes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syslog |
-| `engine` | -syslog |
-| `category` | system |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rsyslog
 
 ## Wiki pages
 

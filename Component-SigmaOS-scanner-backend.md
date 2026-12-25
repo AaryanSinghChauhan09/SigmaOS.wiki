@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scanner Backend |
+| `description` | SANE scanner backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-scanner-backend |
 | `engine` | printing |
 | `category` | Printing |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- sane-backends
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | youki |
+| `description` | Youki — Virtualization component for SigmaOS, inspired by Youki. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-youki |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Youki
 
 ## Change and integration guidance
 

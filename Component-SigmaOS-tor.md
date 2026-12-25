@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- tor, Tails stream isolation
+- tor, Tails stream isolation, Whonix gateway model
 
 ## Change and integration guidance
 

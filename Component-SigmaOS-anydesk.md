@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-anydesk — Remote Access component for SigmaOS, inspired by Debian AnyDesk. Declared scope; repository pending publication. |
+| `description` | Anydesk — Remote Access component for SigmaOS, inspired by Debian AnyDesk. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anydesk |
 | `engine` | remote_desktop |
 | `category` | Remote Access |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian AnyDesk
 
 ## Change and integration guidance
 

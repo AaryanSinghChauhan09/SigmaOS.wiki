@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | buffer cache component |
+| `description` | real kernel page-cache/buffer accounting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-buffer-cache |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Wiki pages
 

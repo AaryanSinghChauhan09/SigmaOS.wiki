@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for NM applet: package management, config deployment, and CLI helpers. |
+| `description` | Network-manager-applet — Applications component for SigmaOS, inspired by NM applet. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager-applet |
 | `engine` | app_integration |
 | `category` | Applications |

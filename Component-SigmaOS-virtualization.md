@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Virtualization component for SigmaOS |
+| `description` | Libvirt/qemu-img wrapper: domain list/info/lifecycle, disk create/resize/info, snapshots. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian qemu-utils
 
 ## Wiki pages
 

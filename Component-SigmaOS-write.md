@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -write component |
+| `description` | write(1)-compatible terminal message sender |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write |
-| `engine` | -write |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | system_tool |
+| `category` | System Utilities |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- util-linux
 
 ## Wiki pages
 

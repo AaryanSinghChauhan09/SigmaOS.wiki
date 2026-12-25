@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Warp terminal emulator compatibility layer for SigmaOS |
+| `description` | Warp terminal profile config manager in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-warp |
 | `engine` | app_integration |
 | `category` | Terminal |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian foot
 
 ## Wiki pages
 

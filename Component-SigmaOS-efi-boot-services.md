@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | efi boot services component |
+| `description` | EFI boot entry management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-boot-services |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- EDK II
 
 ## Wiki pages
 

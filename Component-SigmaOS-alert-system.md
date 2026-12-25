@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Alert system component for SigmaOS |
+| `description` | desktop notifications via `notify-send` |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alert-system |
 | `engine` | system_core |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Alertmanager
 
 ## Wiki pages
 

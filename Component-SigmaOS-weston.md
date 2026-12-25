@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  weston |
+| `description` | Weston — Desktop component for SigmaOS, inspired by Debian weston. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-weston |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian weston
 
 ## Change and integration guidance
 

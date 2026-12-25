@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GNOME desktop environment compatibility layer (session, shell, windows, applications, settings, notifications, workspaces, panels, docks) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnome-desktop |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Desktop/UI |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GNOME
 
 ## Change and integration guidance
 

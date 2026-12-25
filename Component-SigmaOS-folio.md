@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -folio component |
+| `description` | File manager (`folio`) — keyboard-driven QtQuick file manager with column/list/grid views, previews, sidebar, plugins |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-folio |
-| `engine` | -folio |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | file_manager |
+| `category` | File Manager |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

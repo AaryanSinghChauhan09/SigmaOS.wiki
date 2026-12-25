@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Genode kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genode-kernel |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Kernel |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Genode
 
 ## Change and integration guidance
 

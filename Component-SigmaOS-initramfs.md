@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Initramfs builder with two layers: cpio / pack — newc archive writer and directory-tree packer |
+| `description` | Initramfs builder with cpio/pack image generation plus a hook planner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian initramfs-tools
 
 ## Wiki pages
 

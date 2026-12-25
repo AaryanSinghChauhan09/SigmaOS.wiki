@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Log rotation policy and execution CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate |
-| `engine` | -logrotate |
-| `category` | sigmaos |
+| `engine` | sysadmin |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian logrotate
 
 ## Wiki pages
 

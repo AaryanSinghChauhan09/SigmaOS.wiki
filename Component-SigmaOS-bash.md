@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BASH shell compatibility layer with shell scripting and command execution |
+| `description` | Integration for Bash shell integration: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bash |
 | `engine` | app_integration |
 | `category` | Shell |
+| `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian bash
 
 ## Wiki pages
 

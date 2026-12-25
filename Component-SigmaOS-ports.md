@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -ports component |
+| `description` | BSD pkgsrc-style source ports tree — category index, dependency build plans, build-state tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ports |
-| `engine` | -ports |
-| `category` | sigmaos |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- FreeBSD Ports
 
 ## Wiki pages
 

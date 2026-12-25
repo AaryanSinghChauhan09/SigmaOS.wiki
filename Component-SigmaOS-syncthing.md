@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Syncthing file sync: default configs and CLI helpers. |
+| `description` | Continuous file synchronization |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syncthing |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Syncthing file sync
+- Debian syncthing
 
 ## Wiki pages
 

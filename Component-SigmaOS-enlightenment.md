@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  enlightenment |
+| `description` | Enlightenment — Desktop component for SigmaOS, inspired by Debian enlightenment. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-enlightenment |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian enlightenment
 
 ## Change and integration guidance
 

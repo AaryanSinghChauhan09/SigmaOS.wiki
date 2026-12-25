@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-emscripten — Messaging component for SigmaOS, inspired by Debian emscripten. Declared scope; repository pending publication. |
+| `description` | Emscripten — Messaging component for SigmaOS, inspired by Debian emscripten. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emscripten |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian emscripten
 
 ## Change and integration guidance
 

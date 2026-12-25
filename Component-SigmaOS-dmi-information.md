@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DMI Information |
+| `description` | Real DMI/SMBIOS reader via /sys/class/dmi/id. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dmi-information |
 | `engine` | hardware |
 | `category` | Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- dmidecode
 
 ## Wiki pages
 

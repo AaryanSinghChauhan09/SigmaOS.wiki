@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -mac-vm component |
+| `description` | macOS virtual-machine support for SigmaOS — guest tooling and images |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm |
-| `engine` | -mac-vm |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | virtualization |
+| `category` | Virtualization |
+| `language` | c |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- QEMU
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | neutralinojs platform GUI toolkit component |
+| `description` | Neutralino.js — lightweight web-based desktop apps |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-neutralinojs |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian CopyQ
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system thingy utility |
+| `description` | Thingy — Utilities component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thingy |
 | `engine` | thingy |
 | `category` | Utilities |

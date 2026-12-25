@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lock screen & idle screensaver |
+| `description` | Screen-saver — Desktop/UI component for SigmaOS, inspired by Debian xscreensaver. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screen-saver |
 | `engine` | screensaver |
 | `category` | Desktop/UI |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian xscreensaver
 
 ## Change and integration guidance
 
