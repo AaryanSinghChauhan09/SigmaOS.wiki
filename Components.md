@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0 names with repeated declarations**, and **4364 distinct repository URLs**.
+Registry snapshot: **4370 declarations**, **4370 distinct component names**, **0 names with repeated declarations**, and **4370 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1210,6 +1210,7 @@ Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0
 
 ## Components
 
+- [SigmaOS-about](Component-SigmaOS-about.md)
 - [SigmaOS-absvolume](Component-SigmaOS-absvolume.md)
 - [SigmaOS-acpi-call](Component-SigmaOS-acpi-call.md)
 - [SigmaOS-acpica](Component-SigmaOS-acpica.md)
@@ -1883,6 +1884,7 @@ Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0
 - [SigmaOS-display-manager](Component-SigmaOS-display-manager.md)
 - [SigmaOS-display-scripts](Component-SigmaOS-display-scripts.md)
 - [SigmaOS-display-utility](Component-SigmaOS-display-utility.md)
+- [SigmaOS-files](Component-SigmaOS-files.md)
 - [SigmaOS-folder-color-switcher](Component-SigmaOS-folder-color-switcher.md)
 - [SigmaOS-forum-themes](Component-SigmaOS-forum-themes.md)
 - [SigmaOS-forums-theme](Component-SigmaOS-forums-theme.md)
@@ -1904,6 +1906,7 @@ Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0
 - [SigmaOS-nightlight](Component-SigmaOS-nightlight.md)
 - [SigmaOS-notification](Component-SigmaOS-notification.md)
 - [SigmaOS-notification-center-plugin](Component-SigmaOS-notification-center-plugin.md)
+- [SigmaOS-notify](Component-SigmaOS-notify.md)
 - [SigmaOS-osaka-jade-theme](Component-SigmaOS-osaka-jade-theme.md)
 - [SigmaOS-panel](Component-SigmaOS-panel.md)
 - [SigmaOS-panel-manager](Component-SigmaOS-panel-manager.md)
@@ -3965,8 +3968,10 @@ Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0
 - [SigmaOS-nemo](Component-SigmaOS-nemo.md)
 - [SigmaOS-pager](Component-SigmaOS-pager.md)
 - [SigmaOS-partition-manager](Component-SigmaOS-partition-manager.md)
+- [SigmaOS-pkg](Component-SigmaOS-pkg.md)
 - [SigmaOS-plymouth](Component-SigmaOS-plymouth.md)
 - [SigmaOS-postfix](Component-SigmaOS-postfix.md)
+- [SigmaOS-power](Component-SigmaOS-power.md)
 - [SigmaOS-power-integration](Component-SigmaOS-power-integration.md)
 - [SigmaOS-power-manager](Component-SigmaOS-power-manager.md)
 - [SigmaOS-power-scripts](Component-SigmaOS-power-scripts.md)
@@ -4411,6 +4416,7 @@ Registry snapshot: **4364 declarations**, **4364 distinct component names**, **0
 - [SigmaOS-apps](Component-SigmaOS-apps.md)
 - [SigmaOS-appstream](Component-SigmaOS-appstream.md)
 - [SigmaOS-arch](Component-SigmaOS-arch.md)
+- [SigmaOS-archive](Component-SigmaOS-archive.md)
 - [SigmaOS-artwork](Component-SigmaOS-artwork.md)
 - [SigmaOS-artwork-share](Component-SigmaOS-artwork-share.md)
 - [SigmaOS-audio-manager](Component-SigmaOS-audio-manager.md)

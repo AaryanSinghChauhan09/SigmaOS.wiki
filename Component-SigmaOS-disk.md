@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk component for SigmaOS |
+| `description` | Disk management component for SigmaOS — block devices, filesystems, partitions, and mount state |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-disk |
 | `engine` | common_lib |
 | `category` | Developer Tools |
