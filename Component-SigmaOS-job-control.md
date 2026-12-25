@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | POSIX job-control table: fg/bg/stopped jobs and signals for SigmaOS |
+| `description` | POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing decisions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-job-control |
 | `engine` | common_lib |
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
