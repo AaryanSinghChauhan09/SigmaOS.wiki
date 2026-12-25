@@ -21,7 +21,7 @@
 | `cinnamon` | `SigmaOS-cinnamon` (`5/5`), `SigmaOS-cinnamon-menus` (`9/9`), `SigmaOS-cinnamon-desktop` (`6/6`), `SigmaOS-cinnamon-control-center` (`5/5`), `SigmaOS-cinnamon-screensaver` (`5/5`), `SigmaOS-cinnamon-settings-daemon` (`5/5`), `SigmaOS-cinnamon-themes` (`5/5`) | **35/35** across 7 crates | `[PASS] compliant` |
 | `mintinstall` / `captain` | `SigmaOS-mintinstall` (includes local `.deb` / `.flatpakref` handler) | `5/5` | `[PASS] compliant` |
 | `timeshift` | `SigmaOS-timeshift` | `1/1` | `[PASS] compliant` |
-| `boot-repair` / `live-installer` | `SigmaOS-mx-tools`, `SigmaOS-debian-installer`, `SigmaOS-calamares` | `2/2` (`mx-tools`), `3/3` (`debian-installer`), `2/2` (`calamares`) | `[PASS] compliant` |
+| `boot-repair` / `live-installer` | `SigmaOS-mx-tools`, `SigmaOS-debian-installer`, `SigmaOS-calamares`, `SigmaOS-live-installer` | `2/2` (`mx-tools`), `3/3` (`debian-installer`), `2/2` (`calamares`), `9/9` (`live-installer`) | `[PASS] compliant` |
 | `linuxmint-keyring` / `mint-mirrors` / `mint-common` | `SigmaOS-pkgs-deb` (`trixie-sigmaos` + keyring builder), `SigmaOS-apt`, `SigmaOS-dpkg`, `SigmaOS-mint` | `29/29` (`apt`), `66/66` (`dpkg`), `6/6` (`mint`) | `[PASS] compliant` |
 | `mintwelcome` / `blueman` / `policykit-1` / `drawing` / `xed` | `SigmaOS-welcome`, `SigmaOS-blueman`, `SigmaOS-polkit`, `SigmaOS-mint-drawing`, `SigmaOS-mint-editor`, `SigmaOS-mint-encryption-tool` | `smoke.sh` (`welcome`), `5/5` (`blueman`), `10/10` (`polkit`), `6/6` (`drawing`), `6/6` (`editor`), `4/4` (`encryption-tool`) | `[PASS] compliant` |
 
