@@ -171,7 +171,7 @@ quoting, errno text, and help/version output.
 `cat`, `chgrp`, `chmod`, `chown`, `chroot`, `cksum`, `cut`, `dd`,
 `dircolors`, `echo`, `expand`, `false`, `fold`, `join`, `kill`,
 `md5sum`, `nl`, `od`, `paste`, `realpath`, `rm`, `split`, `sum`,
-`timeout`, `true`, `unexpand`, `comm` — plus the small/no-op family (`yes`, `basename`, `dirname`,
+`timeout`, `true`, `unexpand`, `comm`, `env`, `stty`, `stat` — plus the small/no-op family (`yes`, `basename`, `dirname`,
 `printenv`, `tty`, `logname`, `hostid`, `nproc`, `uname`,
 `whoami`, `users`, `groups`, `id`, `sleep`, `sync`, `unlink`,
 `mkdir`, `rmdir`, `mkfifo`, `mknod`, `mktemp`, `ln`, `readlink`,
@@ -191,25 +191,26 @@ scan — all share the same tell-tale: hardcoded `Usage:` help,
 | `SigmaOS-sort` | sort.c ~5k lines | largest remaining; needs `keycompare`, `fillbuf`, temp files |
 | `SigmaOS-tail` | tail.c ~2.7k lines | `-f` follow + `--pid` + inotify-free polling semantics |
 | `SigmaOS-pr` | pr.c ~2k lines | page formatting, columns, headers |
-| `SigmaOS-stat` | stat.c ~1.5k lines | `stat`/`statx` formatting, `--printf`/`--file-system` |
 | `SigmaOS-df` | df.c ~1.4k + mountlist.c | `/proc/self/mountinfo` decode, `-P`/`-T`/human-readable |
 | `SigmaOS-du` | du.c ~1.6k + fts | hardlinks, `--apparent-size`, exclude patterns |
 | `SigmaOS-date` | date.c ~3k lines | `parse_datetime` is gnulib `parse-datetime.y` — biggest single lift |
-| `SigmaOS-stty` | stty.c ~1.8k lines | termios get/set, `stty -a` canonical output |
-| `SigmaOS-env` | env.c ~800 lines | partial port exists — needs fidelity audit (VERSION/help still SigmaOS-branded) |
 | `SigmaOS-touch` | touch.c ~700 lines | naive stub; `-d`/`--date` needs gnulib parse-datetime subset |
-| `SigmaOS-stat` | stat.c ~1.5k lines | partial port (lib 20KB) — needs getopt/fidelity pass |
 | `SigmaOS-df` | df.c ~1.4k + mountlist.c | partial port (lib 39KB) — needs getopt/fidelity pass |
-| `SigmaOS-stty` | stty.c ~1.8k lines | substantial port exists — needs fidelity audit (VERSION/help SigmaOS-branded) |
 
-**Done since audit:** `SigmaOS-timeout` (pushed `3f8538f`, ~150-case
-matrix + signal fuzz, zero diffs) and `SigmaOS-dircolors` (pushed
-`b73f8f5`, ~140-case matrix incl. TERM/COLORTERM fnmatch fuzz, zero
-diffs).
+**Done since audit:** `SigmaOS-timeout` (pushed `3f8538f`),
+`SigmaOS-dircolors` (pushed `b73f8f5`), `SigmaOS-env` + `SigmaOS-stty`
+(faithful ports already; fixed GNU-branded `--help`/`--version` text —
+byte-identical), and `SigmaOS-stat` (full rewrite pushed `7497bab` —
+statx mask-from-format, print_it directive engine with per-directive
+make_format flag tables, H/L modifiers, escapes, quotearg port with
+QUOTING_STYLE gated on literal `%N`, %N two-phase in-place make_format
+rewrite, %m mountinfo walk, glibc getopt PERMUTE/REQUIRE_ORDER port;
+~4200 differential cases incl. format + option-permutation fuzz, zero
+non-volatile diffs).
 
-Pick order suggestion (smallest blast radius first): `env` audit,
-`stty` audit, `stat`/`df` fidelity passes, `touch`, `du`, `pr`,
-`tail`, `cp`+`mv` (shared copy.c), `sort`, `date` last.
+Pick order suggestion (smallest blast radius first): `df` fidelity
+pass, `touch` (needs gnulib parse-datetime port — shared with `date`),
+`du`, `pr`, `tail`, `cp`+`mv` (shared copy.c), `sort`, `date` last.
 
 ## P2 — Fleet breadth
 
