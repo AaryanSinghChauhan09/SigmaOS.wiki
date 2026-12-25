@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Libvirt — Virtualization component for SigmaOS, inspired by Debian libvirt. Declared scope; repository pending publication. |
+| `description` | SigmaOS-libvirt — Virtualization component for SigmaOS, inspired by Debian libvirt. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libvirt |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libvirt
+- None declared.
 
 ## Change and integration guidance
 

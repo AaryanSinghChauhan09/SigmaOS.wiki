@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sudoers security linter |
+| `description` | Security scripts component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-scripts |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies

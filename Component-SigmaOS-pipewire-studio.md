@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Low-latency audio graph manager with nodes, ports, and routing policy. |
+| `description` | SigmaOS -pipewire-studio component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire-studio |
-| `engine` | audio |
-| `category` | Multimedia |
+| `engine` | -pipewire-studio |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian PipeWire
+- native
 
 ## Wiki pages
 

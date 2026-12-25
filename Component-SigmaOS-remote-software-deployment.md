@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Remote software deployment — backend-dispatch library for SigmaOS fleet tools |
+| `description` | Remote Software Deployment |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-remote-software-deployment |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Ansible
+- None declared.
 
 ## Wiki pages
 

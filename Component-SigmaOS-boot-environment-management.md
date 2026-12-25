@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot environment management — kernel command line and boot entry control |
+| `description` | Boot Environment Management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-environment-management |
 | `engine` | declarative_config |
 | `category` | Declarative Config |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-boot
+- None declared.
 
 ## Wiki pages
 

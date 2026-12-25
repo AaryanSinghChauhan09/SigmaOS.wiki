@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rsync backend-dispatch wrapper - file sync CLI |
+| `description` | Rsync |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rsync |
 | `engine` | backup |
 | `category` | Backup |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rsync
+- None declared.
 
 ## Wiki pages
 

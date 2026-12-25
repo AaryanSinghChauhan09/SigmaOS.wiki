@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-codecs — Text Editors component for SigmaOS, inspired by Arch Linux. |
+| `description` | SigmaOS-archlinux-codecs — Text Editors component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-codecs |
 | `engine` | text_editor |
 | `category` | Text Editors |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux
+- None declared.
 
 ## Change and integration guidance
 

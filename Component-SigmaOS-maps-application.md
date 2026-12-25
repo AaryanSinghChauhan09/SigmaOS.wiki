@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Maps application — geospatial data and location-services client |
+| `description` | Maps Application |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maps-application |
 | `engine` | desktop_applications |
 | `category` | Desktop Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME Maps
+- None declared.
 
 ## Wiki pages
 

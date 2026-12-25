@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal component infrastructure, PTY lifecycle, and session management |
+| `description` | Terminal component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal |
 | `engine` | term |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian kgx
+- None declared.
 
 ## Wiki pages
 

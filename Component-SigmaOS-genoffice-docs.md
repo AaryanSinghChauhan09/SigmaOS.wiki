@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GenOffice document editor library |
+| `description` | SigmaOS GenOffice — Document editor component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-docs |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian LibreOffice
+- None declared.
 
 ## Wiki pages
 

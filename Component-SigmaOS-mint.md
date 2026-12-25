@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Mint distribution compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Distribution |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux Mint mintupdate
+- None declared.
 
 ## Wiki pages
 

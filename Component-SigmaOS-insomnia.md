@@ -15,8 +15,6 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-insomnia |
 | `engine` | app_integration |
 | `category` | Dev Tools |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Insomnia
+- None declared.
 
 ## Wiki pages
 

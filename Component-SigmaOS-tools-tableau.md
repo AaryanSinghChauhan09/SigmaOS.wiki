@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tableau workbook datasource and dashboard model for SigmaOS BI integration |
+| `description` | tools tableau component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tableau |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Tableau
+- None declared.
 
 ## Wiki pages
 

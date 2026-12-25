@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backintime — Storage component for SigmaOS, inspired by Debian Back In Time. Declared scope; repository pending publication. |
+| `description` | SigmaOS-backintime — Storage component for SigmaOS, inspired by Debian Back In Time. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backintime |
 | `engine` | backup_tool |
 | `category` | Storage |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Back In Time
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network latency and throughput measurement — TCP connect latency and download throughput against a target host |
+| `description` | SigmaOS -speedtest component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest |
-| `engine` | network_tool |
-| `category` | Network |
+| `engine` | -speedtest |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian speedtest-cli
+- native
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Excalidraw .excalidraw JSON file parser and validator in Rust |
+| `description` | SigmaOS integration for Excalidraw: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-excalidraw |
 | `engine` | app_integration |
 | `category` | Applications |

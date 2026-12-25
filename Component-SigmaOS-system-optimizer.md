@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sysctl tuning advisor for SigmaOS |
+| `description` | System Optimizer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-optimizer |
 | `engine` | system_optimizer |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- TLP
+- None declared.
 
 ## Wiki pages
 

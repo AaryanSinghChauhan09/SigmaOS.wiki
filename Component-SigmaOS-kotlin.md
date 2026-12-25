@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kotlin — Languages component for SigmaOS, inspired by Debian kotlin. Declared scope; repository pending publication. |
+| `description` | SigmaOS-kotlin — Languages component for SigmaOS, inspired by Debian kotlin. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kotlin |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian kotlin
+- None declared.
 
 ## Change and integration guidance
 

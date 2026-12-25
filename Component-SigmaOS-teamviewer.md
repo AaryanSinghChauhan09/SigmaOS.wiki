@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Teamviewer — Remote Access component for SigmaOS, inspired by Debian TeamViewer. Declared scope; repository pending publication. |
+| `description` | SigmaOS-teamviewer — Remote Access component for SigmaOS, inspired by Debian TeamViewer. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-teamviewer |
 | `engine` | remote_desktop |
 | `category` | Remote Access |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian TeamViewer
+- None declared.
 
 ## Wiki pages
 

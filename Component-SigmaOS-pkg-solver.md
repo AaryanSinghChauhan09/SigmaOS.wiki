@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Backtracking dependency solver for SigmaOS with version selection, virtual provides, and conflict resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -pkg-solver |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pkg-core` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian apt
+- native
 
 ## Wiki pages
 

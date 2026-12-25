@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wine bottle (prefix) manager CLI — run Windows apps on SigmaOS |
+| `description` | Bottles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bottles |
 | `engine` | deployment |
 | `category` | Deployment |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Bottles
+- None declared.
 
 ## Wiki pages
 

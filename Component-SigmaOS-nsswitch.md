@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | /etc/nsswitch.conf management |
+| `description` |  nsswitch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nsswitch |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian glibc
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | R data frame model and ggplot2 layer builder for SigmaOS statistics bridge |
+| `description` | tools r ds component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-r-ds |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- R
+- None declared.
 
 ## Wiki pages
 

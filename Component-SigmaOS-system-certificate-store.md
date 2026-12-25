@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | TLS trust store inspection. |
+| `description` | System Certificate Store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-certificate-store |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ca-certificates
+- None declared.
 
 ## Wiki pages
 

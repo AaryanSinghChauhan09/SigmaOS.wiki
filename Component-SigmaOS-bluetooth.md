@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth control CLI for SigmaOS over org.bluez D-Bus — devices/info/power/pairable/discoverable/scan/pair/connect/disconnect/remove |
+| `description` | Bluetooth adapter & device manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth |
 | `engine` | bluetooth |
 | `category` | Drivers & Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian bluetooth
+- None declared.
 
 ## Wiki pages
 

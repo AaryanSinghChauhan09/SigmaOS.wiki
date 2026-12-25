@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | desktop shell inventory & validation |
+| `description` |  desktop shell |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-shell |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME Shell
+- None declared.
 
 ## Wiki pages
 

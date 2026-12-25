@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library |
+| `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale |
-| `engine` | vpn_manager |
-| `category` | Network |
-| `language` | toml |
+| `engine` | -tailscale |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Tailscale
+- native
 
 ## Wiki pages
 

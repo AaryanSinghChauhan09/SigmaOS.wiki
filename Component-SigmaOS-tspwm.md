@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for tspwm panel: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for tspwm panel: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tspwm |
 | `engine` | app_integration |
 | `category` | Applications |

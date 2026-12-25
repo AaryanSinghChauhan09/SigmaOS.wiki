@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real thermal zone monitoring via sysfs |
+| `description` | Thermal Zones |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-zones |
 | `engine` | hardware |
 | `category` | Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian thermald
+- None declared.
 
 ## Wiki pages
 

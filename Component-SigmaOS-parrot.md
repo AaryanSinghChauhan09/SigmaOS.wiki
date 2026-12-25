@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Parrot distribution compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-parrot |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Distribution |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Parrot OS
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd init system component for SigmaOS. Provides systemd unit files for SigmaOS services and sets the default target to multi‑user. The installer can select this init system via the TUI. |
+| `description` | SigmaOS service unit files; the Arch installer copies and enables the persistent weekly Btrfs snapshot timer. The profile unit remains unintegrated until its executable is packaged. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-init-systemd |
-| `engine` | init_system |
-| `category` | Init System |
-| `language` | markdown |
+| `engine` | -init-systemd |
+| `category` | sigmaos |
+| `language` | systemd-unit |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Wiki pages
 

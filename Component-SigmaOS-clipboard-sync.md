@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Clipboard-sync — Desktop component for SigmaOS, inspired by Debian CopyQ. |
+| `description` |  clipboard sync |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-sync |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian CopyQ
+- None declared.
 
 ## Change and integration guidance
 

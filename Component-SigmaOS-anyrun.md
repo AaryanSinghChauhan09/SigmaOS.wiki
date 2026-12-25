@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Anyrun — Desktop component for SigmaOS, inspired by Anyrun. Declared scope; repository pending publication. |
+| `description` | SigmaOS-anyrun — Desktop component for SigmaOS, inspired by Anyrun. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anyrun |
 | `engine` | launcher |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Anyrun
+- None declared.
 
 ## Change and integration guidance
 

@@ -15,8 +15,9 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wl-clipboard |
 | `engine` | component |
 | `category` | Components |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wl-clipboard
+- None declared.
 
 ## Wiki pages
 

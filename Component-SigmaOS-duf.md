@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Duf — System Utilities component for SigmaOS, inspired by Debian duf. Declared scope; repository pending publication. |
+| `description` | SigmaOS-duf — System Utilities component for SigmaOS, inspired by Debian duf. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-duf |
 | `engine` | disk_usage_tool |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian duf
+- None declared.
 
 ## Change and integration guidance
 

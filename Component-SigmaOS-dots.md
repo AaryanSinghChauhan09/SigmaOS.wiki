@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git, |
+| `description` | dots component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dots |
 | `engine` | dots |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GNU Stow
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input |
+| `description` | SigmaOS integration for SigmaOS screensaver: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screensaver |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xscreensaver
+- SigmaOS screensaver
 
 ## Wiki pages
 

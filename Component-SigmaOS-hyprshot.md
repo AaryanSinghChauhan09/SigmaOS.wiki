@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprshot — System Utilities component for SigmaOS, inspired by hyprshot. Declared scope; repository pending publication. |
+| `description` | SigmaOS-hyprshot — System Utilities component for SigmaOS, inspired by hyprshot. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprshot |
 | `engine` | screenshot_tool |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- hyprshot
+- None declared.
 
 ## Change and integration guidance
 

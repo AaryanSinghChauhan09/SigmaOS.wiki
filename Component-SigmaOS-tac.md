@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Write each file to standard output, last line first (GNU tac-inspired) |
+| `description` | tac(1)-compatible reverse line-order file writer (GNU tac-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tac |
 | `engine` | system |
 | `category` | System |

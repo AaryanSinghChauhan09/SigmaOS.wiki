@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DuckDB integration layer with query planner wrappers and embedded analytics in Rust |
+| `description` | SigmaOS integration for DuckDB analytics: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-duckdb |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | device-mapper integrity target inspector |
+| `description` | dm-integrity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dm-integrity |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian IMA
+- None declared.
 
 ## Wiki pages
 

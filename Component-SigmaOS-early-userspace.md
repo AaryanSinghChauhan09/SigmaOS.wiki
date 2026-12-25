@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | initramfs content audit |
+| `description` | early userspace component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-early-userspace |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dracut
+- None declared.
 
 ## Wiki pages
 

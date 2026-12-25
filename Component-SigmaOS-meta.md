@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Central sovereign operating system umbrella repository linking all ecosystem components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-meta |
-| `engine` | connector |
-| `category` | System |
-| `language` | bash |
+| `engine` | -meta |
+| `category` | sigmaos |
+| `language` | other |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native linux tooling
+- native
 
 ## Wiki pages
 

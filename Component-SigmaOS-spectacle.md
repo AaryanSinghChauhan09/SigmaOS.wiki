@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Spectacle — Documentation component for SigmaOS, inspired by Spectacle. Declared scope; repository pending publication. |
+| `description` | SigmaOS-spectacle — Documentation component for SigmaOS, inspired by Spectacle. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-spectacle |
 | `engine` | documentation |
 | `category` | Documentation |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Spectacle
+- None declared.
 
 ## Change and integration guidance
 

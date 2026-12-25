@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Menu/panel system manager |
+| `description` | Menu component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-menu |
 | `engine` | menus |
 | `category` | Desktop/UI |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian menu
+- None declared.
 
 ## Wiki pages
 

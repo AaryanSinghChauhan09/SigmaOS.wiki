@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | 32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation. |
+| `description` | Legacy Application Support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-legacy-application-support |
 | `engine` | compatibility |
 | `category` | Compatibility |

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Changelog management for rolling releases + dpkg-parsechangelog-valid debian/changelog emission in Debian version order |
+| `description` | SigmaOS changelog management for rolling releases |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-changelog |
-| `engine` | documentation |
-| `category` | Documentation |
+| `engine` | -changelog |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dpkg-parsechangelog
+- native
 
 ## Wiki pages
 

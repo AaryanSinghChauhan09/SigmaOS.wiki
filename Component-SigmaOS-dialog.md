@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat |
+| `description` | Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox over crossterm, whiptail-compatible CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dialog |
 | `engine` | ui |
 | `category` | User Interface |

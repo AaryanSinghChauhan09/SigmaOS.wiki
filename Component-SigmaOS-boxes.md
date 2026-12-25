@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk image model — GPT partition layout for Arch images |
+| `description` | SigmaOS arch-boxes component (Arch Linux inspired) (upstream: archlinux/boxes) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boxes |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian boxes
+- archlinux/boxes
 
 ## Wiki pages
 

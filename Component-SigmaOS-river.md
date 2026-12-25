@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | River — Desktop component for SigmaOS, inspired by Debian river. |
+| `description` |  river |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-river |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian river
+- None declared.
 
 ## Change and integration guidance
 

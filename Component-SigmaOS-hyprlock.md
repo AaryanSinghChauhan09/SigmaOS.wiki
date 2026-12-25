@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lock-screen config tool |
+| `description` | SigmaOS lock-screen config tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlock |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Omarchy hyprlock lock screen
+- None declared.
 
 ## Wiki pages
 

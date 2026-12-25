@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility applications — real assistive-technology launcher and settings |
+| `description` | Accessibility Applications |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-applications |
 | `engine` | desktop_applications |
 | `category` | Desktop Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- orca
+- None declared.
 
 ## Wiki pages
 

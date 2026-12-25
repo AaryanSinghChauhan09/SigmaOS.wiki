@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth adapter control via bluetoothctl |
+| `description` | Bluetooth manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-manager |
 | `engine` | bluetooth_manager |
 | `category` | Drivers & Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian blueman
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Interactive notebook cell execution environment |
+| `description` | SigmaOS Tools Databricks - Interactive notebook cell execution environment |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-databricks |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Jupyter
+- None declared.
 
 ## Wiki pages
 

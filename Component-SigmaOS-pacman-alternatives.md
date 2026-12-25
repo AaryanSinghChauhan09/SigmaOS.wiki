@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman-alternatives — Package Management component for SigmaOS, inspired by Debian pacman. |
+| `description` | Pacman alternatives for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pacman
+- None declared.
 
 ## Change and integration guidance
 

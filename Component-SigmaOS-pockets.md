@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian-style release pockets — packages in named pockets with apt-style pin priorities |
+| `description` | SigmaOS -pockets component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pockets |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -pockets |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

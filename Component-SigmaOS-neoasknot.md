@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust implementation of `archlinux/neoasknot`: the contribution landing |
+| `description` | SigmaOS neoasknot component (Arch Linux inspired) (upstream: archlinux/neoasknot) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-neoasknot |
-| `engine` | system_tool |
-| `category` | System Utilities |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 

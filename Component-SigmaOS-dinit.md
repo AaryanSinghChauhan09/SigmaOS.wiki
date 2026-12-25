@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | dinit init system compatibility layer with service management, supervision, and dependency resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dinit |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Init System |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

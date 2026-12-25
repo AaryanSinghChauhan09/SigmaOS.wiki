@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real login-shell management (chsh-style) |
+| `description` |  login shell |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-login-shell |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- bash
+- None declared.
 
 ## Wiki pages
 

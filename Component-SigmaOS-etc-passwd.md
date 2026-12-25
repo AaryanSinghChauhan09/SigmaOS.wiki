@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | /etc/passwd, /etc/shadow, /etc/group account |
+| `description` |  etc passwd |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-etc-passwd |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian passwd
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Telnet — Networking component for SigmaOS, inspired by Debian telnet. Declared scope; repository pending publication. |
+| `description` | SigmaOS-telnet — Networking component for SigmaOS, inspired by Debian telnet. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-telnet |
 | `engine` | network_tool |
 | `category` | Networking |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian telnet
+- None declared.
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package format core — name/version validation, dependency parsing, version-constraint matching |
+| `description` | SigmaOS package_manager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -pkg-core |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-software
+- native
 
 ## Wiki pages
 

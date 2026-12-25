@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | util-linux colcrt text filter |
+| `description` | colcrt(1)-compatible text filter for output with backspaces/underline emulation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt |
 | `engine` | system |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | user account lifecycle management |
+| `description` |  dynamic user |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dynamic-user |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd
+- None declared.
 
 ## Wiki pages
 

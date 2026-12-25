@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | boot-loader entry management |
+| `description` | boot entry component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-entry |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-boot
+- None declared.
 
 ## Wiki pages
 

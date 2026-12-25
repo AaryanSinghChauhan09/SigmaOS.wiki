@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scala toolchain and build integration for SigmaOS |
+| `description` | SigmaOS integration for Scala CLI: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-scala |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian scala
+- Scala CLI
 
 ## Wiki pages
 

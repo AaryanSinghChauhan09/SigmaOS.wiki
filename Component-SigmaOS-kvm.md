@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
+| `description` | SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kvm |
-| `engine` | virtualization |
-| `category` | Virtualization |
-| `language` | bash |
+| `engine` | -kvm |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-qemu` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian rofi
+- native
 
 ## Wiki pages
 

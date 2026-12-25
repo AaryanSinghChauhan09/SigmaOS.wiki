@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Extended distribution features |
+| `description` | SigmaOS extended distribution features |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-extended-distro |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian
+- None declared.
 
 ## Change and integration guidance
 

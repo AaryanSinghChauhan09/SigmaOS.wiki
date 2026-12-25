@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | multi-user.target state and session capacity |
+| `description` |  multi user |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-multi-user |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- shadow
+- None declared.
 
 ## Wiki pages
 

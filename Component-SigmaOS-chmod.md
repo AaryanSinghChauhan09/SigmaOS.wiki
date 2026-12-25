@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Change file mode bits |
+| `description` | chmod(1)-compatible file mode changer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chmod |
 | `engine` | system_tool |
 | `category` | System Utilities |

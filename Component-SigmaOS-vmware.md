@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VMware Workstation launcher. |
+| `description` | VMware virtualization compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vmware |
 | `engine` | app_integration |
 | `category` | Virtualization |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- VMware
+- None declared.
 
 ## Wiki pages
 

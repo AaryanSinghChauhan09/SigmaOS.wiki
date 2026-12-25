@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | folded-stack parser & SVG renderer |
+| `description` | FlameGraph |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flamegraph |
 | `engine` | observability |
 | `category` | Observability |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- flamegraph
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Depmod `modules.dep`/`modules.order`/`modules.builtin` |
+| `description` | module deps component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian depmod
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup deduplication — content-defined chunking and duplicate elimination |
+| `description` | Backup Deduplication |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup-deduplication |
 | `engine` | backup |
 | `category` | Backup |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Deja Dup
+- None declared.
 
 ## Wiki pages
 

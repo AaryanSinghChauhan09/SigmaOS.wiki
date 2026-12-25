@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fleet-wide per-user daemon inventory |
+| `description` | User daemons component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemons |
 | `engine` | daemon |
 | `category` | System Services |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Wiki pages
 

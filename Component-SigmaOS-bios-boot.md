@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | UEFI boot-entry management via `efibootmgr` |
+| `description` | bios boot component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bios-boot |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian coreboot
+- None declared.
 
 ## Wiki pages
 

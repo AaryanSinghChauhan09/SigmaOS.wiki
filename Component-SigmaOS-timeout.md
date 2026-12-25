@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | timeout(1)-compatible utility |
+| `description` | timeout(1)-compatible command time limiter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timeout |
 | `engine` | system_tool |
 | `category` | System Utilities |

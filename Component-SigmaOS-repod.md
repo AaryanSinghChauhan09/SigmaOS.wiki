@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust implementation of `archlinux/repod`: the repository database file |
+| `description` | SigmaOS repod component (Arch Linux inspired) (upstream: archlinux/repod) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repod |
 | `engine` | vcs |
 | `category` | Version Control |

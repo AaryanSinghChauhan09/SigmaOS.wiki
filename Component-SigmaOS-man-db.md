@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Manual page system: mandb index, man page lookup, roff-subset renderer, whatis/apropos |
+| `description` | Manual page system: mandb index over gzipped man pages, man/whatis/apropos, roff-subset renderer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-man-db |
 | `engine` | documentation |
 | `category` | Documentation |

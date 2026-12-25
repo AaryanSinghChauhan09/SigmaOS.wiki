@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Notification center - notification management with priorities and actions |
+| `description` |  notification center |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notification-center |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dunst
+- None declared.
 
 ## Wiki pages
 

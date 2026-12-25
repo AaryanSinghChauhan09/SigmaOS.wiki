@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | HiDPI scaling audit |
+| `description` |  hidpi |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libinput
+- None declared.
 
 ## Wiki pages
 

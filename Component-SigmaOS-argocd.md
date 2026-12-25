@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Argocd — DevOps component for SigmaOS, inspired by ArgoCD. Declared scope; repository pending publication. |
+| `description` | SigmaOS-argocd — DevOps component for SigmaOS, inspired by ArgoCD. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-argocd |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ArgoCD
+- None declared.
 
 ## Change and integration guidance
 

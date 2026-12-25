@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | authentication-event analyzer |
+| `description` | Security monitor component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-monitor |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Lynis
+- None declared.
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Photino — web-based lightweight desktop shell |
+| `description` | SigmaOS Photino — web-based lightweight desktop shell |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-photino |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -photino |
+| `category` | gui-platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Photino
+- native
 
 ## Wiki pages
 

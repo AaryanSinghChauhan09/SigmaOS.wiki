@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LDAP client — directory bind/search against OpenLDAP/Active Directory for SigmaOS |
+| `description` | LDAP Client |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ldap-client |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ldap-utils
+- None declared.
 
 ## Wiki pages
 

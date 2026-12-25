@@ -13,10 +13,11 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | env(1)-compatible environment runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-env |
-| `engine` | system_tool |
-| `category` | System Utilities |
+| `engine` | messaging |
+| `category` | Messaging |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- coreutils
+- None declared.
 
 ## Wiki pages
 

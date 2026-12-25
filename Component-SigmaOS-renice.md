@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Renice — System Utilities component for SigmaOS, inspired by Debian util-linux. Declared scope; repository pending publication. |
+| `description` | SigmaOS-renice — System Utilities component for SigmaOS, inspired by Debian util-linux. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-renice |
 | `engine` | process_tool |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian util-linux
+- None declared.
 
 ## Change and integration guidance
 

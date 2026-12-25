@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | 3d-modeler — Graphics component for SigmaOS, inspired by Blender. Declared scope; repository pending publication. |
+| `description` | SigmaOS-3d-modeler — Graphics component for SigmaOS, inspired by Blender. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler |
 | `engine` | image_graphics |
 | `category` | Graphics |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Blender
+- None declared.
 
 ## Change and integration guidance
 

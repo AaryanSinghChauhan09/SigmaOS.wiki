@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wavefront OBJ mesh parser & validator |
+| `description` | 3D modeling component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeling |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Blender
+- None declared.
 
 ## Wiki pages
 

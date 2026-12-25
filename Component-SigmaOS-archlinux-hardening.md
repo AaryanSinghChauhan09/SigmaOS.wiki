@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-hardening — Components component for SigmaOS, inspired by Debian debian-hardening. |
+| `description` | SigmaOS-archlinux-hardening — Components component for SigmaOS, inspired by Debian debian-hardening. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardening |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debian-hardening
+- None declared.
 
 ## Change and integration guidance
 

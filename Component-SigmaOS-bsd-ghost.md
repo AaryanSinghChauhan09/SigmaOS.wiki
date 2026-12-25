@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSD Ghost - Privacy-preserving BSD with secure memory zeroization |
+| `description` | SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-ghost |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian volatility3
+- None declared.
 
 ## Wiki pages
 

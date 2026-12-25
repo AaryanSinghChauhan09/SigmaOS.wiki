@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Btrfs subvolume and snapshot lifecycle manager. |
+| `description` | SigmaOS -btrfs-subvols component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols |
-| `engine` | filesystem |
-| `category` | Storage |
+| `engine` | -btrfs-subvols |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian btrfs-progs
+- native
 
 ## Wiki pages
 

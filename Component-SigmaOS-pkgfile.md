@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File-to-package lookup for SigmaOS. Finds which package owns a file using local database or remote sync. Inspired by Arch Linux pkgfile. |
+| `description` | SigmaOS integration for pkgfile package search: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dtach — Terminal component for SigmaOS, inspired by Debian dtach. Declared scope; repository pending publication. |
+| `description` | SigmaOS-dtach — Terminal component for SigmaOS, inspired by Debian dtach. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dtach |
 | `engine` | terminal_tool |
 | `category` | Terminal |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dtach
+- None declared.
 
 ## Change and integration guidance
 

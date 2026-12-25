@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Godot game engine: package management, config deployment, and CLI helpers. |
+| `description` | Godot game engine compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-godot |
 | `engine` | app_integration |
 | `category` | Game Development |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Godot
+- None declared.
 
 ## Wiki pages
 

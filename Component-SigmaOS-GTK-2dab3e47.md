@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub — consolidated into SigmaOS-gtk4 |
+| `description` | Consolidated into SigmaOS-gtk4 (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-GTK- |
 | `engine` | component |
 | `category` | Desktop/UI |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | 2fa — User Management component for SigmaOS, inspired by oath-toolkit. Declared scope; repository pending publication. |
+| `description` | SigmaOS-2fa — User Management component for SigmaOS, inspired by oath-toolkit. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-2fa |
 | `engine` | user_management |
 | `category` | User Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- oath-toolkit
+- None declared.
 
 ## Change and integration guidance
 

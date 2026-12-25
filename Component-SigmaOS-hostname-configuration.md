@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real hostname management. |
+| `description` | Hostname Configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration |
 | `engine` | installer |
 | `category` | Installer |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian hostname
+- None declared.
 
 ## Wiki pages
 

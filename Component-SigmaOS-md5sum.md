@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Compute MD5 message digest |
+| `description` | md5sum(1)-compatible MD5 checksum |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-md5sum |
 | `engine` | system_tool |
 | `category` | System Utilities |

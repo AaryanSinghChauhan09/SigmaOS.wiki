@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | host security posture audit |
+| `description` | Security tools component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-tools |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian security tools
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio tuner - audio equalizer and preset management |
+| `description` | Audio device tuner (EQ, profiles) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner |
 | `engine` | audio_tuner |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gtune
+- None declared.
 
 ## Wiki pages
 

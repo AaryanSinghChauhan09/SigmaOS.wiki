@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ucf-compatible conffile manager: md5sum state registry, debconf prompting, three-way merge, dpkg-divert awareness |
+| `description` | Conffile update tool: three-way merge of .ucf-old/.ucf-new/.ucf-dist with keep/new/merge/force actions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ucf |
 | `engine` | conffile_mgr |
 | `category` | System |

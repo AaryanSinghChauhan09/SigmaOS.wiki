@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security vulnerability scanning |
+| `description` | Security Scanner security scanner compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanner |
 | `engine` | app_integration |
 | `category` | Security |
-| `language` | unknown |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Lynis
+- None declared.
 
 ## Wiki pages
 

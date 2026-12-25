@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vit — Components component for SigmaOS, inspired by None. Declared scope; repository pending publication. |
+| `description` | SigmaOS-vit — Components component for SigmaOS, inspired by None. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vit |
-| `engine` | component |
-| `category` | Components |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |

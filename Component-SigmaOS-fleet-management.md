@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Component fleet inventory. |
+| `description` | Fleet Management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fleet-management |
 | `engine` | cloud |
 | `category` | Cloud |

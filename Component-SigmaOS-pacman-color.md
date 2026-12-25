@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman-color — Package Management component for SigmaOS, inspired by Arch Linux pacman. |
+| `description` | Colorized pacman for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux pacman
+- None declared.
 
 ## Change and integration guidance
 

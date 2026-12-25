@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS |
+| `description` | SigmaOS integration for LocalSend file transfer: default configs and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-localsend |
 | `engine` | app_integration |
 | `category` | Applications |

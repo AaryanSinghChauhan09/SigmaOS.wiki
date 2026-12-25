@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apache-airflow — Web Services component for SigmaOS, inspired by Debian Airflow. Declared scope; repository pending publication. |
+| `description` | SigmaOS-apache-airflow — Web Services component for SigmaOS, inspired by Debian Airflow. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache-airflow |
 | `engine` | web_server |
 | `category` | Web Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Airflow
+- None declared.
 
 ## Change and integration guidance
 

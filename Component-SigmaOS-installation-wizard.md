@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Installer preflight engine. |
+| `description` | Installation Wizard |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installation-wizard |
 | `engine` | installer |
 | `category` | Installer |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- calamares
+- None declared.
 
 ## Wiki pages
 

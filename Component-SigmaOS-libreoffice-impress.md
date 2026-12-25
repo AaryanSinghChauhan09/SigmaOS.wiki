@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LibreOffice Impress presentation integration for SigmaOS |
+| `description` | Presentation slide engine with layouts, notes, transitions, and HTML export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-impress |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libreoffice-impress
+- None declared.
 
 ## Wiki pages
 

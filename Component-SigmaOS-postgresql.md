@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | PostgreSQL connection configuration manager and password-free DSN builder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-postgresql |
-| `engine` | app_integration |
+| `engine` | cli_tool |
 | `category` | Database |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian postgresql
+- None declared.
 
 ## Wiki pages
 

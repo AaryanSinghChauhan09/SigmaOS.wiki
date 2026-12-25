@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | writer-preferring reader/writer locks |
+| `description` | rwlocks component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pcsc-tools
+- None declared.
 
 ## Wiki pages
 

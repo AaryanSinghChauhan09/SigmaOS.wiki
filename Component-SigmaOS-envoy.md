@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Envoy — Web Services component for SigmaOS, inspired by Envoy. Declared scope; repository pending publication. |
+| `description` | SigmaOS-envoy — Web Services component for SigmaOS, inspired by Envoy. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-envoy |
 | `engine` | web_server |
 | `category` | Web Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Envoy
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Addr2line — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication. |
+| `description` | SigmaOS-addr2line — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-addr2line |
 | `engine` | debugging |
 | `category` | Debugging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian binutils
+- None declared.
 
 ## Change and integration guidance
 

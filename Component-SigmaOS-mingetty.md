@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mingetty — User Management component for SigmaOS, inspired by Debian mingetty. |
+| `description` |  mingetty |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mingetty |
 | `engine` | user_management |
 | `category` | User Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mingetty
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing |
+| `description` | SigmaOS -oligarchy component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-oligarchy |
-| `engine` | messaging |
-| `category` | Messaging |
-| `language` | markdown |
+| `engine` | -oligarchy |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

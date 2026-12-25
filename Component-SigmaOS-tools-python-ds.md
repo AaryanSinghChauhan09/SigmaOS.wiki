@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat |
+| `description` | tools python ds component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-python-ds |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Python
+- None declared.
 
 ## Wiki pages
 

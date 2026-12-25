@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | firmware interfaces and detection |
+| `description` | Firmware component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian linux-firmware
+- None declared.
 
 ## Wiki pages
 

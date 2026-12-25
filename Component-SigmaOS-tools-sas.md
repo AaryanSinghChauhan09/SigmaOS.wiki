@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SAS data step variable and format model for SigmaOS statistical bridge |
+| `description` | tools sas component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sas |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SAS
+- None declared.
 
 ## Wiki pages
 

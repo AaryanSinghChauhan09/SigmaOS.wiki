@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | APT repository metadata signing. |
+| `description` | Repository Signing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repository-signing |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- apt-secure
+- None declared.
 
 ## Wiki pages
 

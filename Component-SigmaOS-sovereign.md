@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sovereign init (PID 1) and service supervisor for SigmaOS |
+| `description` | Sovereign init (PID 1) and service supervisor suite extracted from SigmaOS-system (v52-v76 design variants) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sovereign |
 | `engine` | common_lib |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd
+- None declared.
 
 ## Wiki pages
 

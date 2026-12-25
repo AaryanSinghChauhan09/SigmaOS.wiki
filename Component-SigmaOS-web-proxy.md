@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Web proxy manager |
+| `description` | SigmaOS sigmaos-web-proxy component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy |
-| `engine` | web_server |
-| `category` | Web Services |
+| `engine` | -web-proxy |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian tinyproxy
+- native
 
 ## Wiki pages
 

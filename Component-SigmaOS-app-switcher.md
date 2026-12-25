@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | window inventory & switch modeling |
+| `description` |  app switcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-switcher |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME Shell
+- None declared.
 
 ## Wiki pages
 

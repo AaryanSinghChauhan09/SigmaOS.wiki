@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Office-integration — Office component for SigmaOS, inspired by LibreOffice UNO. |
+| `description` | SigmaOS-office-integration — Office component for SigmaOS, inspired by LibreOffice UNO. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-integration |
 | `engine` | office |
 | `category` | Office |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice UNO
+- None declared.
 
 ## Change and integration guidance
 

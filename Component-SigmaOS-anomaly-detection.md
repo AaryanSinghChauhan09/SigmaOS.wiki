@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Anomaly-detection — Science component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication. |
+| `description` | SigmaOS-anomaly-detection — Science component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anomaly-detection |
 | `engine` | ml_framework |
 | `category` | Science |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Zabbix
+- None declared.
 
 ## Change and integration guidance
 

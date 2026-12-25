@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real kernel module blacklist management |
+| `description` | module blacklist component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-blacklist |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian kmod
+- None declared.
 
 ## Wiki pages
 

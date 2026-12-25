@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System installer and Debian-style declarative preseed planner |
+| `description` | Live installer component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer |
 | `engine` | installer |
 | `category` | Utilities |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian live-installer
+- None declared.
 
 ## Wiki pages
 

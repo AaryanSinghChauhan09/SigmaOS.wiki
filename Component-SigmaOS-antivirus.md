@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | antivirus / malware scanner |
+| `description` | Antivirus component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-antivirus |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ClamAV
+- None declared.
 
 ## Wiki pages
 

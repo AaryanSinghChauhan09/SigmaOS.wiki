@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ELF header/section/program-header parser |
+| `description` | ELF Utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elf-utilities |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- binutils
+- None declared.
 
 ## Wiki pages
 

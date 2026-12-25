@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Collabora-online — Office component for SigmaOS, inspired by Collabora Online. Declared scope; repository pending publication. |
+| `description` | SigmaOS-collabora-online — Office component for SigmaOS, inspired by Collabora Online. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-collabora-online |
 | `engine` | office_suite |
 | `category` | Office |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Collabora Online
+- None declared.
 
 ## Change and integration guidance
 

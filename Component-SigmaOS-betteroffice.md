@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format |
+| `description` | BetterOffice office suite compatibility layer for SigmaOS with document, spreadsheet, and presentation management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Office |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian LibreOffice
+- None declared.
 
 ## Wiki pages
 

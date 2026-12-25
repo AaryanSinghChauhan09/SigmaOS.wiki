@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Structured system logging daemon for SigmaOS |
+| `description` | sigmaos-log — structured system logging daemon (journald-style): units, levels, JSON output, follow mode |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log |
 | `engine` | system |
 | `category` | System |

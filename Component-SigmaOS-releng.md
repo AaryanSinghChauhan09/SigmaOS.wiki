@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust implementation of `archlinux/releng` release-engineering tooling |
+| `description` | SigmaOS releng component (Arch Linux inspired) (upstream: archlinux/releng) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-releng |
 | `engine` | release_engineering |
 | `category` | DevOps |

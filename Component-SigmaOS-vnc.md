@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vnc — Remote Access component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication. |
+| `description` | SigmaOS-vnc — Remote Access component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vnc |
 | `engine` | remote_desktop |
 | `category` | Remote Access |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- TigerVNC
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-github-actions — Components component for SigmaOS, inspired by Debian GitHub Actions. |
+| `description` | SigmaOS-archlinux-github-actions — Components component for SigmaOS, inspired by Debian GitHub Actions. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github-actions |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GitHub Actions
+- None declared.
 
 ## Change and integration guidance
 

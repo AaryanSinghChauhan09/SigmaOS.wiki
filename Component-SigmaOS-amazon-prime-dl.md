@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian amazon-prime-downloader
+- None declared.
 
 ## Wiki pages
 

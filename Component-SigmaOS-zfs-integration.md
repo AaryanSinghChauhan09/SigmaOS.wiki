@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation |
+| `description` | SigmaOS -zfs-integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration |
-| `engine` | filesystem |
-| `category` | Storage |
+| `engine` | -zfs-integration |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ZFS
+- native
 
 ## Wiki pages
 

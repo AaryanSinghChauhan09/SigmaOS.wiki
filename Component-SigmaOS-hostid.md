@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | hostid(1)-compatible system information tool |
+| `description` | hostid(1)-compatible host identifier printer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hostid |
 | `engine` | system_tool |
 | `category` | System Utilities |

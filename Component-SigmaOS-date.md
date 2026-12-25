@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Print or set the system date and time |
+| `description` | date(1)-compatible date/time printer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-date |
 | `engine` | system_tool |
 | `category` | System Utilities |

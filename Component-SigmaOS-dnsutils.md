@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol |
+| `description` | DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol (RFC 1035 UDP, name compression, PTR reverse) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils |
 | `engine` | network |
 | `category` | Network |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS |
+| `description` | Virtual Filesystem implementation for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vfs |
 | `engine` | rust |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Linux VFS
+- None declared.
 
 ## Wiki pages
 

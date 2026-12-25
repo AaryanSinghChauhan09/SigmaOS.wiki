@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mktemp(1)-compatible filesystem operation |
+| `description` | mktemp(1)-compatible temporary file/dir creator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mktemp |
 | `engine` | system_tool |
 | `category` | System Utilities |

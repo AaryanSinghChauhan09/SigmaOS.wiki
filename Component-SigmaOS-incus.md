@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Incus — Virtualization component for SigmaOS, inspired by Debian incus. Declared scope; repository pending publication. |
+| `description` | SigmaOS-incus — Virtualization component for SigmaOS, inspired by Debian incus. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-incus |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian incus
+- None declared.
 
 ## Change and integration guidance
 

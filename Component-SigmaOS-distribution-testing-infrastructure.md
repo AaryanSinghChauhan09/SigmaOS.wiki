@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Test suite discovery. |
+| `description` | Distribution Testing Infrastructure |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-testing-infrastructure |
 | `engine` | distribution |
 | `category` | Distribution |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- autopkgtest
+- None declared.
 
 ## Wiki pages
 

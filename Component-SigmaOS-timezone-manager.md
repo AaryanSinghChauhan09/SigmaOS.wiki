@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone layout |
+| `description` | SigmaOS sigmaos-timezone-manager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager |
-| `engine` | sysadmin |
-| `category` | System Services |
+| `engine` | -timezone-manager |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian tzdata
+- native
 
 ## Wiki pages
 

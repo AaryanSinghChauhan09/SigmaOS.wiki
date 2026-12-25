@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Craft digital audio workstation for SigmaOS |
+| `description` | SigmaOS craft sound component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-sound |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian exiftool
+- None declared.
 
 ## Wiki pages
 

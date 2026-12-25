@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Asp - Arch build server/abs tooling wrapper |
+| `description` | SigmaOS asp component - Arch build server/abs tooling wrapper |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asp |
-| `engine` | package_infra |
-| `category` | Package Infrastructure |
+| `engine` | -asp |
+| `category` | Packaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- devtools
+- native
 
 ## Wiki pages
 

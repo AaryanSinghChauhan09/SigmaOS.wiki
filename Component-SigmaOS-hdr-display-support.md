@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display capability inspection. |
+| `description` | HDR Display Support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hdr-display-support |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Mesa
+- None declared.
 
 ## Wiki pages
 

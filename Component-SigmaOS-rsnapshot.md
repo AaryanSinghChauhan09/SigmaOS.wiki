@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rsnapshot-style rotating backup manager |
+| `description` | Rsnapshot |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rsnapshot |
 | `engine` | backup |
 | `category` | Backup |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rsnapshot
+- None declared.
 
 ## Wiki pages
 

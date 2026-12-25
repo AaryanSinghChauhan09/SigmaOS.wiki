@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archived: plugin marketplace site — superseded by SigmaOS-plugin-marketplace |
+| `description` | SigmaOS -plugin-marketplace-site component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-site |
-| `engine` | plugin_registry |
-| `category` | Utilities |
-| `language` | javascript |
+| `engine` | -plugin-marketplace-site |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

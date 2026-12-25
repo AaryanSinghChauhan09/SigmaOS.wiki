@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Component release tooling. |
+| `description` | Release Engineering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-release-engineering |
 | `engine` | distribution |
 | `category` | Distribution |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- reprepro
+- None declared.
 
 ## Wiki pages
 

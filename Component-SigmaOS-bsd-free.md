@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSD system persona for SigmaOS |
+| `description` | SigmaOS BSD component - Rust implementation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-free |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeBSD
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | freedesktop drag-and-drop payload handling |
+| `description` |  drag drop |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-drag-drop |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GTK
+- None declared.
 
 ## Wiki pages
 

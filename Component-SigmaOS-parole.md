@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Parole — Multimedia component for SigmaOS, inspired by Debian parole. Declared scope; repository pending publication. |
+| `description` | SigmaOS-parole — Multimedia component for SigmaOS, inspired by Debian parole. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-parole |
 | `engine` | media_player |
 | `category` | Multimedia |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian parole
+- None declared.
 
 ## Change and integration guidance
 

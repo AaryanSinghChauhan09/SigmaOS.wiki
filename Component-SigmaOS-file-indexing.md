@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | locate/mlocate database inspector |
+| `description` |  file indexing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-indexing |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- tracker-miner-fs
+- None declared.
 
 ## Wiki pages
 

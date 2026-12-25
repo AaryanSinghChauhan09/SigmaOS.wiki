@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Getty — User Management component for SigmaOS, inspired by util-linux. |
+| `description` |  getty |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-getty |
 | `engine` | user_management |
 | `category` | User Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- util-linux
+- None declared.
 
 ## Change and integration guidance
 

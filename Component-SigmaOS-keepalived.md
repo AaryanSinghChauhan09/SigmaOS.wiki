@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | keepalived-style VRRP + health-checked high availability for SigmaOS services |
+| `description` | Keepalived |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keepalived |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian keepalived
+- None declared.
 
 ## Wiki pages
 

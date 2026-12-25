@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vendor platform-profile detection. |
+| `description` | Laptop Platform Profiles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-laptop-platform-profiles |
 | `engine` | hardware |
 | `category` | Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- TLP
+- None declared.
 
 ## Wiki pages
 
