@@ -169,9 +169,9 @@ quoting, errno text, and help/version output.
 
 **Verified byte-identical vs GNU coreutils (this program):**
 `cat`, `chgrp`, `chmod`, `chown`, `chroot`, `cksum`, `cut`, `dd`,
-`echo`, `expand`, `false`, `fold`, `join`, `kill`, `md5sum`, `nl`,
-`od`, `paste`, `realpath`, `rm`, `split`, `sum`, `true`, `unexpand`,
-`comm` — plus the small/no-op family (`yes`, `basename`, `dirname`,
+`dircolors`, `echo`, `expand`, `false`, `fold`, `join`, `kill`,
+`md5sum`, `nl`, `od`, `paste`, `realpath`, `rm`, `split`, `sum`,
+`timeout`, `true`, `unexpand`, `comm` — plus the small/no-op family (`yes`, `basename`, `dirname`,
 `printenv`, `tty`, `logname`, `hostid`, `nproc`, `uname`,
 `whoami`, `users`, `groups`, `id`, `sleep`, `sync`, `unlink`,
 `mkdir`, `rmdir`, `mkfifo`, `mknod`, `mktemp`, `ln`, `readlink`,
@@ -196,14 +196,20 @@ scan — all share the same tell-tale: hardcoded `Usage:` help,
 | `SigmaOS-du` | du.c ~1.6k + fts | hardlinks, `--apparent-size`, exclude patterns |
 | `SigmaOS-date` | date.c ~3k lines | `parse_datetime` is gnulib `parse-datetime.y` — biggest single lift |
 | `SigmaOS-stty` | stty.c ~1.8k lines | termios get/set, `stty -a` canonical output |
-| `SigmaOS-timeout` | timeout.c ~600 lines | signal forwarding, `--kill-after`, exit 124/137 |
-| `SigmaOS-env` | env.c ~800 lines | `-i`/`-u`/`-C`/`-S` split-string, `--` handling |
-| `SigmaOS-touch` | touch.c ~700 lines | `-d`/`--date` needs gnulib parse-datetime subset |
-| `SigmaOS-dircolors` | dircolors.c ~700 lines | LS_COLORS db parse + `-p` database dump |
+| `SigmaOS-env` | env.c ~800 lines | partial port exists — needs fidelity audit (VERSION/help still SigmaOS-branded) |
+| `SigmaOS-touch` | touch.c ~700 lines | naive stub; `-d`/`--date` needs gnulib parse-datetime subset |
+| `SigmaOS-stat` | stat.c ~1.5k lines | partial port (lib 20KB) — needs getopt/fidelity pass |
+| `SigmaOS-df` | df.c ~1.4k + mountlist.c | partial port (lib 39KB) — needs getopt/fidelity pass |
+| `SigmaOS-stty` | stty.c ~1.8k lines | substantial port exists — needs fidelity audit (VERSION/help SigmaOS-branded) |
 
-Pick order suggestion (smallest blast radius first): `timeout`,
-`env`, `touch`, `dircolors`, then `stat`, `df`, `du`, `pr`,
-`tail`, `stty`, `cp`+`mv` (shared), `sort`, `date` last.
+**Done since audit:** `SigmaOS-timeout` (pushed `3f8538f`, ~150-case
+matrix + signal fuzz, zero diffs) and `SigmaOS-dircolors` (pushed
+`b73f8f5`, ~140-case matrix incl. TERM/COLORTERM fnmatch fuzz, zero
+diffs).
+
+Pick order suggestion (smallest blast radius first): `env` audit,
+`stty` audit, `stat`/`df` fidelity passes, `touch`, `du`, `pr`,
+`tail`, `cp`+`mv` (shared copy.c), `sort`, `date` last.
 
 ## P2 — Fleet breadth
 
