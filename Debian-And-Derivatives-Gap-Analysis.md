@@ -26,7 +26,7 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 | UEFI Secure Boot | Debian `shim-signed` + `grub-efi-amd64-signed` | `SigmaOS-ISO` boots UEFI/BIOS in QEMU, but lacks signed `shim` MOK/SB chain | Integrate signed `shim` + kernel signing workflow for installed `trixie` targets |
 | Multi-architecture builds | Debian `amd64`, `arm64`, `armhf`, `riscv64`; Raspberry Pi OS `arm64` | `SigmaOS-ISO/scripts/build_debian_live.sh` now supports `SIGMAOS_DEBIAN_ARCH=amd64\|arm64` | Add `riscv64` profile and QEMU `aarch64` boot-smoke in CI |
 | Reproducible ISO gate | Debian `reproducible-builds` (`SOURCE_DATE_EPOCH`) | `SOURCE_DATE_EPOCH` pinned in build scripts | Add double-build SHA-256 comparison gate in CI |
-| GPU / Power / Cloud-init | Ubuntu/Pop!_OS (`nvidia-settings`, `system76-power`, `cloud-init`), Mint (`mintdrivers`) | `SigmaOS-dkms`, `SigmaOS-fwupd`, `SigmaOS-mint-drivers`, **`SigmaOS-system76-power` (`22/22` tests, published)**, **`SigmaOS-cloud-init` (`33/33` tests, published)** | Wire into `SigmaOS-ISO` cloud/laptop profiles; `SigmaOS-nvidia-settings` remains missing |
+| GPU / Power / Cloud-init | Ubuntu/Pop!_OS (`nvidia-settings`, `system76-power`, `cloud-init`), Mint (`mintdrivers`) | `SigmaOS-dkms`, `SigmaOS-fwupd`, `SigmaOS-mint-drivers`, **`SigmaOS-system76-power` (`22/22` tests, published)**, **`SigmaOS-cloud-init` (`33/33` tests, published)**, **`SigmaOS-nvidia-settings` (`3/3` tests, implemented locally)** | Wire into `SigmaOS-ISO` cloud/laptop profiles and publish `SigmaOS-nvidia-settings` after rate-limit cooldown |
 
 ---
 
@@ -46,7 +46,7 @@ Previously registry-only entries now implemented with full `.md` docs, 4 AI agen
 | Derivative Inspiration | Missing Component(s) | Purpose |
 |---|---|---|
 | **Debian / Ubuntu / Mint** | ~~`SigmaOS-unattended-upgrades`~~ — **implemented & published** (`35` tests; origin allow-lists, floating-codename guard, phased apt-get, JSONL journal) | Remaining: systemd/cron timer unit, mail-on-error reporting, phased upgrades (`MinimalSteps`), apt-history candidate feed (`SigmaOS-ufw` is implemented locally with `nftables` compiler & `2/2` AAA tests) |
-| **Debian / LMDE / MX** | **`SigmaOS-live-build` (`3/3` tests, implemented locally)**, **`SigmaOS-debian-installer` (`3/3` tests, implemented locally)**, `SigmaOS-calamares`, `SigmaOS-mx-tools` | Remaining: wire `SigmaOS-live-build` and `SigmaOS-debian-installer` into `SigmaOS-ISO` CI, plus graphical Calamares / MX-style live USB & repair utilities |
+| **Debian / LMDE / MX** | **`SigmaOS-live-build` (`3/3` tests, implemented locally)**, **`SigmaOS-debian-installer` (`3/3` tests, implemented locally)**, **`SigmaOS-calamares` (`2/2` tests, implemented locally)**, `SigmaOS-mx-tools` | Remaining: wire `SigmaOS-live-build`, `SigmaOS-debian-installer`, and `SigmaOS-calamares` into `SigmaOS-ISO` CI, plus MX-style live USB & repair utilities |
 | **Tails / Parrot / Kali** | **`SigmaOS-firejail` (`16/16` tests)**, **`SigmaOS-tor` (`15/15` tests)**, **`SigmaOS-macchanger` (`16/16` tests)**, and **`SigmaOS-bubblewrap` (`28/28` tests)** all **implemented & published** | Remaining: seccomp/Landlock enforcement inside `SigmaOS-firejail`, live `ControlPort` / `tor` daemon wiring, and `SigmaOS-ISO` forensic live no-automount profile |
 | **Proxmox VE** | **`SigmaOS-pve-manager` (`9/9` tests, published)**, **`SigmaOS-lxc` (`4/4` tests, implemented locally)** | Remaining: live QEMU/ZFS/Btrfs cluster & `userns-exec` integration |
 
