@@ -2,12 +2,12 @@
 
 > **Repository:** [SigmaOS-apt-cacher-ng](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher-ng) · **License:** `GPL-3.0-or-later` · **Safety:** `#![forbid(unsafe_code)]`
 
-Local `.deb` caching proxy and fetch-policy validator for SigmaOS (`127.0.0.1:3142` loopback default, offline cache hits, `..` traversal and floating-suite rejection).
+Pull-through HTTP `.deb` caching proxy with ETag/Last-Modified revalidation, `Remap-*` + `AllowedHosts` enforcement, atomic `.acngmeta` sidecars, and traversal sanitization.
 
 ## Architecture & Modules
 
-- **Source Modules:** `src/lib.rs, src/main.rs, tests/cacher_tests.rs`
-- **Test Evidence:** `cargo test --offline` — 2/2 AAA integration tests passing (`clippy -D warnings` & `fmt --check` clean)
+- **Source Modules:** `src/lib.rs`, `src/cache.rs`, `src/config.rs`, `src/proxy.rs`, `src/main.rs`, `tests/integration_test.rs`
+- **Test Evidence:** `cargo test --offline` — **17/17** passing (`13` unit + `4` integration; `clippy -D warnings` & `fmt --check` clean)
 
 ## Verification Gate
 
