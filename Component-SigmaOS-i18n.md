@@ -17,15 +17,15 @@ The linked component repository owns implementation details; this page records i
 | `category` | i18n |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- None declared.
+- gettext
 
 ## Change and integration guidance
 
