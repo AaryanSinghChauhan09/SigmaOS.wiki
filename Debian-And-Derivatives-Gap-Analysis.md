@@ -37,7 +37,7 @@ These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the 
 - **`SigmaOS-mintinstall`** — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
 - **`SigmaOS-lxc`** — Unprivileged system container management (Debian / Proxmox).
 
-*(Note: **`SigmaOS-apparmor`**, **`SigmaOS-unattended-upgrades`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), and **`SigmaOS-mintupdate`** (`14` tests) are now implemented locally with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
+*(Note: **`SigmaOS-apparmor`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), **`SigmaOS-unattended-upgrades`** (`35` tests, published to GitHub), and **`SigmaOS-mintupdate`** (`14` tests) are now implemented with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
 
 ---
 
@@ -45,7 +45,7 @@ These components already have entries in `SigmaOS/COMPONENTS.toml` (part of the 
 
 | Derivative Inspiration | Missing Component(s) | Purpose |
 |---|---|---|
-| **Debian / Ubuntu / Mint** | `SigmaOS-unattended-upgrades` | Dedicated standalone unattended security-upgrade daemon (`SigmaOS-ISO` ships `50sigmaos-unattended-upgrades` config; **`SigmaOS-ufw`** is now implemented locally with `nftables` compiler & `2/2` AAA tests) |
+| **Debian / Ubuntu / Mint** | ~~`SigmaOS-unattended-upgrades`~~ — **implemented & published** (`35` tests; origin allow-lists, floating-codename guard, phased apt-get, JSONL journal) | Remaining: systemd/cron timer unit, mail-on-error reporting, phased upgrades (`MinimalSteps`), apt-history candidate feed (`SigmaOS-ufw` is implemented locally with `nftables` compiler & `2/2` AAA tests) |
 | **Debian / LMDE / MX** | `SigmaOS-live-build`, `SigmaOS-debian-installer`, `SigmaOS-calamares`, `SigmaOS-mx-tools` | Modularize `SigmaOS-ISO`'s `live-build` + `preseed.cfg` pipeline and add graphical Calamares / MX-style live USB & repair utilities |
 | **Tails / Parrot / Kali** | `SigmaOS-firejail` implemented locally (profile parser → `sigmaos-bwrap` plans, seccomp/Landlock enforcement is its next milestone); `SigmaOS-tor`, `SigmaOS-macchanger`, `SigmaOS-bubblewrap` implemented locally — GitHub repos pending rate-limit cooldown | Userspace application sandboxing (seccomp profiles), Tor stream isolation, and MAC randomization — `SigmaOS-bubblewrap` covers the namespace/mount sandbox layer and `SigmaOS-firejail` the profile/egress-policy layer |
 | **Proxmox VE** | `SigmaOS-pve-manager` | Unified KVM + LXC + ZFS/Btrfs cluster & backup management plane |
