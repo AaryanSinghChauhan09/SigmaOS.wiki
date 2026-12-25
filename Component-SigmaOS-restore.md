@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Restore — Developer Tools component for SigmaOS, inspired by Debian Timeshift. |
+| `description` | Restore component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-restore |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Timeshift
+- None declared.
 
 ## Change and integration guidance
 

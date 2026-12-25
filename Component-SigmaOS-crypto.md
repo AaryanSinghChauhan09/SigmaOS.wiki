@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk encryption management — LUKS status/info/open/close via cryptsetup+lsblk; luksFormat intentionally not exposed. |
+| `description` | Cryptographic primitives and libraries for the SigmaOS project. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crypto |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libsodium
+- None declared.
 
 ## Wiki pages
 

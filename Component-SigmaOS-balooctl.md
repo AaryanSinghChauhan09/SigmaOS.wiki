@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Balooctl — System Utilities component for SigmaOS, inspired by KDE Baloo. Declared scope; repository pending publication. |
+| `description` | SigmaOS-balooctl — System Utilities component for SigmaOS, inspired by KDE Baloo. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-balooctl |
 | `engine` | indexer |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- KDE Baloo
+- None declared.
 
 ## Change and integration guidance
 

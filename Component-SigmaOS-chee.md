@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chee component for SigmaOS — Cloudflare Worker static page (implementation pending) |
+| `description` | SigmaOS -chee component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chee |
-| `engine` | web_server |
-| `category` | Web Services |
-| `language` | markdown |
+| `engine` | -chee |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Wiki pages
 

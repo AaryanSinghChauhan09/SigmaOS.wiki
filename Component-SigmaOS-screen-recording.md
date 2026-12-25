@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH |
+| `description` |  screen recording |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recording |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wf-recorder
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dwarfdump — Debugging component for SigmaOS, inspired by Debian dwarfdump. Declared scope; repository pending publication. |
+| `description` | SigmaOS-dwarfdump — Debugging component for SigmaOS, inspired by Debian dwarfdump. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dwarfdump |
 | `engine` | debugging_tool |
 | `category` | Debugging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dwarfdump
+- None declared.
 
 ## Change and integration guidance
 

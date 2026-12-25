@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk image import component — format detection, tar inspection, and import planning |
+| `description` |  systemd importd |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-importd |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Wiki pages
 

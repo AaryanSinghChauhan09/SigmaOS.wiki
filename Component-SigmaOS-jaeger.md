@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Jaeger — Debugging component for SigmaOS, inspired by Jaeger. Declared scope; repository pending publication. |
+| `description` | SigmaOS-jaeger — Debugging component for SigmaOS, inspired by Jaeger. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jaeger |
 | `engine` | debugging |
 | `category` | Debugging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Jaeger
+- None declared.
 
 ## Change and integration guidance
 

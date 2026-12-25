@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
+| `description` | SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic |
-| `engine` | language_runtime |
-| `category` | Languages |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian userland
+- None declared.
 
 ## Wiki pages
 

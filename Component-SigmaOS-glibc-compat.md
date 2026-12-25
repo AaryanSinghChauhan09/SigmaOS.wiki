@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GNU libc compatibility layer with standard C library functions, POSIX compliance, system calls, thread support, and dynamic loading |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-glibc-compat |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Libraries |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian openscap-scanner
+- None declared.
 
 ## Change and integration guidance
 

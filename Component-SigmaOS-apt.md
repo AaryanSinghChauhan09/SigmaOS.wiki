@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package-management API for APT operations, package metadata, local package inspection, and classic plus deb822 source configuration parsing. |
+| `description` | Rust APT package manager with package archive inspection and classic/deb822 source discovery |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -20,11 +20,11 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
 
 ## Inspirations
 
-- Debian apt
+- None declared.
 
 ## Wiki pages
 

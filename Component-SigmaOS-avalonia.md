@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Avalonia UI cross-platform .NET GUI integration for SigmaOS |
+| `description` | Avalonia platform compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avalonia |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Platform |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Avalonia
+- None declared.
 
 ## Wiki pages
 

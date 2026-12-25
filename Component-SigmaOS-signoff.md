@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Local pacman database reader |
+| `description` | SigmaOS arch-signoff component (Arch Linux inspired) (upstream: archlinux/arch-signoff) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signoff |
 | `engine` | messaging |
 | `category` | Messaging |

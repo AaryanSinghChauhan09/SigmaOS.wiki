@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Models block devices, volume management, partition tables, |
+| `description` | Storage component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-storage |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian udisks2
+- None declared.
 
 ## Wiki pages
 

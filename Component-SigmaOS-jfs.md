@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | JFS filesystem inspection |
+| `description` | JFS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jfs |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- jfsutils
+- None declared.
 
 ## Wiki pages
 

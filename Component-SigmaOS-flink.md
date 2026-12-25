@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apache Flink — stateful stream & batch processing engine |
+| `description` | SigmaOS integration for Apache Flink streaming: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flink |
 | `engine` | app_integration |
 | `category` | Applications |

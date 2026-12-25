@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power BI dataset model and DAX measure registry for SigmaOS BI integration |
+| `description` | tools ms powerbi component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ms-powerbi |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Power BI
+- None declared.
 
 ## Wiki pages
 

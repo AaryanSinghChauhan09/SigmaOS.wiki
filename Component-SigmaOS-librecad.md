@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Librecad — Graphics component for SigmaOS, inspired by Debian librecad. Declared scope; repository pending publication. |
+| `description` | SigmaOS-librecad — Graphics component for SigmaOS, inspired by Debian librecad. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-librecad |
 | `engine` | cad_tool |
 | `category` | Graphics |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian librecad
+- None declared.
 
 ## Change and integration guidance
 

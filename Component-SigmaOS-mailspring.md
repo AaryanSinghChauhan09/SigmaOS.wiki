@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mailspring email client integration for SigmaOS |
+| `description` | SigmaOS integration for Mailspring mail: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mailspring |
 | `engine` | app_integration |
 | `category` | Applications |

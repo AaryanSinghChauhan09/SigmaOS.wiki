@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Universal package manager dispatcher for SigmaOS — delegates to the system's native package manager (apt, dnf, pacman, emerge, xbps, zypper) while tracking installs in the SigmaOS solver DB |
+| `description` | Package manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pm |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-software
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Redash query and visualization management for SigmaOS |
+| `description` | SigmaOS integration for Redash: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-redash |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GnuPG wrapper — keys, sign, verify, encrypt, export. |
+| `description` | SigmaOS integration for GnuPG: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnupg |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnupg
+- GnuPG
 
 ## Wiki pages
 

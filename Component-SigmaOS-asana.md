@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Asana tasks: package management, config deployment, and CLI helpers. |
+| `description` | Asana project management compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asana |
 | `engine` | app_integration |
 | `category` | Collaboration |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Asana
+- None declared.
 
 ## Wiki pages
 

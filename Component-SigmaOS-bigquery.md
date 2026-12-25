@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BigQuery serverless data warehouse client for SigmaOS |
+| `description` | SigmaOS integration for BigQuery CLI: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery |
 | `engine` | app_integration |
 | `category` | Applications |

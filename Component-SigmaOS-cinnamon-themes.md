@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon theme asset registry - name-to-path resolution for theme assets |
+| `description` | Part of SigmaOS multi-repository architecture. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-themes |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Cinnamon
+- None declared.
 
 ## Wiki pages
 

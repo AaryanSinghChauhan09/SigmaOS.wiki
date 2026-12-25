@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Color picker utilities |
+| `description` | SigmaOS color picker utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Omarchy hyprpicker color picker
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-gitlab-runner — Components component for SigmaOS, inspired by Debian GitLab Runner. |
+| `description` | SigmaOS-archlinux-gitlab-runner — Components component for SigmaOS, inspired by Debian GitLab Runner. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab-runner |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GitLab Runner
+- None declared.
 
 ## Change and integration guidance
 

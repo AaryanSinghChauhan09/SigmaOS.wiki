@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Multicall CLI over system backend(s) |
+| `description` | macOS integration component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- macOS
+- None declared.
 
 ## Wiki pages
 

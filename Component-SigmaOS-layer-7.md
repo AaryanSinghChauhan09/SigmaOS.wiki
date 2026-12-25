@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting |
+| `description` | SigmaOS sigmaos-layer-7 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7 |
-| `engine` | protocol_lib |
-| `category` | Networking |
+| `engine` | -layer-7 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Wiki pages
 

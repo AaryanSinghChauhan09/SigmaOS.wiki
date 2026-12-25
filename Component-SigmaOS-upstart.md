@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Upstart init system: package management, config deployment, and CLI helpers. |
+| `description` | Upstart init system compatibility layer with event-based init and job management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upstart |
 | `engine` | app_integration |
 | `category` | Init System |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Wiki pages
 

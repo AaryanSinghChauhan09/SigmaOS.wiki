@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | OpenAI Codex CLI integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli |
-| `engine` | text_editor |
-| `category` | Text Editors |
+| `engine` | -codexcli |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenAI Codex CLI
+- native
 
 ## Wiki pages
 

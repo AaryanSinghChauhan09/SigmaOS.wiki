@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Clipboard-history — Applications component for SigmaOS, inspired by Clipboard history. (consolidated into SigmaOS-clipboard) |
+| `description` | SigmaOS integration for Clipboard history: package management, config deployment, and CLI helpers. (consolidated into SigmaOS-clipboard) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-history |
 | `engine` | app_integration |
 | `category` | Applications |

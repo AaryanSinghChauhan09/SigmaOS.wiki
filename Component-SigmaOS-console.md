@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zoxide, tmux |
+| `description` | SigmaOS -console component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-console |
-| `engine` | shell |
-| `category` | Shell |
-| `language` | bash |
+| `engine` | -console |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- console-setup
+- native
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Alerting-distributed — Messaging component for SigmaOS, inspired by Alertmanager. Declared scope; repository pending publication. |
+| `description` | SigmaOS-alerting-distributed — Messaging component for SigmaOS, inspired by Alertmanager. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alerting-distributed |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Alertmanager
+- None declared.
 
 ## Change and integration guidance
 

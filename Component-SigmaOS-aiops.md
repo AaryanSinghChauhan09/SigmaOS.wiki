@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Aiops — Debugging component for SigmaOS, inspired by Netdata. Declared scope; repository pending publication. |
+| `description` | SigmaOS-aiops — Debugging component for SigmaOS, inspired by Netdata. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aiops |
 | `engine` | observability |
 | `category` | Debugging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Netdata
+- None declared.
 
 ## Change and integration guidance
 

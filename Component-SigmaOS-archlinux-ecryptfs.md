@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-ecryptfs — Components component for SigmaOS, inspired by Debian ecryptfs-utils. |
+| `description` | SigmaOS-archlinux-ecryptfs — Components component for SigmaOS, inspired by Debian ecryptfs-utils. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ecryptfs |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ecryptfs-utils
+- None declared.
 
 ## Change and integration guidance
 

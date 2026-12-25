@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Faithful port of the GNU coreutils chroot(1) support core: |
+| `description` | Arch chroot environment component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chroot |
 | `engine` | environment_manager |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debootstrap
+- None declared.
 
 ## Wiki pages
 

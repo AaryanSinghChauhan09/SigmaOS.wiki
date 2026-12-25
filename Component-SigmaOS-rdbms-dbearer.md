@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow |
+| `description` | > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer |
 | `engine` | database |
 | `category` | Databases |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Apache Derby
+- None declared.
 
 ## Wiki pages
 

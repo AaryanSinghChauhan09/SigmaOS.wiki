@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mobile/phone device detection plus backend dispatch |
+| `description` | Mobile component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mobile |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian android-tools
+- None declared.
 
 ## Wiki pages
 

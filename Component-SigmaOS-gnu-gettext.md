@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GNU MO (machine object) catalog parser |
+| `description` | GNU gettext |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-gettext |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- gettext
+- None declared.
 
 ## Wiki pages
 

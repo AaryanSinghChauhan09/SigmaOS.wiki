@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Default curated application metadata and suite profiles |
+| `description` | Curated default applications, integrations, and application profiles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apps |
 | `engine` | application_profiles |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- tasksel
+- None declared.
 
 ## Wiki pages
 

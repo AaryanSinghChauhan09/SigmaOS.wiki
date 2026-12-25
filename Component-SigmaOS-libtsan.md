@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Libtsan — Development component for SigmaOS, inspired by libtsan0. |
+| `description` | libtsan |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libtsan |
 | `engine` | development |
 | `category` | Development |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libtsan0
+- None declared.
 
 ## Change and integration guidance
 

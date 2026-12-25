@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI |
+| `description` | SigmaOS Curated Application Discovery & Store GUI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-center |
 | `engine` | app_store |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME Software
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cvs — Version Control component for SigmaOS, inspired by Debian cvs. Declared scope; repository pending publication. |
+| `description` | SigmaOS-cvs — Version Control component for SigmaOS, inspired by Debian cvs. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cvs |
 | `engine` | vcs |
 | `category` | Version Control |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cvs
+- None declared.
 
 ## Change and integration guidance
 

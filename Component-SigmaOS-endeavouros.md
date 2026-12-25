@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | EndeavourOS distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-endeavouros) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-endeavouros |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Distribution |
-| `language` | rust |
-| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- EndeavourOS
+- None declared.
 
 ## Change and integration guidance
 

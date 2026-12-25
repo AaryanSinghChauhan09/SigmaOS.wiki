@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps |
+| `description` | SigmaOS sigmaos-anntil component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anntil |
-| `engine` | component |
-| `category` | Components |
-| `language` | markdown |
+| `engine` | -anntil |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ClamAV
+- native
 
 ## Wiki pages
 

@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Safari browser compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Browser |
-| `language` | rust |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- WebKit
+- None declared.
 
 ## Change and integration guidance
 

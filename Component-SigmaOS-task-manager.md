@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Desktop task/process manager model |
+| `description` | Task manager component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-task-manager |
 | `engine` | sysadmin |
 | `category` | System Services |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian htop
+- None declared.
 
 ## Wiki pages
 

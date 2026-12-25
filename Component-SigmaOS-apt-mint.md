@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | APT security-pocket and policy integration for SigmaOS |
+| `description` | APT integration for Linux Mint repos in SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux Mint apt
+- None declared.
 
 ## Wiki pages
 

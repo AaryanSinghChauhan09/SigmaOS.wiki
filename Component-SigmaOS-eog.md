@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Eog — Graphics component for SigmaOS, inspired by Debian eog. Declared scope; repository pending publication. |
+| `description` | SigmaOS-eog — Graphics component for SigmaOS, inspired by Debian eog. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eog |
 | `engine` | image_viewer |
 | `category` | Graphics |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian eog
+- None declared.
 
 ## Change and integration guidance
 

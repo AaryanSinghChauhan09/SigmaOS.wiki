@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel self-test & debugging tooling inventory |
+| `description` | Linux labs integration component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-labs |
 | `engine` | kernel_modules |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debian-installer
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openjpeg |
 | `engine` | app_integration |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenJPEG
+- None declared.
 
 ## Wiki pages
 

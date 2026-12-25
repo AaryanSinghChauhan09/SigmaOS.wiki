@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd-service — System Services component for SigmaOS, inspired by Debian systemd. |
+| `description` | Systemd service for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service |
 | `engine` | systemd_service |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

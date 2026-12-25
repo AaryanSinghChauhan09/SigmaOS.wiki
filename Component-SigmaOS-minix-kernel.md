@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Minix kernel compatibility layer for SigmaOS with kernel abstractions and system calls (consolidated into SigmaOS-kernel-minix) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-minix-kernel |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Kernel |
-| `language` | rust |
-| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- MINIX kernel
+- None declared.
 
 ## Change and integration guidance
 

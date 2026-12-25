@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing |
+| `description` | RDBMS compatibility layer for SigmaOS with database management and query execution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Database |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- PostgreSQL
+- None declared.
 
 ## Wiki pages
 

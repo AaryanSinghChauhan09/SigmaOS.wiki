@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Transmission torrent client: default configs and CLI helpers. |
+| `description` | SigmaOS integration for Transmission torrent client: default configs and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-transmission |
 | `engine` | app_integration |
 | `category` | Applications |

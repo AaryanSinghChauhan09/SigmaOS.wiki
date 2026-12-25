@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | darktable photo workflow launcher. |
+| `description` | SigmaOS integration for darktable photo workflow: default configs, MIME associations, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-darktable |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian darktable
+- darktable photo workflow
 
 ## Wiki pages
 

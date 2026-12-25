@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSD system persona for SigmaOS |
+| `description` | SigmaOS component: SigmaOS-bsd-dragonfly |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-dragonfly |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Dragonfly
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | equivs-style metapackage .deb builder from a control file |
+| `description` | equivs-style metapackage .deb builder from control files (ar/tar/gzip writer) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-equivs |
 | `engine` | packaging |
 | `category` | System |

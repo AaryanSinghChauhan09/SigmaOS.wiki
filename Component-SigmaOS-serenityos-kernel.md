@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SerenityOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-serenityos-kernel |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Kernel |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SerenityOS
+- None declared.
 
 ## Wiki pages
 

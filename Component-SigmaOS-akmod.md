@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Akmod — Kernel component for SigmaOS, inspired by akmod. Declared scope; repository pending publication. |
+| `description` | SigmaOS-akmod — Kernel component for SigmaOS, inspired by akmod. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-akmod |
 | `engine` | kernel_module |
 | `category` | Kernel |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- akmod
+- None declared.
 
 ## Change and integration guidance
 

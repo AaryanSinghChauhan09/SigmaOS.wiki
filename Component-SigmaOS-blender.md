@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for 3D creation suite: package management, config deployment, and CLI helpers. |
+| `description` | Blender 3D software compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blender |
 | `engine` | app_integration |
 | `category` | Application |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian blender
+- None declared.
 
 ## Wiki pages
 

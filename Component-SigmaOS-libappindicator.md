@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | shell |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libappindicator
+- None declared.
 
 ## Wiki pages
 

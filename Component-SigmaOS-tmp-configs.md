@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd-tmpfiles.d rule model and /tmp aging, |
+| `description` | TMP configs component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-tmpfiles
+- None declared.
 
 ## Wiki pages
 

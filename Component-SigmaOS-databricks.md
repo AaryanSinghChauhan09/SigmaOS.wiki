@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Databricks lakehouse workspace and job integration for SigmaOS |
+| `description` | SigmaOS integration for Databricks CLI: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-databricks |
 | `engine` | app_integration |
 | `category` | Applications |

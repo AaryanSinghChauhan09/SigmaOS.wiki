@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Electron desktop web application runtime for SigmaOS |
+| `description` | Electron-like desktop application framework with window and process management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-electron |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Electron
+- None declared.
 
 ## Wiki pages
 

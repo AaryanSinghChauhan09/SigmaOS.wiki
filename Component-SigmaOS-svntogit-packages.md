@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos |
+| `description` | SigmaOS svntogit-packages component (Arch Linux inspired) (upstream: archlinux/svntogit-packages) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-packages |
 | `engine` | package_manager |
 | `category` | Package Management |

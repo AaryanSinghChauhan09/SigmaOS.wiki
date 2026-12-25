@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-settings — Components component for SigmaOS, inspired by Debian gnome-control-center. |
+| `description` | SigmaOS-archlinux-settings — Components component for SigmaOS, inspired by Debian gnome-control-center. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-settings |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-control-center
+- None declared.
 
 ## Change and integration guidance
 

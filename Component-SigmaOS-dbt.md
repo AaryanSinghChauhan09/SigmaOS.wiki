@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dbt — SQL-first analytics engineering & transformation |
+| `description` | dbt data transformation compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbt |
 | `engine` | app_integration |
 | `category` | Data Tools |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dbt
+- None declared.
 
 ## Wiki pages
 

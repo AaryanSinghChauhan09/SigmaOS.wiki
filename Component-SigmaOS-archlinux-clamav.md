@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-clamav — Messaging component for SigmaOS, inspired by Debian ClamAV. |
+| `description` | SigmaOS-archlinux-clamav — Messaging component for SigmaOS, inspired by Debian ClamAV. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clamav |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ClamAV
+- None declared.
 
 ## Change and integration guidance
 

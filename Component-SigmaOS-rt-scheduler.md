@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real-time scheduling policy inspector |
+| `description` | rt scheduler component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rt-scheduler |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- PREEMPT_RT
+- None declared.
 
 ## Wiki pages
 

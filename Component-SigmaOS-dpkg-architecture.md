@@ -14,9 +14,10 @@ The linked component repository owns implementation details; this page records i
 | `description` | Resolves build, host, and target architecture names, GNU tuples, and multiarch paths |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture |
 | `engine` | packaging |
-| `category` | System |
+| `category` | Core Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 

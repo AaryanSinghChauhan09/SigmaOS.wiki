@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Networking stack and protocol implementations |
+| `description` | SigmaOS networking stack and protocol implementations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-networking |
 | `engine` | net_core |
 | `category` | Network |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux networking
+- None declared.
 
 ## Wiki pages
 

@@ -13,7 +13,7 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Internationalization: translations, locale data, keyboard layouts, RTL support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-i18n |
-| `engine` | i18n |
+| `engine` | internationalization |
 | `category` | i18n |
 | `language` | rust |
 | `visibility` | public |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian keyboard-configuration
+- gettext
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility tools and screen reader support |
+| `description` | SigmaOS accessibility tools and screen reader support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility |
 | `engine` | accessibility |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pcsc-tools
+- None declared.
 
 ## Wiki pages
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rebuild-db - SigmaOS rebuild database tool for dependency tracking |
+| `description` | SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db |
-| `engine` | database |
-| `category` | Databases |
+| `engine` | -rebuild-db |
+| `category` | Packaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mandb
+- native
 
 ## Wiki pages
 

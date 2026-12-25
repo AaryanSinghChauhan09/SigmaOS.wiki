@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | graffiti multicall CLI - backend dispatch over system tools |
+| `description` | graffiti platform GUI toolkit component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Graffiti
+- None declared.
 
 ## Wiki pages
 

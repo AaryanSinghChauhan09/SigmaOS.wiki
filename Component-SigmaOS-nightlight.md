@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Night light and blue-light filter |
+| `description` | SigmaOS night light and blue-light filter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nightlight |
 | `engine` | nightlight |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gammastep
+- None declared.
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for High Contrast theme: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for High Contrast theme: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-high-contrast |
 | `engine` | app_integration |
 | `category` | Applications |

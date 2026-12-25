@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hermes AI agent integration for SigmaOS |
+| `description` | Hermes Agent AI agent compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | AI Framework |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian build-essential
+- None declared.
 
 ## Wiki pages
 

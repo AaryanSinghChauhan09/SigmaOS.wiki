@@ -15,8 +15,6 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-client |
 | `engine` | app_integration |
 | `category` | Network |
-| `language` | unknown |
-| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -25,7 +23,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenSSH
+- None declared.
 
 ## Change and integration guidance
 

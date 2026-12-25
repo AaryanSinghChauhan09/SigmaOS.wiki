@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd-boot loader configuration |
+| `description` | systemd boot component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-boot |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-boot
+- None declared.
 
 ## Wiki pages
 

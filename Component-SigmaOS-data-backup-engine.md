@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub — consolidated into SigmaOS-data-protection |
+| `description` | > Data Science Tools — Backup Engine — Data science and analytics integration. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-backup-engine |
 | `engine` | storage |
 | `category` | Storage |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Deja Dup
+- None declared.
 
 ## Wiki pages
 

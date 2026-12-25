@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | link(1)-compatible filesystem operation |
+| `description` | Link component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-link |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 

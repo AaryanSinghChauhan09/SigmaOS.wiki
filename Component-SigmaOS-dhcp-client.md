@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DHCP client — lease management with JSON state persistence |
+| `description` | SigmaOS DHCP client — lease management with JSON state persistence |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-client |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- isc-dhcp-client
+- None declared.
 
 ## Wiki pages
 

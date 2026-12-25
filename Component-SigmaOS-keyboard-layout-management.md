@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real keyboard layout backend. |
+| `description` | Keyboard Layout Management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-layout-management |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian keyboard-configuration
+- None declared.
 
 ## Wiki pages
 

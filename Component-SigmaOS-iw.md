@@ -13,10 +13,11 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Wireless interface info — scan/link/signal/channels. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iw |
-| `engine` | wireless |
+| `engine` | wireless_tool |
 | `category` | Networking |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian iw
+- None declared.
 
 ## Wiki pages
 

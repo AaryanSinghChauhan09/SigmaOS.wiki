@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot counting and fallback entry selection |
+| `description` | fallback boot component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fallback-boot |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd-boot
+- None declared.
 
 ## Wiki pages
 

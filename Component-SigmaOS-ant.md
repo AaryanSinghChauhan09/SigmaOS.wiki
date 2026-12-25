@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ant — DevOps component for SigmaOS, inspired by Debian ant. Declared scope; repository pending publication. |
+| `description` | SigmaOS-ant — DevOps component for SigmaOS, inspired by Debian ant. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ant |
 | `engine` | build_tool |
 | `category` | DevOps |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ant
+- None declared.
 
 ## Change and integration guidance
 

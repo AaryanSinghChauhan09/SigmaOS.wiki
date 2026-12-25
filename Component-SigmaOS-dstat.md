@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dstat — System Utilities component for SigmaOS, inspired by dstat. Declared scope; repository pending publication. |
+| `description` | SigmaOS-dstat — System Utilities component for SigmaOS, inspired by dstat. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dstat |
 | `engine` | system_monitor |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dstat
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Portablectl — Robotics component for SigmaOS, inspired by systemd-portable. Declared scope; repository pending publication. |
+| `description` | SigmaOS-portablectl — Robotics component for SigmaOS, inspired by systemd-portable. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-portablectl |
 | `engine` | robotics |
 | `category` | Robotics |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd-portable
+- None declared.
 
 ## Change and integration guidance
 

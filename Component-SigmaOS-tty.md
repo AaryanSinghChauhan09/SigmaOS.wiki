@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tty(1)-compatible system information tool |
+| `description` | tty(1)-compatible terminal name printer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tty |
 | `engine` | system_tool |
 | `category` | System Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archlinux-tomoyo — Components component for SigmaOS, inspired by Debian tomoyo-tools. |
+| `description` | SigmaOS-archlinux-tomoyo — Components component for SigmaOS, inspired by Debian tomoyo-tools. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tomoyo |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian tomoyo-tools
+- None declared.
 
 ## Change and integration guidance
 

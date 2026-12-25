@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nmap-inspired network scanning and discovery tool with port scanning and service detection |
+| `description` | Nmap network scanner compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmap |
 | `engine` | app_integration |
 | `category` | Data Tools |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian nmap
+- None declared.
 
 ## Wiki pages
 

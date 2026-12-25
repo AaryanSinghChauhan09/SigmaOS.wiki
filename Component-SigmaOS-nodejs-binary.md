@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nodejs-binary — Developer Tools component for SigmaOS, inspired by Node.js. |
+| `description` | Pre-built Node.js binary distribution with version management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary |
-| `engine` | node_binary |
+| `engine` | unknown |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Node.js
+- None declared.
 
 ## Change and integration guidance
 

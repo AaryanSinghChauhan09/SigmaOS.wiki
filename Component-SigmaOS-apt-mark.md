@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | set/clear auto/manual/hold marks and query mark state |
+| `description` | Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mark |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian apt
+- None declared.
 
 ## Wiki pages
 

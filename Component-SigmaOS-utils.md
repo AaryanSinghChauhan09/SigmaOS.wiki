@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure |
+| `description` | SigmaOS sigmaos-utils component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-utils |
-| `engine` | system_utilities |
-| `category` | System Utilities |
+| `engine` | -utils |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian util-linux
+- native
 
 ## Wiki pages
 

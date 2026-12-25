@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility filter — bounce keys & slow keys (key debounce/delay) for SigmaOS input |
+| `description` | Bounce Keys |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bounce-keys |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME
+- None declared.
 
 ## Wiki pages
 

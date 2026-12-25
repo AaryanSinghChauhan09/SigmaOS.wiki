@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for Android emulator: package management, config deployment, and CLI helpers. |
+| `description` | Android emulator profile manager with device specs and CPU architecture options |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-emulator |
 | `engine` | app_integration |
 | `category` | Virtualization |
-| `language` | shell |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Android Emulator
+- None declared.
 
 ## Wiki pages
 

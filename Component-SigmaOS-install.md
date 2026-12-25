@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme |
+| `description` | SigmaOS installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install |
-| `engine` | installer |
-| `category` | Installer |
-| `language` | bash |
+| `engine` | -install |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gdm3
+- native
 
 ## Wiki pages
 

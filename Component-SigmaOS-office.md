@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Offline-first productivity workspace with documents, spreadsheets, presentations, drawing, databases, CRM, calendar, and tasks |
+| `description` | Unified productivity suite & style integration (OpenOffice, LibreOffice, GenOffice, OnlyOffice, CraftOffice) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office |
 | `engine` | office_style |
 | `category` | Creative |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian LibreOffice
+- None declared.
 
 ## Wiki pages
 

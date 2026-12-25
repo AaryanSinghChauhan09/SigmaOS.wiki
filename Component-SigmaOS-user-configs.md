@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | per-user configuration tree inventory |
+| `description` | User configs component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-configs |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- xdg-user-dirs
+- None declared.
 
 ## Wiki pages
 

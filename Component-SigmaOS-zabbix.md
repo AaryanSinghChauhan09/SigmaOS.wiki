@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Zabbix — Debugging component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication. |
+| `description` | SigmaOS-zabbix — Debugging component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zabbix |
 | `engine` | observability |
 | `category` | Debugging |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Zabbix
+- None declared.
 
 ## Wiki pages
 

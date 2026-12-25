@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real mDNS/Avahi service discovery |
+| `description` | mDNS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mdns |
 | `engine` | networking |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Avahi
+- None declared.
 
 ## Wiki pages
 

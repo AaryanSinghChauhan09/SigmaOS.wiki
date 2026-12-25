@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- None declared.
 
 ## Wiki pages
 

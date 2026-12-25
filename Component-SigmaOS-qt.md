@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Qt GUI toolkit integration — runtime detection and environment management |
+| `description` | SigmaOS Qt GUI toolkit integration — runtime detection and environment management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-qt |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -qt |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Qt
+- native
 
 ## Wiki pages
 

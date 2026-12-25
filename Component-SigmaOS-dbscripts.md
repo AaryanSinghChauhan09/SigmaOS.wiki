@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust implementation of `archlinux/dbscripts`: the tooling that turns |
+| `description` | SigmaOS dbscripts component (Arch Linux inspired) (upstream: archlinux/dbscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbscripts |
 | `engine` | database_tool |
 | `category` | Databases |

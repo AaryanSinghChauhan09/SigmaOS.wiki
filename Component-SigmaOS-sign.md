@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Digital signature and code signing tool |
+| `description` | SigmaOS digital signature and code signing tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sign |
 | `engine` | signer |
 | `category` | Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GnuPG
+- None declared.
 
 ## Change and integration guidance
 

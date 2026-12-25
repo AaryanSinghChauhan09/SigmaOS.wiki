@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GRUB bootloader configuration manager |
+| `description` | GRUB bootloader component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grub |
 | `engine` | bootloader |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GRUB
+- None declared.
 
 ## Wiki pages
 

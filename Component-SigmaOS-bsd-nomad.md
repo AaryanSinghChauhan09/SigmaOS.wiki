@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSD Nomad - Portable BSD for live USB environments |
+| `description` | SigmaOS BSD Nomad - Portable BSD for live USB environments |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-nomad |
 | `engine` | component |
-| `category` | DevOps |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeBSD
+- None declared.
 
 ## Wiki pages
 

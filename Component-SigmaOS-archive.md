@@ -13,7 +13,7 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archive |
-| `engine` | component |
+| `engine` | archive |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GNU tar, Info-ZIP, bsdtar, 7-Zip
 
 ## Change and integration guidance
 

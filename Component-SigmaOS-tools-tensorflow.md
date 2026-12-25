@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge |
+| `description` | tools tensorflow component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tensorflow |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- TensorFlow
+- None declared.
 
 ## Wiki pages
 

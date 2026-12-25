@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | HDFS distributed block manager and replicator |
+| `description` | SigmaOS Tools Hadoop - HDFS distributed block manager and replicator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hadoop |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Hadoop
+- None declared.
 
 ## Wiki pages
 

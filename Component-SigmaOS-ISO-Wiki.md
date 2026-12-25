@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Wiki content repository for the SigmaOS ISO handbook. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki |
-| `engine` | docs_site |
-| `category` | Documentation |
-| `language` | shell |
+| `engine` | -ISO-Wiki |
+| `category` | sigmaos |
+| `language` | other |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Wiki pages
 

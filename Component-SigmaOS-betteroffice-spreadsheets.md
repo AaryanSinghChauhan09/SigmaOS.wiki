@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BetterOffice spreadsheet formula engine and CSV exporter for SigmaOS |
+| `description` | SigmaOS BetterOffice — Spreadsheet component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-spreadsheets |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice Calc
+- None declared.
 
 ## Wiki pages
 

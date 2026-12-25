@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Runtime agent and live coding environment for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime |
-| `engine` | herdr |
+| `engine` | unknown |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | image asset identification and basic analysis |
+| `description` | Art component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-art |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies

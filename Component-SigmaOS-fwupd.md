@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firmware update daemon for SigmaOS — device firmware flashing and verification |
+| `description` | SigmaOS integration for fwupd firmware updater: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd |
-| `engine` | system |
-| `category` | System |
-| `language` | rust |
+| `engine` | app_integration |
+| `category` | Applications |
+| `language` | shell |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- fwupd (LVFS)
+- fwupd firmware updater
 
 ## Wiki pages
 

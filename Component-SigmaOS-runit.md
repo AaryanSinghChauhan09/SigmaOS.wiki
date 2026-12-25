@@ -13,10 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-runit |
-| `engine` | component |
+| `engine` | Rust |
 | `category` | Init System |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian runit
+- None declared.
 
 ## Wiki pages
 

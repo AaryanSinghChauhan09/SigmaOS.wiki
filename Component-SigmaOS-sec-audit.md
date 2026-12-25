@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering |
+| `description` | SigmaOS -sec-audit component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -sec-audit |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Lynis
+- native
 
 ## Wiki pages
 

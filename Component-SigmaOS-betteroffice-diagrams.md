@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BetterOffice diagramming and flowchart engine for SigmaOS |
+| `description` | SigmaOS BetterOffice — Diagramming component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-diagrams |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- LibreOffice Draw
+- None declared.
 
 ## Wiki pages
 

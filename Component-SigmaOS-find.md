@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Local, on-device semantic file search for SigmaOS. Press `SUPER + CTRL + G`, describe what |
+| `description` | semantic file search component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-find |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian catfish
+- None declared.
 
 ## Wiki pages
 

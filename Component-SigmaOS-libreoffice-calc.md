@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LibreOffice Calc spreadsheet integration for SigmaOS |
+| `description` | LibreOffice Calc spreadsheet engine & A1 formula solver for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-calc |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libreoffice-calc
+- None declared.
 
 ## Wiki pages
 

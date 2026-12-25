@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | user manager runtime inspection |
+| `description` | SigmaOS sigmaos-user-daemon-2 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2 |
-| `engine` | service_daemon |
-| `category` | System Services |
+| `engine` | -user-daemon-2 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd
+- native
 
 ## Wiki pages
 

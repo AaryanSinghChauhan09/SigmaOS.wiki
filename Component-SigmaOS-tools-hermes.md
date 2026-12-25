@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hermes Agent task execution model for SigmaOS agentic workflows |
+| `description` | tools hermes component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes |
 | `engine` | component |
 | `category` | Components |

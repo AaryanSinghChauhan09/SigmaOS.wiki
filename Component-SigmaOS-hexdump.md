@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs) |
+| `description` | hexdump(1)-compatible file display tool: -b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs, -n/-s/-v |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump |
 | `engine` | system |
 | `category` | System |

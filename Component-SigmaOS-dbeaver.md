@@ -11,12 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DBeaver connection config reader and writer in Rust |
+| `description` | DBeaver database client compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbeaver |
 | `engine` | app_integration |
 | `category` | Dev Tools |
-| `language` | rust |
-| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +22,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian DBeaver
+- None declared.
 
 ## Wiki pages
 

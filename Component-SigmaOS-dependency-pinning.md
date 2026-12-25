@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apt preferences(5) pinning. |
+| `description` | Dependency Pinning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-pinning |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- apt
+- None declared.
 
 ## Wiki pages
 

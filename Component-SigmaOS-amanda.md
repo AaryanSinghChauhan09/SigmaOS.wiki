@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Amanda — Storage component for SigmaOS, inspired by Debian AMANDA. Declared scope; repository pending publication. |
+| `description` | SigmaOS-amanda — Storage component for SigmaOS, inspired by Debian AMANDA. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amanda |
 | `engine` | backup_tool |
 | `category` | Storage |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian AMANDA
+- None declared.
 
 ## Change and integration guidance
 

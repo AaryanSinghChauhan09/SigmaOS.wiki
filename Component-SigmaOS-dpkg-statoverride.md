@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-statoverride-compatible binary control file generator |
+| `description` | dpkg-statoverride-compatible file stat override database manager + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride |
 | `engine` | packaging |
 | `category` | System |

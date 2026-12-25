@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | B2sum — System Utilities component for SigmaOS, inspired by Debian coreutils. Declared scope; repository pending publication. |
+| `description` | SigmaOS-b2sum — System Utilities component for SigmaOS, inspired by Debian coreutils. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum |
 | `engine` | system_tool |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian coreutils
+- None declared.
 
 ## Change and integration guidance
 

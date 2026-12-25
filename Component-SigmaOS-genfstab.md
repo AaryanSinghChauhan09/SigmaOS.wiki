@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Generate fstab entries for mounted filesystems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genfstab |
-| `engine` | filesystem |
-| `category` | Filesystem |
+| `engine` | -genfstab |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- genfstab
+- native
 
 ## Wiki pages
 

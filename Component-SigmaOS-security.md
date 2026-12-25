@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Privilege separation, mandatory access control (MAC) policy engine, and CVE vulnerability auditor |
+| `description` | Privilege separation, LSM hooks, secure defaults |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security |
 | `engine` | security_core |
 | `category` | Security |
 | `language` | rust |
-| `visibility` | public |
+| `visibility` | private |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux security modules
+- None declared.
 
 ## Wiki pages
 

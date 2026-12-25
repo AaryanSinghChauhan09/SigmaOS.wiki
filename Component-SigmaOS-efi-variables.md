@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | EFI variable store inspector |
+| `description` | efi variables component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-variables |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- efivar
+- None declared.
 
 ## Wiki pages
 

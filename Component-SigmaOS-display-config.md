@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real display configuration backend |
+| `description` |  display config |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display-config |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian arandr
+- None declared.
 
 ## Wiki pages
 

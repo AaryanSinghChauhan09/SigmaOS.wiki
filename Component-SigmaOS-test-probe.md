@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Test-probe — Components component for SigmaOS. |
+| `description` | probe |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-test-probe |
 | `engine` | component |
 | `category` | Components |

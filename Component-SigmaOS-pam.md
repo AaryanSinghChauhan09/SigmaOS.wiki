@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pam — Security component for SigmaOS, inspired by Debian PAM. Declared scope; repository pending publication. |
+| `description` | SigmaOS-pam — Security component for SigmaOS, inspired by Debian PAM. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pam |
 | `engine` | security |
 | `category` | Security |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian PAM
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode |
+| `description` | SigmaOS -calc component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-calc |
-| `engine` | office |
-| `category` | Office |
-| `language` | cpp |
+| `engine` | -calc |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian calc
+- native
 
 ## Wiki pages
 

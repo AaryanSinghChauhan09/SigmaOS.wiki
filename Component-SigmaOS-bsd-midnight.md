@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BSD Midnight - Desktop-oriented BSD with dark theme management |
+| `description` | SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-midnight |
-| `engine` | distro_reference |
-| `category` | BSD |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeBSD
+- None declared.
 
 ## Wiki pages
 

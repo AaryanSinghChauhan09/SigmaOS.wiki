@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Columnar SQL query planner and cost estimator |
+| `description` | SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- BigQuery
+- None declared.
 
 ## Wiki pages
 

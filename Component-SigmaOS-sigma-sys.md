@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | a `no_std` userspace shim |
+| `description` | Userspace syscall shim standardizing memory, IPC, and I/O across SigmaOS components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys |
-| `engine` | sigmaos_component |
-| `category` | System Services |
+| `engine` | -sigma-sys |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian volatility3
+- native
 
 ## Wiki pages
 

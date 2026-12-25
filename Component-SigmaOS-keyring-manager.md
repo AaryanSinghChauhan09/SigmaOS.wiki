@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Secure credential storage with hardware-backed keyring support |
+| `description` | Keyring manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyring-manager |
 | `engine` | keyring_manager |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-keyring
+- None declared.
 
 ## Wiki pages
 

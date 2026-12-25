@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd-homed configuration + user records |
+| `description` |  systemd homed |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-homed |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-homed
+- None declared.
 
 ## Wiki pages
 

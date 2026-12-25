@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OpenAPI/Swagger spec parser & linter |
+| `description` | API documentation component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-api-documentation |
 | `engine` | docs_site |
 | `category` | Documentation |
-| `language` | rust |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian doxygen
+- None declared.
 
 ## Wiki pages
 

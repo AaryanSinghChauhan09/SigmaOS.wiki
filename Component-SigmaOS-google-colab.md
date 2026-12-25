@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Colab-compatible cloud notebook runtime bridge for SigmaOS |
+| `description` | SigmaOS integration for Google Colab local: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-google-colab |
 | `engine` | app_integration |
 | `category` | Applications |

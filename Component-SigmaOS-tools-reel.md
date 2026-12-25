@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Screen recording engine (AaryanSinghChauhan09/omareel parity) |
+| `description` | SigmaOS Tools reel - Screen recording engine (omacom/omareel parity) (upstream: omacom/omareel) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-reel |
 | `engine` | component |
 | `category` | Components |

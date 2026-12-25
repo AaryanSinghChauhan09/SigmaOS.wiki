@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bokeh interactive visualization management for SigmaOS |
+| `description` | SigmaOS integration for Bokeh viz: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bokeh |
 | `engine` | app_integration |
 | `category` | Applications |

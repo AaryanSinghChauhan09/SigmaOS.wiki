@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. |
+| `description` | Userspace virtual filesystem namespace and mount table |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fuse |
 | `engine` | app_integration |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fuse
+- None declared.
 
 ## Wiki pages
 

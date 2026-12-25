@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backend pool load balancer with health checks |
+| `description` | Backend pool with health checks and selection algorithms (round-robin, smooth weighted round-robin, least-connections) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-load-balancer |
 | `engine` | load_balancer |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- haproxy
+- None declared.
 
 ## Change and integration guidance
 

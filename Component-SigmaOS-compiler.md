@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Compiler Toolchain |
+| `description` | SigmaOS Compiler Toolchain |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-compiler |
 | `engine` | dev_tools |
 | `category` | Developer Tools |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GCC
+- None declared.
 
 ## Change and integration guidance
 

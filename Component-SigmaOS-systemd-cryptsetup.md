@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd cryptsetup |
+| `description` |  systemd cryptsetup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-cryptsetup |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cryptsetup
+- None declared.
 
 ## Wiki pages
 

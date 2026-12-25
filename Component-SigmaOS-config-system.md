@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Declarative configuration system |
+| `description` | SigmaOS declarative configuration system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-config-system |
-| `engine` | cloud_provider |
-| `category` | Cloud |
+| `engine` | -config-system |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debconf
+- native
 
 ## Wiki pages
 

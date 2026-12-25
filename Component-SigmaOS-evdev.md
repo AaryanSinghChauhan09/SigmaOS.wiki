@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | input device inventory |
+| `description` | evdev |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-evdev |
 | `engine` | hardware |
 | `category` | Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libevdev
+- None declared.
 
 ## Wiki pages
 

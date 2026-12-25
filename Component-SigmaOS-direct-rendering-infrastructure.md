@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DRM/KMS/GBM inventory. |
+| `description` | Direct Rendering Infrastructure |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-direct-rendering-infrastructure |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Mesa
+- None declared.
 
 ## Wiki pages
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | m1n1 A17 bootloader port - Apple Silicon stage-1 bring-up (C core + Rust tooling) |
+| `description` | M1N1 bootloader component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-m1n1 |
 | `engine` | bootloader |
 | `category` | System Services |
-| `language` | python |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- m1n1
+- None declared.
 
 ## Wiki pages
 
