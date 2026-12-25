@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dashboard of component health & parity gaps |
+| `description` | Fleet health & parity-gap dashboard — registry status, publish backlog, drift, actionable planned, dangling consolidations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components |
 | `engine` | state_of |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-logind
+- fleet registry audit
 
 ## Wiki pages
 
