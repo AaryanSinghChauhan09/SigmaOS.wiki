@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Emacs vterm: package management, config deployment, and CLI helpers. |
+| `description` | SigmaOS integration for Emacs vterm: package management, config deployment, and CLI helpers. (consolidated into SigmaOS-emacs-config-directory) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-vterm |
 | `engine` | app_integration |
 | `category` | Applications |
 | `language` | shell |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

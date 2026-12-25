@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | elementaryOS distribution compatibility layer for SigmaOS |
+| `description` | elementaryOS distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-elementaryos) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elementaryos |
 | `engine` | Rust |
 | `category` | Distribution |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
