@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Graphing calculator with expression evaluation |
+| `description` | Graphing calculator — expression parser/evaluator (~25 fns) + sparkline/SVG plotting (Qalculate-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator |
 | `engine` | graphing_calculator |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
