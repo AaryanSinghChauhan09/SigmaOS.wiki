@@ -34,6 +34,8 @@ Distro-inspiration roadmap: [docs/FUTURE_PLAN_DISTROS.md](https://github.com/Aar
 - [Architecture](Core-Library-Architecture.md) — module layout & design
 - [5-Layer OS Architecture & Repo Mapping](OS-Layer-Architecture-Mapping.md) — `/boot`, `/kernel`, `/lib`, `/user`, `/build` mapping across the SigmaOS fleet
 - [SigmaOS 1.0 Product Integration & 90-Day Roadmap](SigmaOS-1.0-Product-Integration-Roadmap.md) — hardware certification, unified installer/recovery, package coherence, and fleet consolidation
+- [Debian & Derivatives Gap Analysis](Debian-And-Derivatives-Gap-Analysis.md) — `audit_debian_derivative_parity.py` (`205/205` passing, `0` failed) & `219/219` checked-out Rust suites passing `cargo test --offline`
+- [Mint 27 Parity & Gaps](Mint-27-Parity-And-Gaps.md) · [Pop!_OS Parity & Gaps](Pop-OS-Parity-And-Gaps.md) · [Remaining Work](REMAINING_WORK.md) · [Skills Registry](Skills-Registry.md)
 - [ISO Build](ISO-Build.md) — image pipeline
 - [Development](Development.md) · [Contributing](Contributing.md) ·
   [Testing](Testing.md) · [Security](Security.md)
