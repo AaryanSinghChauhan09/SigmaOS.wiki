@@ -11,17 +11,17 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Token-bucket policer and strict-priority/DRR schedulers for SigmaOS |
+| `description` | Token-bucket policer and strict-priority/DRR schedulers for SigmaOS (tc tbf/prio/drr-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-qos |
-| `engine` | common_lib |
+| `engine` | qos |
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
