@@ -11,17 +11,17 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS binutils: ar archives, ELF inspection |
+| `description` | Binutils ar(1) static-archive tool — !<arch>/thin parse, GNU long-name table, create/extract/replace/delete (ELF inspection covered by elf-utilities/elf-symbol-management) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-binutils |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
