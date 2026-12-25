@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | io_uring: async I/O submission/completion rings |
+| `description` | io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-io-uring |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
