@@ -17,7 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Desktop Environment |
 | `language` | css |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
