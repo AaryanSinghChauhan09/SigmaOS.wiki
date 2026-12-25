@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4359 declarations**, **4359 distinct component names**, **0 names with repeated declarations**, and **4359 distinct repository URLs**.
+Registry snapshot: **4360 declarations**, **4360 distinct component names**, **0 names with repeated declarations**, and **4360 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3756,6 +3756,7 @@ Registry snapshot: **4359 declarations**, **4359 distinct component names**, **0
 - [SigmaOS-lscpu](Component-SigmaOS-lscpu.md)
 - [SigmaOS-lspci](Component-SigmaOS-lspci.md)
 - [SigmaOS-m4](Component-SigmaOS-m4.md)
+- [SigmaOS-macchanger](Component-SigmaOS-macchanger.md)
 - [SigmaOS-memtester](Component-SigmaOS-memtester.md)
 - [SigmaOS-mergechanges](Component-SigmaOS-mergechanges.md)
 - [SigmaOS-meta](Component-SigmaOS-meta.md)
