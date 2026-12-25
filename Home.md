@@ -1,7 +1,7 @@
 # SigmaOS
 
 SigmaOS is a Linux distribution shipped on two base tracks: an **Arch-based**
-edition (stock kernel + official Arch packages, Omarchy-inspired pre-configured
+edition (stock kernel + official Arch packages, pre-configured
 Hyprland desktop) and a **Debian-based** edition (Debian trixie, APT, XFCE
 live image, d-i preseed installer). It is not a custom-kernel project.
 
@@ -21,9 +21,9 @@ live image, d-i preseed installer). It is not a custom-kernel project.
 |------|------|
 | [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Bootable images, live desktop, installers, releases |
 | `Sigma` (this repo) | Component registry & control plane — Rust system library, CLI tools, docs |
-| `SigmaOS-*` (~1,950 repos) | Individual components: tools, desktops, themes, packaging, kernels |
+| `SigmaOS-*` (hundreds of component repositories) | Individual components: tools, desktops, themes, packaging, kernels |
 
-Fleet registry: `SigmaOS-meta/COMPONENTS.toml` (~4,300 declarations).
+Fleet registry: `SigmaOS-meta/COMPONENTS.toml` (~4,375 declarations).
 Distro-inspiration roadmap: [docs/FUTURE_PLAN_DISTROS.md](https://github.com/AaryanSinghChauhan09/Sigma/blob/main/docs/FUTURE_PLAN_DISTROS.md)
 (Arch / Debian / Mint / NixOS / *BSD → SigmaOS actions).
 
