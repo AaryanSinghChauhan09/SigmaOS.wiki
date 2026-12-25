@@ -11,7 +11,7 @@
 | `mintsources` / `repolib` | `SigmaOS-mintsources`, `SigmaOS-repoman` | `22/22` (`mintsources`), `2/2` (`repoman`) | `[PASS] compliant` |
 | `mintnanny` | `SigmaOS-mintnanny` | `18/18` | `[PASS] compliant` |
 | `mintbackup` | `SigmaOS-mintbackup` | `17/17` | `[PASS] compliant` |
-| `mintupdate` | `SigmaOS-mintupdate` | `14/14` | `[PASS] compliant` |
+| `mintupdate` / `mintupgrade` | `SigmaOS-mintupdate` (includes pinned-suite `plan_release_upgrade` + snapshot guard) | `15/15` | `[PASS] compliant` |
 | `mintstick` | `SigmaOS-mintstick`, `SigmaOS-popsicle` | `12/12` (`mintstick`), `2/2` (`popsicle`) | `[PASS] compliant` |
 | `mintlocale` | `SigmaOS-mintlocale` | `11/11` | `[PASS] compliant` |
 | `mintdrivers` | `SigmaOS-mint-drivers`, `SigmaOS-nvidia-settings` | `9/9` (`mint-drivers`), `3/3` (`nvidia-settings`) | `[PASS] compliant` |
@@ -28,6 +28,6 @@
 
 ## 2. Remaining Mint 27 Capabilities & Next Targets for SigmaOS
 
-- **Upgrade & System Admin Utilities:** `mintupgrade` (major release upgrade assistant), `mintsysadm`; note `SigmaOS-doctor` (`smoke.sh` passing; `[PASS] compliant`) covers crash/diagnostic reporting (`mintreport`) and `SigmaOS-mintinstall` (`5/5` tests) covers `captain` local `.deb`/`.flatpakref` handling.
-- **Desktop Productivity & Media:** `bulky` (batch file renamer), `warpinator` (LAN peer-to-peer file transfer), `sticky` (desktop notes), `hypnotix` (IPTV/media player — consolidate with `SigmaOS-media-player`), `xreader`/`xviewer`/`xed`/`pix`/`nemo`/`thingy` (document/image/text/file-manager integration in `SigmaOS-desktop` and `SigmaOS-file-manager-system`).
+- **Upgrade & System Admin Utilities:** `mintsysadm`; note `SigmaOS-mintupdate` (`15/15` tests) covers `mintupgrade` pinned-suite release transitions, `SigmaOS-doctor` (`smoke.sh` passing; `[PASS] compliant`) covers crash/diagnostic reporting (`mintreport`), and `SigmaOS-mintinstall` (`5/5` tests) covers `captain` local `.deb`/`.flatpakref` handling.
+- **Desktop Productivity & Media:** `warpinator` (LAN peer-to-peer file transfer), `sticky` (desktop notes), `hypnotix` (IPTV/media player — consolidate with `SigmaOS-media-player`), `xreader`/`xviewer`/`xed`/`pix`/`nemo`/`thingy` (document/image/text/file-manager integration in `SigmaOS-desktop` and `SigmaOS-file-manager-system` (`2/2` tests, `[PASS] compliant`)).
 - **Artwork & Themes:** `mint-artwork`, `mint-themes`, `mint-l-theme`, `mint-x-icons`, `mint-y-icons`, `mint-cursor-themes`, `grub2-theme-mint`, `slick-greeter` — consolidate into `SigmaOS-bootloader-theme`, `SigmaOS-waybar-themes`, and `SigmaOS-desktop` with strict SigmaOS branding.
