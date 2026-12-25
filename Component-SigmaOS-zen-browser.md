@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Zen Browser compatibility layer for SigmaOS |
+| `description` | Zen Browser workspace, theme, and profile integration in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zen-browser |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Browser |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Zen Browser
 
 ## Wiki pages
 

@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SAS statistical software compatibility layer for SigmaOS |
+| `description` | SAS statistical analytics runtime bridge for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sas |
 | `engine` | app_integration |
 | `category` | Data Tools |
+| `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- SAS
 
 ## Wiki pages
 

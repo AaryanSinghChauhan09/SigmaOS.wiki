@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility Manager accessibility manager compatibility layer for SigmaOS |
+| `description` | Desktop accessibility features |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-manager |
 | `engine` | app_integration |
 | `category` | Accessibility |
+| `language` | unknown |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- orca
 
 ## Wiki pages
 

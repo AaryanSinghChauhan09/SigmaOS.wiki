@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Jupyter notebook compatibility layer for SigmaOS |
+| `description` | Jupyter kernel and session management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jupyter |
 | `engine` | app_integration |
 | `category` | Data Tools |
+| `language` | unknown |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian jupyter
 
 ## Wiki pages
 

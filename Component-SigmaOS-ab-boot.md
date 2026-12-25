@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -ab-boot component |
+| `description` | A/B bootloader slot management with try-boot and auto-rollback. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot |
-| `engine` | -ab-boot |
-| `category` | sigmaos |
+| `engine` | boot |
+| `category` | Boot |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

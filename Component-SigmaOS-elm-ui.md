@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | elm-ui platform GUI toolkit component |
+| `description` | Elm UI declarative layout engine integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elm-ui |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Elm
 
 ## Wiki pages
 

@@ -7,14 +7,16 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-load-balancer` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Backend pool with health checks and selection algorithms (round-robin, smooth weighted round-robin, least-connections) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-load-balancer |
-| `engine` | load_balancer |
-| `category` | Utilities |
+| `engine` | load_balancer<br>load-balancer |
+| `category` | Utilities<br>System Services |
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
@@ -25,7 +27,8 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- haproxy
+- native
 
 ## Change and integration guidance
 

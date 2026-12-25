@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | genoffice sheets component |
+| `description` | GenOffice Sheets: named range registry and column statistics engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LibreOffice Calc
 
 ## Wiki pages
 

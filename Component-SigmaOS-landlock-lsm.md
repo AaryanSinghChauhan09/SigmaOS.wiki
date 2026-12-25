@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Landlock LSM |
+| `description` | Landlock LSM status |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-landlock-lsm |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Landlock
 
 ## Wiki pages
 

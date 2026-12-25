@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ksysguard — System Utilities component for SigmaOS, inspired by ksysguard. Declared scope; repository pending publication. |
+| `description` | Ksysguard — System Utilities component for SigmaOS, inspired by ksysguard. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ksysguard |
 | `engine` | system_monitor |
 | `category` | System Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- ksysguard
 
 ## Change and integration guidance
 

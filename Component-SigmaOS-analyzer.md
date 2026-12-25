@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-analyzer — Components component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Analyzer — Components component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-analyzer |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |

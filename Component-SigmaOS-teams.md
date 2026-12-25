@@ -15,6 +15,8 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-teams |
 | `engine` | app_integration |
 | `category` | Collaboration |
+| `language` | unknown |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies

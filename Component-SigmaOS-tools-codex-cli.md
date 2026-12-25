@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools codex cli component |
+| `description` | Codex CLI command generation request/response model for SigmaOS terminal |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- OpenAI Codex CLI
 
 ## Wiki pages
 

@@ -7,6 +7,8 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |

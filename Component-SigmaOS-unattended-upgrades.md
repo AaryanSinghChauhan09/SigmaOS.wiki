@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Unattended security-upgrade daemon — origin/pattern allow-lists, phased apt-get download+install, dry-run default, JSONL upgrade journal |
+| `description` | Unattended security-upgrade daemon — origin/pattern allow-lists, package blacklist, phased apt-get download+install, dry-run default, JSONL upgrade journal |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unattended-upgrades |
 | `engine` | unattended-upgrades |
 | `category` | Package Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian unattended-upgrades
+- Debian unattended-upgrades, apt periodic, Tails auto-update
 
 ## Change and integration guidance
 

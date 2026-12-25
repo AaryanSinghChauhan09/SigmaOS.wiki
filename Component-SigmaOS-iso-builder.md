@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bootable ISO builder |
+| `description` | Iso-builder component - archiso image builder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iso-builder |
 | `engine` | iso_builder |
 | `category` | Utilities |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- xorriso
 
 ## Wiki pages
 

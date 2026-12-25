@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  auth agents |
+| `description` | PolicyKit authentication-agent management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auth-agents |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian libpam
 
 ## Wiki pages
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BetterOffice — Presentation slides component |
+| `description` | BetterOffice presentation slides engine for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-slides |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LibreOffice Impress
 
 ## Wiki pages
 

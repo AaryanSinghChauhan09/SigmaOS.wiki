@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GPU Performance Monitoring |
+| `description` | NVIDIA GPU metrics via nvidia-smi. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-performance-monitoring |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- nvtop
 
 ## Wiki pages
 

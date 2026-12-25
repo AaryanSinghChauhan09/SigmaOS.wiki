@@ -15,6 +15,8 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch |
 | `engine` | app_integration |
 | `category` | Utilities |
+| `language` | unknown |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GNOME Clocks
 
 ## Change and integration guidance
 

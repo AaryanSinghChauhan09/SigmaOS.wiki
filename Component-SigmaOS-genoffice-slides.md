@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS GenOffice — Presentation slides component |
+| `description` | GenOffice presentation slides library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-slides |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian LibreOffice
 
 ## Wiki pages
 

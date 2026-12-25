@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nginx |
+| `description` | nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nginx |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian nginx
 
 ## Wiki pages
 

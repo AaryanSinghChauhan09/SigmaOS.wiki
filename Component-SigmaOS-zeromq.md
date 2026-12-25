@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS ZeroMQ messaging integration component (Messaging) |
+| `description` | ZeroMQ messaging integration component (Messaging) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ZeroMQ
 
 ## Wiki pages
 

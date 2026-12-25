@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | X11 Display Server display server compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-x11-display-server |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Display |
+| `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- X.Org
 
 ## Change and integration guidance
 

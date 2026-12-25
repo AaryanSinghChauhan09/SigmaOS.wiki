@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Major-release upgrade assistant |
+| `description` | Upgrade — Package Management component for SigmaOS, inspired by Debian do-release-upgrade. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade |
 | `engine` | upgrade |
 | `category` | Package Management |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian do-release-upgrade
 
 ## Wiki pages
 

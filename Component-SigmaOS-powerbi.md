@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PowerBI business intelligence compatibility layer for SigmaOS |
+| `description` | Power BI Desktop launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-powerbi |
 | `engine` | app_integration |
 | `category` | Data Tools |
+| `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Power BI
 
 ## Wiki pages
 

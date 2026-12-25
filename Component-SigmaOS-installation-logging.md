@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Installation Logging |
+| `description` | Installer log discovery & triage. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installation-logging |
 | `engine` | installer |
 | `category` | Installer |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- debian-installer
 
 ## Wiki pages
 

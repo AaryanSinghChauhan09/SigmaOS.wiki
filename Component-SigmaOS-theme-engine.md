@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme engine component for SigmaOS |
+| `description` | Theme Engine — theme rendering and color synthesis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GTK
 
 ## Wiki pages
 

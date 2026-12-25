@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel module registry: deps, topo load order, refcounted unload for SigmaOS |
+| `description` | Kernel-modules — Kernel component for SigmaOS, inspired by kmod. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules |
 | `engine` | common_lib |
 | `category` | Kernel |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- kmod
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-openoffice-writer — Office component for SigmaOS, inspired by OpenOffice Writer. |
+| `description` | Openoffice-writer — Office component for SigmaOS, inspired by OpenOffice Writer. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer |
 | `engine` | office |
 | `category` | Office |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- OpenOffice Writer
 
 ## Change and integration guidance
 

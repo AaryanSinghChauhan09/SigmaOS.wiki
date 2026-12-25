@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Pandas: package management, config deployment, and CLI helpers. |
+| `description` | Pandas — tabular data manipulation & analysis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pandas |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printer Discovery |
+| `description` | Real printer discovery backends. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printer-discovery |
 | `engine` | printing |
 | `category` | Printing |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- CUPS
 
 ## Wiki pages
 

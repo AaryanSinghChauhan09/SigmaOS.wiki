@@ -11,10 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Timer timer compatibility layer for SigmaOS |
+| `description` | Integration for GNOME Timer: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timer |
 | `engine` | app_integration |
 | `category` | Utilities |
+| `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -22,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- systemd
 
 ## Wiki pages
 

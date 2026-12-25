@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for KDE Connect: package management, config deployment, and CLI helpers. |
+| `description` | KDE Connect device manager — devices/ping/rpc. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- KDE Connect
+- Debian kdeconnect
 
 ## Wiki pages
 

@@ -15,6 +15,8 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-endnote |
 | `engine` | app_integration |
 | `category` | Utilities |
+| `language` | unknown |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies

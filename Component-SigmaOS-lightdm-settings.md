@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lightdm settings component for SigmaOS |
+| `description` | LightDM configuration audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm-settings |
 | `engine` | configurator |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian lightdm-settings
 
 ## Wiki pages
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon screensaver component for SigmaOS |
+| `description` | Cinnamon screensaver/lock component port |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver |
 | `engine` | screensaver |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cinnamon-screensaver
 
 ## Wiki pages
 

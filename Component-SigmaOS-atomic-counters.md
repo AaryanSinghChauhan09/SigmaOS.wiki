@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | atomic counters component |
+| `description` | kernel atomic/REFCOUNT hardening audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-atomic-counters |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Wiki pages
 

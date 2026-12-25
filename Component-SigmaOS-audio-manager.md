@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio manager for SigmaOS |
+| `description` | PipeWire/PulseAudio control via pactl |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-manager |
 | `engine` | audio_manager |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian PulseAudio
 
 ## Wiki pages
 

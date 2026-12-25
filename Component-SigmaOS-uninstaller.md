@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Uninstaller for SigmaOS |
+| `description` | Package removal helper — preview, orphans, autoremove, search. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uninstaller |
-| `engine` | uninstaller |
+| `engine` | package_manager |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian catfish
 
 ## Wiki pages
 

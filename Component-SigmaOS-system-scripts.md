@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System scripts component for SigmaOS |
+| `description` | Script inventory and hygiene audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-scripts |
 | `engine` | system_core |
 | `category` | System Services |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- debhelper
 
 ## Wiki pages
 

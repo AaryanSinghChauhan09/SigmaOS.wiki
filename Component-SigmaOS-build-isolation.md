@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Build Isolation |
+| `description` | Build sandboxing via bubblewrap. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-build-isolation |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian sbuild
 
 ## Wiki pages
 

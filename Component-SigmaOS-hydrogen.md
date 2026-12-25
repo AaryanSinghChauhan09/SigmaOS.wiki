@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hydrogen — Multimedia component for SigmaOS, inspired by Debian hydrogen. Declared scope; repository pending publication. |
+| `description` | Hydrogen — Multimedia component for SigmaOS, inspired by Debian hydrogen. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hydrogen |
 | `engine` | audio_tool |
 | `category` | Multimedia |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian hydrogen
 
 ## Change and integration guidance
 

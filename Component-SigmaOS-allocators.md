@@ -7,14 +7,16 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-allocators` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Low-level Rust memory allocation primitives: buddy frame allocator + slab object caches |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-allocators |
-| `engine` | common_lib |
-| `category` | Developer Tools |
+| `engine` | common_lib<br>allocators |
+| `category` | Developer Tools<br>System Services |
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
@@ -25,7 +27,8 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian volatility3
+- native
 
 ## Wiki pages
 

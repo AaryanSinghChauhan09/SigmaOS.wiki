@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | APT package-cache daemon — pull-through proxy for Debian repositories with local .deb cache and ETag revalidation |
+| `description` | APT package-cache daemon — pull-through proxy for Debian repositories with local .deb cache, IPv6/IPv4 listener, noninteractive config |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher-ng |
 | `engine` | apt-cacher-ng |
 | `category` | System |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- apt-cacher-ng, Debian archive mirrors
+- apt-cacher-ng, Debian archive mirrors, squid refresh patterns
 
 ## Change and integration guidance
 

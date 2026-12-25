@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security audit component for SigmaOS |
+| `description` | package security audit and vulnerability tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-audit |
 | `engine` | security_core |
 | `category` | Security |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- debsums
 
 ## Wiki pages
 

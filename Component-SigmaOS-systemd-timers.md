@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd timers |
+| `description` | systemd .timer unit parsing + scheduling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-timers |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd
 
 ## Wiki pages
 

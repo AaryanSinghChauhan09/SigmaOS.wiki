@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Plugin registry & manifest index |
+| `description` | Plugin registry — hosted plugin catalog and metadata service (Rails app with conformance test corpus) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry |
 | `engine` | plugin_registry |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian libpeas
 
 ## Wiki pages
 

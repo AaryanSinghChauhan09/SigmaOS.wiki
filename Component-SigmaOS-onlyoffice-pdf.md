@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS OnlyOffice component - Rust implementation with AAA tests |
+| `description` | OnlyOffice PDF library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-pdf |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ONLYOFFICE
 
 ## Wiki pages
 

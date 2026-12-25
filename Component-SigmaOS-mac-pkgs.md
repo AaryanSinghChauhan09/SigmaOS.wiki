@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS macOS package set |
+| `description` | MacOS package set |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac-pkgs |
-| `engine` | -mac-pkgs |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Homebrew
 
 ## Wiki pages
 

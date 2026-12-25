@@ -11,21 +11,21 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System call dispatcher: table-driven syscall routing |
+| `description` | Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher |
-| `engine` | kernel_subsystem |
-| `category` | Kernel |
+| `engine` | syscall-dispatcher |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- None declared.
+- Linux syscall interface
 
 ## Change and integration guidance
 

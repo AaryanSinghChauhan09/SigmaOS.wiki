@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for WayVNC Wayland VNC: package management, config deployment, and CLI helpers. |
+| `description` | wayvnc VNC server control — start/stop/status/config. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
-| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- WayVNC Wayland VNC
+- Debian wayvnc
 
 ## Wiki pages
 

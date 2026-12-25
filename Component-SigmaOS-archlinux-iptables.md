@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-iptables — Components component for SigmaOS, inspired by Debian iptables. |
+| `description` | Archlinux-iptables — Components component for SigmaOS, inspired by Debian iptables. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables |
 | `engine` | component |
 | `category` | Components |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian iptables
 
 ## Change and integration guidance
 

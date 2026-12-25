@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User guide |
+| `description` | Guide-user — Documentation component for SigmaOS, inspired by Debian yelp. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user |
 | `engine` | docs_site |
 | `category` | Documentation |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian yelp
 
 ## Change and integration guidance
 

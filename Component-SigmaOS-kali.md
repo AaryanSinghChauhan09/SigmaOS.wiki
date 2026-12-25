@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Kali distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-kali) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kali |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Distribution |
+| `language` | rust |
+| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Kali Linux
 
 ## Change and integration guidance
 

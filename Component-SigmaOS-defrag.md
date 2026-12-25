@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem defragmentation manager extracted from SigmaOS-system |
+| `description` | Filesystem defragmentation/balancing — btrfs balance, f2fs defrag, ext4 e4defrag; filesystem-aware with interactive confirm. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-defrag |
 | `engine` | common_lib |
 | `category` | System Services |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Linux VFS
 
 ## Wiki pages
 

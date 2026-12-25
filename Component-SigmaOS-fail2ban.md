@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking |
+| `description` | Fail2ban-inspired intrusion prevention system with log monitoring and IP blocking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fail2ban |
-| `engine` | -fail2ban |
-| `category` | security |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian fail2ban
 
 ## Wiki pages
 

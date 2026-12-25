@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS ISO root filesystem structure and livecd builder |
+| `description` | ISO root filesystem structure and livecd builder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iso-root |
 | `engine` | iso_builder |
 | `category` | Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Linux VFS
 
 ## Change and integration guidance
 

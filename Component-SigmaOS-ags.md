@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ags — Components component for SigmaOS, inspired by Aylur GTK Shell. Declared scope; repository pending publication. |
+| `description` | Ags — Components component for SigmaOS, inspired by Aylur GTK Shell. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ags |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Aylur GTK Shell
 
 ## Change and integration guidance
 

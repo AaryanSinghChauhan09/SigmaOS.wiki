@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Psmisc |
+| `description` | /proc-based process utilities (pstree, killall matching, |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-psmisc |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian psmisc
 
 ## Wiki pages
 

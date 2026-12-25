@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration component |
+| `description` | Front-end over the `SigmaOS_math` integration library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-math |
-| `engine` | -math |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | scientific |
+| `category` | Science |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- GNU Octave
 
 ## Wiki pages
 

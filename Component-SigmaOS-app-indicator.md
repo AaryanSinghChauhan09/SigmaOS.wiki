@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  app indicator |
+| `description` | system-tray / app-indicator lifecycle manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-indicator |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- libappindicator
 
 ## Wiki pages
 

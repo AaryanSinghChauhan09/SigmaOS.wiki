@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application APIs 2 component for SigmaOS |
+| `description` | live D-Bus name-ownership audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2 |
-| `engine` | -application-apis-2 |
-| `category` | sigmaos |
+| `engine` | common_lib |
+| `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- local component
 
 ## Wiki pages
 

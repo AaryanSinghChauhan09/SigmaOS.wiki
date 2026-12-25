@@ -7,14 +7,16 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-binutils` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Binutils ar(1) static-archive tool — !<arch>/thin parse, GNU long-name table, create/extract/replace/delete (ELF inspection covered by elf-utilities/elf-symbol-management) |
+| `description` | Binutils ar(1) static-archive tool — !<arch>/thin parse, GNU long-name table, create/extract/replace/delete (ELF inspection covered by elf-utilities/elf-symbol-management)<br>GNU binutils-inspired static archive (ar) tool — archive parse/create/list/extract/delete with long-name table and thin-archive support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-binutils |
-| `engine` | compiler_toolchain |
-| `category` | Compilers |
+| `engine` | compiler_toolchain<br>binutils |
+| `category` | Compilers<br>System Services |
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
@@ -25,7 +27,8 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian binutils
+- binutils, GNU ar
 
 ## Change and integration guidance
 

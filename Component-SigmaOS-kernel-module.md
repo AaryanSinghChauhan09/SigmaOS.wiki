@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel module component for SigmaOS |
+| `description` | Kernel-module — System Services component for SigmaOS, inspired by Debian kmod. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module |
 | `engine` | kernel_core |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian kmod
 
 ## Change and integration guidance
 

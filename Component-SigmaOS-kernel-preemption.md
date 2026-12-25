@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel preemption component |
+| `description` | Kernel-preemption — Kernel component for SigmaOS, inspired by Linux kernel. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal themes component for SigmaOS |
+| `description` | terminal color theme parser/editor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian foot
 
 ## Wiki pages
 

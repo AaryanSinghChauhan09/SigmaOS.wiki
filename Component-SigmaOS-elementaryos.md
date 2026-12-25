@@ -13,8 +13,10 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | elementaryOS distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-elementaryos) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elementaryos |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Distribution |
+| `language` | rust |
+| `visibility` | public |
 | `status` | archived |
 
 ## Dependencies
@@ -23,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- elementary OS
 
 ## Change and integration guidance
 

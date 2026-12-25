@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Theming, Elementary/SigmaOS Design Tokens & Color Palettes |
+| `description` | Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme |
 | `engine` | theme_engine |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mint-themes
 
 ## Wiki pages
 

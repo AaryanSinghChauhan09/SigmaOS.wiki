@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-cset — Components component for SigmaOS, inspired by cpuset. Declared scope; repository pending publication. |
+| `description` | Cset — Components component for SigmaOS, inspired by cpuset. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cset |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- cpuset
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Travel component for SigmaOS |
+| `description` | timezone/world-clock utilities for travel planning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-travel |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

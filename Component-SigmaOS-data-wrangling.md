@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -data-wrangling component |
+| `description` | ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling |
-| `engine` | -data-wrangling |
-| `category` | sigmaos |
+| `engine` | data_engineering |
+| `category` | Data Engineering |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- pandas
 
 ## Wiki pages
 

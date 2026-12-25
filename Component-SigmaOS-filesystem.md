@@ -11,13 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Virtual filesystem layer, journaling & zero-copy paths |
+| `description` | Filesystem metadata journal — append-only WAL with CRC-32 records, commit/abort transactions, crash-recovery replay, and persistent store. Complements SigmaOS-vfs (mount tables/path resolution) with the durability layer. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem |
 | `engine` | vfs_core |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | private |
-| `status` | implemented |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux VFS
 
 ## Wiki pages
 

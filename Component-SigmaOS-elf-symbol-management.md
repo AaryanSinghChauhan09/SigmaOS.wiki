@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ELF Symbol Management |
+| `description` | ELF symbol table parser. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elf-symbol-management |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- binutils
 
 ## Wiki pages
 

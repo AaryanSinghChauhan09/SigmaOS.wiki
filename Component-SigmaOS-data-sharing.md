@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Sharing — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Data sharing model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-sharing |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

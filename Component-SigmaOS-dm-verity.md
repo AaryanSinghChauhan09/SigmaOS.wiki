@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dm-verity |
+| `description` | dm-verity image management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dm-verity |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel dm-verity
 
 ## Wiki pages
 

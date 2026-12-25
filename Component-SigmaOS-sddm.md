@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for SDDM display manager: package management, config deployment, and CLI helpers. |
+| `description` | SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sddm |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SDDM display manager
+- Debian sddm
 
 ## Wiki pages
 

@@ -13,19 +13,19 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-io-uring |
-| `engine` | kernel_subsystem |
-| `category` | Kernel |
+| `engine` | io-uring |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- None declared.
+- io_uring, Linux AIO
 
 ## Change and integration guidance
 

@@ -21,11 +21,11 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- None declared.
+- Linux team driver, netplan bonding
 
 ## Change and integration guidance
 

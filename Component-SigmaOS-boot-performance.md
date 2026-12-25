@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | boot performance component |
+| `description` | boot timing analysis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-performance |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd-analyze
 
 ## Wiki pages
 
