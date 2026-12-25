@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VPN vpn compatibility layer for SigmaOS |
+| `description` | VPN vpn compatibility layer for SigmaOS (consolidated into SigmaOS-vpn-manager) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vpn |
 | `engine` | app_integration |
 | `category` | Network |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
