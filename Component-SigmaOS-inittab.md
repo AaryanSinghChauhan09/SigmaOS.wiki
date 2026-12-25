@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SysV inittab parser and runlevel action dispatcher for SigmaOS |
+| `description` | SysV inittab parser and runlevel action dispatcher: 14 action keywords, per-action runlevel rules, boot+runlevel action plans |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-inittab |
 | `engine` | common_lib |
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
