@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Low-level Rust memory allocation primitives for SigmaOS, currently comprising a buddy frame allocator and slab allocation/cache code. |
+| `description` | Low-level Rust memory allocation primitives: buddy frame allocator + slab object caches |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-allocators |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
