@@ -24,7 +24,7 @@ The earlier GitHub content-creation rate limit (`403`) has been resolved; all pr
 1. All `SigmaOS-*` repositories are **public** with Wikis enabled (private repos were normalized fleet-wide on 2026-12-19).
 2. Formerly queued local implementations are live on GitHub: `SigmaOS-mesg`, `SigmaOS-msgfmt`, `SigmaOS-script`, `SigmaOS-timer2`, `SigmaOS-wall`, `SigmaOS-chfn`.
 3. `SigmaOS-pinky` is implemented and its GitHub repository is live (finger(1)-compatible user information reporter).
-4. Implemented locally (pending GitHub publish, rate-limited): `SigmaOS-seatd`, `SigmaOS-mandoc`, `SigmaOS-cloud-init`, plus the sandbox/power/tor/firejail/apt-cacher-ng/macchanger/firmware-manager/text-editor/files/disk/notify/power/media-player/image-viewer/archive/packages set. Remaining named gap: `SigmaOS-elogind` (plus `SigmaOS-ufw` and `SigmaOS-pve-manager`); see `DISTRO_INSPIRATION_PLAN.md` for the wave-2 gap analysis.
+4. Implemented locally (pending GitHub publish, rate-limited): `SigmaOS-seatd`, `SigmaOS-mandoc`, `SigmaOS-cloud-init`, plus the sandbox/power/tor/firejail/apt-cacher-ng/macchanger/firmware-manager/text-editor/files/disk/notify/power/media-player/image-viewer/archive/packages set. All named gaps now implemented locally (pending GitHub publish): `SigmaOS-seatd`, `SigmaOS-elogind`, `SigmaOS-mandoc`, `SigmaOS-pve-manager`, `SigmaOS-cloud-init`; remaining: `SigmaOS-ufw`; see `DISTRO_INSPIRATION_PLAN.md` for the wave-2 gap analysis.
 
 ## 3. User-Journey Release Gates & Hardware Compatibility
 
