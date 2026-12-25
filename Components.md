@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4360 declarations**, **4360 distinct component names**, **0 names with repeated declarations**, and **4360 distinct repository URLs**.
+Registry snapshot: **4361 declarations**, **4361 distinct component names**, **0 names with repeated declarations**, and **4361 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3790,6 +3790,7 @@ Registry snapshot: **4360 declarations**, **4360 distinct component names**, **0
 - [SigmaOS-tempfile](Component-SigmaOS-tempfile.md)
 - [SigmaOS-thermal-manager](Component-SigmaOS-thermal-manager.md)
 - [SigmaOS-time](Component-SigmaOS-time.md)
+- [SigmaOS-tor](Component-SigmaOS-tor.md)
 - [SigmaOS-tree](Component-SigmaOS-tree.md)
 - [SigmaOS-ucf](Component-SigmaOS-ucf.md)
 - [SigmaOS-udev](Component-SigmaOS-udev.md)
