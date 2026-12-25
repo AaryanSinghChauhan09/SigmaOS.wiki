@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A Rust command-routing model. CliRouter registers command metadata, resolves routes against arguments, groups and lists commands, and records route conflicts. |
+| `description` | Command-routing model: command registry, argv resolution with prefix matching, flag/positional parsing, conflict detection, help generation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
