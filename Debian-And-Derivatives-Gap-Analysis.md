@@ -61,3 +61,9 @@ Previously registry-only entries now implemented and published to GitHub with fu
 - `SigmaOS-ISO/iso/debian-live/config/includes.chroot/etc/apt/apt.conf.d/80sigmaos-timeshift-snapshot` wires `DPkg::Pre-Invoke` to create non-fatal `timeshift` pre-upgrade snapshots on configured installed systems.
 - `SigmaOS-ISO/iso/debian-live/config/includes.chroot/etc/apt/apt.conf.d/90sigmaos-needrestart` wires `DPkg::Post-Invoke` to list services/kernels needing restart after upgrades on installed targets.
 - `SigmaOS-ISO/iso/debian-live/config/package-lists/sigmaos.list.chroot` includes `shim-signed`, `grub-efi-amd64-signed`, and `timeshift`.
+
+### Mint-Parity CLI Upgrades
+
+- `SigmaOS-apt-mint` (`0cca608`): Added `--version`/`-V`, `--json` output across `updates`, `security`, `sources`, `policy`, `holds`, `hold`, `unhold`, and `refresh-check`, and `--dry-run` simulation for `hold`/`unhold`, verified by unit + CLI integration tests.
+- `SigmaOS-mint-drivers` (`dfe943e`): Added `--version`/`-V` and `--dry-run` support for `plan` (text and `--json`), verified by unit + CLI integration tests.
+- `SigmaOS-mintupdate`, `SigmaOS-mintsources`, `SigmaOS-mintbackup`, `SigmaOS-mintstick`, `SigmaOS-mintlocale`: Verified clean across `cargo test --offline`, `cargo clippy --all-targets --all-features -- -D warnings`, and `cargo fmt --all -- --check`.
