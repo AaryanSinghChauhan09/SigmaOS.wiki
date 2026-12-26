@@ -117,3 +117,9 @@ Use for periodic fleet-wide audits: finding dead commands, committed binaries, s
 ### 2026-12-27 (3) — push backlog partially cleared
 
 - `fleet_push_pending.sh` re-run after the `createRepository` rate-limit window partially reset: **4 repos created and pushed** — `SigmaOS-cli-router`, `SigmaOS-hidpi-daemon`, `SigmaOS-job-control`, `SigmaOS-kernel-call`. Remaining **10 pending**: calamares, kernel-headers, kernel-module, mx-tools, network-setup, nvidia-settings, pacman-alternatives, popsicle, repoman, waybar-themes. Script is idempotent; re-run clears the rest as the limit resets.
+
+### 2026-12-27 (4) — README See Also sweep + ISO vendored-tool drift audit
+
+- **README `## See Also` sweep:** 103 repos updated — 57 stub/regenerable READMEs refreshed via `SigmaOS-meta/scripts/generate_readme.py` (safe: only rewrites generated/stub files), and 46 hand-written READMEs missing the contract-required See Also section got the standard fleet-links block (+ `## Depends on` derived from `COMPONENT.toml` where resolvable). All committed and pushed (`git push -u origin HEAD` — several repos lacked upstream tracking config, which is why the first pass reported failures).
+- **ISO vendored-tool drift audit:** diffed every `sigmaos-*` under `iso/*/usr/local/bin/` against component repos. Resolved: `sigmaos-welcome` archiso variant was stale — ported repo improvements (`set -u`, arg validation, xfce4-terminal) while keeping the archiso-specific liveuser-password reveal. Confirmed intentional (not drift): `sigmaos-theme`/`sigmaos-theme-picker` (live-ISO simplified variant the picker depends on), `sigmaos-update` (self-contained ISO variant), `sigmaos-grub` (compiled binary vs script), `sigmaos-snapshot` (richer btrfs tool, name collision with init-openrc's openrc script).
+- **Fleet state:** 0 dirty worktrees; only known-unpushed set remains (10 repos awaiting `gh repo create` + 5 archived SigmaOps).
