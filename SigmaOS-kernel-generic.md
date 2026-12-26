@@ -16,6 +16,6 @@ Generic Linux kernel configuration for SigmaOS. Provides baseline x86_64 support
 ## See Also
 - [Registry entry](Component-SigmaOS-kernel-generic)
 
-- [SigmaOS-kernel-arch](SigmaOS-kernel-arch) — Arch-optimized kernel
+- [SigmaOS-kernel-vanilla](Component-SigmaOS-kernel-vanilla.md) — vanilla upstream-compatible kernel (formerly kernel-arch)
 - [SigmaOS-kernel-debian](SigmaOS-kernel-debian) — Debian-optimized kernel
 - [SigmaOS-sigma-kernel](SigmaOS-sigma-kernel) — SigmaOS native kernel
