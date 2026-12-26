@@ -28,7 +28,7 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 | Capability | Debian / Derivative Benchmark | Current SigmaOS State | Gap / Recommended Action |
 |---|---|---|---|
 | UEFI Secure Boot | Debian `shim-signed` + `grub-efi-amd64-signed` | `SigmaOS-ISO` boots UEFI/BIOS in QEMU, but lacks signed `shim` MOK/SB chain | Integrate signed `shim` + kernel signing workflow for installed `trixie` targets |
-| Multi-architecture builds | Debian `amd64`, `arm64`, `armhf`, `riscv64`; Raspberry Pi OS `arm64` | `SigmaOS-ISO/scripts/build_debian_live.sh` now supports `SIGMAOS_DEBIAN_ARCH=amd64\|arm64` | Add `riscv64` profile and QEMU `aarch64` boot-smoke in CI |
+| Multi-architecture builds | Debian `amd64`, `arm64`, `armhf`, `riscv64`; Raspberry Pi OS `arm64` | `SigmaOS-ISO/scripts/build_debian_live.sh` (`747ef47`) validates `SIGMAOS_DEBIAN_ARCH=amd64\|arm64\|armhf\|riscv64` against pinned `trixie` (`74` packages) | Add QEMU `aarch64`/`riscv64` boot-smoke in CI |
 | Reproducible ISO gate | Debian `reproducible-builds` (`SOURCE_DATE_EPOCH`) | `SOURCE_DATE_EPOCH` pinned in build scripts | Add double-build SHA-256 comparison gate in CI |
 | GPU / Power / Cloud-init | Ubuntu/Pop!_OS (`nvidia-settings`, `system76-power`, `cloud-init`), Mint (`mintdrivers`) | `SigmaOS-dkms`, `SigmaOS-fwupd`, `SigmaOS-mint-drivers`, **`SigmaOS-system76-power` (`22/22` tests, published)**, **`SigmaOS-cloud-init` (`33/33` tests, published)**, **`SigmaOS-nvidia-settings` (`3/3` tests, implemented locally)** | Wire into `SigmaOS-ISO` cloud/laptop profiles and publish `SigmaOS-nvidia-settings` after rate-limit cooldown |
 
