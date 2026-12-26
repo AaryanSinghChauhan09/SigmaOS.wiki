@@ -61,3 +61,11 @@ Use for periodic fleet-wide audits: finding dead commands, committed binaries, s
 - **Reproducible builds:** committed `Cargo.lock` in `SigmaOS-btrfs` and `SigmaOps-devops`; marked `SigmaOS-unattended-upgrades/cron/sigmaos-unattended-upgrades` executable.
 - **Skill coverage:** `generate_fleet_skills.py` run fleet-wide — 227/227 skills present/preserved; added missing Debian-parity/testing/docs skill directives to `AGENTS.md` in `SigmaOS-{mintbackup,mintsources,mintupdate}`.
 - **Portlint sweep:** 825 shell scripts `bash -n` clean; workflow `uses:` SHA-pinning clean fleet-wide (single audit hit was a grep pattern inside a `run:` block, not a real reference); all `Cargo.toml` carry GPL-3.0 license + description.
+
+### 2026-12-26 (2) — per-repo skill regeneration & audit tooling fix
+
+- **`generate_repo_skills.py` fix (`SigmaOS` connector):** status section of generated `SKILL.md` files always rendered "Not recorded" because `read_status` only understood legacy STATUS.md labels. Now falls back to `COMPONENT.toml [maturity]` (`status`/`test_evidence`/`next_milestone`), handles string-form maturity, and auto-detects `.github/workflows` files.
+- **Thin-skill replacement:** 13 repos carried a generic 10-line `component-maintenance` stub skill. Replaced with generated domain skills (`sigmaos-<kebab>-maintenance`, incl. competitor gap matrix + verification gate) in both `.agents/skills/` and `skills/`: `SigmaOS-{calamares,debian-installer,devscripts,dpkg-dev,hidpi-daemon,live-build,mintinstall,mx-tools,nvidia-settings,popsicle,repoman,unattended-upgrades,lxc}`. `SigmaOS-unattended-upgrades` kept its curated skill (generator overwrite reverted — curated content was richer).
+- **`audit_workflow_pinning.sh` fix:** `uses:`-shaped text inside `run:` blocks produced a false positive; refs now must match `owner/repo@ref` before SHA checks. Fleet-wide result: **0 unpinned uses** (true clean).
+- **`make debian-audit`:** 206/206 Debian-parity components compliant.
+- **Publish backlog grew:** `SigmaOS-{calamares,hidpi-daemon,mx-tools,nvidia-settings,popsicle,repoman}` have no GitHub remote yet (repo creation still rate-limited); local commits queued for `fleet_push_pending.sh`.
