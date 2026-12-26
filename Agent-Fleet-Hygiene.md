@@ -95,3 +95,12 @@ Use for periodic fleet-wide audits: finding dead commands, committed binaries, s
 - **Word-splitting fixes (SC2046/SC2206):** `mapfile`/`read -ra` in `sigmaos-pkgmgr` (earlier), ISO `paclist`, `paccache`, `pkgstats`.
 - **Skill update:** `sigmaos-bash-tool` verify section now points at `make fleet-shellcheck`.
 - **Remaining warning census (informational):** ~218×SC2034 unused vars (cosmetic), SC2154 all false positives (PKGBUILD-sourced vars), SC1090/SC2178/SC2115/SC3028/SC2128/SC2053 singles — no action needed.
+
+### 2026-12-27 — residual warning-severity cleanup + push backlog update
+
+- **`SigmaOS-meta/scripts/sigma_hub.sh`:** renamed scalar `failed` counters to `nfailed` in `cmd_sync`/`cmd_batch` (SC2178/SC2128 — collided with `cmd_test`'s `failed[]` array); removed unreachable `--cat) OPT_CAT` case arm shadowed by `--category|--cat` (SC2221/SC2222 — `--category` already feeds `OPT_CAT` via the create fallback); quoted empty color-var assigns in `scripts/lib/component.sh` (SC1007).
+- **`SigmaOS-ISO` shipped tools:** `sigmaos-aurutils`/`sigmaos-makepkg` `rm -rf` paths now `${VAR:?}`-guarded (SC2115); `sigmaos-live-password` (debian-live package + chroot copies) uses `od/urandom` suffix instead of bash-only `$RANDOM` under `#!/bin/sh` (SC3028); `sigmaos-pkgfile` dead `-b/-s/--repo` flags and unreachable re-parse removed (flags could never filter — local DB only indexes installed files; SC2034), intentional-glob SC2053 documented, bare `>` truncate → `: >` (SC2188).
+- **`SigmaOS-ISO` build scripts:** `build-iso-helper.sh` captures script args for the sudo hint (SC2120), `grep|wc -l` → `awk` count (SC2126); `build_debian_live.sh` single-item `for` loop → direct check (SC2043); `qemu_firmware_boot.sh` `-drive` commas documented (SC2054).
+- **`SigmaOS-dpkg-parsechangelog/tools-sigmaos.sh`:** `CDPATH=''` (SC1007) on a per-repo variant copy.
+- **Warning census now:** SC2034 unused vars (cosmetic) + SC2154/SC1090/SC2148/SC1113/SC1072-73 (documented false positives / sourced-lib parser limits) only — all actionable classes cleared.
+- **Push backlog:** `fleet_push_pending.sh` re-run — still `createRepository` rate-limited, now **14 repos** pending GitHub creation (calamares, cli-router, hidpi-daemon, job-control, kernel-call, kernel-headers, kernel-module, mx-tools, network-setup, nvidia-settings, pacman-alternatives, popsicle, repoman, waybar-themes). Remotes already canonical; they push automatically once creation succeeds.
