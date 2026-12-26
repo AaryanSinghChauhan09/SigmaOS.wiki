@@ -50,3 +50,14 @@ Use for periodic fleet-wide audits: finding dead commands, committed binaries, s
 - Mass sed sweeps without per-class verification
 - Committing over a dirty worktree or another agent's staged changes
 - Leaving the sweep log unreviewed — every FAIL needs an explanation
+
+## Sweep log
+
+### 2026-12-26 — registry dedupe, origin canonicalization, manifest fixes
+
+- **Registry truth:** removed 7 double-appended `[[component]]` entries from `SigmaOS-meta/COMPONENTS.toml` (`SigmaOS-allocators`, `SigmaOS-binutils`, `SigmaOS-ethernet`, `SigmaOS-graphing-calculator`, `SigmaOS-load-balancer`, `SigmaOS-qos`, `SigmaOS-state-of-components`). Kept the richer earlier entries and ported missing `provides` (`allocators`, `load-balancer`). Registry: 4,375 entries, 0 duplicates; `make verify` 29 pass / 1 expected warn.
+- **Origin canonicalization:** 9 local checkouts pointed at non-`SigmaOS-*` or non-existent remotes. `AaryanSinghChauhan09/inittab` renamed to `SigmaOS-inittab` on GitHub; the other 8 origins repointed to canonical `SigmaOS-*` URLs locally — GitHub repo creation still pending (`createRepository` rate limit, retry via `scripts/fleet_push_pending.sh`).
+- **Cargo manifest fixes:** `SigmaOps-{tdd,pipeline,infrastructure,fluentd}` had hyphenated `[lib] name` values Cargo rejects; lib targets renamed to snake_case (package names unchanged). `cargo test` green in all four.
+- **Reproducible builds:** committed `Cargo.lock` in `SigmaOS-btrfs` and `SigmaOps-devops`; marked `SigmaOS-unattended-upgrades/cron/sigmaos-unattended-upgrades` executable.
+- **Skill coverage:** `generate_fleet_skills.py` run fleet-wide — 227/227 skills present/preserved; added missing Debian-parity/testing/docs skill directives to `AGENTS.md` in `SigmaOS-{mintbackup,mintsources,mintupdate}`.
+- **Portlint sweep:** 825 shell scripts `bash -n` clean; workflow `uses:` SHA-pinning clean fleet-wide (single audit hit was a grep pattern inside a `run:` block, not a real reference); all `Cargo.toml` carry GPL-3.0 license + description.
