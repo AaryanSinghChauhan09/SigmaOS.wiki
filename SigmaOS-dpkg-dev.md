@@ -1,6 +1,6 @@
 # SigmaOS-dpkg-dev
 
-> **Status:** Implemented locally on `main` (`6/6` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean; GitHub repo creation pending `createRepository` rate-limit cooldown) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
+> **Status:** Implemented & Published (`6/6` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
 
 `SigmaOS-dpkg-dev` (`sigmaos-dpkg-dev`) is the SigmaOS Debian-compatible source and binary package build & control-metadata toolchain.
 

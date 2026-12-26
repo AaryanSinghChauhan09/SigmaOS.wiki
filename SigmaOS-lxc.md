@@ -1,6 +1,6 @@
 # SigmaOS-lxc
 
-> **Status:** Implemented locally on `main` (`4/4` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean; GitHub repo creation pending `createRepository` rate-limit cooldown) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
+> **Status:** Implemented & Published (`4/4` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
 
 `SigmaOS-lxc` (`sigmaos-lxc`) is the SigmaOS unprivileged system container manager & rootfs lifecycle controller.
 

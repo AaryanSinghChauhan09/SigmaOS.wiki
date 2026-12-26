@@ -1,6 +1,6 @@
 # SigmaOS-live-build
 
-> **Status:** Implemented locally on `main` (`3/3` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean; GitHub repo creation pending `createRepository` rate-limit cooldown) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
+> **Status:** Implemented & Published (`3/3` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
 
 `SigmaOS-live-build` (`sigmaos-live-build`) is the SigmaOS Debian-compatible live ISO & squashfs build orchestrator.
 

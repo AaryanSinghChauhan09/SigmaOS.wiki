@@ -13,7 +13,7 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 | Clean-room package builder | `sbuild` / `pbuilder` | **Implemented & Pushed (`SigmaOS-sbuild`)**: suite pinning, `.dsc` safety, `SOURCE_DATE_EPOCH`, `unshare`/`schroot` planner (`3/3` AAA tests pass) | Add `SigmaOS-pbuilder` alias if needed |
 | Install / upgrade / purge QA | `piuparts` | **Implemented & Pushed (`SigmaOS-piuparts`)**: rootfs snapshot diffing, leftover/modified/broken-symlink detection (`2/2` AAA tests pass) | Wire into `SigmaOS-pkgs-deb` CI |
 | Package-level CI runner | `autopkgtest` (`DEP-8`) | **Implemented & Pushed (`SigmaOS-autopkgtest`)**: RFC822 `debian/tests/control` parser, restriction/arch evaluator, DEP-8 exit codes (`2/2` AAA tests pass) | Wire into `SigmaOS-ISO` CI |
-| Source & maintainer scripts | `dpkg-dev`, `devscripts` | **Implemented locally (`SigmaOS-dpkg-dev` `6/6` tests; `SigmaOS-devscripts` `6/6` tests)** alongside `SigmaOS-dpkg-source`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-maintscript-helper`, `SigmaOS-dpkg-mergechangelogs`, `SigmaOS-dep3changelog`; GitHub repo creation pending `createRepository` rate-limit cooldown | Publish to GitHub after cooldown and wire `debuild` QA gate into `SigmaOS-ISO` / `SigmaOS-pkgs-deb` |
+| Source & maintainer scripts | `dpkg-dev`, `devscripts` | **Implemented & Published (`SigmaOS-dpkg-dev` `6/6` tests; `SigmaOS-devscripts` `6/6` tests)** alongside `SigmaOS-dpkg-source`, `SigmaOS-dpkg-buildpackage`, `SigmaOS-dpkg-maintscript-helper`, `SigmaOS-dpkg-mergechangelogs`, `SigmaOS-dep3changelog` | Wire `debuild` QA gate into `SigmaOS-ISO` / `SigmaOS-pkgs-deb` |
 | Archive proxy / local cache | `apt-cacher-ng` | **Implemented & Published (`SigmaOS-apt-cacher-ng`)**: pull-through HTTP cache with ETag/Last-Modified revalidation, Remap + AllowedHosts, atomic `.acngmeta` sidecars (`17/17` tests green) | Range/206 responses, expiry sweeper, stats endpoint; wire into `SigmaOS-ISO`/`SigmaOS-pkgs-deb` builds |
 | GPG-signed `.deb` overlay & ISO | Signed `InRelease` + `SHA256SUMS.gpg` | `SigmaOS-pkgs-deb` ships `reprepro` config (`trixie-sigmaos`) + `build-keyring-deb.sh`; unsigned Pages publish | Provision offline/HSM GPG key custody in CI to sign `trixie-sigmaos` and ISO `SHA256SUMS.gpg` |
 
@@ -30,12 +30,12 @@ This page records concrete gaps between SigmaOS and **stable Debian (`trixie`)**
 
 ---
 
-## 3. Registered in `COMPONENTS.toml` — Implemented Locally (Pending GitHub Cooldown)
+## 3. Registered in `COMPONENTS.toml` — Implemented & Published
 
-Previously registry-only entries now implemented with full `.md` docs, 4 AI agent skills, `#![forbid(unsafe_code)]`, and passing AAA test suites (GitHub repo creation pending `createRepository` rate-limit cooldown):
+Previously registry-only entries now implemented and published to GitHub with full `.md` docs, 4 AI agent skills, `#![forbid(unsafe_code)]`, and passing AAA test suites:
 
-- **`SigmaOS-mintinstall`** (`4/4` tests) — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
-- **`SigmaOS-lxc`** (`4/4` tests) — Unprivileged system container management (Debian / Proxmox).
+- **`SigmaOS-mintinstall`** (`5/5` tests, published) — Curated `.deb` + Flatpak software catalog frontend (Linux Mint).
+- **`SigmaOS-lxc`** (`4/4` tests, published) — Unprivileged system container management (Debian / Proxmox).
 
 *(Note: **`SigmaOS-apparmor`**, **`SigmaOS-mintbackup`** (`17` tests), **`SigmaOS-mintsources`** (`21` tests), **`SigmaOS-unattended-upgrades`** (`35` tests, published to GitHub), and **`SigmaOS-mintupdate`** (`14` tests) are also implemented with full `.md` docs, 4–7 AI agent skills, and passing AAA test suites.)*
 
@@ -46,9 +46,9 @@ Previously registry-only entries now implemented with full `.md` docs, 4 AI agen
 | Derivative Inspiration | Missing Component(s) | Purpose |
 |---|---|---|
 | **Debian / Ubuntu / Mint** | ~~`SigmaOS-unattended-upgrades`~~ — **implemented & published** (`35` tests; origin allow-lists, floating-codename guard, phased apt-get, JSONL journal) | Remaining: systemd/cron timer unit, mail-on-error reporting, phased upgrades (`MinimalSteps`), apt-history candidate feed (`SigmaOS-ufw` is implemented locally with `nftables` compiler & `2/2` AAA tests) |
-| **Debian / LMDE / MX** | **`SigmaOS-live-build` (`3/3` tests)**, **`SigmaOS-debian-installer` (`3/3` tests)**, **`SigmaOS-calamares` (`2/2` tests)**, **`SigmaOS-mx-tools` (`2/2` tests)** (all implemented locally) | Remaining: wire `live-build`, `debian-installer`, `calamares`, and `mx-tools` into `SigmaOS-ISO` CI and publish after `createRepository` rate-limit cooldown |
+| **Debian / LMDE / MX** | **`SigmaOS-live-build` (`3/3` tests, published)**, **`SigmaOS-debian-installer` (`3/3` tests, published)**, **`SigmaOS-calamares` (`2/2` tests, local)**, **`SigmaOS-mx-tools` (`2/2` tests, local)** | Remaining: wire into `SigmaOS-ISO` CI and publish `SigmaOS-calamares` + `SigmaOS-mx-tools` after `createRepository` rate-limit cooldown |
 | **Tails / Parrot / Kali** | **`SigmaOS-firejail` (`16/16` tests)**, **`SigmaOS-tor` (`15/15` tests)**, **`SigmaOS-macchanger` (`16/16` tests)**, and **`SigmaOS-bubblewrap` (`28/28` tests)** all **implemented & published** | Remaining: seccomp/Landlock enforcement inside `SigmaOS-firejail`, live `ControlPort` / `tor` daemon wiring, and `SigmaOS-ISO` forensic live no-automount profile |
-| **Proxmox VE** | **`SigmaOS-pve-manager` (`9/9` tests, published)**, **`SigmaOS-lxc` (`4/4` tests, implemented locally)** | Remaining: live QEMU/ZFS/Btrfs cluster & `userns-exec` integration |
+| **Proxmox VE** | **`SigmaOS-pve-manager` (`9/9` tests, published)**, **`SigmaOS-lxc` (`4/4` tests, published)** | Remaining: live QEMU/ZFS/Btrfs cluster & `userns-exec` integration |
 
 ---
 

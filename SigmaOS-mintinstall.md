@@ -1,6 +1,6 @@
 # SigmaOS-mintinstall
 
-> **Status:** Implemented locally on `main` (`5/5` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean; GitHub repo creation pending `createRepository` rate-limit cooldown) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
+> **Status:** Implemented & Published (`5/5` AAA integration tests passing; `cargo fmt`, `cargo clippy -- -D warnings` clean) | **Language:** Rust (`#![forbid(unsafe_code)]`) | **License:** `GPL-3.0-or-later`
 
 `SigmaOS-mintinstall` (`sigmaos-mintinstall`) is the SigmaOS curated `.deb` and Flatpak software catalog frontend.
 
