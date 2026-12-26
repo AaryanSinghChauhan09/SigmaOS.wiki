@@ -69,3 +69,15 @@ Use for periodic fleet-wide audits: finding dead commands, committed binaries, s
 - **`audit_workflow_pinning.sh` fix:** `uses:`-shaped text inside `run:` blocks produced a false positive; refs now must match `owner/repo@ref` before SHA checks. Fleet-wide result: **0 unpinned uses** (true clean).
 - **`make debian-audit`:** 206/206 Debian-parity components compliant.
 - **Publish backlog grew:** `SigmaOS-{calamares,hidpi-daemon,mx-tools,nvidia-settings,popsicle,repoman}` have no GitHub remote yet (repo creation still rate-limited); local commits queued for `fleet_push_pending.sh`.
+
+### 2026-12-26 (3) — --json CLI parity sweep + fleet shellcheck gate
+
+- **`--json` parity (Debian `--json`/machine-readable convention):** added to query-style CLIs across 6 repos — `SigmaOS-cron` (list/system-list), `SigmaOS-timeshift` (list), `SigmaOS-doctor` (full diagnostic document), `SigmaOS-debtap` (analyze/orphans/circular), `SigmaOS-grub-configurator` (list), `SigmaOS-lightdm` (status/sessions), and `SigmaOS-system-tools` (version, theme-current, theme-bg-current, font-current, weather-location, network status + wifi list, agent list/default, default-terminal get/list, default-editor get/list, default-browser). nmcli terse-mode parsing is escape-aware (`:` → `\:` inside values).
+- **Latent crash bugs found & fixed (all aborted under `set -e`):**
+  - `SigmaOS-debtap`: `get_deps`/`get_reverse_deps` returned non-zero on empty dep lists → `analyze` died on leaf packages.
+  - `SigmaOS-system-tools/sigmaos-default-browser`: top-level `local browser` → exit 1 on every run (tool was fully broken).
+  - `SigmaOS-system-tools/sigmaos-weather-location`: same top-level `local` bug in `--set`; also JSON-escaped city/coords writes.
+  - `SigmaOS-system-tools/sigmaos-crash-diagnostics`: top-level `local` in `send-to-agent` + unbound `SCRIPT_DIR` under `set -u`.
+  - `sigmaos-agent default --json`: flag was parsed as positional arg and would overwrite the saved default-agent state (ordering bug, caught in verification).
+- **New fleet gate:** `SigmaOS-meta/scripts/fleet_shellcheck.sh` + `make fleet-shellcheck` — `shellcheck -S error` over all `SigmaOS-*`/`SigmaOps-*` checkouts (609 scripts clean). Excludes SC1072/1073 (parser limits), SC2148/SC1113 (sourced helper libs legitimately lack shebangs), archive/wiki/bak trees. This is the lintian-style correctness gate; run before fleet-wide pushes.
+- **Deliberately skipped:** daemons/mutating/interactive tools (power-manager, reminderd, theme-system, keybinds, installer-tui) and CI-internal emitters (`SigmaOS-pkgs` `RETIRE_*` for `$GITHUB_ENV`) — `--json` doesn't fit non-query interfaces.
