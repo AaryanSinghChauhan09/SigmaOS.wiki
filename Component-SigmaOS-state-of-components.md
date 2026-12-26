@@ -5,9 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components` — declared in the registry; **repository pending publication**
-
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components](https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components)
 
 ## Registered metadata
 
@@ -31,6 +29,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Wiki pages
 
+- [Component guide](SigmaOS-state-of-components)
 - [Component sub-wiki](SigmaOS-state-of-components/Home)
 
 ## Change and integration guidance

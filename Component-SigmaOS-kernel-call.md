@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Debian strace
+
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-call)
 
 ## Change and integration guidance
 

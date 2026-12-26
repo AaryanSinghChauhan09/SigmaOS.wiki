@@ -27,6 +27,10 @@ The linked component repository owns implementation details; this page records i
 
 - system76-power (Pop!_OS)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-system76-power)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

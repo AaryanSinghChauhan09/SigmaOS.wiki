@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher](https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Linux syscall interface
+
+## Wiki pages
+
+- [Component guide](SigmaOS-syscall-dispatcher)
 
 ## Change and integration guidance
 

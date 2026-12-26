@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router](https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Debian exiftool
+
+## Wiki pages
+
+- [Component guide](SigmaOS-cli-router)
 
 ## Change and integration guidance
 

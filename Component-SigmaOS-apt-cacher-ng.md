@@ -27,6 +27,10 @@ The linked component repository owns implementation details; this page records i
 
 - apt-cacher-ng, Debian archive mirrors, squid refresh patterns
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-cacher-ng)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

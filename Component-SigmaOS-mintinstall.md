@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall](https://github.com/AaryanSinghChauhan09/SigmaOS-mintinstall)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Debian mintinstall
+
+## Wiki pages
+
+- [Component guide](SigmaOS-mintinstall)
 
 ## Change and integration guidance
 

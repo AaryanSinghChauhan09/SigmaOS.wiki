@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-team` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-team](https://github.com/AaryanSinghChauhan09/SigmaOS-team)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Linux team driver, netplan bonding
+
+## Wiki pages
+
+- [Component guide](SigmaOS-team)
 
 ## Change and integration guidance
 

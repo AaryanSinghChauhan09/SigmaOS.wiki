@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-media-player` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-media-player](https://github.com/AaryanSinghChauhan09/SigmaOS-media-player)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - amarok, exaile, vlc playlist model, mpv
+
+## Wiki pages
+
+- [Component guide](SigmaOS-media-player)
 
 ## Change and integration guidance
 

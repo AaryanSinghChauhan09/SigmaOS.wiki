@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-packages` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-packages](https://github.com/AaryanSinghChauhan09/SigmaOS-packages)
 
 ## Registered metadata
 
@@ -30,6 +30,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - apt, pacman, Debian archive
+
+## Wiki pages
+
+- [Component guide](SigmaOS-packages)
 
 ## Change and integration guidance
 

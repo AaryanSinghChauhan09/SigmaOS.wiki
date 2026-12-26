@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-inittab` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-inittab](https://github.com/AaryanSinghChauhan09/SigmaOS-inittab)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - sysvinit
+
+## Wiki pages
+
+- [Component guide](SigmaOS-inittab)
 
 ## Change and integration guidance
 

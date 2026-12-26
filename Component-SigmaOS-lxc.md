@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-lxc` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-lxc](https://github.com/AaryanSinghChauhan09/SigmaOS-lxc)
 
 ## Registered metadata
 
@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - Debian lxc
+
+## Wiki pages
+
+- [Component guide](SigmaOS-lxc)
 
 ## Change and integration guidance
 
